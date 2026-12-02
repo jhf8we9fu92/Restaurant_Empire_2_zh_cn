@@ -1,0 +1,124 @@
+{
+  "file": "resource/t_pdetail.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "PDSTAGE",
+      "subId": 1,
+      "en": "PERFORMANCE",
+      "zh": "演出"
+    },
+    {
+      "id": 2,
+      "section": "PDSTAGE",
+      "subId": 2,
+      "en": "PERFORMANCE TYPE:",
+      "zh": "演出类型："
+    },
+    {
+      "id": 3,
+      "section": "PDSTAGE",
+      "subId": 3,
+      "en": "PERFORMER:",
+      "zh": "表演者："
+    },
+    {
+      "id": 4,
+      "section": "PDSTAGE",
+      "subId": 4,
+      "en": "HOURLY RATE:",
+      "zh": "每小时费用："
+    },
+    {
+      "id": 5,
+      "section": "PDSTAGE",
+      "subId": 5,
+      "en": "RATING:",
+      "zh": "评分："
+    },
+    {
+      "id": 6,
+      "section": "PDSTAGE",
+      "subId": 6,
+      "en": "PERFORMANCE TIME:",
+      "zh": "演出时间："
+    },
+    {
+      "id": 7,
+      "section": "PDSTAGE",
+      "subId": 7,
+      "en": "Hour(s)",
+      "zh": "小时"
+    },
+    {
+      "id": 8,
+      "section": "PDSTAGE",
+      "subId": 8,
+      "en": "No performance is scheduled",
+      "zh": "暂未安排演出"
+    },
+    {
+      "id": 9,
+      "section": "PDSTAGE",
+      "subId": 9,
+      "en": "Change Performance",
+      "zh": "更换演出"
+    },
+    {
+      "id": 10,
+      "section": "PDSTAGE",
+      "subId": 10,
+      "en": "Add Performance",
+      "zh": "添加演出"
+    },
+    {
+      "id": 11,
+      "section": "PERFIN",
+      "subId": 1,
+      "en": "PERFORMANCE LIST",
+      "zh": "演出列表"
+    },
+    {
+      "id": 12,
+      "section": "PERFIN",
+      "subId": 2,
+      "en": "Performance Type",
+      "zh": "演出类型"
+    },
+    {
+      "id": 13,
+      "section": "PERFIN",
+      "subId": 3,
+      "en": "Performer(s)",
+      "zh": "表演者"
+    },
+    {
+      "id": 14,
+      "section": "PERFIN",
+      "subId": 4,
+      "en": "Performance Area",
+      "zh": "演出区域"
+    },
+    {
+      "id": 15,
+      "section": "PERFIN",
+      "subId": 5,
+      "en": "Hourly Rate",
+      "zh": "每小时费用"
+    },
+    {
+      "id": 16,
+      "section": "PERFIN",
+      "subId": 6,
+      "en": "Rating",
+      "zh": "评分"
+    },
+    {
+      "id": 20,
+      "section": "PERFIN",
+      "subId": 10,
+      "en": "No Performance",
+      "zh": "无演出"
+    }
+  ]
+}

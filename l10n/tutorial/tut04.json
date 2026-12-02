@@ -1,0 +1,161 @@
+{
+  "file": "tutorial/tut04.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "I'm going to talk to you about the nuances of a second floor. Having a second floor means you can pack in roughly double the number of customers. It also means the time it takes to deliver the food all the way up from the kitchen takes roughly twice as long - and nothing risks annoying a customer more than a warm dish served cold!\n\nWe will look into minimizing the delivery time. _Left-click_ on the restaurant's kitchen floor to continue.",
+      "zh": "接下来我要和你聊聊二楼用餐区的门道。拥有二楼意味着你可以容纳大约两倍的顾客，但同时也意味着菜品从厨房一路端上楼的时间大约会翻倍——没有什么比热菜端上桌却凉透了更让顾客恼火的了！\n\n我们来想办法把上菜时间缩到最短。_左键点击_餐厅的厨房地板即可继续。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "Now _left-click_ on the _Interior Panel_. Notice how the _Interior Panel_ now only shows kitchen-related items? The _Interior Panel_ will only show you items relevant to each room. Your kitchen comes stocked with most everything you will need, but there are some missing items that you will need to fully equip your kitchen. One of these is the _dumb waiter_.\n\nFind the _dumb waiter_ among the kitchen item thumbnails and add it along an available empty space, then _left-click_ on the _Next_ button to continue.",
+      "zh": "现在_左键点击_打开_室内装潢面板_。注意到没有，_室内装潢面板_现在只显示与厨房相关的物品？_室内装潢面板_只会根据你当前所在的房间展示对应设施。你的厨房里已经备齐了大部分必需设备，但要让厨房真正运转顺畅，还缺几样东西，其中之一就是_传菜电梯_。\n\n在厨房物品缩略图中找到_传菜电梯_，把它放置在合适的空位上，然后_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_1",
+      "tag": "HINT",
+      "en": "446,415,496,471",
+      "zh": "446,415,496,471"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "Good! Since we're in the kitchen, take some time to examine the kitchen facilities available in the _interior panel_ that you will work with during your career as a chef, and read each facility's description.",
+      "zh": "很好！既然我们已经在厨房里了，不妨花点时间浏览一下_室内装潢面板_中可供选用的各类厨房设施，仔细阅读每项设施的说明——在今后的主厨生涯中，你可要天天和它们打交道。"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "Pay special attention to the _Waiting Station_. Every restaurant needs at least one in the kitchen. Since the _Waiting Station_ is where your waitstaff pick up food for delivery, failure to place one means no food will be delivered! Treize à table already has one in the kitchen, so no need to add one here. However, make sure you place a _Waiting Station_ in any kitchen that you set up in the future!\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "请特别留意_出菜台_。每家餐厅的厨房里都必须至少摆放一个。_出菜台_是服务员取菜并端给顾客的地方，如果不放出菜台，一道菜也别想送到餐桌上！十三人餐桌的厨房里已经有一个了，这里无需再添置。不过以后每当你布置新厨房时，千万别忘了放上_出菜台_！\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "Now, go upstairs by _left-clicking_ on the _up/down floor_ button.",
+      "zh": "现在，_左键点击_“_上下楼层_”按钮前往二楼。"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "Look for the upstairs shaft of the _dumb waiter_. Whenever a customer is dining upstairs, this is where food will be delivered to from the kitchen downstairs . Installing a dumb waiter is useful, as it usually shaves 50% off the total delivery time.\n\nNow we will look into some additional features found under the _item interface_. First, open the _interior panel_ if you haven't already done so.",
+      "zh": "找到二楼的_传菜电梯_井道口。每当有顾客在楼上用餐时，楼下厨房做好的菜品就会通过这里送上二楼。安装传菜电梯非常实用，通常能将总上菜时间缩短 50%。\n\n接下来我们看看_物品界面_里的其他功能。如果还没打开，请先打开_室内装潢面板_。"
+    },
+    {
+      "id": "msg_7",
+      "tag": "MESSAGE",
+      "en": "Now _left-click_ on the _seating arrangements_ button. This will show the available _small table sets_ seating arrangements when you first open it.",
+      "zh": "现在_左键点击_“_座椅布置_”按钮。初次打开时，这里会默认显示可供选用的_小型餐桌套装_。"
+    },
+    {
+      "id": "hint_2",
+      "tag": "HINT",
+      "en": "373,386,407,409",
+      "zh": "373,386,407,409"
+    },
+    {
+      "id": "msg_8",
+      "tag": "MESSAGE",
+      "en": "You are looking at the available chair and table combinations available for this restaurant type. The highlighted button shows two-seat table sets, complete with a comfort attribute, description and pricing. Let's add a few sets. Adding table sets is similar to adding floor-placed decorations - you remember from our first lesson, right?\n\nWhen you are done adding chair and table sets _left-click_ on the _Next_ button to continue.",
+      "zh": "你现在看到的是适合此类餐厅的各种桌椅组合。当前高亮的按钮展示的是双人餐桌套装，并附有舒适度属性、简介与价格。我们来添置几套吧。摆放餐桌套装的方法和摆放地面装饰差不多——还记得我们第一课讲过的内容吧？\n\n放好桌椅套装后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_3",
+      "tag": "HINT",
+      "en": "373,386,407,409",
+      "zh": "373,386,407,409"
+    },
+    {
+      "id": "msg_9",
+      "tag": "MESSAGE",
+      "en": "Four-seat tables are also available, useful for larger groups of customers. _Left-click_ on the _large table sets_ subcategory. You will see the available options. Choose a set and add a few on the floor, although it is better to add the same chair/table combination to provide some consistency to your layout.\n\nWhen you are done adding large chair sets, _left-click_ on the _Next_ button to continue.",
+      "zh": "此外还有四人餐桌可选，非常适合接待人数较多的顾客。_左键点击_“_大型餐桌套装_”子分类，就能查看全部款式。挑选一套在地面上多放几组吧——不过最好选用相同风格的桌椅组合，让整体布局看起来更加协调统一。\n\n添置好大型餐桌套装后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_4",
+      "tag": "HINT",
+      "en": "373,386,407,409",
+      "zh": "373,386,407,409"
+    },
+    {
+      "id": "msg_10",
+      "tag": "MESSAGE",
+      "en": "By the way, if you haven't noticed, some items, especially the table sets and the kitchen facilities, have a blue bounding box as well as green ones. Customers and staff occupy the blue area of items to interact with them. Don't block these areas, or else your staff will be unable to make use of kitchen facilities, and customers won't be able to sit down to enjoy a meal!\n\nHere's a rule of thumb: if you cannot place an item in your restaurant, simply look at the help message displayed on the top of the screen. It will tell you why you can't place it.\n\nWhen you are done filling the room with seats, chairs and decoration, _left-click_ on the _recipe menu_ button to continue.",
+      "zh": "顺便提一句，不知道你注意到没有，有些物品（尤其是餐桌套装和厨房设施）除了绿色边框外，还带有蓝色边框。蓝色区域是顾客与员工使用该物品时站立或落座的空间。千万不要挡住这些区域，否则员工将无法使用厨房设备，顾客也坐不下来享用美食！\n\n记住一个小窍门：如果在餐厅里放不下某件物品，只需留意屏幕上方显示的提示信息，它会告诉你无法放置的具体原因。\n\n等你在房间里布置好桌椅和装潢后，_左键点击_“_菜谱菜单_”按钮继续。"
+    },
+    {
+      "id": "hint_5",
+      "tag": "HINT",
+      "en": "407,386,438,408",
+      "zh": "407,386,438,408"
+    },
+    {
+      "id": "msg_11",
+      "tag": "MESSAGE",
+      "en": "Flip through some recipes, and pay attention to the _requires_ field. See how the icons change with each recipe? If you see an icon it means you need that kitchen facility in order to make that recipe. If it's over a green background, it means you already possess that item in your kitchen; over a red background, it means you need to add that item before you can prepare that particular recipe.\n\n_Left-click_ on the _next_ button to continue.",
+      "zh": "翻看几道菜谱，留意一下“_需要_”一栏。看到每道菜谱对应的图标都在变化了吗？只要显示了某个图标，就表示烹制这道菜必须配备该厨房设施。绿色背景说明你的厨房里已经拥有这件设备；红色背景则说明你必须先添置该设备，才能烹制这道菜谱。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_6",
+      "tag": "HINT",
+      "en": "91,383,197,427",
+      "zh": "91,383,197,427"
+    },
+    {
+      "id": "msg_12",
+      "tag": "MESSAGE",
+      "en": "Look up the _Crepes Marcie_ recipe. It's under _Desserts_. You will notice that this recipe requires a _food processor_ for its preparation. If you plan on offering this succulent dish, you will need to add the _food processor_ in order to prepare this recipe, or else chefs will not have the necessary facilities to render the recipe. Different recipes have different facility requirements, so be sure that you have the necessary items in place!\n\nNow go downstairs. There's more I have to show you.",
+      "zh": "找到“_玛西可丽饼_”这道菜谱，它位于_甜点_分类下。你会发现烹制这道菜需要一台_食物料理机_。如果你打算供应这道美味甜点，就必须先在厨房添置_食物料理机_，否则厨师将因缺少必要设备而无法制作。不同菜谱对设备的要求各不相同，因此务必提前配齐所需设施！\n\n现在回到楼下吧，我还有些东西要展示给你看。"
+    },
+    {
+      "id": "msg_13",
+      "tag": "MESSAGE",
+      "en": "_Left-click_ on the restaurant's kitchen floor. The _food processor_ has to be placed on a _preparation table_, so go ahead and place it. _Microwave ovens_ are also placed on the _preparation table_.\n\nWhen you are done placing the necessary items in your kitchen, _left-click_ on the _recipe menu_ button to continue.",
+      "zh": "_左键点击_餐厅的厨房地板。_食物料理机_必须摆放在_备餐台_上，现在就把它放上去吧。_微波炉_同样需要摆放在_备餐台_上。\n\n等你在厨房里放置好所需设备后，_左键点击_“_菜谱菜单_”按钮继续。"
+    },
+    {
+      "id": "msg_14",
+      "tag": "MESSAGE",
+      "en": "Let's take a look at how you can change a recipe's overall quality. Notice the _Essential Ingredients_ column? These are the default settings for each recipe. All recipes come with a three-star ingredient quality, the maximum quality rating for _Essential Ingredients_. You can adjust an ingredient's quality if you first _mouse over_ the stars of the ingredient you want to adjust. You will notice a gray box outlining the stars, along with _left_ and _right arrow_ buttons. If you click on these, you can adjust the ingredients to a higher or lower quality.\n\nWhen you are done adjusting, _left-click_ on the _Next_ button to continue.",
+      "zh": "接下来看看如何调整一道菜谱的综合品质。注意到“_必备食材_”这一栏了吗？这里显示的是每道菜谱的默认配置。所有菜谱默认都采用三星品质的食材，这也是_必备食材_的最高品质评级。如果想调整某项食材的品质，只需先将_鼠标悬停_在该食材的星级图标上，星级周围就会出现一个灰色方框，旁边还带有_左箭头_和_右箭头_按钮。点击箭头即可调高或调低食材品质。\n\n调整完毕后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_7",
+      "tag": "HINT",
+      "en": "360,98,701,289",
+      "zh": "360,98,701,289"
+    },
+    {
+      "id": "msg_15",
+      "tag": "MESSAGE",
+      "en": "You must be wondering at the purpose of demoting a recipe's quality. First, your restaurant may not have a very high rating. If you prepare top-notch food in an average restaurant, customers will not expect to pay so much for their meals. That will cause many an irate customer! Likewise, if you have a very high restaurant rating, customers will be irked by the restaurant's poor food quality.\n\nThe secret is in balancing your recipe quality with the restaurant's rating, so why don't you try this now? Adjust a recipe's quality so that it has a one-point-five-star recipe rating.",
+      "zh": "你心里一定纳闷，为什么要主动调低菜谱品质呢？首先，你现在的餐厅评分可能还不算很高。如果在一家普通餐馆里端出顶级高价料理，顾客根本不愿为此买单，反而会招来满腔怨气！反过来，如果你的餐厅评分非常高，却端出品质低劣的菜品，同样会让顾客大失所望。\n\n秘诀在于让菜谱品质与餐厅评分相匹配。不如现在就动手试试吧——调整一道菜谱的食材品质，让这道菜谱的评级变为一星半。"
+    },
+    {
+      "id": "hint_8",
+      "tag": "HINT",
+      "en": "360,98,701,289",
+      "zh": "360,98,701,289"
+    },
+    {
+      "id": "msg_16",
+      "tag": "MESSAGE",
+      "en": "The more restaurants you have catering to different customer budgets, the more you will need to fine-tune a recipe's quality. All this fine-tuning can get out of hand quickly - that's why there is the _Duplicate Recipe_ button. When you are done fine-tuning a recipe, _left-click_ on the _Duplicate Recipe_ button. A popup message will appear indicating that the recipe has been duplicated. Don't forget to adjust the recipe's _Menu Price_ to suit the new rating!\n\nAfter you have duplicated a recipe, _left-click_ on the _Next_ button to continue.",
+      "zh": "你名下面向不同消费群体的餐厅越多，就越需要细致微调每道菜谱的品质。来回反复调整很容易乱成一团——这正是“_复制菜谱_”按钮的用武之地。微调完一道菜谱后，_左键点击_“_复制菜谱_”按钮，系统就会弹出提示，告知你已成功创建菜谱副本。别忘了同时调整这道菜谱的_菜单售价_，使之符合新的评级！\n\n复制好菜谱后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_9",
+      "tag": "HINT",
+      "en": "206,458,242,494",
+      "zh": "206,458,242,494"
+    },
+    {
+      "id": "msg_17",
+      "tag": "MESSAGE",
+      "en": "Excellent! You now know how to save food delivery time as well as different recipe requirements and the usage of different kitchen items. And not only do you know how to change a recipe's ingredient quality, you also know how to setup floor layouts. What's most important is now you have a restaurant that is fully utilized. Congratulations - you've come a long way!\n\nBefore I leave you on your own, I want to remind you that _your goal is to reach a monthly revenue of $40,000 and 50% of your meals have to be served on time. You have three months_ to accomplish these goals. Good luck!",
+      "zh": "太棒了！现在你不仅懂得如何缩短上菜时间，了解了各类菜谱的设备需求与厨房器具的用法，还掌握了调整食材品质和规划楼层布局的技巧。最重要的是，你如今已经拥有了一家空间得到充分利用的餐厅。恭喜你——你的进步真是突飞猛进！\n\n在放手让你大展拳脚之前，我要最后提醒一句：_你的目标是在三个月内实现月营收达到 $40,000，并且准时上菜率达到 50%。_祝你好运！"
+    }
+  ]
+}

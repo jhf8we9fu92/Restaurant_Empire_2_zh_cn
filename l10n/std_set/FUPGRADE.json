@@ -1,0 +1,2507 @@
+{
+  "table": "FUPGRADE",
+  "category": "catalog",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 48
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "HC_GFLOOR|HC_GF_wall3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor",
+      "zh": "一楼"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "HC_FFLOOR|HC_FF_wall3x2",
+      "maxBytes": 48,
+      "en": "First Floor",
+      "zh": "二楼"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "HC_AWNING|HC_GF_awning3x2",
+      "maxBytes": 48,
+      "en": "Awning",
+      "zh": "遮阳篷"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "HC_BALCONY|HC_FF_balcony3x2",
+      "maxBytes": 48,
+      "en": "Balcony",
+      "zh": "阳台"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "HC_BANNER|HC_FF_banner3x2",
+      "maxBytes": 48,
+      "en": "Banner",
+      "zh": "横幅"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "HC_ROOF|HC_RF_wall3x2",
+      "maxBytes": 48,
+      "en": "Roof",
+      "zh": "屋顶"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "HC_BUSHES|HC_GF_bush3x2",
+      "maxBytes": 48,
+      "en": "Ornamental Bushes",
+      "zh": "观赏灌木"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "HC_LIGHTS|HC_GF_light3x2",
+      "maxBytes": 48,
+      "en": "Elegant Street Lights",
+      "zh": "典雅路灯"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "HC_AWNING2|HC_GF_awningug3x2",
+      "maxBytes": 48,
+      "en": "Fashionable Awning",
+      "zh": "时尚遮阳篷"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "HC_REDCARPE|HC_GF_carpet3x2",
+      "maxBytes": 48,
+      "en": "Royal Red Carpet",
+      "zh": "皇家红地毯"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "HC_STATUE|HC_GF_statue3x2",
+      "maxBytes": 48,
+      "en": "Life-size Statues",
+      "zh": "等身雕像"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "HC_SMALLTREE|HC_GF_Stree3x2",
+      "maxBytes": 48,
+      "en": "Small Tree Decoration",
+      "zh": "景观小树装饰"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "HC_SCULWALL|HC_FF_Swall3x2",
+      "maxBytes": 48,
+      "en": "Sculpted Wall Face",
+      "zh": "浮雕外墙"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "HC_BALCONY2|HC_FF_balconyug3x2",
+      "maxBytes": 48,
+      "en": "Spacious Balcony",
+      "zh": "宽敞阳台"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "HC_TOWER|HC_RF_tower3x2",
+      "maxBytes": 48,
+      "en": "Gothic High Tower",
+      "zh": "哥特式高塔"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "HC_CHIMENY|HC_RF_chimney3x2",
+      "maxBytes": 48,
+      "en": "Fashionable Chimneys",
+      "zh": "时尚烟囱"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "HC_ROOFWIN|HC_RF_Rfwindow3x2",
+      "maxBytes": 48,
+      "en": "Fashionable Roof Windows",
+      "zh": "时尚屋顶天窗"
+    },
+    {
+      "row": 51,
+      "col": "DISPNAM",
+      "key": "SH_GFLOOR|sh_gf_wall3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor",
+      "zh": "一楼"
+    },
+    {
+      "row": 52,
+      "col": "DISPNAM",
+      "key": "SH_FFLOOR|sh_ff_wall3x2",
+      "maxBytes": 48,
+      "en": "First Floor",
+      "zh": "二楼"
+    },
+    {
+      "row": 53,
+      "col": "DISPNAM",
+      "key": "SH_ROOF|sh_rf_roof3x2",
+      "maxBytes": 48,
+      "en": "Roof",
+      "zh": "屋顶"
+    },
+    {
+      "row": 54,
+      "col": "DISPNAM",
+      "key": "SH_GPLANE|sh_ground3x2",
+      "maxBytes": 48,
+      "en": "Ground Plane",
+      "zh": "地面基座"
+    },
+    {
+      "row": 55,
+      "col": "DISPNAM",
+      "key": "SH_GFLOOR2|sh_gf_wallug3x2",
+      "maxBytes": 48,
+      "en": "Complete Ground Floor Overhaul",
+      "zh": "一楼全面翻新"
+    },
+    {
+      "row": 56,
+      "col": "DISPNAM",
+      "key": "SH_FFLOOR2|sh_ff_wallug3x2",
+      "maxBytes": 48,
+      "en": "Complete First Floor Overhaul",
+      "zh": "二楼全面翻新"
+    },
+    {
+      "row": 57,
+      "col": "DISPNAM",
+      "key": "SH_OUTLIGHT|sh_gf_light3x2",
+      "maxBytes": 48,
+      "en": "Attractive Gas-powered Lamps",
+      "zh": "精致煤气灯"
+    },
+    {
+      "row": 58,
+      "col": "DISPNAM",
+      "key": "SH_SSIGN|sh_gf_sign3x2",
+      "maxBytes": 48,
+      "en": "Cactus Street Sign",
+      "zh": "仙人掌街边招牌"
+    },
+    {
+      "row": 59,
+      "col": "DISPNAM",
+      "key": "SH_AWNING|sh_gf_awning3x2",
+      "maxBytes": 48,
+      "en": "Large Awning",
+      "zh": "大型遮阳篷"
+    },
+    {
+      "row": 60,
+      "col": "DISPNAM",
+      "key": "SH_GARDEN|sh_gf_garden3x2",
+      "maxBytes": 48,
+      "en": "Frontier Garden",
+      "zh": "西部风情花园"
+    },
+    {
+      "row": 61,
+      "col": "DISPNAM",
+      "key": "SH_WHEEL|sh_gf_wheel3x2",
+      "maxBytes": 48,
+      "en": "Horse Carriage Wheel Sign",
+      "zh": "马车轮招牌"
+    },
+    {
+      "row": 62,
+      "col": "DISPNAM",
+      "key": "SH_GCARIAGE|sh_gf_cariage3x2",
+      "maxBytes": 48,
+      "en": "Horse Carriage Garden Decoration",
+      "zh": "马车花园装饰"
+    },
+    {
+      "row": 63,
+      "col": "DISPNAM",
+      "key": "SH_BALCONY|sh_ff_balcony3x2",
+      "maxBytes": 48,
+      "en": "Solid Wood Balcony",
+      "zh": "实木阳台"
+    },
+    {
+      "row": 64,
+      "col": "DISPNAM",
+      "key": "SH_CHEMNEYS|sh_rf_chemney3x2",
+      "maxBytes": 48,
+      "en": "\"Smokin' Sausages\" Chimneys",
+      "zh": "“烟熏香肠”烟囱"
+    },
+    {
+      "row": 65,
+      "col": "DISPNAM",
+      "key": "SH_TOTEM|sh_gf_totem3x2",
+      "maxBytes": 48,
+      "en": "Genuine American Indian Totems",
+      "zh": "正宗印第安图腾"
+    },
+    {
+      "row": 66,
+      "col": "DISPNAM",
+      "key": "SH_BIGHAT|sh_rf_hat3x2",
+      "maxBytes": 48,
+      "en": "Giant \"Wild\" Bill Hickok Hat",
+      "zh": "巨型“狂野比尔”牛仔帽"
+    },
+    {
+      "row": 67,
+      "col": "DISPNAM",
+      "key": "SH_HAYBUNDLE|sh_rf_bundle3x2",
+      "maxBytes": 48,
+      "en": "Hay Bundle Motifs",
+      "zh": "干草捆装饰"
+    },
+    {
+      "row": 102,
+      "col": "DISPNAM",
+      "key": "SF_GFLOOR|sf_gf_wall3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor",
+      "zh": "一楼"
+    },
+    {
+      "row": 103,
+      "col": "DISPNAM",
+      "key": "SF_FFLOOR|sf_ff_wall3x2",
+      "maxBytes": 48,
+      "en": "First Floor",
+      "zh": "二楼"
+    },
+    {
+      "row": 104,
+      "col": "DISPNAM",
+      "key": "SF_ROOF|sf_rf_roof3x2",
+      "maxBytes": 48,
+      "en": "Roof",
+      "zh": "屋顶"
+    },
+    {
+      "row": 105,
+      "col": "DISPNAM",
+      "key": "SF_GPLANE|sf_ground3x2",
+      "maxBytes": 48,
+      "en": "Ground Plane",
+      "zh": "地面基座"
+    },
+    {
+      "row": 106,
+      "col": "DISPNAM",
+      "key": "SF_ACRAB|sf_ff_crab3x2",
+      "maxBytes": 48,
+      "en": "Larger-than-life Crab Awning",
+      "zh": "巨型螃蟹遮阳篷"
+    },
+    {
+      "row": 107,
+      "col": "DISPNAM",
+      "key": "SF_GFLOOR2|sf_gf_wallug3x2",
+      "maxBytes": 48,
+      "en": "Complete Ground Floor Overhaul",
+      "zh": "一楼全面翻新"
+    },
+    {
+      "row": 108,
+      "col": "DISPNAM",
+      "key": "SF_FFLOOR2|sf_ff_wallug3x2",
+      "maxBytes": 48,
+      "en": "Complete First Floor Overhaul",
+      "zh": "二楼全面翻新"
+    },
+    {
+      "row": 109,
+      "col": "DISPNAM",
+      "key": "SF_LIGHTS|sf_rf_light3x2",
+      "maxBytes": 48,
+      "en": "Seek 'em Lights",
+      "zh": "搜寻探照灯"
+    },
+    {
+      "row": 110,
+      "col": "DISPNAM",
+      "key": "SF_BRIDGE|sf_gf_bridge3x2",
+      "maxBytes": 48,
+      "en": "Wood Plank Bridge",
+      "zh": "木板小桥"
+    },
+    {
+      "row": 111,
+      "col": "DISPNAM",
+      "key": "SF_ANCHORS|sf_gf_anchor3x2",
+      "maxBytes": 48,
+      "en": "Genuine Fishing Boat Anchors",
+      "zh": "正宗渔船铁锚"
+    },
+    {
+      "row": 112,
+      "col": "DISPNAM",
+      "key": "SF_LIGHTHSE|sf_gf_lighthouse3x2",
+      "maxBytes": 48,
+      "en": "Lighthouse Replica",
+      "zh": "仿真灯塔"
+    },
+    {
+      "row": 113,
+      "col": "DISPNAM",
+      "key": "SF_SAILOR|sf_gf_sailor3x2",
+      "maxBytes": 48,
+      "en": "Sailor Effigy with Booty",
+      "zh": "水手与宝箱雕像"
+    },
+    {
+      "row": 114,
+      "col": "DISPNAM",
+      "key": "SF_SSIGN|sf_gf_roadsign3x2",
+      "maxBytes": 48,
+      "en": "Quaint Street Sign",
+      "zh": "古雅街边招牌"
+    },
+    {
+      "row": 115,
+      "col": "DISPNAM",
+      "key": "SF_WHEEL|sf_rf_wheel3x2",
+      "maxBytes": 48,
+      "en": "Large Ship Wheel Sign",
+      "zh": "大型船舵招牌"
+    },
+    {
+      "row": 116,
+      "col": "DISPNAM",
+      "key": "SF_BBALCONY|sf_ff_boat3x2",
+      "maxBytes": 48,
+      "en": "At the Helm Balcony",
+      "zh": "掌舵台阳台"
+    },
+    {
+      "row": 117,
+      "col": "DISPNAM",
+      "key": "SF_MAST|sf_rf_mast3x2",
+      "maxBytes": 48,
+      "en": "Galleon Mast",
+      "zh": "大帆船桅杆"
+    },
+    {
+      "row": 118,
+      "col": "DISPNAM",
+      "key": "SF_ROOFDECOR|sf_rf_rdecor3x2",
+      "maxBytes": 48,
+      "en": "Galleon Deck and Hull",
+      "zh": "大帆船甲板与船身"
+    },
+    {
+      "row": 119,
+      "col": "DISPNAM",
+      "key": "SF_BOAT|sf_ff_liftboat3x2",
+      "maxBytes": 48,
+      "en": "Galleon Lifeboats",
+      "zh": "大帆船救生艇"
+    },
+    {
+      "row": 156,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x21",
+      "maxBytes": 48,
+      "en": "For Sale1 3x2 Ground Floor",
+      "zh": "待售建筑1 3x2 一楼"
+    },
+    {
+      "row": 157,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x22",
+      "maxBytes": 48,
+      "en": "For Sale1 3x2 First Floor",
+      "zh": "待售建筑1 3x2 二楼"
+    },
+    {
+      "row": 158,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x23",
+      "maxBytes": 48,
+      "en": "For Sale1 3x2 Roof",
+      "zh": "待售建筑1 3x2 屋顶"
+    },
+    {
+      "row": 159,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x31",
+      "maxBytes": 48,
+      "en": "For Sale1 3x3 Ground Floor",
+      "zh": "待售建筑1 3x3 一楼"
+    },
+    {
+      "row": 160,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x32",
+      "maxBytes": 48,
+      "en": "For Sale1 3x3 First Floor",
+      "zh": "待售建筑1 3x3 二楼"
+    },
+    {
+      "row": 161,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x33",
+      "maxBytes": 48,
+      "en": "For Sale1 3x3 Roof",
+      "zh": "待售建筑1 3x3 屋顶"
+    },
+    {
+      "row": 162,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x41",
+      "maxBytes": 48,
+      "en": "For sale1 3x4 Ground Floor",
+      "zh": "待售建筑1 3x4 一楼"
+    },
+    {
+      "row": 163,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x42",
+      "maxBytes": 48,
+      "en": "For sale1 3x4 First Floor",
+      "zh": "待售建筑1 3x4 二楼"
+    },
+    {
+      "row": 164,
+      "col": "DISPNAM",
+      "key": "FSALE1|FSALE13x43",
+      "maxBytes": 48,
+      "en": "For sale1 3x4 Roof",
+      "zh": "待售建筑1 3x4 屋顶"
+    },
+    {
+      "row": 165,
+      "col": "DISPNAM",
+      "key": "IT_GFLOOR|IT_GF_WALL3x2",
+      "maxBytes": 48,
+      "en": "ground floor",
+      "zh": "一楼"
+    },
+    {
+      "row": 166,
+      "col": "DISPNAM",
+      "key": "IT_FFLOOR|IT_FF_WALL3x2",
+      "maxBytes": 48,
+      "en": "first floor",
+      "zh": "二楼"
+    },
+    {
+      "row": 167,
+      "col": "DISPNAM",
+      "key": "IT_ROOF|IT_RF_WALL3x2",
+      "maxBytes": 48,
+      "en": "Roof",
+      "zh": "屋顶"
+    },
+    {
+      "row": 168,
+      "col": "DISPNAM",
+      "key": "IT_BANNER|IT_GF_BANNER3x2",
+      "maxBytes": 48,
+      "en": "banner",
+      "zh": "横幅"
+    },
+    {
+      "row": 169,
+      "col": "DISPNAM",
+      "key": "IT_WLIGHT|IT_GF_WLIGHT3x2",
+      "maxBytes": 48,
+      "en": "Attractive Wall Lights",
+      "zh": "精致壁灯"
+    },
+    {
+      "row": 170,
+      "col": "DISPNAM",
+      "key": "IT_SLIGHT|IT_GF_SLIGHT3x2",
+      "maxBytes": 48,
+      "en": "Attractive Street Lights",
+      "zh": "精致路灯"
+    },
+    {
+      "row": 171,
+      "col": "DISPNAM",
+      "key": "IT_MENU|IT_GF_MENU3x2",
+      "maxBytes": 48,
+      "en": "Practical Outdoor Menu",
+      "zh": "实用户外菜单架"
+    },
+    {
+      "row": 172,
+      "col": "DISPNAM",
+      "key": "IT_SSIGN|IT_GF_SSIGN3x2",
+      "maxBytes": 48,
+      "en": "Quaint Small Sign",
+      "zh": "古雅小招牌"
+    },
+    {
+      "row": 173,
+      "col": "DISPNAM",
+      "key": "IT_GARDEN|IT_GF_GARDEN3x2",
+      "maxBytes": 48,
+      "en": "Lush Garden Extension",
+      "zh": "葱郁花园扩建"
+    },
+    {
+      "row": 174,
+      "col": "DISPNAM",
+      "key": "IT_BENCH|IT_GF_BENCH3x2",
+      "maxBytes": 48,
+      "en": "Comfy Benches",
+      "zh": "舒适长椅"
+    },
+    {
+      "row": 175,
+      "col": "DISPNAM",
+      "key": "IT_ENTRANCE|IT_GF_ENTRANCE3X2",
+      "maxBytes": 48,
+      "en": "Decorative Entrance Awning",
+      "zh": "装饰入口遮阳篷"
+    },
+    {
+      "row": 176,
+      "col": "DISPNAM",
+      "key": "IT_VASES|IT_GF_VASE3X2",
+      "maxBytes": 48,
+      "en": "Ornamental Vases",
+      "zh": "观赏花瓶"
+    },
+    {
+      "row": 177,
+      "col": "DISPNAM",
+      "key": "IT_COL|IT_GF_COLUMN3X2",
+      "maxBytes": 48,
+      "en": "Statuesque Columns",
+      "zh": "宏伟立柱"
+    },
+    {
+      "row": 178,
+      "col": "DISPNAM",
+      "key": "IT_GFLOOR2|IT_GF_UPWALL3X2",
+      "maxBytes": 48,
+      "en": "Complete Ground Floor Overhaul",
+      "zh": "一楼全面翻新"
+    },
+    {
+      "row": 179,
+      "col": "DISPNAM",
+      "key": "IT_FFLOOR2|IT_FF_UPWALL3X2",
+      "maxBytes": 48,
+      "en": "Complete First Floor Overhaul",
+      "zh": "二楼全面翻新"
+    },
+    {
+      "row": 180,
+      "col": "DISPNAM",
+      "key": "IT_HSIGN|IT_RF_HSIGN3X2",
+      "maxBytes": 48,
+      "en": "Large Rotating Sign",
+      "zh": "大型旋转招牌"
+    },
+    {
+      "row": 181,
+      "col": "DISPNAM",
+      "key": "IT_LIGHTS|IT_GF_LIGHT3X2",
+      "maxBytes": 48,
+      "en": "Shimmering Lights",
+      "zh": "璀璨灯饰"
+    },
+    {
+      "row": 216,
+      "col": "DISPNAM",
+      "key": "MU_GFLOOR|MU_GF_WALL3X2",
+      "maxBytes": 48,
+      "en": "ground floor",
+      "zh": "一楼"
+    },
+    {
+      "row": 217,
+      "col": "DISPNAM",
+      "key": "MU_FFLOOR|MU_FF_WALL3X2",
+      "maxBytes": 48,
+      "en": "first floor",
+      "zh": "二楼"
+    },
+    {
+      "row": 218,
+      "col": "DISPNAM",
+      "key": "MU_ROOF|MU_RF_WALL3X2",
+      "maxBytes": 48,
+      "en": "Roof",
+      "zh": "屋顶"
+    },
+    {
+      "row": 219,
+      "col": "DISPNAM",
+      "key": "MU_GFLOOR2|MU_GF_UPWALL3X2",
+      "maxBytes": 48,
+      "en": "Complete Ground Floor Overhaul",
+      "zh": "一楼全面翻新"
+    },
+    {
+      "row": 220,
+      "col": "DISPNAM",
+      "key": "MU_SSIGN|MU_GF_SSIGN3X2",
+      "maxBytes": 48,
+      "en": "Quaint Corner Sign",
+      "zh": "古雅转角招牌"
+    },
+    {
+      "row": 221,
+      "col": "DISPNAM",
+      "key": "MU_AWNING|MU_GF_AWNING3X2",
+      "maxBytes": 48,
+      "en": "Electric Blue Awning",
+      "zh": "电光蓝遮阳篷"
+    },
+    {
+      "row": 222,
+      "col": "DISPNAM",
+      "key": "MU_STLIGHT|MU_GF_SLIGHT3X2",
+      "maxBytes": 48,
+      "en": "Disco Strobe Psychedelic Light",
+      "zh": "迪斯科迷幻频闪灯"
+    },
+    {
+      "row": 223,
+      "col": "DISPNAM",
+      "key": "MU_CARPET|MU_GF_CARPET3X2",
+      "maxBytes": 48,
+      "en": "Branded Carpet",
+      "zh": "品牌标志地毯"
+    },
+    {
+      "row": 224,
+      "col": "DISPNAM",
+      "key": "MU_GUITARS|MU_GF_GUITAR3X2",
+      "maxBytes": 48,
+      "en": "Celebrity-Autographed Guitars",
+      "zh": "明星签名吉他"
+    },
+    {
+      "row": 225,
+      "col": "DISPNAM",
+      "key": "MU_HARLEY|MU_GF_HARLEY3X2",
+      "maxBytes": 48,
+      "en": "Charlie's Harley",
+      "zh": "查理的哈雷摩托"
+    },
+    {
+      "row": 226,
+      "col": "DISPNAM",
+      "key": "MU_HIFI|MU_GF_HIFI3X2",
+      "maxBytes": 48,
+      "en": "Hi-Fidelity Garden",
+      "zh": "高保真音响花园"
+    },
+    {
+      "row": 227,
+      "col": "DISPNAM",
+      "key": "MU_STSIGN|MU_GF_STREETSIGN3X2",
+      "maxBytes": 48,
+      "en": "Bolt-o-Lightning Street Sign",
+      "zh": "闪电街边招牌"
+    },
+    {
+      "row": 228,
+      "col": "DISPNAM",
+      "key": "MU_CAR|MU_GF_CARAWNING3X2",
+      "maxBytes": 48,
+      "en": "Trick Car Balcony",
+      "zh": "炫酷改装车阳台"
+    },
+    {
+      "row": 229,
+      "col": "DISPNAM",
+      "key": "MU_SAWNING|MU_GF_SAWNING3X2",
+      "maxBytes": 48,
+      "en": "Discreet Window Awnings",
+      "zh": "简约窗用遮阳篷"
+    },
+    {
+      "row": 230,
+      "col": "DISPNAM",
+      "key": "MU_BIGGUITAR|MU_RF_BIGGUITAR3X2",
+      "maxBytes": 48,
+      "en": "Large Loud Guitar with Exhaust",
+      "zh": "带排气管的巨型吉他"
+    },
+    {
+      "row": 231,
+      "col": "DISPNAM",
+      "key": "MU_LIGHTS|MU_FF_LIGHT3X2",
+      "maxBytes": 48,
+      "en": "Sidewalk Lights",
+      "zh": "人行道照明灯"
+    },
+    {
+      "row": 232,
+      "col": "DISPNAM",
+      "key": "MU_SLIGHTS|MU_RF_SEARCHLIGHT3X2",
+      "maxBytes": 48,
+      "en": "Concert Spotlights",
+      "zh": "演唱会聚光灯"
+    },
+    {
+      "row": 267,
+      "col": "DISPNAM",
+      "key": "AI_3X2A|Omni_2x3a",
+      "maxBytes": 48,
+      "en": "Omni Food",
+      "zh": "欧米食品"
+    },
+    {
+      "row": 268,
+      "col": "DISPNAM",
+      "key": "AI_3X2B|Omni_2x3b",
+      "maxBytes": 48,
+      "en": "Omni Food",
+      "zh": "欧米食品"
+    },
+    {
+      "row": 269,
+      "col": "DISPNAM",
+      "key": "AI_3X3A|Omni_3x3a",
+      "maxBytes": 48,
+      "en": "Omni Food",
+      "zh": "欧米食品"
+    },
+    {
+      "row": 270,
+      "col": "DISPNAM",
+      "key": "AI_3X3B|Omni_3x3b",
+      "maxBytes": 48,
+      "en": "Omni Food",
+      "zh": "欧米食品"
+    },
+    {
+      "row": 271,
+      "col": "DISPNAM",
+      "key": "AI_4X3A|Omni_3x4a",
+      "maxBytes": 48,
+      "en": "Omni Food",
+      "zh": "欧米食品"
+    },
+    {
+      "row": 272,
+      "col": "DISPNAM",
+      "key": "AI_4x3B|Omni_3x4b",
+      "maxBytes": 48,
+      "en": "Omni Food",
+      "zh": "欧米食品"
+    },
+    {
+      "row": 273,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_WALL|RAQ_GF_WALL3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 274,
+      "col": "DISPNAM",
+      "key": "RAQ_FF_WALL|RAQ_FF_WALL3X2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 275,
+      "col": "DISPNAM",
+      "key": "RAQ_RF_top|RAQ_RF_top3x2",
+      "maxBytes": 48,
+      "en": "Rolling Seashell Roof Base",
+      "zh": "波浪贝壳屋顶主体"
+    },
+    {
+      "row": 276,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_Wd|RAQ_GF_Window3x2",
+      "maxBytes": 48,
+      "en": "Starfish Ground Floor Windows",
+      "zh": "一楼海星装饰窗"
+    },
+    {
+      "row": 277,
+      "col": "DISPNAM",
+      "key": "RAQ_FF_Wd|RAQ_FF_Window3x2",
+      "maxBytes": 48,
+      "en": "Starfish First Floor Windows",
+      "zh": "二楼海星装饰窗"
+    },
+    {
+      "row": 278,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_Shell|RAQ_GF_Shell3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor Seashell Décor",
+      "zh": "一楼贝壳装饰"
+    },
+    {
+      "row": 279,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_Groud|RAQ_GF_Groud3x2",
+      "maxBytes": 48,
+      "en": "Entryway Water Feature",
+      "zh": "入口水景"
+    },
+    {
+      "row": 280,
+      "col": "DISPNAM",
+      "key": "RAQ_FF_SA|RAQ_FF_ShellA3x2",
+      "maxBytes": 48,
+      "en": "First Floor Seashell Décor",
+      "zh": "二楼贝壳装饰"
+    },
+    {
+      "row": 281,
+      "col": "DISPNAM",
+      "key": "RAQ_FF_SB|RAQ_FF_ShellB3x2",
+      "maxBytes": 48,
+      "en": "Charming Ocean Wave Parapet",
+      "zh": "迷人海浪女儿墙"
+    },
+    {
+      "row": 282,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_Coral|RAQ_GF_Coral3x2",
+      "maxBytes": 48,
+      "en": "Crab Adorned Gateposts",
+      "zh": "螃蟹装饰门柱"
+    },
+    {
+      "row": 283,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_Acale|RAQ_GF_Acaleph3x2",
+      "maxBytes": 48,
+      "en": "Appealing Jellyfish Lamps",
+      "zh": "别致水母灯"
+    },
+    {
+      "row": 284,
+      "col": "DISPNAM",
+      "key": "RAQ_FF_Sdoor|RAQ_FF_Shelldoor3x2",
+      "maxBytes": 48,
+      "en": "First Floor Marine Life Door Frame",
+      "zh": "二楼海洋生物门框"
+    },
+    {
+      "row": 285,
+      "col": "DISPNAM",
+      "key": "RAQ_FF_Seawe|RAQ_FF_Seaweed3x2",
+      "maxBytes": 48,
+      "en": "First Floor Facade Garden Extension",
+      "zh": "二楼外墙花园扩建"
+    },
+    {
+      "row": 286,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_Starf|RAQ_GF_Starfish3x2",
+      "maxBytes": 48,
+      "en": "Custom Made Starfish Carpet",
+      "zh": "定制海星地毯"
+    },
+    {
+      "row": 287,
+      "col": "DISPNAM",
+      "key": "RAQ_GF_Octop|RAQ_GF_Octopus3x2",
+      "maxBytes": 48,
+      "en": "Octopus Awning",
+      "zh": "章鱼遮阳篷"
+    },
+    {
+      "row": 288,
+      "col": "DISPNAM",
+      "key": "RAQ_FF_Seaho|RAQ_FF_Seahorse3x2",
+      "maxBytes": 48,
+      "en": "Seahorse Side Wall Lanters",
+      "zh": "海马侧墙提灯"
+    },
+    {
+      "row": 289,
+      "col": "DISPNAM",
+      "key": "RAQ_RF_Whorl|RAQ_RF_Whorl3x2",
+      "maxBytes": 48,
+      "en": "Conch Shell Vanity Posts",
+      "zh": "海螺装饰柱"
+    },
+    {
+      "row": 290,
+      "col": "DISPNAM",
+      "key": "RAQ_RF_Shrim|RAQ_RF_Shrimp3x2",
+      "maxBytes": 48,
+      "en": "Giant Ocean Lobster",
+      "zh": "巨型海洋龙虾"
+    },
+    {
+      "row": 291,
+      "col": "DISPNAM",
+      "key": "RAQ_RF_Shell|RAQ_RF_Shell3x2",
+      "maxBytes": 48,
+      "en": "Scallop Shell Parapet",
+      "zh": "扇贝女儿墙"
+    },
+    {
+      "row": 330,
+      "col": "DISPNAM",
+      "key": "RCS_GF_wall|RCS_GF_WALL3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 331,
+      "col": "DISPNAM",
+      "key": "RCS_FF_WALL|RCS_FF_WALL3X2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 332,
+      "col": "DISPNAM",
+      "key": "RCS_RF_ROOF|RCS_RF_ROOF3X2",
+      "maxBytes": 48,
+      "en": "Roof Base",
+      "zh": "屋顶主体"
+    },
+    {
+      "row": 335,
+      "col": "DISPNAM",
+      "key": "RCS_GF_CLOGO|RCS_GF_CLOGO3X2",
+      "maxBytes": 48,
+      "en": "Coffee Shop Signage",
+      "zh": "咖啡馆招牌"
+    },
+    {
+      "row": 336,
+      "col": "DISPNAM",
+      "key": "RCS_GF_FL|RCS_GF_FLOWER3X2",
+      "maxBytes": 48,
+      "en": "Guardrail Extension",
+      "zh": "护栏扩建"
+    },
+    {
+      "row": 337,
+      "col": "DISPNAM",
+      "key": "RCS_GF_MENU|RCS_GF_MENU3X2",
+      "maxBytes": 48,
+      "en": "Practical Outdoor Menu",
+      "zh": "实用户外菜单架"
+    },
+    {
+      "row": 338,
+      "col": "DISPNAM",
+      "key": "RCS_GF_RE|RCS_GF_RECYCLE3X2",
+      "maxBytes": 48,
+      "en": "Trash Disposal Bin",
+      "zh": "户外垃圾桶"
+    },
+    {
+      "row": 339,
+      "col": "DISPNAM",
+      "key": "RCS_GF_LIGHT|RCS_GF_LIGHTS3X2",
+      "maxBytes": 48,
+      "en": "Modern Street Lamps",
+      "zh": "现代路灯"
+    },
+    {
+      "row": 340,
+      "col": "DISPNAM",
+      "key": "RCS_GF_UPW|RCS_GF_UPWALL3X2",
+      "maxBytes": 48,
+      "en": "Complete Ground Floor Overhaul",
+      "zh": "一楼全面翻新"
+    },
+    {
+      "row": 341,
+      "col": "DISPNAM",
+      "key": "RCS_FF_GRASS|RCS_FF_GRASS3X2",
+      "maxBytes": 48,
+      "en": "First Floor Lush Garden Extension",
+      "zh": "二楼葱郁花园扩建"
+    },
+    {
+      "row": 342,
+      "col": "DISPNAM",
+      "key": "RCS_FF_UPW|RCS_FF_UPWALL3X2",
+      "maxBytes": 48,
+      "en": "Complete First Floor Overhaul",
+      "zh": "二楼全面翻新"
+    },
+    {
+      "row": 343,
+      "col": "DISPNAM",
+      "key": "RCS_GF_WLOGO|RCS_GF_WLOGO3X2",
+      "maxBytes": 48,
+      "en": "Wall Refurbishment for Advertising",
+      "zh": "广告墙面翻新"
+    },
+    {
+      "row": 344,
+      "col": "DISPNAM",
+      "key": "RCS_GF_LRSUN|RCS_GF_LRSUN3X2",
+      "maxBytes": 48,
+      "en": "Shop Sides Fiberglass Shades",
+      "zh": "店侧玻璃钢遮阳棚"
+    },
+    {
+      "row": 345,
+      "col": "DISPNAM",
+      "key": "RCS_GF_FSUN|RCS_GF_FSUN3X2",
+      "maxBytes": 48,
+      "en": "Shop Front Fiberglass Shades",
+      "zh": "店前玻璃钢遮阳棚"
+    },
+    {
+      "row": 346,
+      "col": "DISPNAM",
+      "key": "RCS_GF_HL|RCS_GF_HLIGHT3X2",
+      "maxBytes": 48,
+      "en": "High-quality Evening Lanterns",
+      "zh": "高档夜景灯具"
+    },
+    {
+      "row": 347,
+      "col": "DISPNAM",
+      "key": "RCS_RF_GRASS|RCS_RF_GRASS3X2",
+      "maxBytes": 48,
+      "en": "Rooftop Lush Garden Extension",
+      "zh": "屋顶葱郁花园扩建"
+    },
+    {
+      "row": 348,
+      "col": "DISPNAM",
+      "key": "RCS_RF_TWIND|RCS_RF_TWINDOW3X2",
+      "maxBytes": 48,
+      "en": "Skylight Extension",
+      "zh": "天窗扩建"
+    },
+    {
+      "row": 349,
+      "col": "DISPNAM",
+      "key": "RCS_GF_WATER|RCS_GF_WATER3X2",
+      "maxBytes": 48,
+      "en": "Classy Outdoor Glass Fountain",
+      "zh": "典雅户外玻璃喷泉"
+    },
+    {
+      "row": 390,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_WALL|RCS2_GF_WALL3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 391,
+      "col": "DISPNAM",
+      "key": "RCS2_FF_WALL|RCS2_FF_WALL3X2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 392,
+      "col": "DISPNAM",
+      "key": "RCS2_RF_GROU|RCS2_RF_GROUND3X2",
+      "maxBytes": 48,
+      "en": "Roof Deck",
+      "zh": "屋顶露台"
+    },
+    {
+      "row": 395,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_BLIG|RCS2_GF_BLIGHT3X2",
+      "maxBytes": 48,
+      "en": "Recycling Bin and Street Lamps",
+      "zh": "回收桶与路灯"
+    },
+    {
+      "row": 396,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_GRAS|RCS2_GF_GRASS3X2",
+      "maxBytes": 48,
+      "en": "Flower Beds",
+      "zh": "花坛"
+    },
+    {
+      "row": 397,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_MLOG|RCS2_GF_MLOGO3X2",
+      "maxBytes": 48,
+      "en": "Entrance Sign",
+      "zh": "入口招牌"
+    },
+    {
+      "row": 398,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_SUN|RCS2_GF_SUN3X2",
+      "maxBytes": 48,
+      "en": "Level One Skylight",
+      "zh": "一楼采光天窗"
+    },
+    {
+      "row": 399,
+      "col": "DISPNAM",
+      "key": "RCS2_FF_SUN|RCS2_FF_SUN3X2",
+      "maxBytes": 48,
+      "en": "Level Two Skylight",
+      "zh": "二楼采光天窗"
+    },
+    {
+      "row": 400,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_BGRA|RCS2_GF_BGRASS3X2",
+      "maxBytes": 48,
+      "en": "Windowsill Plants",
+      "zh": "窗台绿植"
+    },
+    {
+      "row": 401,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_GROU|RCS2_GF_GROUND3X2",
+      "maxBytes": 48,
+      "en": "Front Entrance Water Ponds",
+      "zh": "正门景观水池"
+    },
+    {
+      "row": 402,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_SLIG|RCS2_GF_SLIGHT3X2",
+      "maxBytes": 48,
+      "en": "Pond Guard Rails and Spotlights",
+      "zh": "水池护栏与射灯"
+    },
+    {
+      "row": 403,
+      "col": "DISPNAM",
+      "key": "RCS2_FF_FLOW|RCS2_FF_FLOWER3X2",
+      "maxBytes": 48,
+      "en": "First Floor Window Plant Décor",
+      "zh": "二楼窗台绿植装饰"
+    },
+    {
+      "row": 404,
+      "col": "DISPNAM",
+      "key": "RCS2_GF_ZHU|RCS2_GF_ZHU3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Columns",
+      "zh": "一楼立柱"
+    },
+    {
+      "row": 405,
+      "col": "DISPNAM",
+      "key": "RCS2_FF_ZHU|RCS2_FF_ZHU3X2",
+      "maxBytes": 48,
+      "en": "First Floor Fountain Columns",
+      "zh": "二楼喷泉立柱"
+    },
+    {
+      "row": 406,
+      "col": "DISPNAM",
+      "key": "RCS2_RF_GRAS|RCS2_RF_GRASS3X2",
+      "maxBytes": 48,
+      "en": "Rooftop Flower Beds",
+      "zh": "屋顶花坛"
+    },
+    {
+      "row": 407,
+      "col": "DISPNAM",
+      "key": "RCS2_RF_topl|RCS2_RF_toplogo3X2",
+      "maxBytes": 48,
+      "en": "Large Marble Signage",
+      "zh": "大型大理石招牌"
+    },
+    {
+      "row": 408,
+      "col": "DISPNAM",
+      "key": "RCS2_RF_WIND|RCS2_RF_WINDOW3X2",
+      "maxBytes": 48,
+      "en": "Shed Glass Roof and Vanity Pool",
+      "zh": "单坡玻璃屋顶与景观池"
+    },
+    {
+      "row": 447,
+      "col": "DISPNAM",
+      "key": "RCT_GF_wall|RCT_GF_wall3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 448,
+      "col": "DISPNAM",
+      "key": "RCT_FF_wall|RCT_FF_wall3X2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 449,
+      "col": "DISPNAM",
+      "key": "RCT_RF_roof|RCT_RF_roof3X2",
+      "maxBytes": 48,
+      "en": "Tiled Roof Base",
+      "zh": "瓦片屋顶主体"
+    },
+    {
+      "row": 452,
+      "col": "DISPNAM",
+      "key": "RCT_GF_groun|RCT_GF_ground3x2",
+      "maxBytes": 48,
+      "en": "Base Entrance",
+      "zh": "基础入口"
+    },
+    {
+      "row": 453,
+      "col": "DISPNAM",
+      "key": "RCT_GF_mural|RCT_GF_mural3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Lush Garden Extension",
+      "zh": "一楼葱郁花园扩建"
+    },
+    {
+      "row": 454,
+      "col": "DISPNAM",
+      "key": "RCT_GF_Slamp|RCT_GF_Slamp3X2",
+      "maxBytes": 48,
+      "en": "Guard Rails and Lamps",
+      "zh": "护栏与路灯"
+    },
+    {
+      "row": 455,
+      "col": "DISPNAM",
+      "key": "RCT_GF_Sta|RCT_GF_Sta3X2",
+      "maxBytes": 48,
+      "en": "Victorian Sculpture with Outdoor",
+      "zh": "维多利亚风格户外雕塑"
+    },
+    {
+      "row": 456,
+      "col": "DISPNAM",
+      "key": "RCT_FF_mural|RCT_FF_mural3X2",
+      "maxBytes": 48,
+      "en": "First Floor Lush Garden Extension",
+      "zh": "二楼葱郁花园扩建"
+    },
+    {
+      "row": 457,
+      "col": "DISPNAM",
+      "key": "RCT_GF_lamp|RCT_GF_lamp3X2",
+      "maxBytes": 48,
+      "en": "Mythology Inspired Gate Statue Lamps",
+      "zh": "神话风格门柱雕像灯"
+    },
+    {
+      "row": 458,
+      "col": "DISPNAM",
+      "key": "RCT_GF_GP|RCT_GF_GP3X2",
+      "maxBytes": 48,
+      "en": "Cherub Sculpture Entry Sign",
+      "zh": "小天使雕塑入口招牌"
+    },
+    {
+      "row": 459,
+      "col": "DISPNAM",
+      "key": "RCT_FF_muraB|RCT_FF_muralB3X2",
+      "maxBytes": 48,
+      "en": "First Floor Relief Sculpture",
+      "zh": "二楼浮雕雕塑"
+    },
+    {
+      "row": 460,
+      "col": "DISPNAM",
+      "key": "RCT_GF_muraB|RCT_GF_muralB3X2",
+      "maxBytes": 48,
+      "en": "Second Ground Floor Relief Sculptures",
+      "zh": "一楼第二组浮雕雕塑"
+    },
+    {
+      "row": 461,
+      "col": "DISPNAM",
+      "key": "RCT_RF_cloft|RCT_RF_cockloft3X2",
+      "maxBytes": 48,
+      "en": "Rooftop Loft Extension",
+      "zh": "屋顶阁楼扩建"
+    },
+    {
+      "row": 462,
+      "col": "DISPNAM",
+      "key": "RCT_RF_toweB|RCT_RF_towerB3X2",
+      "maxBytes": 48,
+      "en": "Elegant Guilded Frames",
+      "zh": "典雅镀金装饰框"
+    },
+    {
+      "row": 463,
+      "col": "DISPNAM",
+      "key": "RCT_RF_Sta|RCT_RF_Sta3X2",
+      "maxBytes": 48,
+      "en": "Classical Roof Sculptures",
+      "zh": "古典屋顶雕塑"
+    },
+    {
+      "row": 464,
+      "col": "DISPNAM",
+      "key": "RCT_RF_tower|RCT_RF_tower3X2",
+      "maxBytes": 48,
+      "en": "Roof Spire Extensions",
+      "zh": "屋顶尖塔扩建"
+    },
+    {
+      "row": 465,
+      "col": "DISPNAM",
+      "key": "RCT_GF_gdess|RCT_GF_goddess3X2",
+      "maxBytes": 48,
+      "en": "Twin Marble Fountains",
+      "zh": "双座大理石喷泉"
+    },
+    {
+      "row": 466,
+      "col": "DISPNAM",
+      "key": "RCT_RF_TopS|RCT_RF_TopSta3X2",
+      "maxBytes": 48,
+      "en": "European Clock Tower Attachment",
+      "zh": "欧式钟楼扩建"
+    },
+    {
+      "row": 507,
+      "col": "DISPNAM",
+      "key": "RDH_GF_WALL|RDH_GF_WALL3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 508,
+      "col": "DISPNAM",
+      "key": "RDH_FF_WALL|RDH_FF_WALL3x2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 509,
+      "col": "DISPNAM",
+      "key": "RDH_RF_ROOF|RDH_RF_ROOF3x2",
+      "maxBytes": 48,
+      "en": "Tiled Roof Base",
+      "zh": "瓦片屋顶主体"
+    },
+    {
+      "row": 510,
+      "col": "DISPNAM",
+      "key": "RDH_GF_GD|RDH_GF_GD3x2",
+      "maxBytes": 48,
+      "en": "Base Entrance",
+      "zh": "基础入口"
+    },
+    {
+      "row": 515,
+      "col": "DISPNAM",
+      "key": "RDH_GF_FD|RDH_GF_FD3x2",
+      "maxBytes": 48,
+      "en": "Assorted Fruits Street Lamps",
+      "zh": "什锦水果路灯"
+    },
+    {
+      "row": 516,
+      "col": "DISPNAM",
+      "key": "RDH_GF_PLA02|RDH_GF_PLA023x2",
+      "maxBytes": 48,
+      "en": "Fresh Potted Plants",
+      "zh": "清新盆栽植物"
+    },
+    {
+      "row": 517,
+      "col": "DISPNAM",
+      "key": "RDH_GF_CAKE|RDH_GF_CAKE3x2",
+      "maxBytes": 48,
+      "en": "Enticing Double Decked Cakes",
+      "zh": "诱人双层蛋糕装饰"
+    },
+    {
+      "row": 518,
+      "col": "DISPNAM",
+      "key": "RDH_GF_LS02|RDH_GF_LS023x2",
+      "maxBytes": 48,
+      "en": "Chocolate Lollipop Signage",
+      "zh": "巧克力棒棒糖招牌"
+    },
+    {
+      "row": 519,
+      "col": "DISPNAM",
+      "key": "RDH_FF_SUNB|RDH_FF_SUNB3x2",
+      "maxBytes": 48,
+      "en": "Sweet Ribbon Décor",
+      "zh": "甜蜜丝带装饰"
+    },
+    {
+      "row": 520,
+      "col": "DISPNAM",
+      "key": "RDH_GF_CAR|RDH_GF_CAR3x2",
+      "maxBytes": 48,
+      "en": "Mamon Bread Carpet",
+      "zh": "海绵面包地毯"
+    },
+    {
+      "row": 521,
+      "col": "DISPNAM",
+      "key": "RDH_GF_DUS|RDH_GF_DUS3x2",
+      "maxBytes": 48,
+      "en": "Trash Disposal Bin",
+      "zh": "户外垃圾桶"
+    },
+    {
+      "row": 522,
+      "col": "DISPNAM",
+      "key": "RDH_FF_KBL01|RDH_FF_KBL013x2",
+      "maxBytes": 48,
+      "en": "Lovely Candy Sun Shades",
+      "zh": "可爱糖果遮阳篷"
+    },
+    {
+      "row": 523,
+      "col": "DISPNAM",
+      "key": "RDH_GF_PLA01|RDH_GF_PLA013x2",
+      "maxBytes": 48,
+      "en": "Lush Garden Extension",
+      "zh": "葱郁花园扩建"
+    },
+    {
+      "row": 524,
+      "col": "DISPNAM",
+      "key": "RDH_GF_SB|RDH_GF_SB3x2",
+      "maxBytes": 48,
+      "en": "Practical Outdoor Menu",
+      "zh": "实用户外菜单架"
+    },
+    {
+      "row": 525,
+      "col": "DISPNAM",
+      "key": "RDH_GF_LS01|RDH_GF_LS013x2",
+      "maxBytes": 48,
+      "en": "Three Way Sign",
+      "zh": "三向指示招牌"
+    },
+    {
+      "row": 526,
+      "col": "DISPNAM",
+      "key": "RDH_GF_SL|RDH_GF_SL3x2",
+      "maxBytes": 48,
+      "en": "Classical European Street Lamps",
+      "zh": "古典欧式路灯"
+    },
+    {
+      "row": 527,
+      "col": "DISPNAM",
+      "key": "RDH_FF_SB|RDH_FF_SB3x2",
+      "maxBytes": 48,
+      "en": "Large Electronic Billboard",
+      "zh": "大型电子广告牌"
+    },
+    {
+      "row": 528,
+      "col": "DISPNAM",
+      "key": "RDH_GF_CUR|RDH_GF_CUR3x2",
+      "maxBytes": 48,
+      "en": "Opulent Side Awnings",
+      "zh": "华丽侧边遮阳篷"
+    },
+    {
+      "row": 529,
+      "col": "DISPNAM",
+      "key": "RDH_FF_KBL02|RDH_FF_KBL023x2",
+      "maxBytes": 48,
+      "en": "Green Silk Curtains Extension",
+      "zh": "绿色丝绸窗帘扩建"
+    },
+    {
+      "row": 530,
+      "col": "DISPNAM",
+      "key": "RDH_RF_UD01|RDH_RF_UD013x2",
+      "maxBytes": 48,
+      "en": "First Floor Loft Extension",
+      "zh": "二楼阁楼扩建"
+    },
+    {
+      "row": 531,
+      "col": "DISPNAM",
+      "key": "RDH_GF_CS|RDH_GF_CS3x2",
+      "maxBytes": 48,
+      "en": "Exterior Coffee Sales Stand",
+      "zh": "户外咖啡售卖亭"
+    },
+    {
+      "row": 532,
+      "col": "DISPNAM",
+      "key": "RDH_RF_PLA|RDH_RF_PLA3x2",
+      "maxBytes": 48,
+      "en": "Fresh Flower Roof Extension",
+      "zh": "屋顶鲜花扩建"
+    },
+    {
+      "row": 533,
+      "col": "DISPNAM",
+      "key": "RDH_RF_RAIL|RDH_RF_RAIL3x2",
+      "maxBytes": 48,
+      "en": "Roof Iron Rail Extension",
+      "zh": "屋顶铁艺护栏扩建"
+    },
+    {
+      "row": 534,
+      "col": "DISPNAM",
+      "key": "RDH_RF_UD02|RDH_RF_UD023x2",
+      "maxBytes": 48,
+      "en": "Skylight Roof Extension",
+      "zh": "天窗屋顶扩建"
+    },
+    {
+      "row": 591,
+      "col": "DISPNAM",
+      "key": "RDM_GF_wall|RDM_GF_wall3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 592,
+      "col": "DISPNAM",
+      "key": "RDM_FF_wall|RDM_FF_wall3X2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 594,
+      "col": "DISPNAM",
+      "key": "RDM_GF_grass|RDM_GF_grass3X2",
+      "maxBytes": 48,
+      "en": "Green Yard Base",
+      "zh": "绿地庭院基础"
+    },
+    {
+      "row": 598,
+      "col": "DISPNAM",
+      "key": "RDM_GF_logo|RDM_GF_logo3X2",
+      "maxBytes": 48,
+      "en": "Dessert Shop Signage Extension",
+      "zh": "甜品屋招牌扩建"
+    },
+    {
+      "row": 599,
+      "col": "DISPNAM",
+      "key": "RDM_GF_sign|RDM_GF_sign3X2",
+      "maxBytes": 48,
+      "en": "Practical Outdoor Menu",
+      "zh": "实用户外菜单架"
+    },
+    {
+      "row": 600,
+      "col": "DISPNAM",
+      "key": "RDM_GF_light|RDM_GF_light3X2",
+      "maxBytes": 48,
+      "en": "Fine Marble Gateposts",
+      "zh": "精致大理石门柱"
+    },
+    {
+      "row": 601,
+      "col": "DISPNAM",
+      "key": "RDM_FF_logo|RDM_FF_logo3X2",
+      "maxBytes": 48,
+      "en": "Dessert Shop Logo Extension",
+      "zh": "甜品屋徽标扩建"
+    },
+    {
+      "row": 602,
+      "col": "DISPNAM",
+      "key": "RDM_GF_table|RDM_GF_table3X2",
+      "maxBytes": 48,
+      "en": "Fine-grained Glass Décor",
+      "zh": "细纹玻璃装饰"
+    },
+    {
+      "row": 603,
+      "col": "DISPNAM",
+      "key": "RDM_GF_name|RDM_GF_name3X2",
+      "maxBytes": 48,
+      "en": "Chic Font Sub Level Signage",
+      "zh": "时尚字体下层招牌"
+    },
+    {
+      "row": 604,
+      "col": "DISPNAM",
+      "key": "RDM_GF_porch|RDM_GF_porch3X2",
+      "maxBytes": 48,
+      "en": "Fun Multi-colored Walkway",
+      "zh": "趣味多彩步道"
+    },
+    {
+      "row": 605,
+      "col": "DISPNAM",
+      "key": "RDM_FF_sign|RDM_FF_sign3X2",
+      "maxBytes": 48,
+      "en": "Glowing \"Golden Dessert\" Sign",
+      "zh": "发光“黄金甜品”招牌"
+    },
+    {
+      "row": 606,
+      "col": "DISPNAM",
+      "key": "RDM_GF_globe|RDM_GF_globe3X2",
+      "maxBytes": 48,
+      "en": "Metal Art Extension",
+      "zh": "金属艺术装置扩建"
+    },
+    {
+      "row": 607,
+      "col": "DISPNAM",
+      "key": "RDM_GF_lamp|RDM_GF_lamp3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Lamp Extension",
+      "zh": "一楼灯具扩建"
+    },
+    {
+      "row": 608,
+      "col": "DISPNAM",
+      "key": "RDM_GF_rail|RDM_GF_rail3X2",
+      "maxBytes": 48,
+      "en": "Protective Metal Fence",
+      "zh": "金属防护围栏"
+    },
+    {
+      "row": 609,
+      "col": "DISPNAM",
+      "key": "RDM_FF_flowe|RDM_FF_flower3X2",
+      "maxBytes": 48,
+      "en": "First Floor Lush Garden Extension",
+      "zh": "二楼葱郁花园扩建"
+    },
+    {
+      "row": 610,
+      "col": "DISPNAM",
+      "key": "RDM_GF_curta|RDM_GF_curtain3X2",
+      "maxBytes": 48,
+      "en": "Velvet Window Curtain Extension",
+      "zh": "天鹅绒窗帘扩建"
+    },
+    {
+      "row": 611,
+      "col": "DISPNAM",
+      "key": "RDM_FF_lamp|RDM_FF_lamp3X2",
+      "maxBytes": 48,
+      "en": "Complete First Floor Overhaul",
+      "zh": "二楼全面翻新"
+    },
+    {
+      "row": 612,
+      "col": "DISPNAM",
+      "key": "RDM_RF_top|RDM_RF_top3X2",
+      "maxBytes": 48,
+      "en": "Partial Skylight Roof Extension",
+      "zh": "局部天窗屋顶扩建"
+    },
+    {
+      "row": 657,
+      "col": "DISPNAM",
+      "key": "RDF_GF_wall|RDF_GF_wall3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 658,
+      "col": "DISPNAM",
+      "key": "RDF_FF_wall|RDF_FF_wall3x2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 659,
+      "col": "DISPNAM",
+      "key": "RDF_RF_floor|RDF_RF_floor3x2",
+      "maxBytes": 48,
+      "en": "Roof Base",
+      "zh": "屋顶主体"
+    },
+    {
+      "row": 662,
+      "col": "DISPNAM",
+      "key": "RDF_GF_zagua|RDF_GF_zaguan3x2",
+      "maxBytes": 48,
+      "en": "Base Entrance",
+      "zh": "基础入口"
+    },
+    {
+      "row": 663,
+      "col": "DISPNAM",
+      "key": "RDF_GF_corbe|RDF_GF_corbeil3x2",
+      "maxBytes": 48,
+      "en": "Addition of High-grade Orchids",
+      "zh": "名贵兰花装饰"
+    },
+    {
+      "row": 664,
+      "col": "DISPNAM",
+      "key": "RDF_GF_enclo|RDF_GF_enclosure3x2",
+      "maxBytes": 48,
+      "en": "Guardrail Extension",
+      "zh": "护栏扩建"
+    },
+    {
+      "row": 665,
+      "col": "DISPNAM",
+      "key": "RDF_GF_lawn|RDF_GF_lawn3x2",
+      "maxBytes": 48,
+      "en": "Lush Garden Extension",
+      "zh": "葱郁花园扩建"
+    },
+    {
+      "row": 666,
+      "col": "DISPNAM",
+      "key": "RDF_GF_sl|RDF_GF_streetlamp3x2",
+      "maxBytes": 48,
+      "en": "Orange Fruit Street Lights",
+      "zh": "香橙造型路灯"
+    },
+    {
+      "row": 667,
+      "col": "DISPNAM",
+      "key": "RDF_RF_sugar|RDF_RF_sugar3x2",
+      "maxBytes": 48,
+      "en": "Delightful Gingerbread Bulwark",
+      "zh": "俏皮姜饼护墙"
+    },
+    {
+      "row": 668,
+      "col": "DISPNAM",
+      "key": "RDF_GF_bine|RDF_GF_bine3x2",
+      "maxBytes": 48,
+      "en": "Lovely Lilac Window Frame Extension",
+      "zh": "可爱丁香窗框扩建"
+    },
+    {
+      "row": 669,
+      "col": "DISPNAM",
+      "key": "RDF_GF_bridg|RDF_GF_bridge3x2",
+      "maxBytes": 48,
+      "en": "Fine Cherry Wood Bridge Extension",
+      "zh": "精致樱桃木桥扩建"
+    },
+    {
+      "row": 670,
+      "col": "DISPNAM",
+      "key": "RDF_GF_torii|RDF_GF_torii3x2",
+      "maxBytes": 48,
+      "en": "Entryway Signage",
+      "zh": "入口招牌"
+    },
+    {
+      "row": 671,
+      "col": "DISPNAM",
+      "key": "RDF_RF_roof|RDF_RF_roof3x2",
+      "maxBytes": 48,
+      "en": "Tasty Pastry Loft Extension",
+      "zh": "美味糕点阁楼扩建"
+    },
+    {
+      "row": 672,
+      "col": "DISPNAM",
+      "key": "RDF_GF_icec|RDF_GF_icecrean3x2",
+      "maxBytes": 48,
+      "en": "Ice Cream Street Lamps",
+      "zh": "冰淇淋路灯"
+    },
+    {
+      "row": 673,
+      "col": "DISPNAM",
+      "key": "RDF_RF_flowe|RDF_RF_flower3x2",
+      "maxBytes": 48,
+      "en": "Carnation Garden Roof Extension",
+      "zh": "康乃馨花园屋顶扩建"
+    },
+    {
+      "row": 674,
+      "col": "DISPNAM",
+      "key": "RDF_GF_tree|RDF_GF_tree3x2",
+      "maxBytes": 48,
+      "en": "Backyard Trees",
+      "zh": "后院树木"
+    },
+    {
+      "row": 675,
+      "col": "DISPNAM",
+      "key": "RDF_GF_chl|RDF_GF_chocolate3x2",
+      "maxBytes": 48,
+      "en": "Dark Chocolate Fountains",
+      "zh": "黑巧克力喷泉"
+    },
+    {
+      "row": 676,
+      "col": "DISPNAM",
+      "key": "RDF_RF_tower|RDF_RF_tower3x2",
+      "maxBytes": 48,
+      "en": "Ice Cream Cone Towers",
+      "zh": "冰淇淋甜筒尖塔"
+    },
+    {
+      "row": 717,
+      "col": "DISPNAM",
+      "key": "RRF_GF_WALL|RRF_GF_WALL3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 718,
+      "col": "DISPNAM",
+      "key": "RRF_FF_WALL|RRF_FF_WALL3X2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 719,
+      "col": "DISPNAM",
+      "key": "RRF_RF_WALL|RRF_RF_WALL3X2",
+      "maxBytes": 48,
+      "en": "Cement Roof Base",
+      "zh": "水泥屋顶主体"
+    },
+    {
+      "row": 720,
+      "col": "DISPNAM",
+      "key": "RRF_GF_GROUN|RRF_GF_GROUND3X2",
+      "maxBytes": 48,
+      "en": "Base Entrance",
+      "zh": "基础入口"
+    },
+    {
+      "row": 721,
+      "col": "DISPNAM",
+      "key": "RRF_GF_HANDR|RRF_GF_HANDRAIL3X2",
+      "maxBytes": 48,
+      "en": "Wild Tarsier Entryway Guardrails",
+      "zh": "野生眼镜猴入口护栏"
+    },
+    {
+      "row": 722,
+      "col": "DISPNAM",
+      "key": "RRF_GF_LAMP|RRF_GF_LAMP3X2",
+      "maxBytes": 48,
+      "en": "Unique Hanging Tulip Street Lamps",
+      "zh": "别致悬挂郁金香路灯"
+    },
+    {
+      "row": 723,
+      "col": "DISPNAM",
+      "key": "RRF_GF_WATER|RRF_GF_WATER3X2",
+      "maxBytes": 48,
+      "en": "Entryway Water Feature",
+      "zh": "入口水景"
+    },
+    {
+      "row": 724,
+      "col": "DISPNAM",
+      "key": "RRF_FF_FOLIA|RRF_FF_FOLIAGE3X2",
+      "maxBytes": 48,
+      "en": "Lush Garden Extension",
+      "zh": "葱郁花园扩建"
+    },
+    {
+      "row": 725,
+      "col": "DISPNAM",
+      "key": "RRF_GF_STONE|RRF_GF_STONE3X2",
+      "maxBytes": 48,
+      "en": "Custom Placed Skipping Stones",
+      "zh": "定制踏脚石"
+    },
+    {
+      "row": 726,
+      "col": "DISPNAM",
+      "key": "RRF_GF_WALI|RRF_GF_WALI3X2",
+      "maxBytes": 48,
+      "en": "Serene Water Lilies",
+      "zh": "静谧睡莲"
+    },
+    {
+      "row": 727,
+      "col": "DISPNAM",
+      "key": "RRF_GF_WALLU|RRF_GF_WALL3X2UG",
+      "maxBytes": 48,
+      "en": "Complete Ground Floor Overhaul",
+      "zh": "一楼全面翻新"
+    },
+    {
+      "row": 728,
+      "col": "DISPNAM",
+      "key": "RRF_FF_TREEB|RRF_FF_TREEB3X2",
+      "maxBytes": 48,
+      "en": "Green Brush Extension",
+      "zh": "绿色灌木丛扩建"
+    },
+    {
+      "row": 729,
+      "col": "DISPNAM",
+      "key": "RRF_GF_MONKE|RRF_GF_MONKEY3X2",
+      "maxBytes": 48,
+      "en": "Iron King Kong Awning",
+      "zh": "铁艺金刚遮阳篷"
+    },
+    {
+      "row": 730,
+      "col": "DISPNAM",
+      "key": "RRF_FF_WALLU|RRF_FF_WALL3X2UG",
+      "maxBytes": 48,
+      "en": "Complete First Floor Overhaul",
+      "zh": "二楼全面翻新"
+    },
+    {
+      "row": 731,
+      "col": "DISPNAM",
+      "key": "RRF_RF_DEADW|RRF_RF_DEADWOOD3X2",
+      "maxBytes": 48,
+      "en": "\"Intertwining Vines\" Roof Frame Upgrade",
+      "zh": "“盘根藤蔓”屋顶框架升级"
+    },
+    {
+      "row": 732,
+      "col": "DISPNAM",
+      "key": "RRF_RF_FOLIA|RRF_RF_FOLIAGE3X2",
+      "maxBytes": 48,
+      "en": "Roof Garden Extension",
+      "zh": "屋顶花园扩建"
+    },
+    {
+      "row": 733,
+      "col": "DISPNAM",
+      "key": "RRF_FF_TREE|RRF_FF_TREE3X2",
+      "maxBytes": 48,
+      "en": "Backyard Brush Extension",
+      "zh": "后院灌木丛扩建"
+    },
+    {
+      "row": 734,
+      "col": "DISPNAM",
+      "key": "RRF_RF_ELEPH|RRF_RF_ELEPHANT3X2",
+      "maxBytes": 48,
+      "en": "Hand Sculpted Elephant Fountains",
+      "zh": "手工雕刻大象喷泉"
+    },
+    {
+      "row": 735,
+      "col": "DISPNAM",
+      "key": "RRF_RF_TREE|RRF_RF_TREE3X2",
+      "maxBytes": 48,
+      "en": "Roof Brush Extension",
+      "zh": "屋顶灌木丛扩建"
+    },
+    {
+      "row": 774,
+      "col": "DISPNAM",
+      "key": "RDC_GF_WALL|RDC_GF_WALL3X2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 775,
+      "col": "DISPNAM",
+      "key": "RDC_FF_WALL|RDC_FF_WALL3X2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 776,
+      "col": "DISPNAM",
+      "key": "RDC_RF_House|RDC_RF_Housetop3x2",
+      "maxBytes": 48,
+      "en": "Tiled Roof Base",
+      "zh": "瓦片屋顶主体"
+    },
+    {
+      "row": 780,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Butte|RDC_GF_Butter3x2",
+      "maxBytes": 48,
+      "en": "Wavy Butter Carpet",
+      "zh": "波浪黄油地毯"
+    },
+    {
+      "row": 781,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Gourd|RDC_GF_Gourd3x2",
+      "maxBytes": 48,
+      "en": "Front Yard Greens",
+      "zh": "前院绿植"
+    },
+    {
+      "row": 782,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Doorp|RDC_GF_Doorpost3x2",
+      "maxBytes": 48,
+      "en": "Arc Doorposts",
+      "zh": "弧形门柱"
+    },
+    {
+      "row": 783,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Guide|RDC_GF_Guide3x2",
+      "maxBytes": 48,
+      "en": "Trendy Shop Signage",
+      "zh": "时尚店面招牌"
+    },
+    {
+      "row": 784,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Awn|RDC_GF_Awning3x2",
+      "maxBytes": 48,
+      "en": "Lovely Candy Sun Shades",
+      "zh": "可爱糖果遮阳篷"
+    },
+    {
+      "row": 785,
+      "col": "DISPNAM",
+      "key": "RDC_FF_Awn|RDC_FF_Awning3x2",
+      "maxBytes": 48,
+      "en": "Mint Green Waterproof Awning",
+      "zh": "薄荷绿防水遮阳篷"
+    },
+    {
+      "row": 786,
+      "col": "DISPNAM",
+      "key": "RDC_FF_Light|RDC_FF_Light3x2",
+      "maxBytes": 48,
+      "en": "Elegant Ten Foot Balcony Windows",
+      "zh": "典雅十英尺阳台窗"
+    },
+    {
+      "row": 787,
+      "col": "DISPNAM",
+      "key": "RDC_FF_Trace|RDC_FF_Tracery3x2",
+      "maxBytes": 48,
+      "en": "Windowsill Upgrade",
+      "zh": "窗台升级"
+    },
+    {
+      "row": 788,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Coffe|RDC_GF_Coffe3x2",
+      "maxBytes": 48,
+      "en": "Exterior Coffee Sales Stand",
+      "zh": "户外咖啡售卖亭"
+    },
+    {
+      "row": 789,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Sm|RDC_GF_Sweetmeat3x2",
+      "maxBytes": 48,
+      "en": "Chocolate Ice Cream Outdoor Sculpture",
+      "zh": "巧克力冰淇淋户外雕塑"
+    },
+    {
+      "row": 790,
+      "col": "DISPNAM",
+      "key": "RDC_RF_Chl|RDC_RF_Chocolate3x2",
+      "maxBytes": 48,
+      "en": "Roof Overhaul",
+      "zh": "屋顶翻新"
+    },
+    {
+      "row": 791,
+      "col": "DISPNAM",
+      "key": "RDC_RF_Sunbl|RDC_RF_Sunblind3x2",
+      "maxBytes": 48,
+      "en": "Window Blinds Extension",
+      "zh": "遮阳百叶窗扩建"
+    },
+    {
+      "row": 792,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Rose|RDC_GF_Rose3x2",
+      "maxBytes": 48,
+      "en": "Rose Garden Extension",
+      "zh": "玫瑰花园扩建"
+    },
+    {
+      "row": 793,
+      "col": "DISPNAM",
+      "key": "RDC_GF_Barri|RDC_GF_Barrier3x2",
+      "maxBytes": 48,
+      "en": "Chocolate Guardrail",
+      "zh": "巧克力护栏"
+    },
+    {
+      "row": 794,
+      "col": "DISPNAM",
+      "key": "RDC_RF_Dec|RDC_RF_Decorate3x2",
+      "maxBytes": 48,
+      "en": "Chocolate Roof Complementary Decoration",
+      "zh": "巧克力屋顶配套装饰"
+    },
+    {
+      "row": 795,
+      "col": "DISPNAM",
+      "key": "RDC_RF_Trac|RDC_RF_Tracery3x2",
+      "maxBytes": 48,
+      "en": "Grand Crest",
+      "zh": "宏伟屋脊徽饰"
+    },
+    {
+      "row": 840,
+      "col": "DISPNAM",
+      "key": "RGM_GF_WA|RGM_GF_WA3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 841,
+      "col": "DISPNAM",
+      "key": "RGM_FF_WALL|RGM_FF_WALL3x2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 842,
+      "col": "DISPNAM",
+      "key": "RGM_RF_WA|RGM_RF_WA3x2",
+      "maxBytes": 48,
+      "en": "Traditional Brick Roof Base",
+      "zh": "传统砖砌屋顶主体"
+    },
+    {
+      "row": 845,
+      "col": "DISPNAM",
+      "key": "RGM_GF_AD|RGM_GF_AD3x2",
+      "maxBytes": 48,
+      "en": "Restaurant Promotion Posters",
+      "zh": "餐厅宣传海报"
+    },
+    {
+      "row": 846,
+      "col": "DISPNAM",
+      "key": "RGM_GF_LION|RGM_GF_LION3x2",
+      "maxBytes": 48,
+      "en": "Unique \"Lion Chef\" Statue",
+      "zh": "独特“狮子厨师”雕像"
+    },
+    {
+      "row": 847,
+      "col": "DISPNAM",
+      "key": "RGM_GF_SB|RGM_GF_SB3x2",
+      "maxBytes": 48,
+      "en": "Trendy Restaurant Logo",
+      "zh": "时尚餐厅徽标"
+    },
+    {
+      "row": 848,
+      "col": "DISPNAM",
+      "key": "RGM_GF_SS|RGM_GF_SS3x2",
+      "maxBytes": 48,
+      "en": "Entryway Signage",
+      "zh": "入口招牌"
+    },
+    {
+      "row": 849,
+      "col": "DISPNAM",
+      "key": "RGM_GF_DD|RGM_GF_DD3x2",
+      "maxBytes": 48,
+      "en": "Custom Iron Door Frame",
+      "zh": "定制铁艺门框"
+    },
+    {
+      "row": 850,
+      "col": "DISPNAM",
+      "key": "RGM_GF_LS|RGM_GF_LS3x2",
+      "maxBytes": 48,
+      "en": "Custom Made Flagpole",
+      "zh": "定制旗杆"
+    },
+    {
+      "row": 851,
+      "col": "DISPNAM",
+      "key": "RGM_GF_PLA|RGM_GF_PLA3x2",
+      "maxBytes": 48,
+      "en": "Lovely Hanging Plants",
+      "zh": "可爱垂吊绿植"
+    },
+    {
+      "row": 852,
+      "col": "DISPNAM",
+      "key": "RGM_GF_SL|RGM_GF_SL3x2",
+      "maxBytes": 48,
+      "en": "Classical Iron Street Lanterns",
+      "zh": "古典铁艺街头提灯"
+    },
+    {
+      "row": 853,
+      "col": "DISPNAM",
+      "key": "RGM_RF_TREE|RGM_RF_TREE3x2",
+      "maxBytes": 48,
+      "en": "Acacia Trees",
+      "zh": "金合欢树"
+    },
+    {
+      "row": 854,
+      "col": "DISPNAM",
+      "key": "RGM_GF_KBL|RGM_GF_KBL3x2",
+      "maxBytes": 48,
+      "en": "Brown Arch Shades",
+      "zh": "棕色拱形遮阳篷"
+    },
+    {
+      "row": 855,
+      "col": "DISPNAM",
+      "key": "RGM_GF_WL|RGM_GF_WL3x2",
+      "maxBytes": 48,
+      "en": "Classical Iron Entrance Lanterns",
+      "zh": "古典铁艺入口提灯"
+    },
+    {
+      "row": 856,
+      "col": "DISPNAM",
+      "key": "RGM_RF_UDB|RGM_RF_UDB3x2",
+      "maxBytes": 48,
+      "en": "Roof Spires Extension",
+      "zh": "屋顶尖塔扩建"
+    },
+    {
+      "row": 857,
+      "col": "DISPNAM",
+      "key": "RGM_FF_TOWER|RGM_FF_TOWER3x2",
+      "maxBytes": 48,
+      "en": "First Floor Towers Extension",
+      "zh": "二楼塔楼扩建"
+    },
+    {
+      "row": 858,
+      "col": "DISPNAM",
+      "key": "RGM_FF_ST|RGM_FF_ST3x2",
+      "maxBytes": 48,
+      "en": "Steel Plate Teutonic Knight Figures",
+      "zh": "钢甲条顿骑士雕像"
+    },
+    {
+      "row": 859,
+      "col": "DISPNAM",
+      "key": "RGM_GF_WT|RGM_GF_WT3x2",
+      "maxBytes": 48,
+      "en": "Entranceway Vanity Pools",
+      "zh": "入口景观水池"
+    },
+    {
+      "row": 860,
+      "col": "DISPNAM",
+      "key": "RGM_RF_UDA|RGM_RF_UDA3x2",
+      "maxBytes": 48,
+      "en": "Mezzanine Roof Extension",
+      "zh": "屋顶夹层扩建"
+    },
+    {
+      "row": 861,
+      "col": "DISPNAM",
+      "key": "RGM_FF_ANGEL|RGM_FF_ANGEL3x2",
+      "maxBytes": 48,
+      "en": "Golden Cherub Statue",
+      "zh": "金色小天使雕像"
+    },
+    {
+      "row": 906,
+      "col": "DISPNAM",
+      "key": "RF1_GF_WA|RF1_GF_WA3x2",
+      "maxBytes": 48,
+      "en": "Ground Floor Base",
+      "zh": "一楼主体"
+    },
+    {
+      "row": 907,
+      "col": "DISPNAM",
+      "key": "RF1_FF_WA|RF1_FF_WA3x2",
+      "maxBytes": 48,
+      "en": "First Floor Base",
+      "zh": "二楼主体"
+    },
+    {
+      "row": 908,
+      "col": "DISPNAM",
+      "key": "RF1_RF_WA|RF1_RF_WA3x2",
+      "maxBytes": 48,
+      "en": "Paddock Roof Base",
+      "zh": "赛车围场屋顶主体"
+    },
+    {
+      "row": 911,
+      "col": "DISPNAM",
+      "key": "RF1_GF_DR|RF1_GF_DR3x2",
+      "maxBytes": 48,
+      "en": "Restaurant Entryway",
+      "zh": "餐厅入口"
+    },
+    {
+      "row": 912,
+      "col": "DISPNAM",
+      "key": "RF1_GF_WL|RF1_GF_WL3x2",
+      "maxBytes": 48,
+      "en": "Metal Axles",
+      "zh": "金属车轴"
+    },
+    {
+      "row": 913,
+      "col": "DISPNAM",
+      "key": "RF1_GF_SN|RF1_GF_SN3x2",
+      "maxBytes": 48,
+      "en": "Tire Entrance Sign",
+      "zh": "轮胎入口招牌"
+    },
+    {
+      "row": 914,
+      "col": "DISPNAM",
+      "key": "RF1_GF_GS|RF1_GF_GS3x2",
+      "maxBytes": 48,
+      "en": "Front Lawn",
+      "zh": "前院草坪"
+    },
+    {
+      "row": 915,
+      "col": "DISPNAM",
+      "key": "RF1_GF_LG|RF1_GF_LG3x2",
+      "maxBytes": 48,
+      "en": "Lawn Barriers",
+      "zh": "草坪护栏"
+    },
+    {
+      "row": 916,
+      "col": "DISPNAM",
+      "key": "RF1_FF_LIGHT|RF1_FF_LIGHT3x2",
+      "maxBytes": 48,
+      "en": "Irradiation Lights",
+      "zh": "强光投射灯"
+    },
+    {
+      "row": 917,
+      "col": "DISPNAM",
+      "key": "RF1_GF_DRU|RF1_GF_DRU3x2",
+      "maxBytes": 48,
+      "en": "Restaurant Entryway Upgrade",
+      "zh": "餐厅入口升级"
+    },
+    {
+      "row": 918,
+      "col": "DISPNAM",
+      "key": "RF1_GF_LS|RF1_GF_LS3x2",
+      "maxBytes": 48,
+      "en": "Restaurant Entryway Sign",
+      "zh": "餐厅入口招牌"
+    },
+    {
+      "row": 919,
+      "col": "DISPNAM",
+      "key": "RF1_GF_LTG|RF1_GF_LTG3x2",
+      "maxBytes": 48,
+      "en": "Tire Stack Decoration",
+      "zh": "轮胎堆装饰"
+    },
+    {
+      "row": 920,
+      "col": "DISPNAM",
+      "key": "RF1_FF_F1|RF1_FF_F13x2",
+      "maxBytes": 48,
+      "en": "Formula One Logo",
+      "zh": "一级方程式徽标"
+    },
+    {
+      "row": 921,
+      "col": "DISPNAM",
+      "key": "RF1_RF_ZJ|RF1_RF_ZJ3x2",
+      "maxBytes": 48,
+      "en": "Steel Roof Supports",
+      "zh": "屋顶钢支架"
+    },
+    {
+      "row": 922,
+      "col": "DISPNAM",
+      "key": "RF1_GF_BLN|RF1_GF_BLN3x2",
+      "maxBytes": 48,
+      "en": "F1 Racing Balloon",
+      "zh": "F1赛车气球"
+    },
+    {
+      "row": 923,
+      "col": "DISPNAM",
+      "key": "RF1_FF_AD|RF1_FF_AD3x2",
+      "maxBytes": 48,
+      "en": "Large Billboards",
+      "zh": "大型广告牌"
+    },
+    {
+      "row": 924,
+      "col": "DISPNAM",
+      "key": "RF1_RF_LB|RF1_RF_LB3x2",
+      "maxBytes": 48,
+      "en": "Public Address Speakerphones",
+      "zh": "公共广播喇叭"
+    },
+    {
+      "row": 925,
+      "col": "DISPNAM",
+      "key": "RF1_RF_SN|RF1_RF_SN3x2",
+      "maxBytes": 48,
+      "en": "Large Electronic Billboard",
+      "zh": "大型电子广告牌"
+    },
+    {
+      "row": 926,
+      "col": "DISPNAM",
+      "key": "RF1_GF_CUP|RF1_GF_CUP3x2",
+      "maxBytes": 48,
+      "en": "Grand Prix Champion's Cup",
+      "zh": "大奖赛冠军奖杯"
+    },
+    {
+      "row": 927,
+      "col": "DISPNAM",
+      "key": "RF1_RF_CAR|RF1_RF_CAR3x2",
+      "maxBytes": 48,
+      "en": "F1 Race Car Model",
+      "zh": "F1赛车模型"
+    },
+    {
+      "row": 928,
+      "col": "DISPNAM",
+      "key": "RF1_RF_LIGHT|RF1_RF_LIGHT3x2",
+      "maxBytes": 48,
+      "en": "Industrial Spotlights",
+      "zh": "工业聚光灯"
+    }
+  ]
+}

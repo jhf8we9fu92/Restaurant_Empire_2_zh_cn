@@ -1,0 +1,83 @@
+{
+  "table": "TIPSTYPE",
+  "category": "core",
+  "columns": {
+    "NAME": {
+      "maxBytes": 64
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "GENERAL",
+      "maxBytes": 64,
+      "en": "General Tips",
+      "zh": "常规技巧"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "SCENARIO",
+      "maxBytes": 64,
+      "en": "Scenario Tips",
+      "zh": "关卡技巧"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "SANDBOX",
+      "maxBytes": 64,
+      "en": "Sandbox Game Tips",
+      "zh": "沙盒模式技巧"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "CUSTOMER",
+      "maxBytes": 64,
+      "en": "Customer Tips",
+      "zh": "顾客技巧"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "RECIPE",
+      "maxBytes": 64,
+      "en": "Recipe Tips",
+      "zh": "菜谱技巧"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "STAFF",
+      "maxBytes": 64,
+      "en": "Staff Tips",
+      "zh": "员工技巧"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "CONTROL",
+      "maxBytes": 64,
+      "en": "Control Tips",
+      "zh": "操作技巧"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "RATING",
+      "maxBytes": 64,
+      "en": "Rating Tips",
+      "zh": "评分技巧"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "COOKCON",
+      "maxBytes": 64,
+      "en": "Cooking Contest Tips",
+      "zh": "烹饪大赛技巧"
+    }
+  ]
+}

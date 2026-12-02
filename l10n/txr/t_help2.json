@@ -1,0 +1,159 @@
+{
+  "file": "resource/t_help2.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "[HELP]",
+      "subId": 1,
+      "en": "This is a help message!",
+      "zh": "这是一条帮助信息！"
+    },
+    {
+      "id": 2,
+      "section": "CCSTEP1",
+      "subId": 1,
+      "en": "Recipe Name",
+      "zh": "菜谱名称"
+    },
+    {
+      "id": 3,
+      "section": "RECIPEIN",
+      "subId": 1,
+      "en": "To prepare this recipe, you need to place a %1s in the kitchen.",
+      "zh": "制作此菜谱需要在厨房中放置%1s。"
+    },
+    {
+      "id": 4,
+      "section": "RECIPEIN",
+      "subId": 2,
+      "en": "The green color means you already own this facility. If the color is red, make sure you place one in your kitchen!",
+      "zh": "绿色表示您已拥有该设备；若显示为红色，请务必在厨房中添置一台！"
+    },
+    {
+      "id": 5,
+      "section": "RECIPEIN",
+      "subId": 3,
+      "en": "Award-winning dish",
+      "zh": "获奖菜品"
+    },
+    {
+      "id": 6,
+      "section": "CUST4DLG",
+      "subId": 1,
+      "en": "Select a Chef",
+      "zh": "选择厨师"
+    },
+    {
+      "id": 7,
+      "section": "CUST4DLG",
+      "subId": 2,
+      "en": "Left-click on a chef portrait to view detailed information on that chef. Double-click to select the chef to interact with the customer.",
+      "zh": "单击厨师头像可查看该厨师的详细信息；双击可指派该厨师与顾客交流。"
+    },
+    {
+      "id": 8,
+      "section": "OFFERFD",
+      "subId": 1,
+      "en": "Offer Favorite Food to Customer",
+      "zh": "推荐顾客喜爱的菜品"
+    },
+    {
+      "id": 9,
+      "section": "OFFERFD",
+      "subId": 2,
+      "en": "The customer has already accepted your offer!",
+      "zh": "该顾客已接受您的推荐！"
+    },
+    {
+      "id": 10,
+      "section": "OFFERFD",
+      "subId": 3,
+      "en": "You don't have the recipe that the customer enjoys most.",
+      "zh": "您尚未掌握该顾客最喜爱的菜谱。"
+    },
+    {
+      "id": 11,
+      "section": "OFFERFD",
+      "subId": 4,
+      "en": "You can't offer anything to the customer - you don't have any chefs in your restaurant!",
+      "zh": "无法向顾客推荐菜品——您的餐厅目前没有厨师！"
+    },
+    {
+      "id": 12,
+      "section": "OFFERFD",
+      "subId": 5,
+      "en": "The customer rejects any recipes you may offer.",
+      "zh": "该顾客拒绝了您推荐的所有菜谱。"
+    },
+    {
+      "id": 13,
+      "section": "SANDBOX",
+      "subId": 1,
+      "en": "Left-click on the checkbox to include %1s in your new game.",
+      "zh": "左键单击此复选框，在新游戏中包含%1s。"
+    },
+    {
+      "id": 14,
+      "section": "SANDBOX",
+      "subId": 2,
+      "en": "Left-click on the checkbox to exclude %1s in your new game.",
+      "zh": "左键单击此复选框，在新游戏中排除%1s。"
+    },
+    {
+      "id": 15,
+      "section": "BEVERIN",
+      "subId": 1,
+      "en": "%1s Checkbox",
+      "zh": "%1s 复选框"
+    },
+    {
+      "id": 16,
+      "section": "BEVERIN",
+      "subId": 2,
+      "en": "Left-click on the checkbox to include %1s on your beverage menu.",
+      "zh": "左键单击此复选框，将%1s加入饮品单。"
+    },
+    {
+      "id": 17,
+      "section": "CCCKSIN",
+      "subId": 1,
+      "en": "ROUND %1d",
+      "zh": "第 %1d 回合"
+    },
+    {
+      "id": 18,
+      "section": "CCCKSIN",
+      "subId": 2,
+      "en": "Indicates the current round taking place.",
+      "zh": "显示当前正在进行的回合。"
+    },
+    {
+      "id": 19,
+      "section": "CCCKSIN",
+      "subId": 3,
+      "en": "Cuisine and Course Type",
+      "zh": "菜系与菜品类型"
+    },
+    {
+      "id": 20,
+      "section": "CCCKSIN",
+      "subId": 4,
+      "en": "Indicates the type of cuisine and course to be evaluated in this round. For this round, it is set to %1s.",
+      "zh": "显示本回合评审的菜系与菜品类型。本回合主题为%1s。"
+    },
+    {
+      "id": 21,
+      "section": "GMOPTIIN",
+      "subId": 1,
+      "en": "Page Animation Toggle",
+      "zh": "翻页动画开关"
+    },
+    {
+      "id": 22,
+      "section": "GMOPTIIN",
+      "subId": 2,
+      "en": "Left-click to enable or disable the page turning animation of your food menu. It is currently set to %1j{on|off}.",
+      "zh": "单击左键可开启或关闭菜单的翻页动画。当前状态为%1j{开启|关闭}。"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "file": "tutorial/tut07.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Excellent! Now let's talk about how you're going to set up a live performance for your restaurant. Live performances help improve your restaurant rating which, in turn, helps attract more customers. To start, let's find out what performances are available to you.\n\nOpen the _Report List_ under the _Information Center_ to proceed.",
+      "zh": "太好了！接下来我们来聊聊如何为你的餐厅安排现场演出。现场演出能够提升餐厅评分，进而吸引更多顾客光临。首先，来看看目前有哪些演出可供邀请吧。\n\n打开_信息中心_里的“_报表列表_”以继续。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "Under the _Report List_, you will find the _Performance List_ displaying all the live performances currently available. As you can see, you can only hire \"%s\" to perform in your restaurant for now. As you meet and talk with different people, your selection of available performers for hire will expand as a result.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "在“_报表列表_”中，你可以找到显示所有当前可预约现场演出的“_演出列表_”。如你所见，目前你只能聘请“%s”来餐厅演出。随着你结识并与更多人交谈，可供聘请的表演者阵容也会不断丰富。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "The _Performance List_ gives you a view of each live performer's stats and requirements.\n\nDifferent performers require different stages to put on their show. By clicking on the performer \"%s\", you can see which performance stages are suitable for his performance.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "通过“_演出列表_”，你可以一目了然地查看每位现场表演者的各项属性与要求。\n\n不同的表演者需要搭配不同的舞台才能登台献艺。点击表演者“%s”，就能看到哪些演出舞台适合他的表演。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "As mentioned, performers will only be able to perform their acts when you have provided them with their proper performance stage. Let's give this a try then.\n\nYou can find the royalty performance stage under the _Accessory_ category of the _Interior Panel_. Now clear up some space and add the performance stage to your dining hall.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "前面提到过，只有为表演者准备好合适的演出舞台，他们才能登台献艺。咱们现在就来试试吧。\n\n你可以在_室内装潢面板_的“_配饰_”分类下找到皇家演出舞台。现在腾出一块空地，把这座演出舞台摆放到你的用餐大厅里。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "Good job! Let's now assign the performer to this stage.\n\n_Double Left-lick_ on the performance stage to view the item's properties.",
+      "zh": "做得好！现在我们来为这座舞台指派表演者。\n\n_左键双击_这座演出舞台，查看它的物品属性。"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "This is the _Performance Detail_ interface. You'll notice there is currently no live performance linked to this stage. We'll need to add one then.\n\n_Left-click_ on the _Add Performance_ button to proceed.",
+      "zh": "这里就是_演出详情_界面。你会看到这座舞台目前尚未安排任何现场演出，所以我们得添加一场。\n\n_左键点击_“_添加演出_”按钮继续。"
+    },
+    {
+      "id": "msg_7",
+      "tag": "MESSAGE",
+      "en": "The _Performance List_ interface shows all the performances available to this particular stage.  To assign an act to your stage, highlight the performer and left click OK to assign him to it. When you already have a performer assigned but no longer wish to avail of his services, you can select \"No Performance\" to remove him.\n\nHighlight the performer \"%s\" and _Left-click_ on the _OK_ button to continue.",
+      "zh": "_演出列表_界面会展示所有适用于该舞台的演出项目。要为舞台指派演出，只需选中表演者并左键点击“确定”即可。如果舞台已有安排但你不打算继续聘用，可以选择“无演出”将其取消。\n\n选中表演者“%s”，然后_左键点击_“_确定_”按钮继续。"
+    },
+    {
+      "id": "msg_8",
+      "tag": "MESSAGE",
+      "en": "Well Done! You have just assigned \"%s\" to the performance stage.\n\n_Double Left-lick_ on the performance stage to review the details of this performance.",
+      "zh": "干得漂亮！你已经成功将“%s”指派到了这座演出舞台上。\n\n_左键双击_演出舞台，查看这场演出的详细安排。"
+    },
+    {
+      "id": "msg_9",
+      "tag": "MESSAGE",
+      "en": "The performance will be paid according to the hourly rate and the act's duration. A longer duration will better improve your restaurant rating but will naturally be more expensive.\n\nLet's change the performance start time to %02d:%02d and the duration to %d hour(s).\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "演出报酬将根据每小时费用和演出时长来结算。演出时间越长，对餐厅评分的提升就越明显，但花费自然也会相应增加。\n\n让我们将演出的开始时间设为 %02d:%02d，演出时长设为 %d 小时。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_10",
+      "tag": "MESSAGE",
+      "en": "Great! You have now finished setting up the live performance. But before we wrap, there is one final thing to see.\n\nOpen the _Reports_ under the _Information Center_ interface to proceed.",
+      "zh": "太棒了！你已经完成了现场演出的全部设置。不过在结束之前，还有最后一处地方值得一看。\n\n打开_信息中心_界面中的“_报表_”以继续。"
+    },
+    {
+      "id": "msg_11",
+      "tag": "MESSAGE",
+      "en": "Under the _Reports_, find the Restaurant Rating category. The live performance's effect on your restaurant is shown under the _Environment Rating_. Your restaurant's rating is improved according to the performance's rating and duration. Always keep in mind that removing a performance will reset the accumulated Live Performance rating of the restaurant. Also note that adjusting a stage's position will not have an effect on the performance rating. And that's it for live performances. By following these simple steps and fiddling around it some more and your restaurant will be buzzing with entertainment in no time.",
+      "zh": "在“_报表_”中找到“餐厅评分”分类，现场演出对餐厅的加成会显示在“_环境评分_”下方。餐厅评分的提升幅度取决于演出的评分和持续时长。请务必牢记：取消演出会清空餐厅此前累积的现场演出评分；不过移动舞台位置并不会影响演出评分。关于现场演出的介绍就到这里！只要掌握这些简单的步骤并多加尝试，你的餐厅很快就会宾客盈门、乐声悠扬。"
+    }
+  ]
+}

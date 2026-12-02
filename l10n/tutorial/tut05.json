@@ -1,0 +1,77 @@
+{
+  "file": "tutorial/tut05.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Armand, this is the cooking arena. There is one in each city. This is where the world's greatest chefs wage battles in their struggle to vie for culinary supremacy in the restaurant universe. I'm going to walk you through this first cooking contest, and I can't guarantee that you'll win, but I'll help out the best I can to help you overcome your initial \"stage fright\".\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "阿曼德，这里就是烹饪竞技场，每座城市都有一座。全世界的顶尖大厨都会在此一决高下，争夺餐饮界的最高荣耀。我将陪你走完人生第一场烹饪大赛——虽然我没法保证你一定能夺冠，但我会竭尽全力帮你克服初次登台的“怯场”情绪。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "The first thing to do is to enter the cooking contest. As you can see, this and every cooking contest has different requirements, be it the registration fee, the type of cuisine to be prepared, or the number of chefs that will participate, among other factors. \n\nYou qualify for this cooking contest, so why don't you start your gradual climb up the ladder of chefdom? To register for this cooking contest, _left-click_ where it says _Join Now_.",
+      "zh": "首先，我们要报名参加这场烹饪大赛。如你所见，每场烹饪大赛都有各自的参赛条件，例如报名费、指定烹制的菜系、参赛厨师人数等。\n\n你已经符合本场比赛的参赛资格，不如就此迈出通往名厨殿堂的第一步吧！要报名参加这场烹饪大赛，请_左键点击_“_立即报名_”。"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "And in we go! This is it! This is where you will see and hear thousands of fans cheering you on - well, maybe not thousands at first - the first few contests are on the lower rungs of the ladder, but as you start winning more and more cooking contests, you will notice more and more fans watching the spectacle.\n\nThe panel in front of you is where you can select the chef or chefs to participate in the contest. Since you are pretty much a one-man army at this stage in your career, there's not much to choose from. But I'd like to point out a thing or two that will help you better choose your participants for future contests.\n\nTo continue, _left-click_ on yourself.",
+      "zh": "我们进场啦！就是这里！在这里，你将看到并听到成千上万名观众为你呐喊助威——好吧，一开始或许还没有成千上万名，毕竟前几场比赛只是入门级别，但只要你接连斩获冠军，前来观战助威的粉丝就会越来越多。\n\n眼前的面板用来挑选参加比赛的厨师。在目前这个创业阶段，你基本还是孤军奋战，没什么挑选余地。不过我还是想顺便指点你一两点，方便你以后为更高级的大赛挑选合适人选。\n\n_左键点击_你自己以继续。"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "Now we not only get a close-up of you, Armand, we can also see what kind of cuisine and recipe skills you bring to the table - pardon the pun. The _Recipe Skills_ shows you the kinds of recipes you know how to prepare. If you notice the small vertical bar preceding every recipe, you can see that this bar indicates your proficiency for preparing that recipe. So far, you're not very good at preparing recipes, but that's ok - you did just graduate!\n\nNow look up one of your recipes from the list. Notice how your preparation skills vary from recipe to recipe, if only marginally so? I would recommend that you always use the recipes that you are most skilled, as this tends to guarantee higher points.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "阿曼德，现在我们不仅能看到你的特写镜头，还能清楚了解你究竟能端出怎样的菜系与菜谱手艺。_菜谱技能_列出了你掌握的所有菜谱，留意每道菜谱前面的小竖条，它代表你烹制这道菜的熟练度。目前你的各项熟练度还不算高，但没关系——你毕竟才刚刚毕业嘛！\n\n现在在列表里挑一道菜谱看看。注意到你对不同菜谱的熟练度略有高低之分了吗？我建议你参赛时尽量选用自己最拿手的菜谱，这样通常更容易拿到高分。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "Now let's look at the _Cuisine Skills_ that you have. You just graduated from a French cooking academy, so needless to say, your French cooking skills are considerably higher than your American and Italian cooking skills, as indicated by the yellow bars. As you can see, your _French Main Course_ skills are your strongest asset. Don't worry about your lack of skills in these two cuisines yet - this is a French cooking competition, after all!\n\nTo continue, _left-click_ on the _Enter Contest_ button.",
+      "zh": "接下来看看你的_菜系技能_。你刚从法式烹饪学院毕业，从黄色进度条就能一眼看出，你的法式料理技艺远高于美式料理和意式料理。如你所见，_法式主菜_是你最大的强项。目前不用担心另外两种菜系不够熟练——毕竟这是一场法式烹饪大赛！\n\n_左键点击_“_参加比赛_”按钮继续。"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "And now, let's see who the contestants are! Each chef will make his entry into the cooking platform. You can either view each competitor as they approach the platform, or simply _left-click_ to advance to the next chef.\n\nTo continue, _left-click_ several times to skip the chef introduction. Or, wait until my next message.",
+      "zh": "现在，让我们看看同场竞技的对手都是谁吧！每位厨师都会依次登上料理台。你可以慢慢观看每位对手登场，也可以直接_左键点击_切换至下一位厨师。\n\n你可以连续_左键点击_几次跳过厨师介绍，或者稍等片刻等待我的下一条提示。"
+    },
+    {
+      "id": "msg_7",
+      "tag": "MESSAGE",
+      "en": "Now you are smack-dab in the middle of the platform, along with the other participating chefs. This is when you choose the recipes that can either make or break it for your winning aspirations. Let's choose a recipe now. To select a recipe for any round, _left-click_ on the _Recipes_ button.",
+      "zh": "现在你已经和其他参赛厨师一起站上了舞台中央。接下来就要挑选决定胜负走向的关键菜谱了。我们现在就来选一道菜吧。要在任意回合选择参赛菜谱，请_左键点击_“_菜谱_”按钮。"
+    },
+    {
+      "id": "msg_8",
+      "tag": "MESSAGE",
+      "en": "As you can see, the familiar _recipe interface_ appears, with a list of the recipes that you already know, and that bear relevance to the contest. The contest you are in accepts only French recipes, so only French recipes will display. If the contest calls for a specific recipe, then only that recipe will show. And if you don't have a required recipe, rest assured you could not sign up for the cooking competition - you'd fail to meet the minimum requirements, and the organizing committee wouldn't even allow you to participate!\n\nBut anyway, why don't you try out the _Mixed Casserole of Pork_ in this cooking contest? Once you have selected this recipe, _left-click_ on the _confirm_ button to continue.",
+      "zh": "如你所见，熟悉的_菜谱界面_出现了，上面列出的是你已掌握且符合本次大赛要求的菜谱。本场比赛仅限法式菜谱，因此界面上也只显示法式菜谱；如果某场比赛指定了特定菜谱，就只会显示那道菜谱。当然，要是你连指定菜谱都不会，那根本无法报名参赛——组委会可不会放不符合最低条件的选手进场！\n\n闲话少说，这场比赛不如试试“_什锦炖猪肉_”吧？选中这道菜谱后，_左键点击_“_确认_”按钮继续。"
+    },
+    {
+      "id": "msg_9",
+      "tag": "MESSAGE",
+      "en": "Notice the bouncing _go! button_ on the bottom of the screen? Don't touch it yet! If you _left-click_ on that, you will start the competition, but I have some minor things to discuss with you beforehand. First, take some time to familiarize yourself with the _cooking contest interface_. Most of the items are self-explanatory, so I won't delve into every tiny little aspect. But should you have any question about any of the interface elements, simply _mouse-over_ the element for a second or two. A help message will appear explaining the purpose of each element.\n\nOnce you feel you know your way around the cooking contest interface, _left-click_ on the bouncing _go!_ button.",
+      "zh": "看到屏幕下方那个一跳一跳的“_开始！_”按钮了吗？先别急着点！只要_左键点击_它，比赛就会立刻打响，但我还有几件小事要提前交代你。先花点时间熟悉一下_烹饪大赛界面_吧。界面上大部分元素都一目了然，我就不一一细讲了。如果对某个界面元素有疑问，只需将_鼠标悬停_在上面一两秒，就会弹出说明该功能的帮助信息。\n\n等你对烹饪大赛界面心中有数后，就_左键点击_跳动的“_开始！_”按钮吧。"
+    },
+    {
+      "id": "msg_10",
+      "tag": "MESSAGE",
+      "en": "And away we go! Let's see how well you fare among the competition, Armand! If you want to view what each chef is preparing, _left-click_ directly on that chef, and the camera will zoom in on him. You can also rotate the camera as you would when in the city or restaurant views. If you want to see the whole cooking platform, _left-click_ directly on the platform itself.\n\nYou can try this out now, or _left-click_ the _Next_ button to continue.",
+      "zh": "比赛正式打响！阿曼德，让我们看看你在众多强敌之中能发挥出怎样的实力！如果想查看每位厨师正在烹制什么菜品，只需直接_左键点击_那位厨师，镜头就会拉近对准他。你也可以像在城市或餐厅视角那样自由旋转镜头。如果想俯瞰整个料理台，直接_左键点击_舞台本身即可。\n\n现在不妨试试看，或者_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_11",
+      "tag": "MESSAGE",
+      "en": "While the chefs are dutifully preparing their recipes, did you know that you can help your chefs garner higher ratings? Notice the _mini game_ button. If you _left-click_ on this button, one of three _mini games_ will appear at random. These games are designed to assist your chef in improving his cooking concentration, precision, or organization skills, but only if you successfully complete the game! When you click on this button, a _mini game_ interface will appear, with explanations to show you how to play the game. So go ahead and _left-click_ on the _mini game_ button now!",
+      "zh": "当厨师们专心烹制菜肴时，你知道自己还能帮他们赢得更高评分吗？留意那个“_小游戏_”按钮。只要_左键点击_它，就会随机开启三款_小游戏_之一。只要你顺利通关，就能帮助厨师提升烹饪专注度、精准度或条理性！点击按钮后会弹出_小游戏_界面，并附有详细的玩法说明。现在就_左键点击_“_小游戏_”按钮试试吧！"
+    },
+    {
+      "id": "msg_12",
+      "tag": "MESSAGE",
+      "en": "You now have the choice to watch the cooking competition take its course, help out your chef by successfully completing another mini game, or if you have this sinking feeling that you will lose, you can _left-click_ on the _quit_ button. But since this is your first competition, Armand, I won't let you quit. We LeBoeufs are not quitters!\n\nComplete more _mini games_ and wait until all the chefs have finished preparing and presenting their culinary creations to continue. After this round, the judges will sample the food and the scoreboard will appear. You should then clearly see whether you've won or lost, Armand. If you win, then all the better - congratulations to you! However, if you lose, fret not. You can always go back and participate again.\n\nThis is all I can do to help you at this early stage in your career, Armand. Good luck in the cooking contest, and I hope you win!",
+      "zh": "现在你可以选择静观比赛进程、再玩几轮小游戏为厨师助威，或者要是心里没底觉得赢不了，也可以_左键点击_“_退出_”按钮弃权。不过阿曼德，这是你的首场大赛，我可绝不许你临阵退缩——我们勒布夫家族字典里可没有“放弃”二字！\n\n继续完成更多_小游戏_，耐心等到所有厨师完成烹制并呈上佳肴吧。本回合结束后，评委们就会品尝打分并公布计分板，到时候胜负自然一目了然。如果赢了，那再好不过——提前恭喜你！就算惜败也别灰心，你随时都可以卷土重来、再次参赛。\n\n在你事业起步的这个阶段，叔叔能帮你的就到这里了，阿曼德。祝你在烹饪大赛中旗开得胜、马到成功！"
+    }
+  ]
+}

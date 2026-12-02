@@ -1,0 +1,443 @@
+{
+  "table": "ITEMTYPE",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 48
+    }
+  },
+  "entries": [
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "CHAIR|Booth Left",
+      "maxBytes": 48,
+      "en": "Booth",
+      "zh": "卡座"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "CHAIR|Booth Right",
+      "maxBytes": 48,
+      "en": "Booth",
+      "zh": "卡座"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "CHAIR|Dinchairs",
+      "maxBytes": 48,
+      "en": "Dining Chair",
+      "zh": "餐椅"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Counter Back A",
+      "maxBytes": 48,
+      "en": "Coffee Back Counter A",
+      "zh": "咖啡后吧台 A"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Counter Back B",
+      "maxBytes": 48,
+      "en": "Coffee Back Counter B",
+      "zh": "咖啡后吧台 B"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Counter Front",
+      "maxBytes": 48,
+      "en": "Coffee Front Counter",
+      "zh": "咖啡前吧台"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Dishwasher",
+      "maxBytes": 48,
+      "en": "Dishwashing Machine",
+      "zh": "洗碗机"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Food Processor",
+      "maxBytes": 48,
+      "en": "Food Processor",
+      "zh": "食物料理机"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Freezer",
+      "maxBytes": 48,
+      "en": "Freezer",
+      "zh": "冷冻柜"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Grill",
+      "maxBytes": 48,
+      "en": "Grill",
+      "zh": "烧烤炉"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Microwave Oven",
+      "maxBytes": 48,
+      "en": "Microwave Oven",
+      "zh": "微波炉"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Prepar Tables",
+      "maxBytes": 48,
+      "en": "Kitchen Table",
+      "zh": "厨房操作台"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Recipe table",
+      "maxBytes": 48,
+      "en": "Waiting Station",
+      "zh": "出菜台"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Stove",
+      "maxBytes": 48,
+      "en": "Stove",
+      "zh": "炉灶"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Washup",
+      "maxBytes": 48,
+      "en": "Dish-Washing Unit",
+      "zh": "洗碗槽"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "DECOR|Against Wall Decoration",
+      "maxBytes": 48,
+      "en": "Wall-mounted Decoration",
+      "zh": "壁挂装饰"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "DECOR|Carpet",
+      "maxBytes": 48,
+      "en": "Carpet",
+      "zh": "地毯"
+    },
+    {
+      "row": 36,
+      "col": "DISPNAM",
+      "key": "DECOR|Ground Decoration",
+      "maxBytes": 48,
+      "en": "Floor-mounted Decoration",
+      "zh": "落地装饰"
+    },
+    {
+      "row": 39,
+      "col": "DISPNAM",
+      "key": "DECOR|Painting",
+      "maxBytes": 48,
+      "en": "Painting",
+      "zh": "画作"
+    },
+    {
+      "row": 40,
+      "col": "DISPNAM",
+      "key": "DECOR|Partition",
+      "maxBytes": 48,
+      "en": "Partition",
+      "zh": "隔断"
+    },
+    {
+      "row": 42,
+      "col": "DISPNAM",
+      "key": "DECOR|Plant On Table",
+      "maxBytes": 48,
+      "en": "Plant On Table",
+      "zh": "桌面盆栽"
+    },
+    {
+      "row": 46,
+      "col": "DISPNAM",
+      "key": "DECOR|Salt and Pepper",
+      "maxBytes": 48,
+      "en": "Salt and Pepper Shakers",
+      "zh": "盐和胡椒瓶"
+    },
+    {
+      "row": 50,
+      "col": "DISPNAM",
+      "key": "DECOR|Table Decoration",
+      "maxBytes": 48,
+      "en": "Table-mounted Decoration",
+      "zh": "桌面装饰"
+    },
+    {
+      "row": 55,
+      "col": "DISPNAM",
+      "key": "DECOR|Wall Decoration",
+      "maxBytes": 48,
+      "en": "Wall-mounted Decoration",
+      "zh": "壁挂装饰"
+    },
+    {
+      "row": 57,
+      "col": "DISPNAM",
+      "key": "DOOR|Door Frame",
+      "maxBytes": 48,
+      "en": "Kitchen Door",
+      "zh": "厨房门"
+    },
+    {
+      "row": 58,
+      "col": "DISPNAM",
+      "key": "DOOR|Restroom Door Female",
+      "maxBytes": 48,
+      "en": "Female Restroom Door",
+      "zh": "女洗手间门"
+    },
+    {
+      "row": 59,
+      "col": "DISPNAM",
+      "key": "DOOR|Restroom Door Male",
+      "maxBytes": 48,
+      "en": "Male Restroom Door",
+      "zh": "男洗手间门"
+    },
+    {
+      "row": 60,
+      "col": "DISPNAM",
+      "key": "ELECT|Big screen TV",
+      "maxBytes": 48,
+      "en": "Big screen TV",
+      "zh": "大屏幕电视"
+    },
+    {
+      "row": 61,
+      "col": "DISPNAM",
+      "key": "ELECT|Cashier",
+      "maxBytes": 48,
+      "en": "Cashier",
+      "zh": "收银机"
+    },
+    {
+      "row": 65,
+      "col": "DISPNAM",
+      "key": "FOODLIFT|Food Lift Lower",
+      "maxBytes": 48,
+      "en": "Dumb Waiter",
+      "zh": "传菜电梯"
+    },
+    {
+      "row": 66,
+      "col": "DISPNAM",
+      "key": "FOODLIFT|Food Lift Upper",
+      "maxBytes": 48,
+      "en": "Dumb Waiter",
+      "zh": "传菜电梯"
+    },
+    {
+      "row": 67,
+      "col": "DISPNAM",
+      "key": "LIGHT|Candle Light",
+      "maxBytes": 48,
+      "en": "Candle Light",
+      "zh": "烛台灯"
+    },
+    {
+      "row": 68,
+      "col": "DISPNAM",
+      "key": "LIGHT|Floor Light",
+      "maxBytes": 48,
+      "en": "Floor Light",
+      "zh": "落地灯"
+    },
+    {
+      "row": 69,
+      "col": "DISPNAM",
+      "key": "LIGHT|Table Light",
+      "maxBytes": 48,
+      "en": "Table Light",
+      "zh": "台灯"
+    },
+    {
+      "row": 70,
+      "col": "DISPNAM",
+      "key": "LIGHT|Wall Light",
+      "maxBytes": 48,
+      "en": "Wall Light",
+      "zh": "壁灯"
+    },
+    {
+      "row": 71,
+      "col": "DISPNAM",
+      "key": "LOBBDOOR|LOBBDOOR",
+      "maxBytes": 48,
+      "en": "Lobby Door",
+      "zh": "大厅门"
+    },
+    {
+      "row": 72,
+      "col": "DISPNAM",
+      "key": "PERFORM|Perform Instrument",
+      "maxBytes": 48,
+      "en": "Performance Instrument",
+      "zh": "演出乐器"
+    },
+    {
+      "row": 116,
+      "col": "DISPNAM",
+      "key": "RECEPT|Reception Desk",
+      "maxBytes": 48,
+      "en": "Reception Desk",
+      "zh": "迎宾台"
+    },
+    {
+      "row": 117,
+      "col": "DISPNAM",
+      "key": "STAGE|Perform Stage Large",
+      "maxBytes": 48,
+      "en": "Stage Large",
+      "zh": "大型舞台"
+    },
+    {
+      "row": 118,
+      "col": "DISPNAM",
+      "key": "STAGE|Perform Stage Medium",
+      "maxBytes": 48,
+      "en": "Stage Medium",
+      "zh": "中型舞台"
+    },
+    {
+      "row": 119,
+      "col": "DISPNAM",
+      "key": "STAGE|Perform Stage Small",
+      "maxBytes": 48,
+      "en": "Stage Small",
+      "zh": "小型舞台"
+    },
+    {
+      "row": 122,
+      "col": "DISPNAM",
+      "key": "TABLE|Dintables",
+      "maxBytes": 48,
+      "en": "Dining Table",
+      "zh": "餐桌"
+    },
+    {
+      "row": 123,
+      "col": "DISPNAM",
+      "key": "TABLE|Tables",
+      "maxBytes": 48,
+      "en": "Table",
+      "zh": "桌子"
+    },
+    {
+      "row": 125,
+      "col": "DISPNAM",
+      "key": "TOILET|Sink",
+      "maxBytes": 48,
+      "en": "Sink",
+      "zh": "洗手池"
+    },
+    {
+      "row": 126,
+      "col": "DISPNAM",
+      "key": "TOILET|Toilet",
+      "maxBytes": 48,
+      "en": "Toilet",
+      "zh": "马桶"
+    },
+    {
+      "row": 142,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Ice cream maker",
+      "maxBytes": 48,
+      "en": "Ice Cream Maker",
+      "zh": "冰淇淋机"
+    },
+    {
+      "row": 148,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Blender",
+      "maxBytes": 48,
+      "en": "Blender",
+      "zh": "搅拌机"
+    },
+    {
+      "row": 150,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Coffee Brewer",
+      "maxBytes": 48,
+      "en": "Coffee Brewer",
+      "zh": "咖啡机"
+    },
+    {
+      "row": 154,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Tea Brewer",
+      "maxBytes": 48,
+      "en": "Tea Brewer",
+      "zh": "泡茶机"
+    },
+    {
+      "row": 179,
+      "col": "DISPNAM",
+      "key": "COOKFAC|Coffee Whiper",
+      "maxBytes": 48,
+      "en": "Coffee Whipper",
+      "zh": "咖啡奶泡机"
+    },
+    {
+      "row": 180,
+      "col": "DISPNAM",
+      "key": "STAGE|Perform Stage Special 1",
+      "maxBytes": 48,
+      "en": "Jazz Band Performance Stage",
+      "zh": "爵士乐队演出舞台"
+    },
+    {
+      "row": 181,
+      "col": "DISPNAM",
+      "key": "STAGE|Perform Stage Special 2",
+      "maxBytes": 48,
+      "en": "Rock Band Performance Stage",
+      "zh": "摇滚乐队演出舞台"
+    },
+    {
+      "row": 182,
+      "col": "DISPNAM",
+      "key": "STAGE|Perform Stage Special 3",
+      "maxBytes": 48,
+      "en": "The Worldtree Performance Stage",
+      "zh": "世界树演出舞台"
+    },
+    {
+      "row": 183,
+      "col": "DISPNAM",
+      "key": "STAGE|Perform Stage Special 4",
+      "maxBytes": 48,
+      "en": "The Spirit's Temple Performance Stage",
+      "zh": "圣灵神殿演出舞台"
+    }
+  ]
+}

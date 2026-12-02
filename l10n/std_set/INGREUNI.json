@@ -1,0 +1,302 @@
+{
+  "table": "INGREUNI",
+  "category": "core",
+  "columns": {
+    "LDISPNA": {
+      "maxBytes": 24
+    },
+    "SDISPNA": {
+      "maxBytes": 10
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "LDISPNA",
+      "key": "bunch",
+      "maxBytes": 24,
+      "en": "bunch",
+      "zh": "束"
+    },
+    {
+      "row": 0,
+      "col": "SDISPNA",
+      "key": "bunch",
+      "maxBytes": 10,
+      "en": "bunch",
+      "zh": "束"
+    },
+    {
+      "row": 1,
+      "col": "LDISPNA",
+      "key": "each",
+      "maxBytes": 24,
+      "en": "each",
+      "zh": "个"
+    },
+    {
+      "row": 1,
+      "col": "SDISPNA",
+      "key": "each",
+      "maxBytes": 10,
+      "en": "ea",
+      "zh": "个"
+    },
+    {
+      "row": 2,
+      "col": "LDISPNA",
+      "key": "fluid ounce",
+      "maxBytes": 24,
+      "en": "fluid ounce",
+      "zh": "液量盎司"
+    },
+    {
+      "row": 2,
+      "col": "SDISPNA",
+      "key": "fluid ounce",
+      "maxBytes": 10,
+      "en": "fl oz",
+      "zh": "液盎司"
+    },
+    {
+      "row": 3,
+      "col": "LDISPNA",
+      "key": "gram",
+      "maxBytes": 24,
+      "en": "gram",
+      "zh": "克"
+    },
+    {
+      "row": 3,
+      "col": "SDISPNA",
+      "key": "gram",
+      "maxBytes": 10,
+      "en": "g",
+      "zh": "克"
+    },
+    {
+      "row": 4,
+      "col": "LDISPNA",
+      "key": "pound",
+      "maxBytes": 24,
+      "en": "pound",
+      "zh": "磅"
+    },
+    {
+      "row": 4,
+      "col": "SDISPNA",
+      "key": "pound",
+      "maxBytes": 10,
+      "en": "lb",
+      "zh": "磅"
+    },
+    {
+      "row": 5,
+      "col": "LDISPNA",
+      "key": "liter",
+      "maxBytes": 24,
+      "en": "liter",
+      "zh": "升"
+    },
+    {
+      "row": 5,
+      "col": "SDISPNA",
+      "key": "liter",
+      "maxBytes": 10,
+      "en": "l",
+      "zh": "升"
+    },
+    {
+      "row": 6,
+      "col": "LDISPNA",
+      "key": "milliliter",
+      "maxBytes": 24,
+      "en": "milliliter",
+      "zh": "毫升"
+    },
+    {
+      "row": 6,
+      "col": "SDISPNA",
+      "key": "milliliter",
+      "maxBytes": 10,
+      "en": "ml",
+      "zh": "毫升"
+    },
+    {
+      "row": 7,
+      "col": "LDISPNA",
+      "key": "ounce",
+      "maxBytes": 24,
+      "en": "ounce",
+      "zh": "盎司"
+    },
+    {
+      "row": 7,
+      "col": "SDISPNA",
+      "key": "ounce",
+      "maxBytes": 10,
+      "en": "oz",
+      "zh": "盎司"
+    },
+    {
+      "row": 8,
+      "col": "LDISPNA",
+      "key": "pint",
+      "maxBytes": 24,
+      "en": "pint",
+      "zh": "品脱"
+    },
+    {
+      "row": 8,
+      "col": "SDISPNA",
+      "key": "pint",
+      "maxBytes": 10,
+      "en": "pint",
+      "zh": "品脱"
+    },
+    {
+      "row": 9,
+      "col": "LDISPNA",
+      "key": "quart",
+      "maxBytes": 24,
+      "en": "quart",
+      "zh": "夸脱"
+    },
+    {
+      "row": 9,
+      "col": "SDISPNA",
+      "key": "quart",
+      "maxBytes": 10,
+      "en": "qt",
+      "zh": "夸脱"
+    },
+    {
+      "row": 10,
+      "col": "LDISPNA",
+      "key": "teaspoon",
+      "maxBytes": 24,
+      "en": "teaspoon",
+      "zh": "茶匙"
+    },
+    {
+      "row": 10,
+      "col": "SDISPNA",
+      "key": "teaspoon",
+      "maxBytes": 10,
+      "en": "tsp",
+      "zh": "茶匙"
+    },
+    {
+      "row": 11,
+      "col": "LDISPNA",
+      "key": "slice",
+      "maxBytes": 24,
+      "en": "slice",
+      "zh": "片"
+    },
+    {
+      "row": 11,
+      "col": "SDISPNA",
+      "key": "slice",
+      "maxBytes": 10,
+      "en": "slice",
+      "zh": "片"
+    },
+    {
+      "row": 12,
+      "col": "LDISPNA",
+      "key": "sprig",
+      "maxBytes": 24,
+      "en": "sprig",
+      "zh": "枝"
+    },
+    {
+      "row": 12,
+      "col": "SDISPNA",
+      "key": "sprig",
+      "maxBytes": 10,
+      "en": "sprig",
+      "zh": "枝"
+    },
+    {
+      "row": 13,
+      "col": "LDISPNA",
+      "key": "tablespoon",
+      "maxBytes": 24,
+      "en": "tablespoon",
+      "zh": "汤匙"
+    },
+    {
+      "row": 13,
+      "col": "SDISPNA",
+      "key": "tablespoon",
+      "maxBytes": 10,
+      "en": "tbsp",
+      "zh": "汤匙"
+    },
+    {
+      "row": 14,
+      "col": "LDISPNA",
+      "key": "piece",
+      "maxBytes": 24,
+      "en": "piece",
+      "zh": "块"
+    },
+    {
+      "row": 14,
+      "col": "SDISPNA",
+      "key": "piece",
+      "maxBytes": 10,
+      "en": "piece",
+      "zh": "块"
+    },
+    {
+      "row": 15,
+      "col": "LDISPNA",
+      "key": "sheet",
+      "maxBytes": 24,
+      "en": "sheet",
+      "zh": "张"
+    },
+    {
+      "row": 15,
+      "col": "SDISPNA",
+      "key": "sheet",
+      "maxBytes": 10,
+      "en": "sheet",
+      "zh": "张"
+    },
+    {
+      "row": 16,
+      "col": "LDISPNA",
+      "key": "unit",
+      "maxBytes": 24,
+      "en": "unit",
+      "zh": "份"
+    },
+    {
+      "row": 16,
+      "col": "SDISPNA",
+      "key": "unit",
+      "maxBytes": 10,
+      "en": "unit",
+      "zh": "份"
+    },
+    {
+      "row": 17,
+      "col": "LDISPNA",
+      "key": "kilogram",
+      "maxBytes": 24,
+      "en": "kilogram",
+      "zh": "千克"
+    },
+    {
+      "row": 17,
+      "col": "SDISPNA",
+      "key": "kilogram",
+      "maxBytes": 10,
+      "en": "kg",
+      "zh": "千克"
+    }
+  ]
+}

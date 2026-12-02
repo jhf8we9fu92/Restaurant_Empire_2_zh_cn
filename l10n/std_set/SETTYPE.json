@@ -1,0 +1,35 @@
+{
+  "table": "SETTYPE",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "Table Set|Small Dining Table Set",
+      "maxBytes": 32,
+      "en": "Small dining table set",
+      "zh": "小型餐桌套装"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "Table Set|Large Dining Table Set",
+      "maxBytes": 32,
+      "en": "Large dining table set",
+      "zh": "大型餐桌套装"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "Table Set|Booth Set",
+      "maxBytes": 32,
+      "en": "Booth set",
+      "zh": "卡座套装"
+    }
+  ]
+}

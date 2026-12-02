@@ -1,0 +1,82 @@
+{
+  "file": "resource/t_restin.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "RESTIN",
+      "subId": 1,
+      "en": "Restaurant ID/Count:",
+      "zh": "餐厅编号/总数："
+    },
+    {
+      "id": 2,
+      "section": "RESTIN",
+      "subId": 2,
+      "en": "Theme:",
+      "zh": "主题："
+    },
+    {
+      "id": 3,
+      "section": "RESTIN",
+      "subId": 3,
+      "en": "Number of Floors:",
+      "zh": "楼层数："
+    },
+    {
+      "id": 4,
+      "section": "RESTIN",
+      "subId": 4,
+      "en": "Floor Size:",
+      "zh": "楼层面积："
+    },
+    {
+      "id": 5,
+      "section": "RESTIN",
+      "subId": 5,
+      "en": "Restaurant rating:",
+      "zh": "餐厅评分："
+    },
+    {
+      "id": 6,
+      "section": "RESTIN",
+      "subId": 6,
+      "en": "Customer awareness:",
+      "zh": "顾客知名度："
+    },
+    {
+      "id": 7,
+      "section": "RESTIN",
+      "subId": 7,
+      "en": "Customer satisfaction:",
+      "zh": "顾客满意度："
+    },
+    {
+      "id": 8,
+      "section": "RESTIN",
+      "subId": 8,
+      "en": "Expected customers:",
+      "zh": "预计客流量："
+    },
+    {
+      "id": 9,
+      "section": "RESTIN",
+      "subId": 9,
+      "en": "Seat occupancy:",
+      "zh": "上座率："
+    },
+    {
+      "id": 10,
+      "section": "RESTIN",
+      "subId": 10,
+      "en": "Restaurant List",
+      "zh": "餐厅列表"
+    },
+    {
+      "id": 11,
+      "section": "RESTIN",
+      "subId": 11,
+      "en": "Restaurant Detail",
+      "zh": "餐厅详情"
+    }
+  ]
+}

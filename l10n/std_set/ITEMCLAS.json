@@ -1,0 +1,131 @@
+{
+  "table": "ITEMCLAS",
+  "category": "core",
+  "columns": {
+    "NAME": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "BEVERAGE",
+      "maxBytes": 32,
+      "en": "Beverages",
+      "zh": "饮品"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "CHAIR",
+      "maxBytes": 32,
+      "en": "Chairs",
+      "zh": "座椅"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "COOKFAC",
+      "maxBytes": 32,
+      "en": "Cooking Facilities",
+      "zh": "烹饪设备"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "DECOR",
+      "maxBytes": 32,
+      "en": "Decorations",
+      "zh": "装饰品"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "DOOR",
+      "maxBytes": 32,
+      "en": "Doors",
+      "zh": "房门"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "ELECT",
+      "maxBytes": 32,
+      "en": "Electrical Items",
+      "zh": "电器设备"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "FOODLIFT",
+      "maxBytes": 32,
+      "en": "Dumb Waiter",
+      "zh": "传菜电梯"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "LIGHT",
+      "maxBytes": 32,
+      "en": "Lights",
+      "zh": "灯具"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "LOBBDOOR",
+      "maxBytes": 32,
+      "en": "Lobby Doors",
+      "zh": "大厅门"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "PERFORM",
+      "maxBytes": 32,
+      "en": "Performance Instrument",
+      "zh": "演出乐器"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "RECEPT",
+      "maxBytes": 32,
+      "en": "Reception Desk",
+      "zh": "迎宾台"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "STAGE",
+      "maxBytes": 32,
+      "en": "Performance Stage",
+      "zh": "演出舞台"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "TABLE",
+      "maxBytes": 32,
+      "en": "Tables",
+      "zh": "桌子"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "TOILET",
+      "maxBytes": 32,
+      "en": "Toilet facilities",
+      "zh": "洗手间设施"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "UTENSIL",
+      "maxBytes": 32,
+      "en": "Utensils",
+      "zh": "餐具"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "file": "tutorial/tut12.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Well look what you have there; you just got a Mysterious Item! Mysterious items are objects in the game that can provide you with a myriad of special bonuses such as a healthy increase to your chef's cuisine skill or staff moral.\n\nLet's take a better look at these so-called mysterious items by opening the _Staff Panel_ and _left-clicking_ on the _Mysterious Item_ icon and see what they're all about.",
+      "zh": "快看你拿到了什么好东西——你刚刚获得了一件神秘道具！神秘道具是游戏中的奇珍异宝，能为你带来五花八门的特殊加成，比如大幅提升厨师的菜系技能或提振员工士气。\n\n让我们打开_员工面板_，_左键点击_“_神秘道具_”图标，好好看看它们究竟有哪些玄机吧。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "The Mysterious Item window is where you can find all the mysterious items that you've collected so far and see each item's specific bonuses. Please note that some items may only be applied to certain target such as chefs. There are even items, rare and powerful ones, that can be cast over an entire restaurant. As the name suggests, the items are mysterious and have varying effects - better to be encountered than talked about.\n\nGood luck in finding them!",
+      "zh": "你可以在神秘道具窗口中查看迄今为止收集到的所有神秘道具及其具体加成效果。请注意，部分道具仅限用于特定目标（例如厨师），而某些稀有且强大的道具甚至能惠及整家餐厅。正如其名，这些道具神秘莫测、效果千变万化——百闻不如一见，还是等你亲自体验吧！\n\n祝你一路寻获更多奇珍！"
+    }
+  ]
+}

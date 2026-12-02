@@ -1,0 +1,292 @@
+{
+  "file": "resource/t_tgame.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "TGAME",
+      "subId": 1,
+      "en": "Unlimited",
+      "zh": "无限制"
+    },
+    {
+      "id": 2,
+      "section": "TGAME",
+      "subId": 2,
+      "en": "You win!",
+      "zh": "您赢了！"
+    },
+    {
+      "id": 3,
+      "section": "TGAME",
+      "subId": 3,
+      "en": "You lose!",
+      "zh": "您输了！"
+    },
+    {
+      "id": 4,
+      "section": "TGAME",
+      "subId": 4,
+      "en": "No more moves!",
+      "zh": "已无可用步数！"
+    },
+    {
+      "id": 5,
+      "section": "TGAME",
+      "subId": 5,
+      "en": "Whisk",
+      "zh": "打蛋器"
+    },
+    {
+      "id": 6,
+      "section": "TGAME",
+      "subId": 6,
+      "en": "Spatula",
+      "zh": "锅铲"
+    },
+    {
+      "id": 7,
+      "section": "TGAME",
+      "subId": 7,
+      "en": "Knife",
+      "zh": "厨刀"
+    },
+    {
+      "id": 8,
+      "section": "TGAME",
+      "subId": 8,
+      "en": "Clock",
+      "zh": "时钟"
+    },
+    {
+      "id": 9,
+      "section": "TGAME",
+      "subId": 9,
+      "en": "Tool Set",
+      "zh": "厨具套装"
+    },
+    {
+      "id": 10,
+      "section": "TGAME",
+      "subId": 10,
+      "en": "Discard a row from the grid",
+      "zh": "消除一整行格子"
+    },
+    {
+      "id": 11,
+      "section": "TGAME",
+      "subId": 11,
+      "en": "Discard a column from the grid",
+      "zh": "消除一整列格子"
+    },
+    {
+      "id": 12,
+      "section": "TGAME",
+      "subId": 12,
+      "en": "Discard 3 by 3 tile set from the grid",
+      "zh": "消除3x3区域的格子"
+    },
+    {
+      "id": 13,
+      "section": "TGAME",
+      "subId": 13,
+      "en": "Add one minute to the timer",
+      "zh": "为计时器增加1分钟"
+    },
+    {
+      "id": 14,
+      "section": "TGAME",
+      "subId": 14,
+      "en": "Reshuffle remaining tiles",
+      "zh": "重新排列剩余方块"
+    },
+    {
+      "id": 15,
+      "section": "TGAME",
+      "subId": 15,
+      "en": "Status: %1d%%",
+      "zh": "状态：%1d%%"
+    },
+    {
+      "id": 16,
+      "section": "TGAME",
+      "subId": 16,
+      "en": "Next",
+      "zh": "下一步"
+    },
+    {
+      "id": 21,
+      "section": "WINLOSE",
+      "subId": 1,
+      "en": "Congratulations! You've done a great show.",
+      "zh": "恭喜！您的节目表现非常出色。"
+    },
+    {
+      "id": 22,
+      "section": "WINLOSE",
+      "subId": 2,
+      "en": "Congratulations! You had a great performance.",
+      "zh": "恭喜！您的表现精彩绝伦。"
+    },
+    {
+      "id": 23,
+      "section": "WINLOSE",
+      "subId": 3,
+      "en": "Congratulations! You had a great performacne in the show.",
+      "zh": "恭喜！您在这场节目中表现十分出色。"
+    },
+    {
+      "id": 24,
+      "section": "WINLOSE",
+      "subId": 4,
+      "en": "Matches: %1d",
+      "zh": "消除次数：%1d"
+    },
+    {
+      "id": 25,
+      "section": "WINLOSE",
+      "subId": 5,
+      "en": "Basic Ingredients Collected: %1d",
+      "zh": "已收集基本食材：%1d"
+    },
+    {
+      "id": 26,
+      "section": "WINLOSE",
+      "subId": 6,
+      "en": "Optional Ingredients Collected: %1d",
+      "zh": "已收集可选食材：%1d"
+    },
+    {
+      "id": 27,
+      "section": "WINLOSE",
+      "subId": 7,
+      "en": "Your Time: %1d:%2d",
+      "zh": "您的用时：%1d:%2d"
+    },
+    {
+      "id": 28,
+      "section": "WINLOSE",
+      "subId": 8,
+      "en": "Your Time: %1d:0%2d",
+      "zh": "您的用时：%1d:0%2d"
+    },
+    {
+      "id": 29,
+      "section": "WINLOSE",
+      "subId": 9,
+      "en": "Time Bonus: %1d",
+      "zh": "时间奖励：%1d"
+    },
+    {
+      "id": 30,
+      "section": "WINLOSE",
+      "subId": 10,
+      "en": "Score: %1d",
+      "zh": "得分：%1d"
+    },
+    {
+      "id": 31,
+      "section": "WINLOSE",
+      "subId": 11,
+      "en": "Your Celebrity Rating is increased by %1d to %2d.",
+      "zh": "您的名人评分提升了%1d点，达到%2d点。"
+    },
+    {
+      "id": 32,
+      "section": "WINLOSE",
+      "subId": 12,
+      "en": "Continue",
+      "zh": "继续"
+    },
+    {
+      "id": 33,
+      "section": "WINLOSE",
+      "subId": 13,
+      "en": "Sorry, you performed poorly in the show.",
+      "zh": "很遗憾，您在节目中的表现不尽如人意。"
+    },
+    {
+      "id": 34,
+      "section": "WINLOSE",
+      "subId": 14,
+      "en": "Try Again",
+      "zh": "再试一次"
+    },
+    {
+      "id": 35,
+      "section": "WINLOSE",
+      "subId": 15,
+      "en": "Try Again in Easy Mode",
+      "zh": "以简单模式重试"
+    },
+    {
+      "id": 36,
+      "section": "WINLOSE",
+      "subId": 16,
+      "en": "Great Show",
+      "zh": "精彩节目"
+    },
+    {
+      "id": 37,
+      "section": "WINLOSE",
+      "subId": 17,
+      "en": "Poor Show",
+      "zh": "表现欠佳"
+    },
+    {
+      "id": 38,
+      "section": "WINLOSE",
+      "subId": 18,
+      "en": "Your Celebrity Rating stays at %1d.",
+      "zh": "您的名人评分仍保持在%1d点。"
+    },
+    {
+      "id": 41,
+      "section": "TUTORIAL",
+      "subId": 1,
+      "en": "Make matches of three or more to by swapping adjacent tiles.",
+      "zh": "交换相邻方块，将三个或更多相同方块连成一线即可消除。"
+    },
+    {
+      "id": 42,
+      "section": "TUTORIAL",
+      "subId": 2,
+      "en": "Collect all the needed basic ingredients by doing match-3 to finish this level.",
+      "zh": "通过三消收集所有必需的基本食材即可完成本关。"
+    },
+    {
+      "id": 43,
+      "section": "TUTORIAL",
+      "subId": 3,
+      "en": "Collect optional ingredients for bonus",
+      "zh": "收集可选食材可获得额外奖励"
+    },
+    {
+      "id": 44,
+      "section": "TUTORIAL",
+      "subId": 4,
+      "en": "Charge up the special items in the top of the screen by matching 4 or more tiles at the same time. ",
+      "zh": "同时消除4个或更多方块，即可为屏幕顶部的特殊道具充能。"
+    },
+    {
+      "id": 45,
+      "section": "TUTORIAL",
+      "subId": 5,
+      "en": "This ingredient is frozen. You need to do a match for it in order to melt down the ice.",
+      "zh": "这种食材被冰冻住了。您需要将其消除一次以融化冰块。"
+    },
+    {
+      "id": 46,
+      "section": "TUTORIAL",
+      "subId": 6,
+      "en": "END TUTORIAL",
+      "zh": "结束教学"
+    },
+    {
+      "id": 47,
+      "section": "TUTORIAL",
+      "subId": 7,
+      "en": "NEXT",
+      "zh": "下一步"
+    }
+  ]
+}

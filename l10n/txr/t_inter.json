@@ -1,0 +1,656 @@
+{
+  "file": "resource/t_inter.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "IDOOR",
+      "subId": 1,
+      "en": "You cannot add a door here. You must add a door along a wall.",
+      "zh": "无法在此处添加门。门必须沿墙放置。"
+    },
+    {
+      "id": 2,
+      "section": "IDOOR",
+      "subId": 2,
+      "en": "You cannot use a door to connect adjacent rooms.",
+      "zh": "无法使用门连接相邻的房间。"
+    },
+    {
+      "id": 3,
+      "section": "IDOOR",
+      "subId": 3,
+      "en": "You cannot use one door for two rooms! Every room must have its own door.",
+      "zh": "无法为两个房间共用一扇门！每个房间必须有各自的门。"
+    },
+    {
+      "id": 4,
+      "section": "IDOOR",
+      "subId": 4,
+      "en": "This door is not applicable to the %1s.",
+      "zh": "此门不适用于%1s。"
+    },
+    {
+      "id": 5,
+      "section": "IDOOR",
+      "subId": 5,
+      "en": "You already have a door in this restroom! Restrooms can only have one door per room.",
+      "zh": "该洗手间已有一扇门！每间洗手间只能安装一扇门。"
+    },
+    {
+      "id": 6,
+      "section": "IDOOR",
+      "subId": 6,
+      "en": "There is a wall-mounted item that may block the door.",
+      "zh": "此处有壁挂物品可能会挡住门。"
+    },
+    {
+      "id": 7,
+      "section": "IDOOR",
+      "subId": 7,
+      "en": "Left-click to add this door.",
+      "zh": "单击左键添加此门。"
+    },
+    {
+      "id": 8,
+      "section": "IWALL",
+      "subId": 1,
+      "en": "This wall-mounted item is outside the restaurant. Interior items must be placed within the confines of the restaurant interior.",
+      "zh": "此壁挂物品位于餐厅外部。室内物品必须放置在餐厅内部范围内。"
+    },
+    {
+      "id": 9,
+      "section": "IWALL",
+      "subId": 2,
+      "en": "You cannot add the wall-mounted item here, as there is another wall-mounted item in the way.",
+      "zh": "无法在此处添加壁挂物品，此处已有其他壁挂物品阻挡。"
+    },
+    {
+      "id": 10,
+      "section": "IWALL",
+      "subId": 3,
+      "en": "You cannot place interior items outside the restaurant. If you want to embellish your restaurant exterior, use the exterior upgrade interface.",
+      "zh": "无法将室内物品放置在餐厅外部。若要装饰餐厅外观，请使用外观升级界面。"
+    },
+    {
+      "id": 11,
+      "section": "IWALL",
+      "subId": 4,
+      "en": "You cannot place this item here. Wall items have to be placed alongside a wall with enough free space available.",
+      "zh": "无法将此物品放置于此。壁挂物品必须沿墙放置，且需留有足够的空余空间。"
+    },
+    {
+      "id": 12,
+      "section": "IWALL",
+      "subId": 5,
+      "en": "You cannot place this wall-mounted item here, as there are windows in the way.",
+      "zh": "无法将此壁挂物品放置于此，此处有窗户阻挡。"
+    },
+    {
+      "id": 13,
+      "section": "IWALL",
+      "subId": 6,
+      "en": "You cannot place this item here, as you will block access to the staircase!",
+      "zh": "无法将此物品放置于此，否则会挡住楼梯通道！"
+    },
+    {
+      "id": 14,
+      "section": "IWALL",
+      "subId": 7,
+      "en": "Left-click to add this wall-mounted item.",
+      "zh": "单击左键添加此壁挂物品。"
+    },
+    {
+      "id": 15,
+      "section": "ITEM",
+      "subId": 1,
+      "en": "%1s (on the other floor)",
+      "zh": "%1s（位于另一楼层）"
+    },
+    {
+      "id": 16,
+      "section": "ITEM",
+      "subId": 2,
+      "en": "You cannot add the dumb waiter outside the kitchen.",
+      "zh": "无法在厨房外添加传菜梯。"
+    },
+    {
+      "id": 17,
+      "section": "ITEM",
+      "subId": 3,
+      "en": "The item is outside the restaurant. Interior items must be placed within the confines of the restaurant interior.",
+      "zh": "此物品位于餐厅外部。室内物品必须放置在餐厅内部范围内。"
+    },
+    {
+      "id": 18,
+      "section": "ITEM",
+      "subId": 4,
+      "en": "You cannot add this item!",
+      "zh": "无法添加此物品！"
+    },
+    {
+      "id": 20,
+      "section": "ITEM",
+      "subId": 5,
+      "en": "This item does not apply to the restaurant's dining area.",
+      "zh": "此物品不适用于餐厅的用餐区。"
+    },
+    {
+      "id": 21,
+      "section": "ITEM",
+      "subId": 6,
+      "en": "Left-click to add this object. Hold the mouse button and move the mouse to a specific direction to rotate the object.",
+      "zh": "单击左键添加此物品。按住鼠标左键并向指定方向移动鼠标即可旋转物品。"
+    },
+    {
+      "id": 22,
+      "section": "ITEM",
+      "subId": 7,
+      "en": "You cannot add this item here. This area is reserved for other items.",
+      "zh": "无法在此处添加此物品。该区域已预留给其他物品。"
+    },
+    {
+      "id": 23,
+      "section": "ITEM",
+      "subId": 8,
+      "en": "You cannot add this item here.",
+      "zh": "无法在此处添加此物品。"
+    },
+    {
+      "id": 25,
+      "section": "ITEM",
+      "subId": 10,
+      "en": "This item cannot be added here and must be placed on the ground with its back against the wall.",
+      "zh": "此物品无法添加到此处，必须靠墙放置在地面上。"
+    },
+    {
+      "id": 26,
+      "section": "ITEM",
+      "subId": 11,
+      "en": "You cannot add this item here, as there is another item in the way.",
+      "zh": "无法在此处添加此物品，此处已有其他物品阻挡。"
+    },
+    {
+      "id": 27,
+      "section": "ITEM",
+      "subId": 12,
+      "en": "You must reserve some free space around this chair for customers to interact with.",
+      "zh": "您必须在此椅子周围预留一定空间，以便顾客入座使用。"
+    },
+    {
+      "id": 28,
+      "section": "ITEM",
+      "subId": 13,
+      "en": "This item cannot be added here because there is not enough space for interaction.",
+      "zh": "由于使用空间不足，无法在此处添加此物品。"
+    },
+    {
+      "id": 29,
+      "section": "ITEM",
+      "subId": 14,
+      "en": "This item may block one of the chairs.",
+      "zh": "此物品可能会挡住某把椅子。"
+    },
+    {
+      "id": 30,
+      "section": "ITEM",
+      "subId": 15,
+      "en": "This item may block the interacting position of other items.",
+      "zh": "此物品可能会挡住其他物品的使用位置。"
+    },
+    {
+      "id": 31,
+      "section": "ITEM",
+      "subId": 16,
+      "en": "You cannot adjust or delete this item - it is currently in use.",
+      "zh": "无法调整或删除此物品——该物品正在使用中。"
+    },
+    {
+      "id": 32,
+      "section": "ITEM",
+      "subId": 17,
+      "en": "Left-click to add this item set. Hold the mouse button and move the mouse to a specific direction to rotate the item set.",
+      "zh": "单击左键添加此套物品。按住鼠标左键并向指定方向移动鼠标即可旋转该套物品。"
+    },
+    {
+      "id": 33,
+      "section": "ITEM",
+      "subId": 18,
+      "en": "You cannot place this item here, as it will block the doorway. Make sure doorways are not obstructed by any items.",
+      "zh": "无法将此物品放置于此，否则会挡住门口。请确保门口不被任何物品阻挡。"
+    },
+    {
+      "id": 34,
+      "section": "ITEM",
+      "subId": 19,
+      "en": "You cannot place this item here, as it will block the lobby door. Make sure doorways are not obstructed by any items.",
+      "zh": "无法将此物品放置于此，否则会挡住大门。请确保门口不被任何物品阻挡。"
+    },
+    {
+      "id": 35,
+      "section": "COMMON",
+      "subId": 1,
+      "en": "You don't have enough cash!",
+      "zh": "您的现金不足！"
+    },
+    {
+      "id": 36,
+      "section": "ROOM",
+      "subId": 1,
+      "en": "You already have a %1s in this restaurant! Each restaurant can have one %1s only.",
+      "zh": "此餐厅已有%1s！每家餐厅只能拥有一个%1s。"
+    },
+    {
+      "id": 37,
+      "section": "ROOM",
+      "subId": 2,
+      "en": "You cannot place, resize or move a %1s to an area already occupied by another item, room, area or person.",
+      "zh": "无法将%1s放置、调整或移动至已被其他物品、房间、区域或人员占用的地方。"
+    },
+    {
+      "id": 38,
+      "section": "ROOM",
+      "subId": 3,
+      "en": "You cannot place, resize or move this %1s next to the staircase, or you'll block the customers' and staff's passage between floors!",
+      "zh": "无法将此%1s放置、调整或移动至楼梯旁，否则会阻挡顾客和员工上下楼的通道！"
+    },
+    {
+      "id": 39,
+      "section": "ROOM",
+      "subId": 4,
+      "en": "You cannot place, resize or move this %1s against a wall if the wall already has items in place. Make sure that the wall you want to align this %1s against has no obstructing items.",
+      "zh": "若墙上已有物品，则无法将此%1s贴墙放置、调整或移动。请确保您想让此%1s紧靠的墙壁上没有阻挡物品。"
+    },
+    {
+      "id": 40,
+      "section": "ROOM",
+      "subId": 5,
+      "en": "You cannot place, resize or move this %1s here, as there is another item in the way!",
+      "zh": "无法在此处放置、调整或移动此%1s，此处已有其他物品阻挡！"
+    },
+    {
+      "id": 41,
+      "section": "ROOM",
+      "subId": 6,
+      "en": "You cannot place, resize or move this %1s here, as it will block the interacting position of %2s.",
+      "zh": "无法在此处放置、调整或移动此%1s，否则会挡住%2s的使用位置。"
+    },
+    {
+      "id": 42,
+      "section": "ROOM",
+      "subId": 7,
+      "en": "You cannot adjust or delete this %1s - it is currently in use.",
+      "zh": "无法调整或删除此%1s——当前正在使用中。"
+    },
+    {
+      "id": 43,
+      "section": "ROOM",
+      "subId": 8,
+      "en": "You cannot adjust or delete this %1s - a wall-mounted item is sharing adjacent rooms. Either move the wall-mounted item or delete it.",
+      "zh": "无法调整或删除此%1s——有一件壁挂物品跨占相邻房间。请移动或删除该壁挂物品。"
+    },
+    {
+      "id": 44,
+      "section": "ROOM",
+      "subId": 9,
+      "en": "You cannot resize the %1s - certain items will fall outside the new %1s if you do so!",
+      "zh": "无法调整%1s的大小——这样做会导致部分物品落在新%1s范围之外！"
+    },
+    {
+      "id": 45,
+      "section": "ROOM",
+      "subId": 10,
+      "en": "You cannot move or resize this %1s - a wall-mounted item is sharing adjacent rooms. Either move the wall-mounted item or delete it.",
+      "zh": "无法移动或调整此%1s——有一件壁挂物品跨占相邻房间。请移动或删除该壁挂物品。"
+    },
+    {
+      "id": 46,
+      "section": "ROOM",
+      "subId": 11,
+      "en": "You cannot resize or move the %1s - an item stands in the way between the room walls and other walls in your restaurant. Remove the wall-mounted item before resizing the %1s.",
+      "zh": "无法调整或移动%1s——房间墙壁与餐厅其他墙壁之间有物品阻挡。请在调整%1s前移除该壁挂物品。"
+    },
+    {
+      "id": 47,
+      "section": "ROOM",
+      "subId": 12,
+      "en": "You cannot resize or move the %1s - there is something that may block the door.",
+      "zh": "无法调整或移动%1s——附近有物品可能会挡住门。"
+    },
+    {
+      "id": 48,
+      "section": "ROOM",
+      "subId": 13,
+      "en": "You cannot reposition this %1s here, or else you will block the door's entrance.",
+      "zh": "无法将此%1s重新放置于此，否则会挡住门口入口。"
+    },
+    {
+      "id": 49,
+      "section": "ROOM",
+      "subId": 14,
+      "en": "Your %1s is blocking the lobby door!",
+      "zh": "您的%1s挡住了大门！"
+    },
+    {
+      "id": 50,
+      "section": "ROOM",
+      "subId": 15,
+      "en": "You cannot place, resize or move this %1s outside the restaurant!",
+      "zh": "无法将此%1s放置、调整或移动至餐厅外部！"
+    },
+    {
+      "id": 51,
+      "section": "ROOM",
+      "subId": 16,
+      "en": "The %1s size is too small! You need to define a larger area for the %1s to be of any practical use.",
+      "zh": "%1s面积过小！您需要划定更大的区域，%1s才能正常使用。"
+    },
+    {
+      "id": 52,
+      "section": "ITEM",
+      "subId": 20,
+      "en": "This item is not applicable to the %1s.",
+      "zh": "此物品不适用于%1s。"
+    },
+    {
+      "id": 54,
+      "section": "IWALL",
+      "subId": 8,
+      "en": "This wall-mounted item is not applicable to the %1s.",
+      "zh": "此壁挂物品不适用于%1s。"
+    },
+    {
+      "id": 55,
+      "section": "INSTRUCT",
+      "subId": 1,
+      "en": "Use the interior menu to add various items to the %1s.",
+      "zh": "使用室内菜单向%1s添加各类物品。"
+    },
+    {
+      "id": 56,
+      "section": "INSTRUCT",
+      "subId": 2,
+      "en": "Use the interior menu to add various items, rooms and areas to the restaurant.",
+      "zh": "使用室内菜单向餐厅添加各类物品、房间和区域。"
+    },
+    {
+      "id": 59,
+      "section": "INSTRUCT",
+      "subId": 3,
+      "en": "Click on an item to move or rotate it.",
+      "zh": "单击物品即可移动或旋转。"
+    },
+    {
+      "id": 60,
+      "section": "INSTRUCT",
+      "subId": 4,
+      "en": "Double-click on an item to delete it.",
+      "zh": "双击物品即可删除。"
+    },
+    {
+      "id": 61,
+      "section": "INSTRUCT",
+      "subId": 5,
+      "en": "Drag an area on an empty part of the floor to create a new %1s. To define a room or area, click on a point on the floor and drag your mouse while holding the mouse button down.",
+      "zh": "在地板空白处拖出区域以创建新的%1s。按住鼠标左键在地板上拖动即可划定房间或区域。"
+    },
+    {
+      "id": 62,
+      "section": "INSTRUCT",
+      "subId": 6,
+      "en": "Double-click on a room or area to delete it.",
+      "zh": "双击房间或区域即可删除。"
+    },
+    {
+      "id": 63,
+      "section": "INSTRUCT",
+      "subId": 7,
+      "en": "Click on a room or area to adjust its size or to move it.",
+      "zh": "单击房间或区域即可调整大小或移动位置。"
+    },
+    {
+      "id": 64,
+      "section": "INSTRUCT",
+      "subId": 8,
+      "en": "Hold the mouse button down and move the mouse to the direction you want to rotate the item.",
+      "zh": "按住鼠标左键并向目标方向移动鼠标，即可旋转物品。"
+    },
+    {
+      "id": 65,
+      "section": "INSTRUCT",
+      "subId": 9,
+      "en": "You can place an item anywhere when the green highlight is showing.",
+      "zh": "显示绿色高亮时，可将物品放置在任意有效位置。"
+    },
+    {
+      "id": 66,
+      "section": "INSTRUCT",
+      "subId": 10,
+      "en": "You cannot place an item when the highlight turns red.",
+      "zh": "高亮变为红色时无法放置物品。"
+    },
+    {
+      "id": 67,
+      "section": "INSTRUCT",
+      "subId": 11,
+      "en": "Right-click to restore the item to its original position.",
+      "zh": "单击右键可将物品恢复至原位。"
+    },
+    {
+      "id": 68,
+      "section": "IWALL",
+      "subId": 9,
+      "en": "You cannot add a wall-mounted item here.",
+      "zh": "无法在此处添加壁挂物品。"
+    },
+    {
+      "id": 69,
+      "section": "ROOM",
+      "subId": 17,
+      "en": "To resize a room or area, left-click and drag on the green handle. To move or rotate a room or area, left-click on the white bounding box.",
+      "zh": "左键拖动绿色控制点可调整房间或区域大小；左键单击白色边框可移动或旋转房间或区域。"
+    },
+    {
+      "id": 70,
+      "section": "ROOM",
+      "subId": 18,
+      "en": "To move a room or area, move the green bounding box to its new location; left-click again to set the new location.",
+      "zh": "移动房间或区域时，将绿色边框移至新位置后再次单击左键即可确认。"
+    },
+    {
+      "id": 71,
+      "section": "ROOM",
+      "subId": 19,
+      "en": "You can resize the room or area if the bounding box remains white. Release the mouse button to place it in the new location.",
+      "zh": "边框保持白色时即可调整房间或区域大小，松开鼠标即可确认新位置。"
+    },
+    {
+      "id": 72,
+      "section": "ITEM",
+      "subId": 22,
+      "en": "This item cannot be adjusted or deleted.",
+      "zh": "此物品无法调整或删除。"
+    },
+    {
+      "id": 73,
+      "section": "ROOM",
+      "subId": 20,
+      "en": "To rotate a room or area, hold down the left mouse button and move the mouse to the direction you want to rotate towards.",
+      "zh": "旋转房间或区域时，按住鼠标左键并向目标方向移动鼠标即可。"
+    },
+    {
+      "id": 74,
+      "section": "ROOM",
+      "subId": 21,
+      "en": "You cannot resize the %1s - if you do so, the interacting areas of certain items will overlap with the new room walls.",
+      "zh": "无法调整%1s的大小——这样做会导致部分物品的使用区域与新墙体发生重叠。"
+    },
+    {
+      "id": 75,
+      "section": "INTERIN",
+      "subId": 1,
+      "en": "COMFORT",
+      "zh": "舒适度"
+    },
+    {
+      "id": 76,
+      "section": "INTERIN",
+      "subId": 2,
+      "en": "COMFORT LEVEL",
+      "zh": "舒适等级"
+    },
+    {
+      "id": 77,
+      "section": "INTERIN",
+      "subId": 3,
+      "en": "This item has a comfort level of ",
+      "zh": "此物品的舒适等级为 "
+    },
+    {
+      "id": 78,
+      "section": "INTERIN",
+      "subId": 4,
+      "en": "DECORATION",
+      "zh": "装潢"
+    },
+    {
+      "id": 79,
+      "section": "INTERIN",
+      "subId": 5,
+      "en": "DECORATION VALUE",
+      "zh": "装潢值"
+    },
+    {
+      "id": 80,
+      "section": "INTERIN",
+      "subId": 6,
+      "en": "This item has a decoration value of ",
+      "zh": "此物品的装潢值为 "
+    },
+    {
+      "id": 81,
+      "section": "INTERIN",
+      "subId": 7,
+      "en": "ENTERTAINMENT",
+      "zh": "娱乐"
+    },
+    {
+      "id": 82,
+      "section": "INTERIN",
+      "subId": 8,
+      "en": "ENTERTAINMENT VALUE",
+      "zh": "娱乐值"
+    },
+    {
+      "id": 83,
+      "section": "INTERIN",
+      "subId": 9,
+      "en": "This item has an entertainment value of",
+      "zh": "此物品的娱乐值为"
+    },
+    {
+      "id": 84,
+      "section": "ROOM",
+      "subId": 22,
+      "en": "You cannot create a %1s inside another room or area.",
+      "zh": "无法在其他房间或区域内创建%1s。"
+    },
+    {
+      "id": 85,
+      "section": "ITEM",
+      "subId": 23,
+      "en": "You cannot add the dumb waiter - there is only one floor in this restaurant.",
+      "zh": "无法添加传菜梯——该餐厅只有一层。"
+    },
+    {
+      "id": 86,
+      "section": "IDOOR",
+      "subId": 8,
+      "en": "There is something which may block the door.",
+      "zh": "此处有物品可能会挡住门。"
+    },
+    {
+      "id": 87,
+      "section": "ITEM",
+      "subId": 24,
+      "en": "You cannot add this item here, as there is something else in the way.",
+      "zh": "无法在此处添加此物品，此处已有其他物体阻挡。"
+    },
+    {
+      "id": 88,
+      "section": "ITEM",
+      "subId": 25,
+      "en": "You cannot add the object here. Table-mounted objects must be added on top of a table.",
+      "zh": "无法在此处添加此物品。桌面摆件必须放置在餐桌上。"
+    },
+    {
+      "id": 89,
+      "section": "IWALL",
+      "subId": 10,
+      "en": "You cannot add the wall-mounted item here, as there is a door in the way.",
+      "zh": "无法在此处添加壁挂物品，此处有门阻挡。"
+    },
+    {
+      "id": 90,
+      "section": "INTERIN",
+      "subId": 10,
+      "en": "INTERIOR",
+      "zh": "室内"
+    },
+    {
+      "id": 91,
+      "section": "INTERIN",
+      "subId": 11,
+      "en": "KITCHEN",
+      "zh": "厨房"
+    },
+    {
+      "id": 92,
+      "section": "INTERIN",
+      "subId": 12,
+      "en": "MEN'S WC",
+      "zh": "男洗手间"
+    },
+    {
+      "id": 93,
+      "section": "INTERIN",
+      "subId": 13,
+      "en": "WOMEN'S WC",
+      "zh": "女洗手间"
+    },
+    {
+      "id": 94,
+      "section": "ITEM",
+      "subId": 26,
+      "en": "You cannot add the item across adjacent rooms or areas.",
+      "zh": "无法跨越相邻房间或区域放置此物品。"
+    },
+    {
+      "id": 95,
+      "section": "INTERIN",
+      "subId": 14,
+      "en": "Theme Type",
+      "zh": "主题类型"
+    },
+    {
+      "id": 96,
+      "section": "INTERIN",
+      "subId": 15,
+      "en": "COUNTER",
+      "zh": "柜台"
+    },
+    {
+      "id": 97,
+      "section": "ITEM",
+      "subId": 27,
+      "en": "You cannot add this item here. The orientation of the item doesn't match with the underlying table. Please rotate the item and try again.",
+      "zh": "无法在此处添加此物品。物品朝向与下方餐桌不匹配，请旋转物品后再试。"
+    },
+    {
+      "id": 99,
+      "section": "ROOM",
+      "subId": 24,
+      "en": "Kitchen and counter area must be placed on the same floor.",
+      "zh": "厨房和柜台区必须位于同一楼层。"
+    }
+  ]
+}

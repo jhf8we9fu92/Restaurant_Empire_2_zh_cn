@@ -1,0 +1,33 @@
+{
+  "file": "resource/T_CUST4.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "CUST4",
+      "subId": 1,
+      "en": "CHOOSE A CHEF",
+      "zh": "选择厨师"
+    },
+    {
+      "id": 2,
+      "section": "CUST4",
+      "subId": 2,
+      "en": "SELECTED CHEF DETAILS",
+      "zh": "所选厨师详情"
+    },
+    {
+      "id": 3,
+      "section": "CUST4",
+      "subId": 3,
+      "en": "REPUTATION",
+      "zh": "声誉"
+    },
+    {
+      "id": 4,
+      "section": "CUST4",
+      "subId": 4,
+      "en": "MORALE",
+      "zh": "士气"
+    }
+  ]
+}

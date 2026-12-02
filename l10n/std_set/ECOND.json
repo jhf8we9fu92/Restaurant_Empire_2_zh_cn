@@ -1,0 +1,563 @@
+{
+  "table": "ECOND",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 50
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "Game Score|Game Score",
+      "maxBytes": 50,
+      "en": "Game Score",
+      "zh": "游戏得分"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "Average Satisfaction|Average Satisfaction",
+      "maxBytes": 50,
+      "en": "Average Satisfaction",
+      "zh": "平均满意度"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "Star Status|Star Status",
+      "maxBytes": 50,
+      "en": "Minimum Star Rating",
+      "zh": "最低星级"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "Average Rating|Average Rating",
+      "maxBytes": 50,
+      "en": "Overall Rating",
+      "zh": "综合评分"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "Food Rating|Food Rating",
+      "maxBytes": 50,
+      "en": "Food Rating",
+      "zh": "菜品评分"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "Service Rating|Service Rating",
+      "maxBytes": 50,
+      "en": "Service Rating",
+      "zh": "服务评分"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "Environment Rating|Environment Rating",
+      "maxBytes": 50,
+      "en": "Environment Rating",
+      "zh": "环境评分"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "Monthly Revenue|Monthly Revenue",
+      "maxBytes": 50,
+      "en": "Monthly Revenue",
+      "zh": "每月营收"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "Monthly Profit|Monthly Profit",
+      "maxBytes": 50,
+      "en": "Monthly Profit",
+      "zh": "每月利润"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "Number of Restaurants|Number of Restaurants",
+      "maxBytes": 50,
+      "en": "Number of Restaurants",
+      "zh": "餐厅数量"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "Number of Employees|Number of Employees",
+      "maxBytes": 50,
+      "en": "Number of Employees",
+      "zh": "员工人数"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "Number of Seats|Number of Seats",
+      "maxBytes": 50,
+      "en": "Number of Seats",
+      "zh": "座位数量"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "Average Seat Occupancy|Average Seat Occupancy",
+      "maxBytes": 50,
+      "en": "Average Seat Occupancy",
+      "zh": "平均上座率"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "Operating Profit Margin|Operating Profit Margin",
+      "maxBytes": 50,
+      "en": "Operating Profit Margin",
+      "zh": "营业利润率"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "Market Share|Market Share",
+      "maxBytes": 50,
+      "en": "Market Share",
+      "zh": "市场份额"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "Awards|Awards",
+      "maxBytes": 50,
+      "en": "Awards",
+      "zh": "所获奖项"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "Number of Customers|Number of Customers",
+      "maxBytes": 50,
+      "en": "Daily Number of Customers",
+      "zh": "每日顾客人数"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "Average Spending per Customer|Average Spending per Customer",
+      "maxBytes": 50,
+      "en": "Average Spending per Customer",
+      "zh": "人均消费"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "Courses Served On Time|Courses Served On Time",
+      "maxBytes": 50,
+      "en": "Courses Served On Time",
+      "zh": "准时上菜"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "Average Profit per Customer|Average Profit per Customer",
+      "maxBytes": 50,
+      "en": "Average Profit per Customer",
+      "zh": "人均利润"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "Number of Complaints|Number of Complaints",
+      "maxBytes": 50,
+      "en": "Number of Complaints",
+      "zh": "投诉次数"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "100% Customer Satisfaction|100% Customer Satisfaction",
+      "maxBytes": 50,
+      "en": "100% Customer Satisfaction",
+      "zh": "100%顾客满意度"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAM",
+      "key": "Armand's Star Chef Ranking|Armand's Star Chef Ranking",
+      "maxBytes": 50,
+      "en": "Armand's Star Chef Ranking",
+      "zh": "阿曼德的星级厨师排名"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAM",
+      "key": "Armand's Celebrity Rating|Armand's Celebrity Rating",
+      "maxBytes": 50,
+      "en": "Armand's Celebrity Rating",
+      "zh": "阿曼德的名人评分"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|French Local Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "French Local Cooking Contest",
+      "zh": "法国地方烹饪大赛"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|Italian Local Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "Italian Local Cooking Contest",
+      "zh": "意大利地方烹饪大赛"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|American Local Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "The Los Angeles Locals",
+      "zh": "洛杉矶地方烹饪大赛"
+    },
+    {
+      "row": 27,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|French Regional Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "French Regional Cooking Contest",
+      "zh": "法国区域烹饪大赛"
+    },
+    {
+      "row": 28,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|Italian Regional Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "Italian Regional Cooking Contest",
+      "zh": "意大利区域烹饪大赛"
+    },
+    {
+      "row": 29,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|American Regional Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "American Regional Cooking Contest",
+      "zh": "美国区域烹饪大赛"
+    },
+    {
+      "row": 30,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|French National Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "French National Cooking Contest",
+      "zh": "法国全国烹饪大赛"
+    },
+    {
+      "row": 31,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|Italian National Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "Italian National Cooking Contest",
+      "zh": "意大利全国烹饪大赛"
+    },
+    {
+      "row": 32,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|American National Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "American National Cooking Contest",
+      "zh": "美国全国烹饪大赛"
+    },
+    {
+      "row": 33,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|Special Cooking Competition",
+      "maxBytes": 50,
+      "en": "Special Cooking Contest",
+      "zh": "特别烹饪大赛"
+    },
+    {
+      "row": 34,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|The Great Eight Cooking Competition",
+      "maxBytes": 50,
+      "en": "The Great Eight Cooking Contest",
+      "zh": "八强烹饪大赛"
+    },
+    {
+      "row": 35,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|The Grand Finals",
+      "maxBytes": 50,
+      "en": "The Grand Finals",
+      "zh": "总决赛"
+    },
+    {
+      "row": 36,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|Master Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "Master Cooking Contest",
+      "zh": "大师烹饪大赛"
+    },
+    {
+      "row": 37,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|Italian Master Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "Italian Master Cooking Contest",
+      "zh": "意大利大师烹饪大赛"
+    },
+    {
+      "row": 38,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|American Master Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "American Master Cooking Contest",
+      "zh": "美国大师烹饪大赛"
+    },
+    {
+      "row": 39,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|International Cooking Contest 1",
+      "maxBytes": 50,
+      "en": "International Food Fair",
+      "zh": "国际美食博览会"
+    },
+    {
+      "row": 40,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|International Cooking Contest 3",
+      "maxBytes": 50,
+      "en": "Global Gourmet Gastronomic Games",
+      "zh": "全球美食锦标赛"
+    },
+    {
+      "row": 41,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|International Cooking Contest 4",
+      "maxBytes": 50,
+      "en": "The Super Chef Showdown",
+      "zh": "超级主厨对决"
+    },
+    {
+      "row": 42,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|Final Cooking Contest",
+      "maxBytes": 50,
+      "en": "The Final Confrontation",
+      "zh": "终极对决"
+    },
+    {
+      "row": 43,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|The World's Hall of Fame of Desserts",
+      "maxBytes": 50,
+      "en": "The World's Hall of Fame of Desserts",
+      "zh": "世界甜点名人堂"
+    },
+    {
+      "row": 44,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|International Dessert Contest 1",
+      "maxBytes": 50,
+      "en": "International Dessert Contest 1",
+      "zh": "国际甜点大赛 1"
+    },
+    {
+      "row": 45,
+      "col": "DISPNAM",
+      "key": "Cooking Competition|International Dessert Contest 2",
+      "maxBytes": 50,
+      "en": "International Dessert Contest 2",
+      "zh": "国际甜点大赛 2"
+    },
+    {
+      "row": 46,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Don",
+      "maxBytes": 50,
+      "en": "Meet Don and fulfill his request",
+      "zh": "拜访唐并完成他的请求"
+    },
+    {
+      "row": 47,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Delia",
+      "maxBytes": 50,
+      "en": "Get to know Delia",
+      "zh": "结识黛莉娅"
+    },
+    {
+      "row": 48,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Tyrone",
+      "maxBytes": 50,
+      "en": "Meet Tyrone and persuade him to work for you.",
+      "zh": "拜访泰隆并说服他为你效力。"
+    },
+    {
+      "row": 49,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Sergio",
+      "maxBytes": 50,
+      "en": "Deal with Sergio",
+      "zh": "应对塞尔吉奥"
+    },
+    {
+      "row": 50,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Delia and Michel",
+      "maxBytes": 50,
+      "en": "Introduce Delia to Uncle Michel",
+      "zh": "把黛莉娅介绍给米歇尔叔叔"
+    },
+    {
+      "row": 51,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Joe",
+      "maxBytes": 50,
+      "en": "Meet Joe",
+      "zh": "与乔见面"
+    },
+    {
+      "row": 52,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Robert",
+      "maxBytes": 50,
+      "en": "Finish Robert Mission",
+      "zh": "完成罗伯特的任务"
+    },
+    {
+      "row": 53,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Michel",
+      "maxBytes": 50,
+      "en": "Meet with Uncle Michel",
+      "zh": "与米歇尔叔叔见面"
+    },
+    {
+      "row": 54,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Delia2",
+      "maxBytes": 50,
+      "en": "Persuade Delia to work for you",
+      "zh": "说服黛莉娅为你效力"
+    },
+    {
+      "row": 55,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Delia3",
+      "maxBytes": 50,
+      "en": "Woo Delia",
+      "zh": "追求黛莉娅"
+    },
+    {
+      "row": 56,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Secondo",
+      "maxBytes": 50,
+      "en": "Impress Secondo Gordini with your seafood food.",
+      "zh": "用海鲜料理打动塞孔多·戈尔迪尼。"
+    },
+    {
+      "row": 57,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Pass TV show",
+      "maxBytes": 50,
+      "en": "Pass TV show",
+      "zh": "通过电视节目考验"
+    },
+    {
+      "row": 58,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Visit TV Studio",
+      "maxBytes": 50,
+      "en": "Visit TV Studio",
+      "zh": "前往电视台演播室"
+    },
+    {
+      "row": 59,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting George",
+      "maxBytes": 50,
+      "en": "Meet George",
+      "zh": "与乔治见面"
+    },
+    {
+      "row": 60,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Michele",
+      "maxBytes": 50,
+      "en": "Meet Michele",
+      "zh": "与米雪儿见面"
+    },
+    {
+      "row": 61,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Klaus",
+      "maxBytes": 50,
+      "en": "Meet Klaus",
+      "zh": "与克劳斯见面"
+    },
+    {
+      "row": 62,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Samantha",
+      "maxBytes": 50,
+      "en": "Meet Samantha",
+      "zh": "与萨曼莎见面"
+    },
+    {
+      "row": 63,
+      "col": "DISPNAM",
+      "key": "Custom Condition|A Good News",
+      "maxBytes": 50,
+      "en": "A Good News",
+      "zh": "一则好消息"
+    },
+    {
+      "row": 64,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Have a date with Michele",
+      "maxBytes": 50,
+      "en": "Have a date with Michele",
+      "zh": "与米雪儿约会"
+    },
+    {
+      "row": 65,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Visit Interior Designer",
+      "maxBytes": 50,
+      "en": "Visit Interior Designer",
+      "zh": "拜访室内设计师"
+    },
+    {
+      "row": 66,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Meeting Clairmont",
+      "maxBytes": 50,
+      "en": "Meet Clairmont",
+      "zh": "与克莱蒙特见面"
+    },
+    {
+      "row": 67,
+      "col": "DISPNAM",
+      "key": "Custom Condition|Attend Grandmaster Cooking Contest",
+      "maxBytes": 50,
+      "en": "Grandmaster Cooking Contest",
+      "zh": "宗师级烹饪大赛"
+    },
+    {
+      "row": 68,
+      "col": "DISPNAM",
+      "key": "Custom Condition|???",
+      "maxBytes": 50,
+      "en": "???",
+      "zh": "？？？"
+    }
+  ]
+}

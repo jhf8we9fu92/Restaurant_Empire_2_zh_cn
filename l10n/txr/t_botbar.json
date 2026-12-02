@@ -1,0 +1,96 @@
+{
+  "file": "resource/t_botbar.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "BOTBAR",
+      "subId": 1,
+      "en": "Temporarily close the restaurant for renovation.",
+      "zh": "暂停营业以进行餐厅翻新。"
+    },
+    {
+      "id": 2,
+      "section": "BOTBAR",
+      "subId": 2,
+      "en": "Demolish the restaurant and sell off the land.",
+      "zh": "拆除餐厅并出售土地。"
+    },
+    {
+      "id": 3,
+      "section": "BOTBAR",
+      "subId": 3,
+      "en": "Close down the restaurant and build a new one.",
+      "zh": "关闭当前餐厅并新建一家。"
+    },
+    {
+      "id": 4,
+      "section": "BOTBAR",
+      "subId": 4,
+      "en": "Continue",
+      "zh": "继续"
+    },
+    {
+      "id": 5,
+      "section": "BOTBAR",
+      "subId": 5,
+      "en": "You are currently in accelerated time mode.",
+      "zh": "你当前处于时间加速模式。"
+    },
+    {
+      "id": 6,
+      "section": "BOTBAR",
+      "subId": 6,
+      "en": "Click mouse button to return to normal time mode.",
+      "zh": "点击鼠标按键即可恢复正常时间模式。"
+    },
+    {
+      "id": 7,
+      "section": "BOTBAR",
+      "subId": 7,
+      "en": "Are you sure you want to demolish the restaurant and sell the plot of land for $%1d?",
+      "zh": "你确定要拆除这家餐厅，并以$%1d的价格出售这块土地吗？"
+    },
+    {
+      "id": 8,
+      "section": "BOTBAR",
+      "subId": 8,
+      "en": "Are you sure you want to close the restaurant down and build a new one instead? All existing furnishings and facilities will be permanently removed!",
+      "zh": "你确定要关闭这家餐厅并改建新餐厅吗？所有现有的家具与设施将被永久清除！"
+    },
+    {
+      "id": 9,
+      "section": "BOTBAR",
+      "subId": 9,
+      "en": "%1s has reopened for business!",
+      "zh": "%1s已重新开张营业！"
+    },
+    {
+      "id": 10,
+      "section": "BOTBAR",
+      "subId": 10,
+      "en": "Congratulations on the inauguration of %1s",
+      "zh": "祝贺%1s盛大开业！"
+    },
+    {
+      "id": 11,
+      "section": "BOTBAR",
+      "subId": 11,
+      "en": "This is your %1d%2j{st|nd|rd|th} restaurant!",
+      "zh": "这是你的第%1d%2j{家|家|家|家}餐厅！"
+    },
+    {
+      "id": 12,
+      "section": "BOTBAR",
+      "subId": 12,
+      "en": "You cannot demolish this restaurant!",
+      "zh": "你无法拆除这家餐厅！"
+    },
+    {
+      "id": 13,
+      "section": "BOTBAR",
+      "subId": 13,
+      "en": "You cannot close down this restaurant!",
+      "zh": "你无法关闭这家餐厅！"
+    }
+  ]
+}

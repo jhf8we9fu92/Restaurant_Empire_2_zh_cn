@@ -1,0 +1,307 @@
+{
+  "table": "CCNAME",
+  "category": "catalog",
+  "columns": {
+    "NAME": {
+      "maxBytes": 100
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "FLC1",
+      "maxBytes": 100,
+      "en": "French Local Cooking Contest",
+      "zh": "法国地方烹饪大赛"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "FLC2",
+      "maxBytes": 100,
+      "en": "Local Parisian Chef Concours",
+      "zh": "巴黎地方主厨竞赛"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "FRC1",
+      "maxBytes": 100,
+      "en": "French Regional Cooking Contest",
+      "zh": "法国区域烹饪大赛"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "FRC2",
+      "maxBytes": 100,
+      "en": "The Greater Parisian Championship",
+      "zh": "大巴黎厨艺锦标赛"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "FNC1",
+      "maxBytes": 100,
+      "en": "French National Cooking Contest",
+      "zh": "法国全国烹饪大赛"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "FNC2",
+      "maxBytes": 100,
+      "en": "Fantastic French Foodstuff Fray",
+      "zh": "法兰西珍馐争霸赛"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "FMC1",
+      "maxBytes": 100,
+      "en": "Master Cooking Contest",
+      "zh": "大师烹饪大赛"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "FMC2",
+      "maxBytes": 100,
+      "en": "The Masters Bout",
+      "zh": "大师巅峰对决"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "ILC1",
+      "maxBytes": 100,
+      "en": "Italian Local Cooking Contest",
+      "zh": "意大利地方烹饪大赛"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "ILC2",
+      "maxBytes": 100,
+      "en": "The Trattoria Trophy Tournament",
+      "zh": "意式小馆厨艺锦标赛"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "IRC1",
+      "maxBytes": 100,
+      "en": "Italian Regional Cooking Contest",
+      "zh": "意大利区域烹饪大赛"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "IRC2",
+      "maxBytes": 100,
+      "en": "Roman Rivalry Rendezvous",
+      "zh": "罗马名厨争锋会"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "INC1",
+      "maxBytes": 100,
+      "en": "Italian National Cooking Contest",
+      "zh": "意大利全国烹饪大赛"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "INC2",
+      "maxBytes": 100,
+      "en": "Caesar's Cibarious Sybarite Challenge",
+      "zh": "凯撒饕餮美食挑战赛"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "IMC1",
+      "maxBytes": 100,
+      "en": "Italian Master Cooking Contest",
+      "zh": "意大利大师烹饪大赛"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "IMC2",
+      "maxBytes": 100,
+      "en": "The Italian Masters Clash",
+      "zh": "意大利大师争锋赛"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "ALC1",
+      "maxBytes": 100,
+      "en": "The Los Angeles Locals",
+      "zh": "洛杉矶地方烹饪大赛"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "ALC2",
+      "maxBytes": 100,
+      "en": "American Local Cooking Contest",
+      "zh": "美国地方烹饪大赛"
+    },
+    {
+      "row": 18,
+      "col": "NAME",
+      "key": "ARC1",
+      "maxBytes": 100,
+      "en": "American Regional Cooking Contest",
+      "zh": "美国区域烹饪大赛"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "ARC2",
+      "maxBytes": 100,
+      "en": "The Great Western Culinary Challenge",
+      "zh": "大西部厨艺挑战赛"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "ANC1",
+      "maxBytes": 100,
+      "en": "American National Cooking Contest",
+      "zh": "美国全国烹饪大赛"
+    },
+    {
+      "row": 21,
+      "col": "NAME",
+      "key": "ANC2",
+      "maxBytes": 100,
+      "en": "All-American Recipe Cookout",
+      "zh": "全美菜谱烹饪盛会"
+    },
+    {
+      "row": 22,
+      "col": "NAME",
+      "key": "AMC1",
+      "maxBytes": 100,
+      "en": "American Master Cooking Contest",
+      "zh": "美国大师烹饪大赛"
+    },
+    {
+      "row": 23,
+      "col": "NAME",
+      "key": "AMC2",
+      "maxBytes": 100,
+      "en": "The American Masters Encounter",
+      "zh": "美国大师对决赛"
+    },
+    {
+      "row": 24,
+      "col": "NAME",
+      "key": "INTC1",
+      "maxBytes": 100,
+      "en": "International Food Fair",
+      "zh": "国际美食博览会"
+    },
+    {
+      "row": 25,
+      "col": "NAME",
+      "key": "INTC2",
+      "maxBytes": 100,
+      "en": "Continental Culinary Contention",
+      "zh": "洲际厨艺争霸赛"
+    },
+    {
+      "row": 26,
+      "col": "NAME",
+      "key": "INTC3",
+      "maxBytes": 100,
+      "en": "Global Gourmet Gastronomic Games",
+      "zh": "全球美食锦标赛"
+    },
+    {
+      "row": 27,
+      "col": "NAME",
+      "key": "INTC4",
+      "maxBytes": 100,
+      "en": "The Super Chef Showdown",
+      "zh": "超级主厨对决"
+    },
+    {
+      "row": 28,
+      "col": "NAME",
+      "key": "FINAL",
+      "maxBytes": 100,
+      "en": "The Final Confrontation",
+      "zh": "终极对决"
+    },
+    {
+      "row": 29,
+      "col": "NAME",
+      "key": "AIC1",
+      "maxBytes": 100,
+      "en": "The Great American Challenge",
+      "zh": "美国厨艺大挑战"
+    },
+    {
+      "row": 30,
+      "col": "NAME",
+      "key": "IIC1",
+      "maxBytes": 100,
+      "en": "The Great Italian Challenge",
+      "zh": "意大利厨艺大挑战"
+    },
+    {
+      "row": 31,
+      "col": "NAME",
+      "key": "FIC1",
+      "maxBytes": 100,
+      "en": "The Great French Challenge",
+      "zh": "法国厨艺大挑战"
+    },
+    {
+      "row": 32,
+      "col": "NAME",
+      "key": "RE2MC",
+      "maxBytes": 100,
+      "en": "The World Master Encounter",
+      "zh": "世界大师对决赛"
+    },
+    {
+      "row": 33,
+      "col": "NAME",
+      "key": "RE2GM",
+      "maxBytes": 100,
+      "en": "The World Grandmaster Cooking Contest",
+      "zh": "世界宗师级烹饪大赛"
+    },
+    {
+      "row": 34,
+      "col": "NAME",
+      "key": "RE2DS1",
+      "maxBytes": 100,
+      "en": "International Dessert Contest",
+      "zh": "国际甜点大赛"
+    },
+    {
+      "row": 35,
+      "col": "NAME",
+      "key": "RE2DS2",
+      "maxBytes": 100,
+      "en": "Global Master Dessert Contest",
+      "zh": "全球甜点大师赛"
+    },
+    {
+      "row": 36,
+      "col": "NAME",
+      "key": "RE2HF1",
+      "maxBytes": 100,
+      "en": "The World's Hall of Fame of Desserts",
+      "zh": "世界甜点名人堂"
+    }
+  ]
+}

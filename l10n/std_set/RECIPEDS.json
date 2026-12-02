@@ -1,0 +1,427 @@
+{
+  "table": "RECIPEDS",
+  "category": "recipes",
+  "columns": {
+    "NAME": {
+      "maxBytes": 60
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "AMDTART",
+      "maxBytes": 60,
+      "en": "Almond Tart",
+      "zh": "杏仁塔"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "APLPIE",
+      "maxBytes": 60,
+      "en": "Apple Pie",
+      "zh": "苹果派"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "APTSORBT",
+      "maxBytes": 60,
+      "en": "Apricot Sorbet",
+      "zh": "杏子雪葩"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "BANPUDG",
+      "maxBytes": 60,
+      "en": "Banana Pudding",
+      "zh": "香蕉布丁"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "BANSPLIT",
+      "maxBytes": 60,
+      "en": "Banana Split",
+      "zh": "香蕉船"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "BDPUDDIG",
+      "maxBytes": 60,
+      "en": "Bread Pudding",
+      "zh": "面包布丁"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "BNEICMSH",
+      "maxBytes": 60,
+      "en": "Brownie Ice Cream Sandwich",
+      "zh": "布朗尼冰淇淋三明治"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "BTCMBRUE",
+      "maxBytes": 60,
+      "en": "Butterscotch Crème Brulee",
+      "zh": "奶油糖焦糖布丁"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "CFCMPDG",
+      "maxBytes": 60,
+      "en": "Coffee Cream Pudding",
+      "zh": "咖啡奶油布丁"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "CFSUNDAE",
+      "maxBytes": 60,
+      "en": "Coffee Sundae",
+      "zh": "咖啡圣代"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "CHOICMCP",
+      "maxBytes": 60,
+      "en": "Chocolate Ice Cream Cup",
+      "zh": "巧克力冰淇淋杯"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "CHOPENPE",
+      "maxBytes": 60,
+      "en": "Chocolate Pecan pie",
+      "zh": "巧克力碧根果派"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "CHOPUDIN",
+      "maxBytes": 60,
+      "en": "Chocolate Pudding",
+      "zh": "巧克力布丁"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "CHOTFCFE",
+      "maxBytes": 60,
+      "en": "Chocolate Toffee Crunch Coffee Cake",
+      "zh": "巧克力太妃脆咖啡蛋糕"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "CHOVNSSE",
+      "maxBytes": 60,
+      "en": "Choco Vanilla Strawberry Sundae",
+      "zh": "巧克力香草草莓圣代"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "CMBRULEE",
+      "maxBytes": 60,
+      "en": "Crème Brulee",
+      "zh": "焦糖布丁"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "CMCHOLTE",
+      "maxBytes": 60,
+      "en": "Crème Chocolate",
+      "zh": "法式巧克力奶冻"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "CMPUFFS",
+      "maxBytes": 60,
+      "en": "Cream puffs",
+      "zh": "奶油泡芙"
+    },
+    {
+      "row": 18,
+      "col": "NAME",
+      "key": "CNBYBPDG",
+      "maxBytes": 60,
+      "en": "Cranberry Bread Pudding",
+      "zh": "蔓越莓面包布丁"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "COSORBET",
+      "maxBytes": 60,
+      "en": "Coconut Sorbet",
+      "zh": "椰子雪葩"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "DKCHOPFT",
+      "maxBytes": 60,
+      "en": "Dark Chocolate Parfait",
+      "zh": "黑巧克力芭菲"
+    },
+    {
+      "row": 21,
+      "col": "NAME",
+      "key": "DLFLMSSE",
+      "maxBytes": 60,
+      "en": "Delightful Lemon Mousse",
+      "zh": "沁心柠檬慕斯"
+    },
+    {
+      "row": 22,
+      "col": "NAME",
+      "key": "ECLAIRS",
+      "maxBytes": 60,
+      "en": "Eclairs",
+      "zh": "闪电泡芙"
+    },
+    {
+      "row": 23,
+      "col": "NAME",
+      "key": "FHFRUFAN",
+      "maxBytes": 60,
+      "en": "Fresh Fruit Flan",
+      "zh": "鲜果法式布丁塔"
+    },
+    {
+      "row": 24,
+      "col": "NAME",
+      "key": "FLORETIE",
+      "maxBytes": 60,
+      "en": "Florentines",
+      "zh": "佛罗伦萨杏仁脆饼"
+    },
+    {
+      "row": 25,
+      "col": "NAME",
+      "key": "FROZYOGT",
+      "maxBytes": 60,
+      "en": "Frozen Yogurt",
+      "zh": "冻酸奶"
+    },
+    {
+      "row": 26,
+      "col": "NAME",
+      "key": "FTYGTJLY",
+      "maxBytes": 60,
+      "en": "Fruit and Yogurt Jelly",
+      "zh": "水果酸奶果冻"
+    },
+    {
+      "row": 27,
+      "col": "NAME",
+      "key": "HZTMSETE",
+      "maxBytes": 60,
+      "en": "Hazelnut mousse Torte",
+      "zh": "榛子慕斯蛋糕"
+    },
+    {
+      "row": 28,
+      "col": "NAME",
+      "key": "ICMNAPEN",
+      "maxBytes": 60,
+      "en": "Ice Cream Napoleon",
+      "zh": "冰淇淋拿破仑酥"
+    },
+    {
+      "row": 29,
+      "col": "NAME",
+      "key": "JEYRLCKE",
+      "maxBytes": 60,
+      "en": "Jelly Roll Cake",
+      "zh": "果酱蛋糕卷"
+    },
+    {
+      "row": 30,
+      "col": "NAME",
+      "key": "KEYLEPFT",
+      "maxBytes": 60,
+      "en": "Keylime Parfait",
+      "zh": "青柠芭菲"
+    },
+    {
+      "row": 31,
+      "col": "NAME",
+      "key": "LMBLYPFT",
+      "maxBytes": 60,
+      "en": "Lemon Blueberry Parfait",
+      "zh": "柠檬蓝莓芭菲"
+    },
+    {
+      "row": 32,
+      "col": "NAME",
+      "key": "LMNMEPIE",
+      "maxBytes": 60,
+      "en": "Lemon Meringue Pie",
+      "zh": "柠檬蛋白霜派"
+    },
+    {
+      "row": 33,
+      "col": "NAME",
+      "key": "LMSORBET",
+      "maxBytes": 60,
+      "en": "Lemon Sorbet",
+      "zh": "柠檬雪葩"
+    },
+    {
+      "row": 34,
+      "col": "NAME",
+      "key": "MBECAKE",
+      "maxBytes": 60,
+      "en": "Marble Cake",
+      "zh": "大理石蛋糕"
+    },
+    {
+      "row": 35,
+      "col": "NAME",
+      "key": "MERPAVLA",
+      "maxBytes": 60,
+      "en": "Meringue Pavlova",
+      "zh": "帕芙洛娃蛋白霜蛋糕"
+    },
+    {
+      "row": 36,
+      "col": "NAME",
+      "key": "MUDCAKE",
+      "maxBytes": 60,
+      "en": "Mud Cake",
+      "zh": "巧克力泥浆蛋糕"
+    },
+    {
+      "row": 37,
+      "col": "NAME",
+      "key": "NAPOLEON",
+      "maxBytes": 60,
+      "en": "Napoleons",
+      "zh": "拿破仑酥"
+    },
+    {
+      "row": 38,
+      "col": "NAME",
+      "key": "PANCOTTA",
+      "maxBytes": 60,
+      "en": "Panna Cotta",
+      "zh": "意式奶冻"
+    },
+    {
+      "row": 39,
+      "col": "NAME",
+      "key": "PEAPIE",
+      "maxBytes": 60,
+      "en": "Peach Pie",
+      "zh": "蜜桃派"
+    },
+    {
+      "row": 40,
+      "col": "NAME",
+      "key": "PEHCMPDG",
+      "maxBytes": 60,
+      "en": "Peach Cream Pudding",
+      "zh": "蜜桃奶油布丁"
+    },
+    {
+      "row": 41,
+      "col": "NAME",
+      "key": "PPSORBET",
+      "maxBytes": 60,
+      "en": "Pineapple Sorbet",
+      "zh": "菠萝雪葩"
+    },
+    {
+      "row": 42,
+      "col": "NAME",
+      "key": "PRSORBET",
+      "maxBytes": 60,
+      "en": "Peach Raspberry Sorbet",
+      "zh": "蜜桃覆盆子雪葩"
+    },
+    {
+      "row": 43,
+      "col": "NAME",
+      "key": "RASBYPFT",
+      "maxBytes": 60,
+      "en": "Raspberry Parfait",
+      "zh": "覆盆子芭菲"
+    },
+    {
+      "row": 44,
+      "col": "NAME",
+      "key": "RASCMPDG",
+      "maxBytes": 60,
+      "en": "Raspberry Cream Pudding",
+      "zh": "覆盆子奶油布丁"
+    },
+    {
+      "row": 45,
+      "col": "NAME",
+      "key": "RCEPUDG",
+      "maxBytes": 60,
+      "en": "Rice Pudding",
+      "zh": "米布丁"
+    },
+    {
+      "row": 46,
+      "col": "NAME",
+      "key": "SBCSEBAT",
+      "maxBytes": 60,
+      "en": "Strawberry Cheesecake boat",
+      "zh": "草莓芝士蛋糕船"
+    },
+    {
+      "row": 47,
+      "col": "NAME",
+      "key": "SPTZBUEN",
+      "maxBytes": 60,
+      "en": "Spitzbuben",
+      "zh": "德式果酱夹心曲奇"
+    },
+    {
+      "row": 48,
+      "col": "NAME",
+      "key": "STBDCOKE",
+      "maxBytes": 60,
+      "en": "Shortbread cookies",
+      "zh": "黄油酥饼"
+    },
+    {
+      "row": 49,
+      "col": "NAME",
+      "key": "STWYCHOE",
+      "maxBytes": 60,
+      "en": "Strawberry Coconut Cake",
+      "zh": "草莓椰子蛋糕"
+    },
+    {
+      "row": 50,
+      "col": "NAME",
+      "key": "STWYSUDE",
+      "maxBytes": 60,
+      "en": "Strawberry Sundae",
+      "zh": "草莓圣代"
+    },
+    {
+      "row": 51,
+      "col": "NAME",
+      "key": "YGCMPUDG",
+      "maxBytes": 60,
+      "en": "Yogurt Crème Pudding",
+      "zh": "酸奶奶油布丁"
+    }
+  ]
+}

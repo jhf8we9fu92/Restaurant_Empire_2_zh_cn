@@ -1,0 +1,23 @@
+{
+  "file": "tutorial/tut09.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "If you wish to stand out more in cooking contests or hope to win over more of your customers, you'll need to learn to expand your food knowledge by carrying out research.\n\nYou can carry out researches by going to the _Recipe Research_ panel found under the _Report Management_ tab of the _Information Center_.",
+      "zh": "如果你想在烹饪大赛中脱颖而出，或者赢得更多顾客的青睐，就必须学会通过研发不断拓展自己的美食版图。\n\n你可以前往_信息中心_“_报表管理_”标签页下的“_菜谱研发_”面板来开展研发工作。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "Under the _Recipe Research_ panel, you can define how much money you want to put into researching a specific recipe type by modifying the bars under the _Monthly Spending_ column. Putting more money into research will naturally increase your efficiency in that category; but of course, it will also make balancing your restaurant expenditures more difficult.\n\n_Left-click_ on the _Next_ button to proceed.",
+      "zh": "在“_菜谱研发_”面板中，你可以拖动“_每月支出_”一栏下的滑条，决定为某类菜谱投入多少研发经费。投入越多资金，该分类的研发效率自然越高；不过与此同时，收支平衡的压力也会随之增大。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "The progress column positioned right next to the monthly spending column shows the current progress of your research. Once a bar reaches the maximum, a new recipe will be added to your recipe selection and the research grade for that particular recipe type will also improve. Additionally, once you have finished the maximum research a grade of 5, an ultimate recipe is unlocked for you!\n\nNote that running multiple research projects at the same time will lower your overall research efficiency.",
+      "zh": "紧挨着每月支出栏右侧的是进度栏，显示各项研发的当前进展。每当进度条蓄满，你的菜谱库就会新增一道菜谱，该类菜谱的研发等级也会随之提升。此外，当你完成最高 5 级研发后，还会为你解锁一道终极菜谱！\n\n请注意：同时推进多个研发项目会降低整体的研发效率。"
+    }
+  ]
+}

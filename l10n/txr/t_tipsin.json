@@ -1,0 +1,89 @@
+{
+  "file": "resource/t_tipsin.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "TIPSIN",
+      "subId": 1,
+      "en": "General Tip",
+      "zh": "通用提示"
+    },
+    {
+      "id": 2,
+      "section": "TIPSIN",
+      "subId": 2,
+      "en": "Scenario Tip",
+      "zh": "关卡提示"
+    },
+    {
+      "id": 3,
+      "section": "TIPSIN",
+      "subId": 3,
+      "en": "Sandbox Game Tip",
+      "zh": "沙盒模式提示"
+    },
+    {
+      "id": 4,
+      "section": "TIPSIN",
+      "subId": 4,
+      "en": "Customer Tip",
+      "zh": "顾客提示"
+    },
+    {
+      "id": 5,
+      "section": "TIPSIN",
+      "subId": 5,
+      "en": "Recipe Tip",
+      "zh": "菜谱提示"
+    },
+    {
+      "id": 6,
+      "section": "TIPSIN",
+      "subId": 6,
+      "en": "Staff Tip",
+      "zh": "员工提示"
+    },
+    {
+      "id": 7,
+      "section": "TIPSIN",
+      "subId": 7,
+      "en": "Control Tip",
+      "zh": "操作提示"
+    },
+    {
+      "id": 8,
+      "section": "TIPSIN",
+      "subId": 8,
+      "en": "Rating Tip",
+      "zh": "评分提示"
+    },
+    {
+      "id": 9,
+      "section": "TIPSIN",
+      "subId": 9,
+      "en": "Cooking Contest Tip",
+      "zh": "烹饪大赛提示"
+    },
+    {
+      "id": 10,
+      "section": "TIPSIN",
+      "subId": 10,
+      "en": "Error Tips Type",
+      "zh": "提示类型错误"
+    },
+    {
+      "id": 11,
+      "section": "TIPSIN",
+      "subId": 11,
+      "en": "%1d of %2d",
+      "zh": "第%1d/%2d条"
+    },
+    {
+      "id": 12,
+      "section": "TIPSIN",
+      "subId": 12,
+      "en": "Tip #%1d",
+      "zh": "提示 #%1d"
+    }
+  ]
+}

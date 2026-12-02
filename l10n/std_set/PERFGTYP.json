@@ -1,0 +1,91 @@
+{
+  "table": "PERFGTYP",
+  "category": "catalog",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "PIANO",
+      "maxBytes": 32,
+      "en": "Piano",
+      "zh": "钢琴"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "VIOLIN",
+      "maxBytes": 32,
+      "en": "Violin",
+      "zh": "小提琴"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "ROCKBAND",
+      "maxBytes": 32,
+      "en": "Rock Band",
+      "zh": "摇滚乐队"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "TAMING",
+      "maxBytes": 32,
+      "en": "Animal Taming",
+      "zh": "驯兽表演"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "CIRCUS",
+      "maxBytes": 32,
+      "en": "Acrobatics Troupe",
+      "zh": "杂技团"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "SAX",
+      "maxBytes": 32,
+      "en": "Saxophone",
+      "zh": "萨克斯"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "COUNTRY",
+      "maxBytes": 32,
+      "en": "Country Music",
+      "zh": "乡村音乐"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "BASS",
+      "maxBytes": 32,
+      "en": "Cello",
+      "zh": "大提琴"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "JAZZBAND",
+      "maxBytes": 32,
+      "en": "Jazz Band",
+      "zh": "爵士乐队"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "INDIANDC",
+      "maxBytes": 32,
+      "en": "Indian Dance",
+      "zh": "印第安舞"
+    }
+  ]
+}

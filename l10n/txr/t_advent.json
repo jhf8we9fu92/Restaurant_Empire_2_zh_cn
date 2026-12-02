@@ -1,0 +1,82 @@
+{
+  "file": "resource/t_advent.txr",
+  "entries": [
+    {
+      "id": 11,
+      "section": "ADVENT",
+      "subId": 11,
+      "en": "ADVENTURE MODE",
+      "zh": "冒险模式"
+    },
+    {
+      "id": 6,
+      "section": "ADVENT",
+      "subId": 6,
+      "en": "Appetizer",
+      "zh": "开胃菜"
+    },
+    {
+      "id": 10,
+      "section": "ADVENT",
+      "subId": 10,
+      "en": "Breakfast",
+      "zh": "早餐"
+    },
+    {
+      "id": 3,
+      "section": "ADVENT",
+      "subId": 3,
+      "en": "CITY",
+      "zh": "城市"
+    },
+    {
+      "id": 4,
+      "section": "ADVENT",
+      "subId": 4,
+      "en": "CUISINE SKILLS",
+      "zh": "菜系技能"
+    },
+    {
+      "id": 9,
+      "section": "ADVENT",
+      "subId": 9,
+      "en": "Dessert",
+      "zh": "甜点"
+    },
+    {
+      "id": 2,
+      "section": "ADVENT",
+      "subId": 2,
+      "en": "LOCATION",
+      "zh": "地点"
+    },
+    {
+      "id": 1,
+      "section": "ADVENT",
+      "subId": 1,
+      "en": "LOCATION LIST",
+      "zh": "地点列表"
+    },
+    {
+      "id": 8,
+      "section": "ADVENT",
+      "subId": 8,
+      "en": "Main Course",
+      "zh": "主菜"
+    },
+    {
+      "id": 5,
+      "section": "ADVENT",
+      "subId": 5,
+      "en": "RECIPE SKILLS",
+      "zh": "菜谱技能"
+    },
+    {
+      "id": 7,
+      "section": "ADVENT",
+      "subId": 7,
+      "en": "Soup",
+      "zh": "汤品"
+    }
+  ]
+}

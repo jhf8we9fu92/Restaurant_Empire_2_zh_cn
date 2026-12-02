@@ -1,0 +1,957 @@
+{
+  "file": "resource/t_ckcont.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "CCSTEP1",
+      "subId": 1,
+      "en": "%1d %1p{Chef|Chefs}",
+      "zh": "%1d名%1p{厨师|厨师}"
+    },
+    {
+      "id": 2,
+      "section": "CCSTEP1",
+      "subId": 2,
+      "en": "%1d %1p{Round|Rounds}",
+      "zh": "%1d%1p{回合|回合}"
+    },
+    {
+      "id": 3,
+      "section": "CCSTEP1",
+      "subId": 3,
+      "en": "A registration fee of $%1f is required for this contest.",
+      "zh": "参加本次大赛需缴纳$%1f报名费。"
+    },
+    {
+      "id": 5,
+      "section": "CCSTEP1",
+      "subId": 4,
+      "en": "Any Recipe",
+      "zh": "任意菜谱"
+    },
+    {
+      "id": 6,
+      "section": "CCSTEP1",
+      "subId": 5,
+      "en": "Join Now!",
+      "zh": "立即报名！"
+    },
+    {
+      "id": 7,
+      "section": "CCSTEP1",
+      "subId": 6,
+      "en": "Forget it",
+      "zh": "算了"
+    },
+    {
+      "id": 8,
+      "section": "CCSTEP1",
+      "subId": 7,
+      "en": "DATE:",
+      "zh": "日期："
+    },
+    {
+      "id": 9,
+      "section": "CCSTEP1",
+      "subId": 8,
+      "en": "LOCATION:",
+      "zh": "地点："
+    },
+    {
+      "id": 10,
+      "section": "CCSTEP1",
+      "subId": 9,
+      "en": "PRIZE:",
+      "zh": "奖励："
+    },
+    {
+      "id": 11,
+      "section": "CCSTEP1",
+      "subId": 10,
+      "en": "RULES",
+      "zh": "比赛规则"
+    },
+    {
+      "id": 12,
+      "section": "CCSTEP1",
+      "subId": 11,
+      "en": "Team Size:",
+      "zh": "队伍人数："
+    },
+    {
+      "id": 13,
+      "section": "CCSTEP1",
+      "subId": 12,
+      "en": "Number of Rounds:",
+      "zh": "回合数："
+    },
+    {
+      "id": 14,
+      "section": "CCSTEP1",
+      "subId": 13,
+      "en": "Cuisine:",
+      "zh": "菜系："
+    },
+    {
+      "id": 15,
+      "section": "CCSTEP1",
+      "subId": 14,
+      "en": "Required Ingredients:",
+      "zh": "指定食材："
+    },
+    {
+      "id": 16,
+      "section": "CCSTEP1",
+      "subId": 15,
+      "en": "Course Types:",
+      "zh": "菜品类型："
+    },
+    {
+      "id": 17,
+      "section": "CCSTEP1",
+      "subId": 16,
+      "en": "Round %1d:",
+      "zh": "第%1d回合："
+    },
+    {
+      "id": 18,
+      "section": "CCSTEP1",
+      "subId": 17,
+      "en": "Anything Else:",
+      "zh": "其他要求："
+    },
+    {
+      "id": 19,
+      "section": "CCSTEP1",
+      "subId": 18,
+      "en": "ADMISSION REQUIREMENTS",
+      "zh": "参赛条件"
+    },
+    {
+      "id": 20,
+      "section": "CCSTEP1",
+      "subId": 19,
+      "en": "Enter the Cooking Contest?",
+      "zh": "是否参加烹饪大赛？"
+    },
+    {
+      "id": 21,
+      "section": "CCSTEP1",
+      "subId": 20,
+      "en": "CONTEST DETAILS",
+      "zh": "大赛详情"
+    },
+    {
+      "id": 22,
+      "section": "CCSTEP1",
+      "subId": 21,
+      "en": "Ingredients:",
+      "zh": "食材："
+    },
+    {
+      "id": 23,
+      "section": "CCSTEP1",
+      "subId": 22,
+      "en": "CHOOSE A CHEF TO ENTER THE CONTEST:",
+      "zh": "选择参赛厨师："
+    },
+    {
+      "id": 24,
+      "section": "CCSTEP1",
+      "subId": 23,
+      "en": "Should %1s join the team?",
+      "zh": "是否让%1s加入参赛队伍？"
+    },
+    {
+      "id": 25,
+      "section": "CCSTEP1",
+      "subId": 24,
+      "en": "SWITCH CHEFS",
+      "zh": "切换厨师"
+    },
+    {
+      "id": 26,
+      "section": "CCSTEP1",
+      "subId": 25,
+      "en": "Enter Contest",
+      "zh": "参加比赛"
+    },
+    {
+      "id": 27,
+      "section": "CCSTEP1",
+      "subId": 26,
+      "en": "Drop %1s from the team?",
+      "zh": "是否将%1s移出参赛队伍？"
+    },
+    {
+      "id": 28,
+      "section": "CCSTEP1",
+      "subId": 27,
+      "en": "You have already reached the maximum team size for this contest. If you want to add another chef, first drop a chef from your team roster.",
+      "zh": "你的参赛队伍人数已达本次大赛上限。如需添加其他厨师，请先从名单中移出一名厨师。"
+    },
+    {
+      "id": 29,
+      "section": "CCSTEP1",
+      "subId": 28,
+      "en": "Drop chef",
+      "zh": "移出厨师"
+    },
+    {
+      "id": 30,
+      "section": "CCSTEP1",
+      "subId": 29,
+      "en": "DESCRIPTION",
+      "zh": "说明"
+    },
+    {
+      "id": 31,
+      "section": "CCSTEP1",
+      "subId": 30,
+      "en": "You can select other chefs in this city to assemble a team for this cooking contest.",
+      "zh": "你可以选择本市的其他厨师，共同组队参加本次烹饪大赛。"
+    },
+    {
+      "id": 32,
+      "section": "CCCKSIN",
+      "subId": 1,
+      "en": "ROUND",
+      "zh": "回合"
+    },
+    {
+      "id": 33,
+      "section": "CCCKSIN",
+      "subId": 2,
+      "en": "FRENCH CUISINE",
+      "zh": "法式料理"
+    },
+    {
+      "id": 34,
+      "section": "CCCKSIN",
+      "subId": 3,
+      "en": "AMERICAN CUISINE",
+      "zh": "美式料理"
+    },
+    {
+      "id": 35,
+      "section": "CCCKSIN",
+      "subId": 4,
+      "en": "ITALIAN CUISINE",
+      "zh": "意式料理"
+    },
+    {
+      "id": 36,
+      "section": "CCCKSIN",
+      "subId": 5,
+      "en": "STOCKED INGREDIENTS",
+      "zh": "库存食材"
+    },
+    {
+      "id": 37,
+      "section": "CCCKSIN",
+      "subId": 6,
+      "en": "RECIPES",
+      "zh": "菜谱"
+    },
+    {
+      "id": 38,
+      "section": "CCCKSIN",
+      "subId": 7,
+      "en": "CHEF INFO",
+      "zh": "厨师信息"
+    },
+    {
+      "id": 39,
+      "section": "CCCKSIN",
+      "subId": 8,
+      "en": "SWITCH CHEF",
+      "zh": "切换厨师"
+    },
+    {
+      "id": 40,
+      "section": "CCCKSIN",
+      "subId": 9,
+      "en": "ARE YOU READY?",
+      "zh": "准备好了吗？"
+    },
+    {
+      "id": 41,
+      "section": "CCCKSIN",
+      "subId": 10,
+      "en": "QUIT",
+      "zh": "退出"
+    },
+    {
+      "id": 42,
+      "section": "CCSTEP1",
+      "subId": 31,
+      "en": "%1s cannot join the contest as the chef does not meet the contest admission requirements.",
+      "zh": "%1s不符合本次大赛的参赛条件，无法参赛。"
+    },
+    {
+      "id": 43,
+      "section": "CCCKSIN",
+      "subId": 11,
+      "en": "M",
+      "zh": "M"
+    },
+    {
+      "id": 44,
+      "section": "CCCKSIN",
+      "subId": 12,
+      "en": "Any",
+      "zh": "任意"
+    },
+    {
+      "id": 45,
+      "section": "CCCKSIN",
+      "subId": 13,
+      "en": "Any Recipe",
+      "zh": "任意菜谱"
+    },
+    {
+      "id": 46,
+      "section": "CCCKSIN",
+      "subId": 14,
+      "en": "Recipe",
+      "zh": "菜谱"
+    },
+    {
+      "id": 47,
+      "section": "CCSTEP1",
+      "subId": 32,
+      "en": "Any",
+      "zh": "任意"
+    },
+    {
+      "id": 48,
+      "section": "CCSTEP1",
+      "subId": 33,
+      "en": "Recipe",
+      "zh": "菜谱"
+    },
+    {
+      "id": 49,
+      "section": "CCSTEP1",
+      "subId": 34,
+      "en": "Any Recipe",
+      "zh": "任意菜谱"
+    },
+    {
+      "id": 50,
+      "section": "CCSTEP1",
+      "subId": 35,
+      "en": "Do you want %1s to enter the contest?",
+      "zh": "你想让%1s参加本次大赛吗？"
+    },
+    {
+      "id": 51,
+      "section": "CCSTEP1",
+      "subId": 36,
+      "en": "The International Culinary Board regrets to inform you that you are currently ineligible to enter the %1s!",
+      "zh": "国际烹饪委员会遗憾地通知你，你目前尚不符合参加%1s的资格！"
+    },
+    {
+      "id": 52,
+      "section": "CCSTEP1",
+      "subId": 37,
+      "en": "Do not have enough cash to register for the %1s.",
+      "zh": "没有足够现金缴纳%1s的报名费。"
+    },
+    {
+      "id": 53,
+      "section": "CCSTEP1",
+      "subId": 38,
+      "en": "Do not possess %1s, which is required for this contest.",
+      "zh": "尚未拥有本次大赛所需的%1s。"
+    },
+    {
+      "id": 54,
+      "section": "CCSTEP1",
+      "subId": 39,
+      "en": "Do not carry on you the %1s, a required ingredient for this contest.",
+      "zh": "未随身携带本次大赛指定食材：%1s。"
+    },
+    {
+      "id": 55,
+      "section": "CCSTEP1",
+      "subId": 40,
+      "en": "Are not skilled enough to qualify! The %1s requires a minimum skill level of %2d, but you only have a skill level of %3d.",
+      "zh": "技能等级不足，尚未达标！%1s要求最低技能等级为%2d，而你目前的技能等级仅为%3d。"
+    },
+    {
+      "id": 56,
+      "section": "CCSTEP1",
+      "subId": 41,
+      "en": "In order to qualify for this contest, make sure you meet the minimum requirements. Currently, you:",
+      "zh": "若要获得本次大赛的参赛资格，请确保满足最低要求。目前，你："
+    },
+    {
+      "id": 57,
+      "section": "CCCKSIN",
+      "subId": 15,
+      "en": "do not possess enough required ingredients.",
+      "zh": "未拥有足够的所需食材。"
+    },
+    {
+      "id": 58,
+      "section": "CCCKSIN",
+      "subId": 16,
+      "en": "Are you sure you want to quit the cooking contest?",
+      "zh": "你确定要退出烹饪大赛吗？"
+    },
+    {
+      "id": 59,
+      "section": "COOKCONT",
+      "subId": 1,
+      "en": "The winning dish of %1s.",
+      "zh": "%1s的夺冠菜品。"
+    },
+    {
+      "id": 60,
+      "section": "COOKCONT",
+      "subId": 2,
+      "en": "Winner of %1s.",
+      "zh": "%1s的冠军。"
+    },
+    {
+      "id": 61,
+      "section": "MINIGAME",
+      "subId": 1,
+      "en": "%1s's cooking concentration in this session has increased by %2d%%.",
+      "zh": "%1s在本场烹饪中的专注度提升了%2d%%。"
+    },
+    {
+      "id": 62,
+      "section": "MINIGAME",
+      "subId": 2,
+      "en": "%1s's cooking precision in this session has increased by %2d%%.",
+      "zh": "%1s在本场烹饪中的精准度提升了%2d%%。"
+    },
+    {
+      "id": 63,
+      "section": "MINIGAME",
+      "subId": 3,
+      "en": "%1s's cooking organization ability in this session has increased by %2d%%.",
+      "zh": "%1s在本场烹饪中的统筹能力提升了%2d%%。"
+    },
+    {
+      "id": 64,
+      "section": "MINIGAME",
+      "subId": 4,
+      "en": "Well Done!",
+      "zh": "干得漂亮！"
+    },
+    {
+      "id": 65,
+      "section": "MINIGAME",
+      "subId": 5,
+      "en": "You missed the bull's-eye, and your chef has lost his concentration! Better luck next time!",
+      "zh": "你未能命中靶心，厨师分散了注意力！下次好运！"
+    },
+    {
+      "id": 66,
+      "section": "MINIGAME",
+      "subId": 6,
+      "en": "Too bad! Your chef was not successful in passing this culinary exercise in precision. Better luck next time!",
+      "zh": "真可惜！你的厨师未能通过这项精准度烹饪练习。下次好运！"
+    },
+    {
+      "id": 67,
+      "section": "MINIGAME",
+      "subId": 7,
+      "en": "Your chef has mixed up the ingredients! Your chef did not gain additional organization skills. Better luck next time!",
+      "zh": "你的厨师把食材弄混了！厨师未能获得额外的统筹能力。下次好运！"
+    },
+    {
+      "id": 68,
+      "section": "MINIGAME",
+      "subId": 8,
+      "en": "Your chef has finished cooking - it's too late now to improve your chef's culinary skills, but you're just in time to see the results of the cooking contest!",
+      "zh": "你的厨师已经完成烹饪——现在提升厨艺为时已晚，但刚好赶上看烹饪大赛的结果！"
+    },
+    {
+      "id": 69,
+      "section": "MINIGAME",
+      "subId": 9,
+      "en": "The mini game session will end now. Let's see how well your chef fared among the competition!",
+      "zh": "小游戏环节到此结束。快来看看你的厨师在比赛中的表现如何吧！"
+    },
+    {
+      "id": 70,
+      "section": "MINIGAME",
+      "subId": 10,
+      "en": "This exercise will test your chef's concentration skills.",
+      "zh": "这项练习将考验厨师的专注力。"
+    },
+    {
+      "id": 71,
+      "section": "MINIGAME",
+      "subId": 11,
+      "en": "The ball will move in a figure-eight pattern across the rings.",
+      "zh": "小球会沿着“8”字形轨迹在圆环间移动。"
+    },
+    {
+      "id": 72,
+      "section": "MINIGAME",
+      "subId": 12,
+      "en": " Click the STOP button when the ball is closest to the innermost ring.",
+      "zh": "当小球最接近最内圈时，点击“STOP”按钮。"
+    },
+    {
+      "id": 73,
+      "section": "MINIGAME",
+      "subId": 13,
+      "en": " If you time it right, your chef will increase his concentration skills.",
+      "zh": "只要时机把握得当，就能提升厨师的专注力。"
+    },
+    {
+      "id": 74,
+      "section": "MINIGAME",
+      "subId": 14,
+      "en": "But don't take too long - remember, the timer is ticking!",
+      "zh": "不过别犹豫太久——记住，倒计时一直在走！"
+    },
+    {
+      "id": 75,
+      "section": "MINIGAME",
+      "subId": 15,
+      "en": "This little exercise will test your chef's precision when preparing recipes.",
+      "zh": "这项小练习将考验厨师烹制菜品时的精准度。"
+    },
+    {
+      "id": 76,
+      "section": "MINIGAME",
+      "subId": 16,
+      "en": "Time it so that when you click the STOP button the bar rests as close to the center point as possible.",
+      "zh": "把握好时机点击“STOP”按钮，让游标停在尽可能靠近中心点的位置。"
+    },
+    {
+      "id": 77,
+      "section": "MINIGAME",
+      "subId": 17,
+      "en": " The closer the bar is to the center, the more your chef's skill will improve.",
+      "zh": "游标离中心点越近，厨师的技能提升就越多。"
+    },
+    {
+      "id": 78,
+      "section": "MINIGAME",
+      "subId": 18,
+      "en": "Just make sure you keep an eye out for the timer, and click the STOP button before the timer reaches zero!",
+      "zh": "请务必留意倒计时，在计时归零前点击“STOP”按钮！"
+    },
+    {
+      "id": 79,
+      "section": "MINIGAME",
+      "subId": 19,
+      "en": "This exercise will test your chef's organizational abilities in the kitchen.",
+      "zh": "这项练习将考验厨师在厨房中的统筹能力。"
+    },
+    {
+      "id": 80,
+      "section": "MINIGAME",
+      "subId": 20,
+      "en": "There are six boxes, with the %1j{numbers 1-6|letters A-F} written on them.",
+      "zh": "这里有六个方框，上面写着%1j{数字1-6|字母A-F}。"
+    },
+    {
+      "id": 81,
+      "section": "MINIGAME",
+      "subId": 21,
+      "en": " However, the %1j{numbers|letters} are jumbled out of order.",
+      "zh": "不过，这些%1j{数字|字母}的顺序被打乱了。"
+    },
+    {
+      "id": 82,
+      "section": "MINIGAME",
+      "subId": 22,
+      "en": " Click on the boxes in order before the timer reaches zero, and your chef will experience an increase in his organizing abilities.",
+      "zh": "在倒计时归零前按顺序点击方框，就能提升厨师的统筹能力。"
+    },
+    {
+      "id": 83,
+      "section": "MINIGAME",
+      "subId": 23,
+      "en": "Remember, you have to click on the %1j{numbers|letters} in order!",
+      "zh": "记住，你必须按顺序点击这些%1j{数字|字母}！"
+    },
+    {
+      "id": 84,
+      "section": "CCCKSIN",
+      "subId": 17,
+      "en": "MINI GAME",
+      "zh": "小游戏"
+    },
+    {
+      "id": 85,
+      "section": "CCSTEP1",
+      "subId": 42,
+      "en": "RECIPE SKILLS",
+      "zh": "菜谱技能"
+    },
+    {
+      "id": 86,
+      "section": "CCSTEP1",
+      "subId": 43,
+      "en": "CUISINE SKILLS",
+      "zh": "菜系技能"
+    },
+    {
+      "id": 87,
+      "section": "CCCKSIN",
+      "subId": 18,
+      "en": "REPUTATION",
+      "zh": "声誉"
+    },
+    {
+      "id": 88,
+      "section": "CCCKSIN",
+      "subId": 19,
+      "en": "GO!",
+      "zh": "开始！"
+    },
+    {
+      "id": 90,
+      "section": "CCCKSIN",
+      "subId": 20,
+      "en": "START",
+      "zh": "开始"
+    },
+    {
+      "id": 91,
+      "section": "CCCKSIN",
+      "subId": 21,
+      "en": "FINISH",
+      "zh": "完成"
+    },
+    {
+      "id": 92,
+      "section": "CCSCORE",
+      "subId": 1,
+      "en": "SCOREBOARD",
+      "zh": "计分板"
+    },
+    {
+      "id": 93,
+      "section": "CCSCORE",
+      "subId": 2,
+      "en": "NEXT ROUND",
+      "zh": "下一回合"
+    },
+    {
+      "id": 94,
+      "section": "CCSCORE",
+      "subId": 3,
+      "en": "OK",
+      "zh": "确定"
+    },
+    {
+      "id": 95,
+      "section": "CCSCORE",
+      "subId": 4,
+      "en": "ROUND",
+      "zh": "回合"
+    },
+    {
+      "id": 96,
+      "section": "CCSCORE",
+      "subId": 5,
+      "en": "RANK",
+      "zh": "排名"
+    },
+    {
+      "id": 97,
+      "section": "CCSCORE",
+      "subId": 6,
+      "en": "TOTAL",
+      "zh": "总分"
+    },
+    {
+      "id": 98,
+      "section": "MINIGAME",
+      "subId": 24,
+      "en": "A",
+      "zh": "A"
+    },
+    {
+      "id": 99,
+      "section": "MINIGAME",
+      "subId": 25,
+      "en": "B",
+      "zh": "B"
+    },
+    {
+      "id": 100,
+      "section": "MINIGAME",
+      "subId": 26,
+      "en": "C",
+      "zh": "C"
+    },
+    {
+      "id": 101,
+      "section": "MINIGAME",
+      "subId": 27,
+      "en": "D",
+      "zh": "D"
+    },
+    {
+      "id": 102,
+      "section": "MINIGAME",
+      "subId": 28,
+      "en": "E",
+      "zh": "E"
+    },
+    {
+      "id": 103,
+      "section": "MINIGAME",
+      "subId": 29,
+      "en": "F",
+      "zh": "F"
+    },
+    {
+      "id": 104,
+      "section": "CCWINLOS",
+      "subId": 1,
+      "en": "$",
+      "zh": "$"
+    },
+    {
+      "id": 105,
+      "section": "CCWINLOS",
+      "subId": 2,
+      "en": "... but you can do better. Next time, go for first!",
+      "zh": "……但你还能做得更好。下次向第一名发起冲击吧！"
+    },
+    {
+      "id": 106,
+      "section": "CCWINLOS",
+      "subId": 3,
+      "en": "Your skills are improving!",
+      "zh": "你的厨艺正在不断精进！"
+    },
+    {
+      "id": 107,
+      "section": "CCWINLOS",
+      "subId": 4,
+      "en": "THE SWEET SMELL OF SUCCESS IS YOURS!",
+      "zh": "成功的芬芳已属于你！"
+    },
+    {
+      "id": 108,
+      "section": "CCWINLOS",
+      "subId": 5,
+      "en": "1st",
+      "zh": "第1"
+    },
+    {
+      "id": 109,
+      "section": "CCWINLOS",
+      "subId": 6,
+      "en": "2nd",
+      "zh": "第2"
+    },
+    {
+      "id": 110,
+      "section": "CCWINLOS",
+      "subId": 7,
+      "en": "3rd",
+      "zh": "第3"
+    },
+    {
+      "id": 111,
+      "section": "CCWINLOS",
+      "subId": 8,
+      "en": "YOU CAME IN",
+      "zh": "你获得了"
+    },
+    {
+      "id": 112,
+      "section": "CCWINLOS",
+      "subId": 9,
+      "en": "CONGRATULATIONS!",
+      "zh": "恭喜你！"
+    },
+    {
+      "id": 113,
+      "section": "CCWINLOS",
+      "subId": 10,
+      "en": "YOU HAVE FAILED!",
+      "zh": "你挑战失败了！"
+    },
+    {
+      "id": 114,
+      "section": "CCWINLOS",
+      "subId": 11,
+      "en": "BUT DON'T GIVE UP - TRY AGAIN!",
+      "zh": "不过别灰心——再试一次吧！"
+    },
+    {
+      "id": 115,
+      "section": "CCWINLOS",
+      "subId": 12,
+      "en": "Your hard work has paid off!",
+      "zh": "你的辛勤付出终于得到了回报！"
+    },
+    {
+      "id": 116,
+      "section": "CCWINLOS",
+      "subId": 13,
+      "en": "AWARDS",
+      "zh": "奖项"
+    },
+    {
+      "id": 117,
+      "section": "CCWINLOS",
+      "subId": 14,
+      "en": "NEW INGREDIENTS",
+      "zh": "新食材"
+    },
+    {
+      "id": 118,
+      "section": "CCWINLOS",
+      "subId": 15,
+      "en": "PRIZE MONEY",
+      "zh": "奖金"
+    },
+    {
+      "id": 119,
+      "section": "CCWINLOS",
+      "subId": 16,
+      "en": "NEW RECIPES",
+      "zh": "新菜谱"
+    },
+    {
+      "id": 120,
+      "section": "CCWINLOS",
+      "subId": 17,
+      "en": "SKILL BONUS",
+      "zh": "技能加成"
+    },
+    {
+      "id": 121,
+      "section": "CCWINLOS",
+      "subId": 18,
+      "en": "New tastes and flavors!",
+      "zh": "全新的风味体验！"
+    },
+    {
+      "id": 122,
+      "section": "CCWINLOS",
+      "subId": 19,
+      "en": "PLACE",
+      "zh": "名"
+    },
+    {
+      "id": 124,
+      "section": "CCWINLOS",
+      "subId": 20,
+      "en": "You have achieved the rank of Sous Chef!",
+      "zh": "你已晋升为副主厨！"
+    },
+    {
+      "id": 125,
+      "section": "CCWINLOS",
+      "subId": 21,
+      "en": "AND TO THE VICTOR GOES THE SPOILS...",
+      "zh": "属于胜者的丰厚奖励……"
+    },
+    {
+      "id": 126,
+      "section": "CCWINLOS",
+      "subId": 22,
+      "en": "You have won a medal!",
+      "zh": "你赢得了一枚奖牌！"
+    },
+    {
+      "id": 127,
+      "section": "CCWINLOS",
+      "subId": 23,
+      "en": "You have won a plaque!",
+      "zh": "你赢得了一块荣誉牌匾！"
+    },
+    {
+      "id": 128,
+      "section": "CCWINLOS",
+      "subId": 24,
+      "en": "You have won a trophy!",
+      "zh": "你赢得了一座奖杯！"
+    },
+    {
+      "id": 129,
+      "section": "CCWINLOS",
+      "subId": 25,
+      "en": "You are among the top three chefs in the Competition!",
+      "zh": "你跻身本次大赛前三甲！"
+    },
+    {
+      "id": 130,
+      "section": "CCWINLOS",
+      "subId": 26,
+      "en": "You have secured your name in the annals of Chefdom",
+      "zh": "你已在厨界史册上留下大名"
+    },
+    {
+      "id": 131,
+      "section": "MINIGAME",
+      "subId": 30,
+      "en": "Do not show this message again.",
+      "zh": "不再显示此消息。"
+    },
+    {
+      "id": 132,
+      "section": "CCWINLOS",
+      "subId": 27,
+      "en": "Your star chef ranking has been increased!",
+      "zh": "你的星级厨师排名提升了！"
+    },
+    {
+      "id": 133,
+      "section": "CCWINLOS",
+      "subId": 28,
+      "en": "STAR CHEF RANKING",
+      "zh": "星级厨师排名"
+    },
+    {
+      "id": 134,
+      "section": "CCWINLOS",
+      "subId": 29,
+      "en": "st",
+      "zh": "名"
+    },
+    {
+      "id": 135,
+      "section": "CCWINLOS",
+      "subId": 30,
+      "en": "nd",
+      "zh": "名"
+    },
+    {
+      "id": 136,
+      "section": "CCWINLOS",
+      "subId": 31,
+      "en": "rd",
+      "zh": "名"
+    },
+    {
+      "id": 137,
+      "section": "CCWINLOS",
+      "subId": 32,
+      "en": "th",
+      "zh": "名"
+    },
+    {
+      "id": 138,
+      "section": "CCSTEP1",
+      "subId": 44,
+      "en": "Fail to win NATIONAL grade cooking contest.",
+      "zh": "尚未赢得国家级烹饪大赛。"
+    },
+    {
+      "id": 139,
+      "section": "CCSTEP1",
+      "subId": 45,
+      "en": "%1s must join the contest.",
+      "zh": "%1s必须参加本次大赛。"
+    }
+  ]
+}

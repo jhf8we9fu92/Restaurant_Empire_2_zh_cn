@@ -1,0 +1,331 @@
+{
+  "table": "CCCOMNAM",
+  "category": "names",
+  "columns": {
+    "NAME": {
+      "maxBytes": 100
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "CHEF1",
+      "maxBytes": 100,
+      "en": "Peter Flint",
+      "zh": "彼得·弗林特"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "CHEF2",
+      "maxBytes": 100,
+      "en": "Hal Niedermeyer",
+      "zh": "哈尔·尼德迈尔"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "CHEF3",
+      "maxBytes": 100,
+      "en": "Tom Poole",
+      "zh": "汤姆·普尔"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "CHEF4",
+      "maxBytes": 100,
+      "en": "Chas Martinez",
+      "zh": "查斯·马丁内斯"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "CHEF5",
+      "maxBytes": 100,
+      "en": "Frank Monroe",
+      "zh": "弗兰克·门罗"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "CHEF6",
+      "maxBytes": 100,
+      "en": "Larry Carson",
+      "zh": "拉里·卡森"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "CHEF7",
+      "maxBytes": 100,
+      "en": "Evariste Bartolomé",
+      "zh": "埃瓦里斯特·巴托洛梅"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "CHEF8",
+      "maxBytes": 100,
+      "en": "Edmund Valron",
+      "zh": "埃德蒙·瓦尔龙"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "CHEF9",
+      "maxBytes": 100,
+      "en": "Jean-Luc Henry",
+      "zh": "让-吕克·亨利"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "CHEF10",
+      "maxBytes": 100,
+      "en": "Jean-Pierre Fernandez",
+      "zh": "让-皮埃尔·费尔南德斯"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "CHEF11",
+      "maxBytes": 100,
+      "en": "Antoine Rodin",
+      "zh": "安托万·罗丹"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "CHEF12",
+      "maxBytes": 100,
+      "en": "Louis Galois",
+      "zh": "路易·伽罗瓦"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "CHEF13",
+      "maxBytes": 100,
+      "en": "Leonardo Varesi",
+      "zh": "莱昂纳多·瓦雷西"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "CHEF14",
+      "maxBytes": 100,
+      "en": "Giuseppe Caroni",
+      "zh": "朱塞佩·卡罗尼"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "CHEF15",
+      "maxBytes": 100,
+      "en": "Marco Penelli",
+      "zh": "马可·佩内利"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "CHEF16",
+      "maxBytes": 100,
+      "en": "Pietro Brunotti",
+      "zh": "皮埃特罗·布鲁诺蒂"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "CHEF17",
+      "maxBytes": 100,
+      "en": "Luca Petrini",
+      "zh": "卢卡·佩特里尼"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "CHEF18",
+      "maxBytes": 100,
+      "en": "Riccardo di Olivo",
+      "zh": "里卡多·迪·奥利沃"
+    },
+    {
+      "row": 18,
+      "col": "NAME",
+      "key": "CHEF19",
+      "maxBytes": 100,
+      "en": "Sergio Tristan",
+      "zh": "塞尔吉奥·特里斯坦"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "CHEF20",
+      "maxBytes": 100,
+      "en": "Anna Hahn",
+      "zh": "安娜·哈恩"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "CHEF21",
+      "maxBytes": 100,
+      "en": "Laura Meier",
+      "zh": "劳拉·迈尔"
+    },
+    {
+      "row": 21,
+      "col": "NAME",
+      "key": "CHEF22",
+      "maxBytes": 100,
+      "en": "Martin Brown",
+      "zh": "马丁·布朗"
+    },
+    {
+      "row": 22,
+      "col": "NAME",
+      "key": "CHEF23",
+      "maxBytes": 100,
+      "en": "Maggie Brown",
+      "zh": "玛吉·布朗"
+    },
+    {
+      "row": 23,
+      "col": "NAME",
+      "key": "CHEF24",
+      "maxBytes": 100,
+      "en": "Mary Green",
+      "zh": "玛丽·格林"
+    },
+    {
+      "row": 24,
+      "col": "NAME",
+      "key": "CHEF25",
+      "maxBytes": 100,
+      "en": "Darcy Green",
+      "zh": "达西·格林"
+    },
+    {
+      "row": 25,
+      "col": "NAME",
+      "key": "CHEF26",
+      "maxBytes": 100,
+      "en": "Gracy Lambert",
+      "zh": "格蕾西·兰伯特"
+    },
+    {
+      "row": 26,
+      "col": "NAME",
+      "key": "CHEF27",
+      "maxBytes": 100,
+      "en": "Alex Masson",
+      "zh": "亚历克斯·马松"
+    },
+    {
+      "row": 27,
+      "col": "NAME",
+      "key": "TEAM1",
+      "maxBytes": 100,
+      "en": "The Creative Chefs",
+      "zh": "创意主厨队"
+    },
+    {
+      "row": 28,
+      "col": "NAME",
+      "key": "TEAM2",
+      "maxBytes": 100,
+      "en": "Gourmet Gurus",
+      "zh": "美食泰斗队"
+    },
+    {
+      "row": 29,
+      "col": "NAME",
+      "key": "TEAM3",
+      "maxBytes": 100,
+      "en": "MasterCooks",
+      "zh": "烹饪大师队"
+    },
+    {
+      "row": 30,
+      "col": "NAME",
+      "key": "TEAM4",
+      "maxBytes": 100,
+      "en": "The French Confection",
+      "zh": "法兰西甜点队"
+    },
+    {
+      "row": 31,
+      "col": "NAME",
+      "key": "TEAM5",
+      "maxBytes": 100,
+      "en": "Friendly French Foods",
+      "zh": "法式美食之友"
+    },
+    {
+      "row": 32,
+      "col": "NAME",
+      "key": "TEAM6",
+      "maxBytes": 100,
+      "en": "French All-Stars",
+      "zh": "法国全明星队"
+    },
+    {
+      "row": 33,
+      "col": "NAME",
+      "key": "TEAM7",
+      "maxBytes": 100,
+      "en": "Roman Imperial Chefs",
+      "zh": "罗马帝国名厨队"
+    },
+    {
+      "row": 34,
+      "col": "NAME",
+      "key": "TEAM8",
+      "maxBytes": 100,
+      "en": "Pasta Perfect",
+      "zh": "完美意面队"
+    },
+    {
+      "row": 35,
+      "col": "NAME",
+      "key": "TEAM9",
+      "maxBytes": 100,
+      "en": "Culinary Caesars",
+      "zh": "厨艺凯撒队"
+    },
+    {
+      "row": 36,
+      "col": "NAME",
+      "key": "TEAM10",
+      "maxBytes": 100,
+      "en": "German Sweets",
+      "zh": "德式甜点队"
+    },
+    {
+      "row": 37,
+      "col": "NAME",
+      "key": "TEAM11",
+      "maxBytes": 100,
+      "en": "Brown Cookie",
+      "zh": "布朗曲奇队"
+    },
+    {
+      "row": 38,
+      "col": "NAME",
+      "key": "TEAM12",
+      "maxBytes": 100,
+      "en": "Sweet Greens",
+      "zh": "甜蜜格林队"
+    },
+    {
+      "row": 39,
+      "col": "NAME",
+      "key": "TEAM13",
+      "maxBytes": 100,
+      "en": "Caesar's Dessert",
+      "zh": "凯撒甜点队"
+    }
+  ]
+}

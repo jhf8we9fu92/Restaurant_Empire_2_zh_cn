@@ -1,0 +1,947 @@
+{
+  "table": "AWARD",
+  "category": "catalog",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 128
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "American Local Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "American Local Cooking Contest Medal",
+      "zh": "美国地方烹饪大赛奖牌"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "American Local Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "American Local Cooking Contest Medal",
+      "zh": "美国地方烹饪大赛奖牌"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "American Local Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "American Local Cooking Contest Medal",
+      "zh": "美国地方烹饪大赛奖牌"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "American Local Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "The Los Angelean Locals Medal",
+      "zh": "洛杉矶地方烹饪大赛奖牌"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "American Local Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "The Los Angelean Locals Medal",
+      "zh": "洛杉矶地方烹饪大赛奖牌"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "American Local Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "The Los Angelean Locals Medal",
+      "zh": "洛杉矶地方烹饪大赛奖牌"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "American Master Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "American Master Cooking Competition Trophy",
+      "zh": "美国大师烹饪大赛奖杯"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "American Master Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "American Master Cooking Competition Trophy",
+      "zh": "美国大师烹饪大赛奖杯"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "American Master Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "American Master Cooking Competition Trophy",
+      "zh": "美国大师烹饪大赛奖杯"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "American Master Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "The American Masters Encounter Trophy",
+      "zh": "美国大师对决赛奖杯"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "American Master Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "The American Masters Encounter Trophy",
+      "zh": "美国大师对决赛奖杯"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "American Master Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "The American Masters Encounter Trophy",
+      "zh": "美国大师对决赛奖杯"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "American National Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "American National Cooking Contest Trophy",
+      "zh": "美国全国烹饪大赛奖杯"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "American National Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "American National Cooking Contest Trophy",
+      "zh": "美国全国烹饪大赛奖杯"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "American National Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "American National Cooking Contest Trophy",
+      "zh": "美国全国烹饪大赛奖杯"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "American National Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "All-American Recipe Cookout Trophy",
+      "zh": "全美菜谱烹饪盛会奖杯"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "American National Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "All-American Recipe Cookout Trophy",
+      "zh": "全美菜谱烹饪盛会奖杯"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "American National Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "All-American Recipe Cookout Trophy",
+      "zh": "全美菜谱烹饪盛会奖杯"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "American Regional Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "American Regional Cooking Contest Plaque",
+      "zh": "美国区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "American Regional Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "American Regional Cooking Contest Plaque",
+      "zh": "美国区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "American Regional Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "American Regional Cooking Contest Plaque",
+      "zh": "美国区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "American Regional Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "The Great Western Culinary Challenge Plaque",
+      "zh": "大西部厨艺挑战赛荣誉牌匾"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAM",
+      "key": "American Regional Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "The Great Western Culinary Challenge Plaque",
+      "zh": "大西部厨艺挑战赛荣誉牌匾"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAM",
+      "key": "American Regional Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "The Great Western Culinary Challenge Plaque",
+      "zh": "大西部厨艺挑战赛荣誉牌匾"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "French Local Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "French Local Cooking Contest Medal",
+      "zh": "法国地方烹饪大赛奖牌"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAM",
+      "key": "French Local Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "French Local Cooking Contest Medal",
+      "zh": "法国地方烹饪大赛奖牌"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAM",
+      "key": "French Local Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "French Local Cooking Contest Medal",
+      "zh": "法国地方烹饪大赛奖牌"
+    },
+    {
+      "row": 27,
+      "col": "DISPNAM",
+      "key": "French Local Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "Local Parisian Chef Concours Medal",
+      "zh": "巴黎地方主厨竞赛奖牌"
+    },
+    {
+      "row": 28,
+      "col": "DISPNAM",
+      "key": "French Local Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "Local Parisian Chef Concours Medal",
+      "zh": "巴黎地方主厨竞赛奖牌"
+    },
+    {
+      "row": 29,
+      "col": "DISPNAM",
+      "key": "French Local Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "Local Parisian Chef Concours Medal",
+      "zh": "巴黎地方主厨竞赛奖牌"
+    },
+    {
+      "row": 30,
+      "col": "DISPNAM",
+      "key": "Master Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "Master Cooking Competition Trophy",
+      "zh": "大师烹饪大赛奖杯"
+    },
+    {
+      "row": 31,
+      "col": "DISPNAM",
+      "key": "Master Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "Master Cooking Competition Trophy",
+      "zh": "大师烹饪大赛奖杯"
+    },
+    {
+      "row": 32,
+      "col": "DISPNAM",
+      "key": "Master Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "Master Cooking Competition Trophy",
+      "zh": "大师烹饪大赛奖杯"
+    },
+    {
+      "row": 33,
+      "col": "DISPNAM",
+      "key": "Master Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "The Masters Bout Trophy",
+      "zh": "大师巅峰对决奖杯"
+    },
+    {
+      "row": 34,
+      "col": "DISPNAM",
+      "key": "Master Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "The Masters Bout Trophy",
+      "zh": "大师巅峰对决奖杯"
+    },
+    {
+      "row": 35,
+      "col": "DISPNAM",
+      "key": "Master Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "The Masters Bout Trophy",
+      "zh": "大师巅峰对决奖杯"
+    },
+    {
+      "row": 36,
+      "col": "DISPNAM",
+      "key": "French National Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "French National Cooking Contest Trophy",
+      "zh": "法国全国烹饪大赛奖杯"
+    },
+    {
+      "row": 37,
+      "col": "DISPNAM",
+      "key": "French National Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "French National Cooking Contest Trophy",
+      "zh": "法国全国烹饪大赛奖杯"
+    },
+    {
+      "row": 38,
+      "col": "DISPNAM",
+      "key": "French National Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "French National Cooking Contest Trophy",
+      "zh": "法国全国烹饪大赛奖杯"
+    },
+    {
+      "row": 39,
+      "col": "DISPNAM",
+      "key": "French National Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "Fantastic French Foodstuff Fray Trophy",
+      "zh": "法兰西珍馐争霸赛奖杯"
+    },
+    {
+      "row": 40,
+      "col": "DISPNAM",
+      "key": "French National Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "Fantastic French Foodstuff Fray Trophy",
+      "zh": "法兰西珍馐争霸赛奖杯"
+    },
+    {
+      "row": 41,
+      "col": "DISPNAM",
+      "key": "French National Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "Fantastic French Foodstuff Fray Trophy",
+      "zh": "法兰西珍馐争霸赛奖杯"
+    },
+    {
+      "row": 42,
+      "col": "DISPNAM",
+      "key": "French Regional Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "French Regional Cooking Contest Plaque",
+      "zh": "法国区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 43,
+      "col": "DISPNAM",
+      "key": "French Regional Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "French Regional Cooking Contest Plaque",
+      "zh": "法国区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 44,
+      "col": "DISPNAM",
+      "key": "French Regional Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "French Regional Cooking Contest Plaque",
+      "zh": "法国区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 45,
+      "col": "DISPNAM",
+      "key": "French Regional Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "The Greater Parisian Championship Plaque",
+      "zh": "大巴黎厨艺锦标赛荣誉牌匾"
+    },
+    {
+      "row": 46,
+      "col": "DISPNAM",
+      "key": "French Regional Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "The Greater Parisian Championship Plaque",
+      "zh": "大巴黎厨艺锦标赛荣誉牌匾"
+    },
+    {
+      "row": 47,
+      "col": "DISPNAM",
+      "key": "French Regional Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "The Greater Parisian Championship Plaque",
+      "zh": "大巴黎厨艺锦标赛荣誉牌匾"
+    },
+    {
+      "row": 48,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "International Food Fair Medal",
+      "zh": "国际美食博览会奖牌"
+    },
+    {
+      "row": 49,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "International Food Fair Medal",
+      "zh": "国际美食博览会奖牌"
+    },
+    {
+      "row": 50,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "International Food Fair Medal",
+      "zh": "国际美食博览会奖牌"
+    },
+    {
+      "row": 51,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "Continental Culinary Contention Plaque",
+      "zh": "洲际厨艺争霸赛荣誉牌匾"
+    },
+    {
+      "row": 52,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "Continental Culinary Contention Plaque",
+      "zh": "洲际厨艺争霸赛荣誉牌匾"
+    },
+    {
+      "row": 53,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "Continental Culinary Contention Plaque",
+      "zh": "洲际厨艺争霸赛荣誉牌匾"
+    },
+    {
+      "row": 54,
+      "col": "DISPNAM",
+      "key": "Italian Local Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "Italian Local Cooking Competition Medal",
+      "zh": "意大利地方烹饪大赛奖牌"
+    },
+    {
+      "row": 55,
+      "col": "DISPNAM",
+      "key": "Italian Local Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "Italian Local Cooking Competition Medal",
+      "zh": "意大利地方烹饪大赛奖牌"
+    },
+    {
+      "row": 56,
+      "col": "DISPNAM",
+      "key": "Italian Local Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "Italian Local Cooking Competition Medal",
+      "zh": "意大利地方烹饪大赛奖牌"
+    },
+    {
+      "row": 57,
+      "col": "DISPNAM",
+      "key": "Italian Local Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "The Trattoria Trophy Tournament Plaque",
+      "zh": "意式小馆厨艺锦标赛荣誉牌匾"
+    },
+    {
+      "row": 58,
+      "col": "DISPNAM",
+      "key": "Italian Local Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "The Trattoria Trophy Tournament Plaque",
+      "zh": "意式小馆厨艺锦标赛荣誉牌匾"
+    },
+    {
+      "row": 59,
+      "col": "DISPNAM",
+      "key": "Italian Local Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "The Trattoria Trophy Tournament Plaque",
+      "zh": "意式小馆厨艺锦标赛荣誉牌匾"
+    },
+    {
+      "row": 60,
+      "col": "DISPNAM",
+      "key": "Italian Master Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "Italian Master Cooking Contest Trophy",
+      "zh": "意大利大师烹饪大赛奖杯"
+    },
+    {
+      "row": 61,
+      "col": "DISPNAM",
+      "key": "Italian Master Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "Italian Master Cooking Contest Trophy",
+      "zh": "意大利大师烹饪大赛奖杯"
+    },
+    {
+      "row": 62,
+      "col": "DISPNAM",
+      "key": "Italian Master Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "Italian Master Cooking Contest Trophy",
+      "zh": "意大利大师烹饪大赛奖杯"
+    },
+    {
+      "row": 63,
+      "col": "DISPNAM",
+      "key": "Italian Master Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "The Italian Masters Clash Trophy",
+      "zh": "意大利大师争锋赛奖杯"
+    },
+    {
+      "row": 64,
+      "col": "DISPNAM",
+      "key": "Italian Master Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "The Italian Masters Clash Trophy",
+      "zh": "意大利大师争锋赛奖杯"
+    },
+    {
+      "row": 65,
+      "col": "DISPNAM",
+      "key": "Italian Master Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "The Italian Masters Clash Trophy",
+      "zh": "意大利大师争锋赛奖杯"
+    },
+    {
+      "row": 66,
+      "col": "DISPNAM",
+      "key": "Italian National Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "Italian National Cooking Contest Trophy",
+      "zh": "意大利全国烹饪大赛奖杯"
+    },
+    {
+      "row": 67,
+      "col": "DISPNAM",
+      "key": "Italian National Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "Italian National Cooking Contest Trophy",
+      "zh": "意大利全国烹饪大赛奖杯"
+    },
+    {
+      "row": 68,
+      "col": "DISPNAM",
+      "key": "Italian National Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "Italian National Cooking Contest Trophy",
+      "zh": "意大利全国烹饪大赛奖杯"
+    },
+    {
+      "row": 69,
+      "col": "DISPNAM",
+      "key": "Italian National Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "Caesar's Cibarious Sybarite Challenge Trophy",
+      "zh": "凯撒饕餮美食挑战赛奖杯"
+    },
+    {
+      "row": 70,
+      "col": "DISPNAM",
+      "key": "Italian National Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "Caesar's Cibarious Sybarite Challenge Trophy",
+      "zh": "凯撒饕餮美食挑战赛奖杯"
+    },
+    {
+      "row": 71,
+      "col": "DISPNAM",
+      "key": "Italian National Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "Caesar's Cibarious Sybarite Challenge Trophy",
+      "zh": "凯撒饕餮美食挑战赛奖杯"
+    },
+    {
+      "row": 72,
+      "col": "DISPNAM",
+      "key": "Italian Regional Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "Italian Regional Cooking Competition Plaque",
+      "zh": "意大利区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 73,
+      "col": "DISPNAM",
+      "key": "Italian Regional Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "Italian Regional Cooking Competition Plaque",
+      "zh": "意大利区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 74,
+      "col": "DISPNAM",
+      "key": "Italian Regional Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "Italian Regional Cooking Competition Plaque",
+      "zh": "意大利区域烹饪大赛荣誉牌匾"
+    },
+    {
+      "row": 75,
+      "col": "DISPNAM",
+      "key": "Italian Regional Cooking Contest 21",
+      "maxBytes": 128,
+      "en": "Roman Rivalry Rendezvous Plaque",
+      "zh": "罗马名厨争锋会荣誉牌匾"
+    },
+    {
+      "row": 76,
+      "col": "DISPNAM",
+      "key": "Italian Regional Cooking Contest 22",
+      "maxBytes": 128,
+      "en": "Roman Rivalry Rendezvous Plaque",
+      "zh": "罗马名厨争锋会荣誉牌匾"
+    },
+    {
+      "row": 77,
+      "col": "DISPNAM",
+      "key": "Italian Regional Cooking Contest 23",
+      "maxBytes": 128,
+      "en": "Roman Rivalry Rendezvous Plaque",
+      "zh": "罗马名厨争锋会荣誉牌匾"
+    },
+    {
+      "row": 78,
+      "col": "DISPNAM",
+      "key": "Special Cooking Competition1",
+      "maxBytes": 128,
+      "en": "Special Cooking Competition First Place",
+      "zh": "特别烹饪大赛冠军"
+    },
+    {
+      "row": 79,
+      "col": "DISPNAM",
+      "key": "Special Cooking Competition2",
+      "maxBytes": 128,
+      "en": "Special Cooking Competition Second Place",
+      "zh": "特别烹饪大赛亚军"
+    },
+    {
+      "row": 80,
+      "col": "DISPNAM",
+      "key": "Special Cooking Competition3",
+      "maxBytes": 128,
+      "en": "Special Cooking Competition Third Place",
+      "zh": "特别烹饪大赛季军"
+    },
+    {
+      "row": 81,
+      "col": "DISPNAM",
+      "key": "The Grand Finals1",
+      "maxBytes": 128,
+      "en": "The Super Chef Showdown Trophy",
+      "zh": "超级主厨对决奖杯"
+    },
+    {
+      "row": 82,
+      "col": "DISPNAM",
+      "key": "The Grand Finals2",
+      "maxBytes": 128,
+      "en": "The Super Chef Showdown Trophy",
+      "zh": "超级主厨对决奖杯"
+    },
+    {
+      "row": 83,
+      "col": "DISPNAM",
+      "key": "The Grand Finals3",
+      "maxBytes": 128,
+      "en": "The Super Chef Showdown Trophy",
+      "zh": "超级主厨对决奖杯"
+    },
+    {
+      "row": 84,
+      "col": "DISPNAM",
+      "key": "The Great Eight Cooking Competition1",
+      "maxBytes": 128,
+      "en": "Global Gourmet Gastronomic Games Trophy",
+      "zh": "全球美食锦标赛奖杯"
+    },
+    {
+      "row": 85,
+      "col": "DISPNAM",
+      "key": "The Great Eight Cooking Competition2",
+      "maxBytes": 128,
+      "en": "Global Gourmet Gastronomic Games Trophy",
+      "zh": "全球美食锦标赛奖杯"
+    },
+    {
+      "row": 86,
+      "col": "DISPNAM",
+      "key": "The Great Eight Cooking Competition3",
+      "maxBytes": 128,
+      "en": "Global Gourmet Gastronomic Games Trophy",
+      "zh": "全球美食锦标赛奖杯"
+    },
+    {
+      "row": 87,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 31",
+      "maxBytes": 128,
+      "en": "International Food Fair Medal",
+      "zh": "国际美食博览会奖牌"
+    },
+    {
+      "row": 88,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 32",
+      "maxBytes": 128,
+      "en": "International Food Fair Medal",
+      "zh": "国际美食博览会奖牌"
+    },
+    {
+      "row": 89,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 33",
+      "maxBytes": 128,
+      "en": "International Food Fair Medal",
+      "zh": "国际美食博览会奖牌"
+    },
+    {
+      "row": 90,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 41",
+      "maxBytes": 128,
+      "en": "Continental Culinary Contention Plaque",
+      "zh": "洲际厨艺争霸赛荣誉牌匾"
+    },
+    {
+      "row": 91,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 42",
+      "maxBytes": 128,
+      "en": "Continental Culinary Contention Plaque",
+      "zh": "洲际厨艺争霸赛荣誉牌匾"
+    },
+    {
+      "row": 92,
+      "col": "DISPNAM",
+      "key": "International Cooking Contest 43",
+      "maxBytes": 128,
+      "en": "Continental Culinary Contention Plaque",
+      "zh": "洲际厨艺争霸赛荣誉牌匾"
+    },
+    {
+      "row": 93,
+      "col": "DISPNAM",
+      "key": "Final Cooking Contest1",
+      "maxBytes": 128,
+      "en": "Final Cooking Contest Trophy",
+      "zh": "终极烹饪大赛奖杯"
+    },
+    {
+      "row": 94,
+      "col": "DISPNAM",
+      "key": "Final Cooking Contest2",
+      "maxBytes": 128,
+      "en": "Final Cooking Contest Trophy",
+      "zh": "终极烹饪大赛奖杯"
+    },
+    {
+      "row": 95,
+      "col": "DISPNAM",
+      "key": "American International Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "The Great American Challenge Trophy",
+      "zh": "美国厨艺大挑战奖杯"
+    },
+    {
+      "row": 96,
+      "col": "DISPNAM",
+      "key": "American International Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "The Great American Challenge Trophy",
+      "zh": "美国厨艺大挑战奖杯"
+    },
+    {
+      "row": 97,
+      "col": "DISPNAM",
+      "key": "American International Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "The Great American Challenge Trophy",
+      "zh": "美国厨艺大挑战奖杯"
+    },
+    {
+      "row": 98,
+      "col": "DISPNAM",
+      "key": "French International Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "The Great French Challenge Trophy",
+      "zh": "法国厨艺大挑战奖杯"
+    },
+    {
+      "row": 99,
+      "col": "DISPNAM",
+      "key": "French International Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "The Great French Challenge Trophy",
+      "zh": "法国厨艺大挑战奖杯"
+    },
+    {
+      "row": 100,
+      "col": "DISPNAM",
+      "key": "French International Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "The Great French Challenge Trophy",
+      "zh": "法国厨艺大挑战奖杯"
+    },
+    {
+      "row": 101,
+      "col": "DISPNAM",
+      "key": "Italian International Cooking Contest 11",
+      "maxBytes": 128,
+      "en": "The Great Italian Challenge Trophy",
+      "zh": "意大利厨艺大挑战奖杯"
+    },
+    {
+      "row": 102,
+      "col": "DISPNAM",
+      "key": "Italian International Cooking Contest 12",
+      "maxBytes": 128,
+      "en": "The Great Italian Challenge Trophy",
+      "zh": "意大利厨艺大挑战奖杯"
+    },
+    {
+      "row": 103,
+      "col": "DISPNAM",
+      "key": "Italian International Cooking Contest 13",
+      "maxBytes": 128,
+      "en": "The Great Italian Challenge Trophy",
+      "zh": "意大利厨艺大挑战奖杯"
+    },
+    {
+      "row": 104,
+      "col": "DISPNAM",
+      "key": "The World Master Encounter1",
+      "maxBytes": 128,
+      "en": "The World Master Encounter Medal",
+      "zh": "世界大师对决赛奖牌"
+    },
+    {
+      "row": 105,
+      "col": "DISPNAM",
+      "key": "The World Master Encounter2",
+      "maxBytes": 128,
+      "en": "The World Master Encounter Medal",
+      "zh": "世界大师对决赛奖牌"
+    },
+    {
+      "row": 106,
+      "col": "DISPNAM",
+      "key": "The World Grandmaster Cooking Contest1",
+      "maxBytes": 128,
+      "en": "The World Grandmaster Cooking Contest Medal",
+      "zh": "世界宗师级烹饪大赛奖牌"
+    },
+    {
+      "row": 107,
+      "col": "DISPNAM",
+      "key": "The World Grandmaster Cooking Contest2",
+      "maxBytes": 128,
+      "en": "The World Grandmaster Cooking Contest Medal",
+      "zh": "世界宗师级烹饪大赛奖牌"
+    },
+    {
+      "row": 108,
+      "col": "DISPNAM",
+      "key": "International Dessert Contest 11",
+      "maxBytes": 128,
+      "en": "International Dessert Cooking Contest Medal",
+      "zh": "国际甜点烹饪大赛奖牌"
+    },
+    {
+      "row": 109,
+      "col": "DISPNAM",
+      "key": "International Dessert Contest 12",
+      "maxBytes": 128,
+      "en": "International Dessert Cooking Contest Medal",
+      "zh": "国际甜点烹饪大赛奖牌"
+    },
+    {
+      "row": 110,
+      "col": "DISPNAM",
+      "key": "International Dessert Contest 13",
+      "maxBytes": 128,
+      "en": "International Dessert Cooking Contest Medal",
+      "zh": "国际甜点烹饪大赛奖牌"
+    },
+    {
+      "row": 111,
+      "col": "DISPNAM",
+      "key": "International Dessert Contest 21",
+      "maxBytes": 128,
+      "en": "International Dessert Master Plaque",
+      "zh": "国际甜点大师荣誉牌匾"
+    },
+    {
+      "row": 112,
+      "col": "DISPNAM",
+      "key": "International Dessert Contest 22",
+      "maxBytes": 128,
+      "en": "International Dessert Master Plaque",
+      "zh": "国际甜点大师荣誉牌匾"
+    },
+    {
+      "row": 113,
+      "col": "DISPNAM",
+      "key": "International Dessert Contest 23",
+      "maxBytes": 128,
+      "en": "International Dessert Master Plaque",
+      "zh": "国际甜点大师荣誉牌匾"
+    },
+    {
+      "row": 114,
+      "col": "DISPNAM",
+      "key": "The World's Hall of Fame of Desserts1",
+      "maxBytes": 128,
+      "en": "The World's Hall of Fame of Dessert Plaque",
+      "zh": "世界甜点名人堂荣誉牌匾"
+    },
+    {
+      "row": 115,
+      "col": "DISPNAM",
+      "key": "The World's Hall of Fame of Desserts2",
+      "maxBytes": 128,
+      "en": "The World's Hall of Fame of Dessert Plaque",
+      "zh": "世界甜点名人堂荣誉牌匾"
+    },
+    {
+      "row": 116,
+      "col": "DISPNAM",
+      "key": "The World's Hall of Fame of Desserts3",
+      "maxBytes": 128,
+      "en": "The World's Hall of Fame of Dessert Plaque",
+      "zh": "世界甜点名人堂荣誉牌匾"
+    }
+  ]
+}

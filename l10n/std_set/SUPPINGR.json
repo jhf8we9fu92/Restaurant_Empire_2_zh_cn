@@ -1,0 +1,267 @@
+{
+  "table": "SUPPINGR",
+  "category": "catalog",
+  "columns": {
+    "INGRNAM": {
+      "maxBytes": 24
+    }
+  },
+  "entries": [
+    {
+      "row": 149,
+      "col": "INGRNAM",
+      "key": "ZBOTTLE|HONEY",
+      "maxBytes": 24,
+      "en": "Dark winter honey",
+      "zh": "冬季深色蜂蜜"
+    },
+    {
+      "row": 150,
+      "col": "INGRNAM",
+      "key": "ZDAIRY|CHEESE",
+      "maxBytes": 24,
+      "en": "Laura Chenel goat cheese",
+      "zh": "劳拉·谢内尔山羊奶酪"
+    },
+    {
+      "row": 151,
+      "col": "INGRNAM",
+      "key": "ZDAIRY|CHEESE",
+      "maxBytes": 24,
+      "en": "Fontina cheese",
+      "zh": "芳提娜奶酪"
+    },
+    {
+      "row": 152,
+      "col": "INGRNAM",
+      "key": "ZDAIRY|CHOCOLAT",
+      "maxBytes": 24,
+      "en": "Venezuelan chocolate",
+      "zh": "委内瑞拉巧克力"
+    },
+    {
+      "row": 153,
+      "col": "INGRNAM",
+      "key": "ZDAIRY|COFFEEIC",
+      "maxBytes": 24,
+      "en": "Viennese mountain coffee",
+      "zh": "维也纳高山咖啡"
+    },
+    {
+      "row": 154,
+      "col": "INGRNAM",
+      "key": "ZDAIRY|COFFEEIC",
+      "maxBytes": 24,
+      "en": "Gourmet Java coffee",
+      "zh": "精品爪哇咖啡"
+    },
+    {
+      "row": 155,
+      "col": "INGRNAM",
+      "key": "ZDAIRY|HONEY",
+      "maxBytes": 24,
+      "en": "Acacia honey",
+      "zh": "洋槐蜂蜜"
+    },
+    {
+      "row": 156,
+      "col": "INGRNAM",
+      "key": "ZFRUIT|APPLE",
+      "maxBytes": 24,
+      "en": "Rennet Apple",
+      "zh": "雷内特苹果"
+    },
+    {
+      "row": 157,
+      "col": "INGRNAM",
+      "key": "ZFRUIT|BLUEBERR",
+      "maxBytes": 24,
+      "en": "Atlantic blueberry",
+      "zh": "大西洋蓝莓"
+    },
+    {
+      "row": 158,
+      "col": "INGRNAM",
+      "key": "ZMEAT|BACON",
+      "maxBytes": 24,
+      "en": "French bacon",
+      "zh": "法式培根"
+    },
+    {
+      "row": 159,
+      "col": "INGRNAM",
+      "key": "ZMEAT|CHICKEN",
+      "maxBytes": 24,
+      "en": "Poulet a la fermiére",
+      "zh": "法式农家土鸡"
+    },
+    {
+      "row": 160,
+      "col": "INGRNAM",
+      "key": "ZMEAT|DUCKLING",
+      "maxBytes": 24,
+      "en": "Tender Muscovy duckling",
+      "zh": "鲜嫩小番鸭"
+    },
+    {
+      "row": 161,
+      "col": "INGRNAM",
+      "key": "ZMEAT|DUCKLING",
+      "maxBytes": 24,
+      "en": "Challans duck",
+      "zh": "沙朗鸭"
+    },
+    {
+      "row": 162,
+      "col": "INGRNAM",
+      "key": "ZMEAT|FOESGRAS",
+      "maxBytes": 24,
+      "en": "Goose confit",
+      "zh": "油封鹅肉"
+    },
+    {
+      "row": 163,
+      "col": "INGRNAM",
+      "key": "ZMEAT|OREGANO",
+      "maxBytes": 24,
+      "en": "Cretan oregano",
+      "zh": "克里特牛至"
+    },
+    {
+      "row": 164,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|CAVIAR",
+      "maxBytes": 24,
+      "en": "Keta caviar",
+      "zh": "大马哈鱼子酱"
+    },
+    {
+      "row": 165,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|MUSSEL",
+      "maxBytes": 24,
+      "en": "Loch Fyne mussel",
+      "zh": "法恩湖青口贝"
+    },
+    {
+      "row": 166,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|MUSSEL",
+      "maxBytes": 24,
+      "en": "Naples Bay mussel",
+      "zh": "那不勒斯湾青口贝"
+    },
+    {
+      "row": 167,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|OYSTER",
+      "maxBytes": 24,
+      "en": "Normandy oyster",
+      "zh": "诺曼底生蚝"
+    },
+    {
+      "row": 168,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|PRAWN",
+      "maxBytes": 24,
+      "en": "Italian gambero rosso",
+      "zh": "意大利红虾"
+    },
+    {
+      "row": 169,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|REDLANGO",
+      "maxBytes": 24,
+      "en": "Royal red langoustine",
+      "zh": "皇家红海螯虾"
+    },
+    {
+      "row": 170,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|SALMON",
+      "maxBytes": 24,
+      "en": "Atlantic salmon",
+      "zh": "大西洋三文鱼"
+    },
+    {
+      "row": 171,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|WHITEFI1",
+      "maxBytes": 24,
+      "en": "Rare Kalix whitefish roe",
+      "zh": "珍稀卡利克斯白鲑鱼籽"
+    },
+    {
+      "row": 172,
+      "col": "INGRNAM",
+      "key": "ZSEAFOOD|WHITEFIS",
+      "maxBytes": 24,
+      "en": "Fresh Brill fillet",
+      "zh": "新鲜菱鲆鱼柳"
+    },
+    {
+      "row": 173,
+      "col": "INGRNAM",
+      "key": "ZVEGETAB|ARTICHOK",
+      "maxBytes": 24,
+      "en": "Ligurian artichoke",
+      "zh": "利古里亚洋蓟"
+    },
+    {
+      "row": 174,
+      "col": "INGRNAM",
+      "key": "ZVEGETAB|LENTIL",
+      "maxBytes": 24,
+      "en": "Small green lentil",
+      "zh": "小粒绿扁豆"
+    },
+    {
+      "row": 175,
+      "col": "INGRNAM",
+      "key": "ZVEGETAB|MUSHROOM",
+      "maxBytes": 24,
+      "en": "Boletus mushrooms",
+      "zh": "牛肝菌"
+    },
+    {
+      "row": 176,
+      "col": "INGRNAM",
+      "key": "ZVEGETAB|MUSHROOM",
+      "maxBytes": 24,
+      "en": "Porcini mushroom",
+      "zh": "美味牛肝菌"
+    },
+    {
+      "row": 177,
+      "col": "INGRNAM",
+      "key": "ZVEGETAB|MUSHROOM",
+      "maxBytes": 24,
+      "en": "Oyster mushroom",
+      "zh": "平菇"
+    },
+    {
+      "row": 178,
+      "col": "INGRNAM",
+      "key": "ZVEGETAB|POTATO",
+      "maxBytes": 24,
+      "en": "Dutch Bintje potato",
+      "zh": "荷兰宾特土豆"
+    },
+    {
+      "row": 179,
+      "col": "INGRNAM",
+      "key": "ZVEGETAB|TRUFFLE",
+      "maxBytes": 24,
+      "en": "Truffle noir",
+      "zh": "黑松露"
+    },
+    {
+      "row": 180,
+      "col": "INGRNAM",
+      "key": "ZZSUPER|FOESGRAS",
+      "maxBytes": 24,
+      "en": "Foie Gras Supreme",
+      "zh": "至尊法式鹅肝"
+    }
+  ]
+}

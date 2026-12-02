@@ -1,0 +1,43 @@
+{
+  "table": "ROOM",
+  "category": "core",
+  "columns": {
+    "NAME": {
+      "maxBytes": 25
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "KITCHEN",
+      "maxBytes": 25,
+      "en": "Kitchen",
+      "zh": "厨房"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "M_REST",
+      "maxBytes": 25,
+      "en": "Male Restroom",
+      "zh": "男洗手间"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "F_REST",
+      "maxBytes": 25,
+      "en": "Female Restroom",
+      "zh": "女洗手间"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "COUNTER",
+      "maxBytes": 25,
+      "en": "Counter Area",
+      "zh": "吧台区"
+    }
+  ]
+}

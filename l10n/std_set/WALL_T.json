@@ -1,0 +1,699 @@
+{
+  "table": "WALL_T",
+  "category": "catalog",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "kit-w",
+      "maxBytes": 32,
+      "en": "Kitchen Wall",
+      "zh": "厨房墙面"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "fwall01",
+      "maxBytes": 32,
+      "en": "French Wall",
+      "zh": "法式墙面"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "fwall02",
+      "maxBytes": 32,
+      "en": "French Wall",
+      "zh": "法式墙面"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "fwall03",
+      "maxBytes": 32,
+      "en": "French Wall",
+      "zh": "法式墙面"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "fwall04",
+      "maxBytes": 32,
+      "en": "French Wall",
+      "zh": "法式墙面"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "fwall05",
+      "maxBytes": 32,
+      "en": "French Wall",
+      "zh": "法式墙面"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "mwall01",
+      "maxBytes": 32,
+      "en": "Music Wall",
+      "zh": "音乐餐厅墙面"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "mwall02",
+      "maxBytes": 32,
+      "en": "Music Wall",
+      "zh": "音乐餐厅墙面"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "mwall03",
+      "maxBytes": 32,
+      "en": "Music Wall",
+      "zh": "音乐餐厅墙面"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "swall01",
+      "maxBytes": 32,
+      "en": "Seafood Wall",
+      "zh": "海鲜餐厅墙面"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "swall02",
+      "maxBytes": 32,
+      "en": "Seafood Wall",
+      "zh": "海鲜餐厅墙面"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "swall03",
+      "maxBytes": 32,
+      "en": "Seafood Wall",
+      "zh": "海鲜餐厅墙面"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "shwall08",
+      "maxBytes": 32,
+      "en": "Steakhouse Wall",
+      "zh": "牛排馆墙面"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "shwall09",
+      "maxBytes": 32,
+      "en": "Steakhouse Wall",
+      "zh": "牛排馆墙面"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "shwall10",
+      "maxBytes": 32,
+      "en": "Steakhouse Wall",
+      "zh": "牛排馆墙面"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "shwall11",
+      "maxBytes": 32,
+      "en": "Steakhouse Wall",
+      "zh": "牛排馆墙面"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "pwall01",
+      "maxBytes": 32,
+      "en": "Italian Wall",
+      "zh": "意式墙面"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "pwall02",
+      "maxBytes": 32,
+      "en": "Italian Wall",
+      "zh": "意式墙面"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "pwall03",
+      "maxBytes": 32,
+      "en": "Italian Wall",
+      "zh": "意式墙面"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "rest-w",
+      "maxBytes": 32,
+      "en": "Restroom Wall",
+      "zh": "洗手间墙面"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "kitchenw01",
+      "maxBytes": 32,
+      "en": "Kitchen Wall",
+      "zh": "厨房墙面"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "kitchenw02",
+      "maxBytes": 32,
+      "en": "Kitchen Wall",
+      "zh": "厨房墙面"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAM",
+      "key": "kitchenw03",
+      "maxBytes": 32,
+      "en": "Kitchen Wall",
+      "zh": "厨房墙面"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAM",
+      "key": "restroomw01",
+      "maxBytes": 32,
+      "en": "Restroom Wall",
+      "zh": "洗手间墙面"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "restroomw02",
+      "maxBytes": 32,
+      "en": "Restroom Wall",
+      "zh": "洗手间墙面"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAM",
+      "key": "restroomw03",
+      "maxBytes": 32,
+      "en": "Restroom Wall",
+      "zh": "洗手间墙面"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAM",
+      "key": "RGM_wall_01",
+      "maxBytes": 32,
+      "en": "German Wall",
+      "zh": "德式墙面"
+    },
+    {
+      "row": 27,
+      "col": "DISPNAM",
+      "key": "RF1_wall_06",
+      "maxBytes": 32,
+      "en": "Racing Wall",
+      "zh": "赛车主题墙面"
+    },
+    {
+      "row": 28,
+      "col": "DISPNAM",
+      "key": "RGM_wall_02",
+      "maxBytes": 32,
+      "en": "German Wall",
+      "zh": "德式墙面"
+    },
+    {
+      "row": 29,
+      "col": "DISPNAM",
+      "key": "RST_wall02",
+      "maxBytes": 32,
+      "en": "Steakhouse Wall",
+      "zh": "牛排馆墙面"
+    },
+    {
+      "row": 30,
+      "col": "DISPNAM",
+      "key": "RF1_wall_02",
+      "maxBytes": 32,
+      "en": "Racing Wall",
+      "zh": "赛车主题墙面"
+    },
+    {
+      "row": 31,
+      "col": "DISPNAM",
+      "key": "RF1_wall_03",
+      "maxBytes": 32,
+      "en": "Racing Wall",
+      "zh": "赛车主题墙面"
+    },
+    {
+      "row": 32,
+      "col": "DISPNAM",
+      "key": "RF1_wall_04",
+      "maxBytes": 32,
+      "en": "Racing Wall",
+      "zh": "赛车主题墙面"
+    },
+    {
+      "row": 33,
+      "col": "DISPNAM",
+      "key": "RF1_wall_05",
+      "maxBytes": 32,
+      "en": "Racing Wall",
+      "zh": "赛车主题墙面"
+    },
+    {
+      "row": 34,
+      "col": "DISPNAM",
+      "key": "RST_wall01",
+      "maxBytes": 32,
+      "en": "Steakhouse Wall",
+      "zh": "牛排馆墙面"
+    },
+    {
+      "row": 35,
+      "col": "DISPNAM",
+      "key": "RRF_wall06",
+      "maxBytes": 32,
+      "en": "Rainforest Wall",
+      "zh": "雨林餐厅墙面"
+    },
+    {
+      "row": 36,
+      "col": "DISPNAM",
+      "key": "RRF_wall05",
+      "maxBytes": 32,
+      "en": "Rainforest Wall",
+      "zh": "雨林餐厅墙面"
+    },
+    {
+      "row": 37,
+      "col": "DISPNAM",
+      "key": "swall06",
+      "maxBytes": 32,
+      "en": "Seafood Wall",
+      "zh": "海鲜餐厅墙面"
+    },
+    {
+      "row": 38,
+      "col": "DISPNAM",
+      "key": "swall05",
+      "maxBytes": 32,
+      "en": "Seafood Wall",
+      "zh": "海鲜餐厅墙面"
+    },
+    {
+      "row": 39,
+      "col": "DISPNAM",
+      "key": "swall04",
+      "maxBytes": 32,
+      "en": "Seafood Wall",
+      "zh": "海鲜餐厅墙面"
+    },
+    {
+      "row": 40,
+      "col": "DISPNAM",
+      "key": "RST_wall03",
+      "maxBytes": 32,
+      "en": "Steakhouse Wall",
+      "zh": "牛排馆墙面"
+    },
+    {
+      "row": 41,
+      "col": "DISPNAM",
+      "key": "RGM_wall_06",
+      "maxBytes": 32,
+      "en": "German Wall",
+      "zh": "德式墙面"
+    },
+    {
+      "row": 42,
+      "col": "DISPNAM",
+      "key": "RGM_wall_05",
+      "maxBytes": 32,
+      "en": "German Wall",
+      "zh": "德式墙面"
+    },
+    {
+      "row": 43,
+      "col": "DISPNAM",
+      "key": "RGM_wall_04",
+      "maxBytes": 32,
+      "en": "German Wall",
+      "zh": "德式墙面"
+    },
+    {
+      "row": 44,
+      "col": "DISPNAM",
+      "key": "RGM_wall_03",
+      "maxBytes": 32,
+      "en": "German Wall",
+      "zh": "德式墙面"
+    },
+    {
+      "row": 45,
+      "col": "DISPNAM",
+      "key": "RRF_wall04",
+      "maxBytes": 32,
+      "en": "Rainforest Wall",
+      "zh": "雨林餐厅墙面"
+    },
+    {
+      "row": 46,
+      "col": "DISPNAM",
+      "key": "RRF_wall03",
+      "maxBytes": 32,
+      "en": "Rainforest Wall",
+      "zh": "雨林餐厅墙面"
+    },
+    {
+      "row": 47,
+      "col": "DISPNAM",
+      "key": "RRF_wall02",
+      "maxBytes": 32,
+      "en": "Rainforest Wall",
+      "zh": "雨林餐厅墙面"
+    },
+    {
+      "row": 48,
+      "col": "DISPNAM",
+      "key": "RRF_wall01",
+      "maxBytes": 32,
+      "en": "Rainforest Wall",
+      "zh": "雨林餐厅墙面"
+    },
+    {
+      "row": 49,
+      "col": "DISPNAM",
+      "key": "mwall06",
+      "maxBytes": 32,
+      "en": "Music Wall",
+      "zh": "音乐餐厅墙面"
+    },
+    {
+      "row": 50,
+      "col": "DISPNAM",
+      "key": "RCS_WALL_01",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Wall",
+      "zh": "现代咖啡馆墙面"
+    },
+    {
+      "row": 51,
+      "col": "DISPNAM",
+      "key": "RCS_WALL_02",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Wall",
+      "zh": "现代咖啡馆墙面"
+    },
+    {
+      "row": 52,
+      "col": "DISPNAM",
+      "key": "RAQ_wall_05",
+      "maxBytes": 32,
+      "en": "Aqua Wall",
+      "zh": "水族餐厅墙面"
+    },
+    {
+      "row": 53,
+      "col": "DISPNAM",
+      "key": "RAQ_wall_06",
+      "maxBytes": 32,
+      "en": "Aqua Wall",
+      "zh": "水族餐厅墙面"
+    },
+    {
+      "row": 54,
+      "col": "DISPNAM",
+      "key": "RCS_WALL_03",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Wall",
+      "zh": "现代咖啡馆墙面"
+    },
+    {
+      "row": 55,
+      "col": "DISPNAM",
+      "key": "RCS_WALL_06",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Wall",
+      "zh": "现代咖啡馆墙面"
+    },
+    {
+      "row": 56,
+      "col": "DISPNAM",
+      "key": "RCT_wall_01",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Wall",
+      "zh": "传统咖啡馆墙面"
+    },
+    {
+      "row": 57,
+      "col": "DISPNAM",
+      "key": "RCS_WALL_04",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Wall",
+      "zh": "现代咖啡馆墙面"
+    },
+    {
+      "row": 58,
+      "col": "DISPNAM",
+      "key": "RCS_WALL_05",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Wall",
+      "zh": "现代咖啡馆墙面"
+    },
+    {
+      "row": 59,
+      "col": "DISPNAM",
+      "key": "pwall04",
+      "maxBytes": 32,
+      "en": "Italian Wall",
+      "zh": "意式墙面"
+    },
+    {
+      "row": 60,
+      "col": "DISPNAM",
+      "key": "pwall05",
+      "maxBytes": 32,
+      "en": "Italian Wall",
+      "zh": "意式墙面"
+    },
+    {
+      "row": 61,
+      "col": "DISPNAM",
+      "key": "mwall05",
+      "maxBytes": 32,
+      "en": "Music Wall",
+      "zh": "音乐餐厅墙面"
+    },
+    {
+      "row": 62,
+      "col": "DISPNAM",
+      "key": "mwall04",
+      "maxBytes": 32,
+      "en": "Music Wall",
+      "zh": "音乐餐厅墙面"
+    },
+    {
+      "row": 63,
+      "col": "DISPNAM",
+      "key": "pwall06",
+      "maxBytes": 32,
+      "en": "Italian Wall",
+      "zh": "意式墙面"
+    },
+    {
+      "row": 64,
+      "col": "DISPNAM",
+      "key": "RAQ_wall_03",
+      "maxBytes": 32,
+      "en": "Aqua Wall",
+      "zh": "水族餐厅墙面"
+    },
+    {
+      "row": 65,
+      "col": "DISPNAM",
+      "key": "RAQ_wall_04",
+      "maxBytes": 32,
+      "en": "Aqua Wall",
+      "zh": "水族餐厅墙面"
+    },
+    {
+      "row": 66,
+      "col": "DISPNAM",
+      "key": "RAQ_wall_01",
+      "maxBytes": 32,
+      "en": "Aqua Wall",
+      "zh": "水族餐厅墙面"
+    },
+    {
+      "row": 67,
+      "col": "DISPNAM",
+      "key": "RAQ_wall_02",
+      "maxBytes": 32,
+      "en": "Aqua Wall",
+      "zh": "水族餐厅墙面"
+    },
+    {
+      "row": 68,
+      "col": "DISPNAM",
+      "key": "RDH_wall_01",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Wall",
+      "zh": "普通甜品屋墙面"
+    },
+    {
+      "row": 69,
+      "col": "DISPNAM",
+      "key": "RDH_wall_02",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Wall",
+      "zh": "普通甜品屋墙面"
+    },
+    {
+      "row": 70,
+      "col": "DISPNAM",
+      "key": "RDF_wall_05",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Wall",
+      "zh": "梦幻甜品屋墙面"
+    },
+    {
+      "row": 71,
+      "col": "DISPNAM",
+      "key": "RDF_wall_06",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Wall",
+      "zh": "梦幻甜品屋墙面"
+    },
+    {
+      "row": 72,
+      "col": "DISPNAM",
+      "key": "RDH_wall_03",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Wall",
+      "zh": "普通甜品屋墙面"
+    },
+    {
+      "row": 73,
+      "col": "DISPNAM",
+      "key": "RDH_wall_06",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Wall",
+      "zh": "普通甜品屋墙面"
+    },
+    {
+      "row": 74,
+      "col": "DISPNAM",
+      "key": "RF1_wall_01",
+      "maxBytes": 32,
+      "en": "Racing Wall",
+      "zh": "赛车主题墙面"
+    },
+    {
+      "row": 75,
+      "col": "DISPNAM",
+      "key": "RDH_wall_04",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Wall",
+      "zh": "普通甜品屋墙面"
+    },
+    {
+      "row": 76,
+      "col": "DISPNAM",
+      "key": "RDH_wall_05",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Wall",
+      "zh": "普通甜品屋墙面"
+    },
+    {
+      "row": 77,
+      "col": "DISPNAM",
+      "key": "RCT_wall_04",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Wall",
+      "zh": "传统咖啡馆墙面"
+    },
+    {
+      "row": 78,
+      "col": "DISPNAM",
+      "key": "RCT_wall_05",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Wall",
+      "zh": "传统咖啡馆墙面"
+    },
+    {
+      "row": 79,
+      "col": "DISPNAM",
+      "key": "RCT_wall_02",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Wall",
+      "zh": "传统咖啡馆墙面"
+    },
+    {
+      "row": 80,
+      "col": "DISPNAM",
+      "key": "RCT_wall_03",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Wall",
+      "zh": "传统咖啡馆墙面"
+    },
+    {
+      "row": 81,
+      "col": "DISPNAM",
+      "key": "RCT_wall_06",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Wall",
+      "zh": "传统咖啡馆墙面"
+    },
+    {
+      "row": 82,
+      "col": "DISPNAM",
+      "key": "RDF_wall_03",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Wall",
+      "zh": "梦幻甜品屋墙面"
+    },
+    {
+      "row": 83,
+      "col": "DISPNAM",
+      "key": "RDF_wall_04",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Wall",
+      "zh": "梦幻甜品屋墙面"
+    },
+    {
+      "row": 84,
+      "col": "DISPNAM",
+      "key": "RDF_wall_01",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Wall",
+      "zh": "梦幻甜品屋墙面"
+    },
+    {
+      "row": 85,
+      "col": "DISPNAM",
+      "key": "RDF_wall_02",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Wall",
+      "zh": "梦幻甜品屋墙面"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "table": "ROADNAME",
+  "category": "world",
+  "columns": {
+    "ROAD": {
+      "maxBytes": 64
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "ROAD",
+      "key": "1",
+      "maxBytes": 64,
+      "en": "Rue du Bac",
+      "zh": "巴克街"
+    },
+    {
+      "row": 1,
+      "col": "ROAD",
+      "key": "2",
+      "maxBytes": 64,
+      "en": "R. de Rivoli",
+      "zh": "里沃利街"
+    },
+    {
+      "row": 2,
+      "col": "ROAD",
+      "key": "3",
+      "maxBytes": 64,
+      "en": "Rue Beranger",
+      "zh": "贝朗热街"
+    },
+    {
+      "row": 3,
+      "col": "ROAD",
+      "key": "4",
+      "maxBytes": 64,
+      "en": "Blvd Haussman",
+      "zh": "奥斯曼大道"
+    },
+    {
+      "row": 4,
+      "col": "ROAD",
+      "key": "5",
+      "maxBytes": 64,
+      "en": "Voie Georges Pompidou",
+      "zh": "乔治·蓬皮杜大道"
+    },
+    {
+      "row": 5,
+      "col": "ROAD",
+      "key": "6",
+      "maxBytes": 64,
+      "en": "Quai Voltaire",
+      "zh": "伏尔泰码头"
+    },
+    {
+      "row": 6,
+      "col": "ROAD",
+      "key": "7",
+      "maxBytes": 64,
+      "en": "Rue Dauphine",
+      "zh": "多菲娜街"
+    },
+    {
+      "row": 7,
+      "col": "ROAD",
+      "key": "8",
+      "maxBytes": 64,
+      "en": "Rue Boubourg",
+      "zh": "博堡街"
+    },
+    {
+      "row": 8,
+      "col": "ROAD",
+      "key": "9",
+      "maxBytes": 64,
+      "en": "Saint-Germain-des-Pres",
+      "zh": "圣日耳曼德佩"
+    },
+    {
+      "row": 9,
+      "col": "ROAD",
+      "key": "10",
+      "maxBytes": 64,
+      "en": "Via dell Agnello",
+      "zh": "阿涅洛街"
+    },
+    {
+      "row": 10,
+      "col": "ROAD",
+      "key": "11",
+      "maxBytes": 64,
+      "en": "Via Cavour",
+      "zh": "加富尔大街"
+    },
+    {
+      "row": 11,
+      "col": "ROAD",
+      "key": "12",
+      "maxBytes": 64,
+      "en": "Via del Teatro",
+      "zh": "剧院街"
+    },
+    {
+      "row": 12,
+      "col": "ROAD",
+      "key": "13",
+      "maxBytes": 64,
+      "en": "Via del Plebicito",
+      "zh": "公民投票大街"
+    },
+    {
+      "row": 13,
+      "col": "ROAD",
+      "key": "14",
+      "maxBytes": 64,
+      "en": "Via degli Annibaldi",
+      "zh": "阿尼巴尔迪街"
+    },
+    {
+      "row": 14,
+      "col": "ROAD",
+      "key": "15",
+      "maxBytes": 64,
+      "en": "Via dei Fori Imperiali",
+      "zh": "帝国广场大道"
+    },
+    {
+      "row": 15,
+      "col": "ROAD",
+      "key": "16",
+      "maxBytes": 64,
+      "en": "Via del Corso",
+      "zh": "科尔索大道"
+    },
+    {
+      "row": 16,
+      "col": "ROAD",
+      "key": "17",
+      "maxBytes": 64,
+      "en": "Via del Colosseo",
+      "zh": "斗兽场街"
+    },
+    {
+      "row": 17,
+      "col": "ROAD",
+      "key": "18",
+      "maxBytes": 64,
+      "en": "Lemon Grove Ave.",
+      "zh": "柠檬林大道"
+    },
+    {
+      "row": 18,
+      "col": "ROAD",
+      "key": "19",
+      "maxBytes": 64,
+      "en": "Beverly Blvd.",
+      "zh": "比弗利大道"
+    },
+    {
+      "row": 19,
+      "col": "ROAD",
+      "key": "20",
+      "maxBytes": 64,
+      "en": "Santa Monica Blvd.",
+      "zh": "圣莫尼卡大道"
+    },
+    {
+      "row": 20,
+      "col": "ROAD",
+      "key": "21",
+      "maxBytes": 64,
+      "en": "Fountain Avenue",
+      "zh": "喷泉大道"
+    },
+    {
+      "row": 21,
+      "col": "ROAD",
+      "key": "22",
+      "maxBytes": 64,
+      "en": "N.Las Palmas Avenue",
+      "zh": "北拉斯帕尔马斯大道"
+    },
+    {
+      "row": 22,
+      "col": "ROAD",
+      "key": "23",
+      "maxBytes": 64,
+      "en": "Wilcox Ave.",
+      "zh": "威尔科克斯大道"
+    },
+    {
+      "row": 23,
+      "col": "ROAD",
+      "key": "24",
+      "maxBytes": 64,
+      "en": "North Highland Ave.",
+      "zh": "北高地大道"
+    },
+    {
+      "row": 24,
+      "col": "ROAD",
+      "key": "25",
+      "maxBytes": 64,
+      "en": "Barer Street",
+      "zh": "巴雷尔街"
+    },
+    {
+      "row": 25,
+      "col": "ROAD",
+      "key": "26",
+      "maxBytes": 64,
+      "en": "Frauen Street",
+      "zh": "弗劳恩街"
+    },
+    {
+      "row": 26,
+      "col": "ROAD",
+      "key": "27",
+      "maxBytes": 64,
+      "en": "Seidl Street",
+      "zh": "塞德尔街"
+    },
+    {
+      "row": 27,
+      "col": "ROAD",
+      "key": "28",
+      "maxBytes": 64,
+      "en": "Maximilian Street",
+      "zh": "马克西米利安街"
+    },
+    {
+      "row": 28,
+      "col": "ROAD",
+      "key": "29",
+      "maxBytes": 64,
+      "en": "Von-der-Tann-Street",
+      "zh": "冯·德·坦恩街"
+    },
+    {
+      "row": 29,
+      "col": "ROAD",
+      "key": "30",
+      "maxBytes": 64,
+      "en": "Pettenkofer Street",
+      "zh": "佩滕科费尔街"
+    },
+    {
+      "row": 30,
+      "col": "ROAD",
+      "key": "31",
+      "maxBytes": 64,
+      "en": "Brienner Street",
+      "zh": "布里纳街"
+    },
+    {
+      "row": 31,
+      "col": "ROAD",
+      "key": "32",
+      "maxBytes": 64,
+      "en": "Mars Street",
+      "zh": "马尔斯街"
+    }
+  ]
+}

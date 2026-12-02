@@ -1,0 +1,547 @@
+{
+  "table": "RECIPEGE",
+  "category": "recipes",
+  "columns": {
+    "NAME": {
+      "maxBytes": 60
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "ALSCHIDG",
+      "maxBytes": 60,
+      "en": "Alsatian-style chicken and dumplings",
+      "zh": "阿尔萨斯风味炖鸡配面团"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "BAVSAUSP",
+      "maxBytes": 60,
+      "en": "Bavarian sausage-and-kraut supper",
+      "zh": "巴伐利亚香肠配酸菜"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "BEERSOUP",
+      "maxBytes": 60,
+      "en": "Beer soup",
+      "zh": "啤酒汤"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "BEETENRW",
+      "maxBytes": 60,
+      "en": "Beef tenderloin in red wine",
+      "zh": "红酒烩牛里脊"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "CABBSOUP",
+      "maxBytes": 60,
+      "en": "Cabbage soup",
+      "zh": "卷心菜汤"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "CANBPOUE",
+      "maxBytes": 60,
+      "en": "Cannelloni with brandade filling and poutargue",
+      "zh": "咸鳕鱼泥意式管面配乌鱼子"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "CGEOSOUP",
+      "maxBytes": 60,
+      "en": "Clear German onion soup",
+      "zh": "德式洋葱清汤"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "CHAPOUCE",
+      "maxBytes": 60,
+      "en": "Chartreuse of poussin with cepes",
+      "zh": "牛肝菌春鸡彩蔬盅"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "CHEKEALS",
+      "maxBytes": 60,
+      "en": "Cherry cake with almond streusel",
+      "zh": "杏仁酥粒樱桃蛋糕"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "CHICGOUH",
+      "maxBytes": 60,
+      "en": "Chicken goulash",
+      "zh": "古拉什炖鸡"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "CHTOBAVE",
+      "maxBytes": 60,
+      "en": "Chèvre in courgette slices",
+      "zh": "西葫芦卷山羊奶酪"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "CINCIDMU",
+      "maxBytes": 60,
+      "en": "Cinnamon-streusel cider muffins",
+      "zh": "肉桂酥粒苹果酒玛芬"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "CROBEESG",
+      "maxBytes": 60,
+      "en": "Crockpot beer simmered sausage",
+      "zh": "啤酒慢炖香肠"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "DBRBSOUP",
+      "maxBytes": 60,
+      "en": "Dark bread soup",
+      "zh": "黑面包汤"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "DUCLCOGP",
+      "maxBytes": 60,
+      "en": "Duck's liver tart with a confit of grapes",
+      "zh": "鸭肝塔配蜜渍葡萄"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "EXWCHOCH",
+      "maxBytes": 60,
+      "en": "Exotic white chocolate charlotte",
+      "zh": "热带白巧克力夏洛特蛋糕"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "FARMBEAF",
+      "maxBytes": 60,
+      "en": "Farmer's breakfast",
+      "zh": "德式农夫早餐"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "FETCHESF",
+      "maxBytes": 60,
+      "en": "Feta cheese and onion souffle",
+      "zh": "菲达奶酪洋葱舒芙蕾"
+    },
+    {
+      "row": 18,
+      "col": "NAME",
+      "key": "GEAPPANK",
+      "maxBytes": 60,
+      "en": "German apple pancake",
+      "zh": "德式苹果煎饼"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "GEAPPCAK",
+      "maxBytes": 60,
+      "en": "German apple cake",
+      "zh": "德式苹果蛋糕"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "GEBESOUP",
+      "maxBytes": 60,
+      "en": "German bean soup",
+      "zh": "德式炖豆汤"
+    },
+    {
+      "row": 21,
+      "col": "NAME",
+      "key": "GECHECKE",
+      "maxBytes": 60,
+      "en": "German cheese cake",
+      "zh": "德式芝士蛋糕"
+    },
+    {
+      "row": 22,
+      "col": "NAME",
+      "key": "GECHOCAQ",
+      "maxBytes": 60,
+      "en": "German chocolate cake squares",
+      "zh": "德式巧克力方糕"
+    },
+    {
+      "row": 23,
+      "col": "NAME",
+      "key": "GECHOPIE",
+      "maxBytes": 60,
+      "en": "German chocolate pie",
+      "zh": "德式巧克力派"
+    },
+    {
+      "row": 24,
+      "col": "NAME",
+      "key": "GECHOPIZ",
+      "maxBytes": 60,
+      "en": "German chocolate pizza",
+      "zh": "德式巧克力披萨"
+    },
+    {
+      "row": 25,
+      "col": "NAME",
+      "key": "GELECAKW",
+      "maxBytes": 60,
+      "en": "German lebkuchen cake with white chocolate frosting",
+      "zh": "白巧克力糖霜德式姜饼蛋糕"
+    },
+    {
+      "row": 26,
+      "col": "NAME",
+      "key": "GELESOUP",
+      "maxBytes": 60,
+      "en": "German lentil soup",
+      "zh": "德式小扁豆汤"
+    },
+    {
+      "row": 27,
+      "col": "NAME",
+      "key": "GESDBADL",
+      "maxBytes": 60,
+      "en": "German potato salad with bacon-vinegar dressing",
+      "zh": "培根醋汁德式土豆沙拉"
+    },
+    {
+      "row": 28,
+      "col": "NAME",
+      "key": "GUFOROSE",
+      "maxBytes": 60,
+      "en": "Guinea fowl with rosemary",
+      "zh": "迷迭香烤珍珠鸡"
+    },
+    {
+      "row": 29,
+      "col": "NAME",
+      "key": "GULESOUP",
+      "maxBytes": 60,
+      "en": "Goulash soup",
+      "zh": "古拉什浓汤"
+    },
+    {
+      "row": 30,
+      "col": "NAME",
+      "key": "HAZEOMET",
+      "maxBytes": 60,
+      "en": "Hazelnut omelet",
+      "zh": "榛子煎蛋卷"
+    },
+    {
+      "row": 31,
+      "col": "NAME",
+      "key": "KARTSOUP",
+      "maxBytes": 60,
+      "en": "Potato soup",
+      "zh": "土豆浓汤"
+    },
+    {
+      "row": 32,
+      "col": "NAME",
+      "key": "LECESAFU",
+      "maxBytes": 60,
+      "en": "Lemon sole with celery on a saffron-tomato fumet",
+      "zh": "西芹柠檬鳎鱼配藏红花番茄高汤"
+    },
+    {
+      "row": 33,
+      "col": "NAME",
+      "key": "LEIMEDVT",
+      "maxBytes": 60,
+      "en": "Leipziger medley with vegetables",
+      "zh": "莱比锡什锦时蔬"
+    },
+    {
+      "row": 34,
+      "col": "NAME",
+      "key": "LENTSOUP",
+      "maxBytes": 60,
+      "en": "Lentil soup",
+      "zh": "小扁豆汤"
+    },
+    {
+      "row": 35,
+      "col": "NAME",
+      "key": "LOVENTPS",
+      "maxBytes": 60,
+      "en": "Loin of venison with two pepper sauces",
+      "zh": "鹿里脊配双色胡椒酱"
+    },
+    {
+      "row": 36,
+      "col": "NAME",
+      "key": "MARSCHSE",
+      "maxBytes": 60,
+      "en": "Marinated scallops on a bed of chive sauce",
+      "zh": "腌渍扇贝配细香葱酱"
+    },
+    {
+      "row": 37,
+      "col": "NAME",
+      "key": "MAURBTCT",
+      "maxBytes": 60,
+      "en": "Maultaschen with rabbit meat in carrot butter",
+      "zh": "兔肉德式方饺配胡萝卜黄油"
+    },
+    {
+      "row": 38,
+      "col": "NAME",
+      "key": "MONMEDRS",
+      "maxBytes": 60,
+      "en": "Monkfish medallion with vegetables",
+      "zh": "安康鱼排配时蔬"
+    },
+    {
+      "row": 39,
+      "col": "NAME",
+      "key": "OBSTCAKE",
+      "maxBytes": 60,
+      "en": "Fruit cake",
+      "zh": "水果蛋糕"
+    },
+    {
+      "row": 40,
+      "col": "NAME",
+      "key": "PIKCRAYF",
+      "maxBytes": 60,
+      "en": "Pike dumplings with crayfish",
+      "zh": "狗鱼丸配小龙虾"
+    },
+    {
+      "row": 41,
+      "col": "NAME",
+      "key": "PIKMATEP",
+      "maxBytes": 60,
+      "en": "Pikeperch with mayonnaise and ratatouille tempura",
+      "zh": "梭鲈配蛋黄酱与法式烩菜天妇罗"
+    },
+    {
+      "row": 42,
+      "col": "NAME",
+      "key": "PIKRIESA",
+      "maxBytes": 60,
+      "en": "Pikeperch roulade with riesling sauce",
+      "zh": "梭鲈卷配雷司令白葡萄酒汁"
+    },
+    {
+      "row": 43,
+      "col": "NAME",
+      "key": "POTMOTRU",
+      "maxBytes": 60,
+      "en": "Potato mousseline with Périgord Truffles",
+      "zh": "佩里戈尔松露土豆慕斯"
+    },
+    {
+      "row": 44,
+      "col": "NAME",
+      "key": "POTPANKE",
+      "maxBytes": 60,
+      "en": "Potato pancake",
+      "zh": "土豆煎饼"
+    },
+    {
+      "row": 45,
+      "col": "NAME",
+      "key": "PRINTPAF",
+      "maxBytes": 60,
+      "en": "Printen parfait",
+      "zh": "亚琛姜饼芭菲"
+    },
+    {
+      "row": 46,
+      "col": "NAME",
+      "key": "PRIPALCM",
+      "maxBytes": 60,
+      "en": "Prickly pears with raspberries and almond cream",
+      "zh": "仙人掌果配覆盆子与杏仁奶油"
+    },
+    {
+      "row": 47,
+      "col": "NAME",
+      "key": "PSABLUKS",
+      "maxBytes": 60,
+      "en": "Peach and blueberry kuchen",
+      "zh": "蜜桃蓝莓德式蛋糕"
+    },
+    {
+      "row": 48,
+      "col": "NAME",
+      "key": "QUBREMAN",
+      "maxBytes": 60,
+      "en": "Quail breasts in a mantle of potatoes",
+      "zh": "土豆衣裹鹌鹑胸"
+    },
+    {
+      "row": 49,
+      "col": "NAME",
+      "key": "REDBESAU",
+      "maxBytes": 60,
+      "en": "Red beets in beer batter with horseradish sauce",
+      "zh": "啤酒面糊炸红菜头配辣根酱"
+    },
+    {
+      "row": 50,
+      "col": "NAME",
+      "key": "ROBLSQBS",
+      "maxBytes": 60,
+      "en": "Roast blood sausage and quail",
+      "zh": "烤血肠配鹌鹑"
+    },
+    {
+      "row": 51,
+      "col": "NAME",
+      "key": "SALCODCK",
+      "maxBytes": 60,
+      "en": "Salad of smoked cod cheeks",
+      "zh": "烟熏鳕鱼颊肉沙拉"
+    },
+    {
+      "row": 52,
+      "col": "NAME",
+      "key": "SALSPCCM",
+      "maxBytes": 60,
+      "en": "Salmon in a spinach cloak with caviar cream",
+      "zh": "菠菜裹三文鱼配鱼子酱奶油"
+    },
+    {
+      "row": 53,
+      "col": "NAME",
+      "key": "SALTURTP",
+      "maxBytes": 60,
+      "en": "Salmon with turnip tops",
+      "zh": "三文鱼配芜菁叶"
+    },
+    {
+      "row": 54,
+      "col": "NAME",
+      "key": "SAUBRATN",
+      "maxBytes": 60,
+      "en": "Sauerbraten",
+      "zh": "德式酸焖牛肉"
+    },
+    {
+      "row": 55,
+      "col": "NAME",
+      "key": "SCFHRICE",
+      "maxBytes": 60,
+      "en": "Scorpion fish with tapenade and avocado mousse",
+      "zh": "鲉鱼配橄榄酱与牛油果慕斯"
+    },
+    {
+      "row": 56,
+      "col": "NAME",
+      "key": "SCHWEIAE",
+      "maxBytes": 60,
+      "en": "Pork knuckle",
+      "zh": "德式烤猪肘"
+    },
+    {
+      "row": 57,
+      "col": "NAME",
+      "key": "SPEASOUP",
+      "maxBytes": 60,
+      "en": "Split pea soup",
+      "zh": "干豌豆浓汤"
+    },
+    {
+      "row": 58,
+      "col": "NAME",
+      "key": "STCOFCKE",
+      "maxBytes": 60,
+      "en": "Streusel coffee cake",
+      "zh": "酥粒咖啡蛋糕"
+    },
+    {
+      "row": 59,
+      "col": "NAME",
+      "key": "STUPFMOS",
+      "maxBytes": 60,
+      "en": "Sturgeon parfait with squid mousse",
+      "zh": "鲟鱼冻糕配鱿鱼慕斯"
+    },
+    {
+      "row": 60,
+      "col": "NAME",
+      "key": "SUCPGBEE",
+      "maxBytes": 60,
+      "en": "Suckling pig in beer sauce",
+      "zh": "啤酒汁烤乳猪"
+    },
+    {
+      "row": 61,
+      "col": "NAME",
+      "key": "SWAGUFRT",
+      "maxBytes": 60,
+      "en": "Swabian gugelhupf with fruit",
+      "zh": "施瓦本水果咕咕霍夫蛋糕"
+    },
+    {
+      "row": 62,
+      "col": "NAME",
+      "key": "SWESBEET",
+      "maxBytes": 60,
+      "en": "Sweet and sour beef tenderloin",
+      "zh": "酸甜汁牛里脊"
+    },
+    {
+      "row": 63,
+      "col": "NAME",
+      "key": "SWINETAT",
+      "maxBytes": 60,
+      "en": "Sweet wine tart",
+      "zh": "甜葡萄酒塔"
+    },
+    {
+      "row": 64,
+      "col": "NAME",
+      "key": "TARCUCSS",
+      "maxBytes": 60,
+      "en": "Tartare with green sauce and tomato and cucumber slices",
+      "zh": "鞑靼配青酱与番茄黄瓜片"
+    },
+    {
+      "row": 65,
+      "col": "NAME",
+      "key": "VARSPAPP",
+      "maxBytes": 60,
+      "en": "Variations on pineapple",
+      "zh": "菠萝变奏曲"
+    },
+    {
+      "row": 66,
+      "col": "NAME",
+      "key": "VEGSECHA",
+      "maxBytes": 60,
+      "en": "Venison tartlets with goose liver",
+      "zh": "鹅肝鹿肉小塔"
+    }
+  ]
+}

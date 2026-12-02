@@ -1,0 +1,89 @@
+{
+  "file": "resource/T_Error.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "OPENAL",
+      "subId": 1,
+      "en": "An error occurred while initializing the OpenAL engine (%1s).",
+      "zh": "初始化 OpenAL 音频引擎时发生错误（%1s）。"
+    },
+    {
+      "id": 2,
+      "section": "OPENAL",
+      "subId": 2,
+      "en": "The audio device may be in use by another application.",
+      "zh": "音频设备可能正被其他程序占用。"
+    },
+    {
+      "id": 4,
+      "section": "OPENAL",
+      "subId": 4,
+      "en": "Do you want to continue?",
+      "zh": "是否继续？"
+    },
+    {
+      "id": 5,
+      "section": "DMUSIC",
+      "subId": 1,
+      "en": "An error occurred while initializing the DirectMusic engine.",
+      "zh": "初始化 DirectMusic 音频引擎时发生错误。"
+    },
+    {
+      "id": 6,
+      "section": "DMUSIC",
+      "subId": 2,
+      "en": "The audio device may be in use by another application.",
+      "zh": "音频设备可能正被其他程序占用。"
+    },
+    {
+      "id": 8,
+      "section": "DMUSIC",
+      "subId": 4,
+      "en": "Do you want to continue?",
+      "zh": "是否继续？"
+    },
+    {
+      "id": 9,
+      "section": "GAMEFILE",
+      "subId": 1,
+      "en": "An error occurred while loading the file.",
+      "zh": "载入文件时发生错误。"
+    },
+    {
+      "id": 10,
+      "section": "GAMEFILE",
+      "subId": 2,
+      "en": " An error occurred while saving the file.",
+      "zh": "保存文件时发生错误。"
+    },
+    {
+      "id": 11,
+      "section": "GAMEFILE",
+      "subId": 3,
+      "en": " An error occurred while creating the file.",
+      "zh": "创建文件时发生错误。"
+    },
+    {
+      "id": 12,
+      "section": "GAMEFILE",
+      "subId": 4,
+      "en": " An error occurred while opening the file.",
+      "zh": "打开文件时发生错误。"
+    },
+    {
+      "id": 13,
+      "section": "GAMEFILE",
+      "subId": 5,
+      "en": "Invalid file format.",
+      "zh": "无效的文件格式。"
+    },
+    {
+      "id": 14,
+      "section": "TUTORIAL",
+      "subId": 1,
+      "en": "The tutorial text for this step cannot be fully displayed in the tutorial window.",
+      "zh": "此步骤的教学文本无法在教学窗口中完整显示。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "file": "tutorial/tut08.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Congratulations on owning your very first coffee shop! In this tutorial, we'll talk about how you can set up the counter area of your café and prepare the menu selection that you will offer to your customers.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "恭喜你拥有了属于自己的第一家咖啡馆！在本节教学中，我们将介绍如何搭建咖啡馆的吧台区，并筹备提供给顾客的菜单品类。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "By opening the _Recipe Menu_, you can see that the recipes available to you are different from those of the restaurants. In here, the menu is divided into five categories - _Hot Coffee_, _Iced Coffee_, _Tea_, _Other Drinks_ and _Food_. Just like restaurant recipes, different coffee shop menu items can have different facility requirements in order to prepare them.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "打开_菜谱菜单_后你会发现，咖啡馆可用的菜谱与普通餐厅有所不同。这里的品类共分为五大类：_热咖啡_、_冰咖啡_、_茶饮_、_其他饮品_和_餐点_。与餐厅菜谱一样，咖啡馆里的不同单品在制作时也会对设备提出各自的要求。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "One thing that you should always remember when opening a coffee shop is that it requires both a kitchen and a counter area to work properly. It should also be noted that a number of facilities can only be added when there is a counter area available. As you can see from the shop floor, the kitchen is already built for you.\n\nLet us now build a new counter area for your coffee shop. Go ahead and open the _Interior Panel_ and choose the _Rooms and Textures_ icon.  Now select the _Counter Area_ under the _Add Rooms_ panel and drag the area of the new room on the floor where you wish to place it.\n\nA word of advice: it is a good idea to always place the counter area as close to the kitchen as possible because your chef will frequently go back and forth between the kitchen and the counter area to use their respective facilities.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "经营咖啡馆有一条铁律务必牢记：店里必须同时具备厨房和吧台区才能正常运转。而且许多专用设备也只有在划定吧台区之后才能放置。从店面平面图可以看到，厨房已经为你建好了。\n\n现在我们来为咖啡馆修建一个新的吧台区。打开_室内装潢面板_，点击“_房间与材质_”图标，接着在“_添加房间_”面板中选择“_吧台区_”，然后在地板上你心仪的位置拖拽划定新房间区域。\n\n给你一条实用建议：尽量把吧台区建在紧邻厨房的位置，因为厨师需要频繁往返于厨房与吧台区之间，使用两边的各类设备。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "Now that the room is ready, let's start adding some facilities to it. With the _Counter Area_ selected, go to the Interior Panel and click the _Counter Appliances and Facilities_ button and then add a _Front Counter_ to your empty counter area. The _Front Counter_ can serve two functions: a preparation table for the chefs, and also a waiting station for servers to pick up food for delivery.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "现在吧台区已经建好，我们可以开始添置设备了。选中_吧台区_后，打开室内装潢面板并点击“_柜台电器与设施_”按钮，然后在空荡荡的吧台区里放置一个_前吧台_。_前吧台_身兼两职：既能当作厨师的备餐操作台，也能作为服务员取餐上菜的出菜台。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "A number of cooking equipment can also be placed on top of a _Front Counter_ similar to the _Kitchen Table_ in your restaurants' kitchens. And just like the _Front Counter_, you may also add a _Back Counter_ to your coffee shop if you feel that you don't have enough space to place all your equipment. Now go ahead and try putting all of the missing cooking facilities shown in the _Recipe Menu_ into your counter area.\n\nOnce you're finished, simply press the _Next_ button to proceed.",
+      "zh": "许多制作设备都可以直接摆放在_前吧台_台面上，这和餐厅厨房里的_厨房操作台_用法如出一辙。如果觉得台面空间不够放下所有设备，你还可以像放_前吧台_那样再添置一个_后吧台_。现在动手试试，把_菜谱菜单_中提示缺少的所有制作设备都添置到吧台区吧。\n\n全部摆好后，点击“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "Excellent! Your coffee shop is now almost ready. Just remember to setup all the remaining furniture, hire adequate staff and prepare the food menu well and you should be on your way to your first coffee shop's grand opening. Good Luck!",
+      "zh": "太出色了！你的咖啡馆眼看就要大功告成。别忘了把其余家具布置妥当、雇佣足够人手并精心搭配好菜单，你的第一家咖啡馆就能迎来盛大开业啦。祝你好运！"
+    }
+  ]
+}

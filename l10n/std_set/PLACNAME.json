@@ -1,0 +1,227 @@
+{
+  "table": "PLACNAME",
+  "category": "world",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 64
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "Michel LeBoeuf's home",
+      "maxBytes": 64,
+      "en": "Michel LeBoeuf's home",
+      "zh": "米歇尔·勒布夫的家"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "Grand Cooking Stadium",
+      "maxBytes": 64,
+      "en": "Grand Cooking Stadium",
+      "zh": "烹饪大体育馆"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "Delia's First Coffee Shop",
+      "maxBytes": 64,
+      "en": "Delia's First Coffee Shop",
+      "zh": "黛莉娅的首家咖啡馆"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "Treize à table",
+      "maxBytes": 64,
+      "en": "Treize à table",
+      "zh": "十三人餐桌"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "Red Apple Groceries",
+      "maxBytes": 64,
+      "en": "Red Apple Groceries",
+      "zh": "红苹果杂货店"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "La lune rouge",
+      "maxBytes": 64,
+      "en": "La lune rouge",
+      "zh": "红月亮餐厅"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "The Gordini's household",
+      "maxBytes": 64,
+      "en": "The Gordini's household",
+      "zh": "戈尔迪尼家"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "Don Corleone's office",
+      "maxBytes": 64,
+      "en": "Don Corleone's office",
+      "zh": "唐·科莱昂的办公室"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "The Hydro Shop",
+      "maxBytes": 64,
+      "en": "The Hydro Shop",
+      "zh": "水培果蔬店"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "International Chef Arena",
+      "maxBytes": 64,
+      "en": "International Chef Arena",
+      "zh": "国际名厨竞技场"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "Stade de la grande cuisine",
+      "maxBytes": 64,
+      "en": "Stade de la Grande Cuisine",
+      "zh": "大厨艺体育馆"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "Sala Grandi di Cottura Fine",
+      "maxBytes": 64,
+      "en": "Stadio della Gran Cucina",
+      "zh": "盛大美食体育馆"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "Toro Spaccato",
+      "maxBytes": 64,
+      "en": "Toro Spaccato",
+      "zh": "裂牛餐馆"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "Delia's Market Corner",
+      "maxBytes": 64,
+      "en": "Delia's Market Corner",
+      "zh": "黛莉娅的街角市集"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "NPC_Kitchen",
+      "maxBytes": 64,
+      "en": "NPC_Kitchen",
+      "zh": "NPC厨房"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "Intro",
+      "maxBytes": 64,
+      "en": "Intro",
+      "zh": "开场序幕"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "Lebouf Household",
+      "maxBytes": 64,
+      "en": "Lebouf Household",
+      "zh": "勒布夫家"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "Eiffel Tower",
+      "maxBytes": 64,
+      "en": "Eiffel Tower",
+      "zh": "埃菲尔铁塔"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "Laurent's Coffee Bean",
+      "maxBytes": 64,
+      "en": "Laurent's Coffee Bean",
+      "zh": "洛朗的咖啡豆店"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "Concept Furniture",
+      "maxBytes": 64,
+      "en": "Concept Furniture",
+      "zh": "概念家具"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "The Wyvern Lounge",
+      "maxBytes": 64,
+      "en": "The Wyvern Lounge",
+      "zh": "双足飞龙酒廊"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "TV Studio",
+      "maxBytes": 64,
+      "en": "TV Studio",
+      "zh": "电视台演播室"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAM",
+      "key": "le Stade St-Jean",
+      "maxBytes": 64,
+      "en": "le Stade St-Jean",
+      "zh": "圣让体育馆"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAM",
+      "key": "Publisher office",
+      "maxBytes": 64,
+      "en": "Publisher office",
+      "zh": "出版社办公室"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "JOE HOUSE",
+      "maxBytes": 64,
+      "en": "Joe's House",
+      "zh": "乔的家"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAM",
+      "key": "The Master Dessert Institute",
+      "maxBytes": 64,
+      "en": "The Master Dessert Institute",
+      "zh": "甜点大师学院"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAM",
+      "key": "Circus",
+      "maxBytes": 64,
+      "en": "Circus",
+      "zh": "马戏团"
+    }
+  ]
+}

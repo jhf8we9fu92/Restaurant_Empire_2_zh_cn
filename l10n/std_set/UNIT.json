@@ -1,0 +1,123 @@
+{
+  "table": "UNIT",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 20
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "CUSTOMER",
+      "maxBytes": 20,
+      "en": "Customer",
+      "zh": "顾客"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "CHEF",
+      "maxBytes": 20,
+      "en": "Chef",
+      "zh": "厨师"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "ASSICHEF",
+      "maxBytes": 20,
+      "en": "Assistant Chef",
+      "zh": "助理厨师"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "MANAGER",
+      "maxBytes": 20,
+      "en": "Manager",
+      "zh": "经理"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "CAPTAIN",
+      "maxBytes": 20,
+      "en": "Captain",
+      "zh": "领班"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "MUSCIAN",
+      "maxBytes": 20,
+      "en": "Musician",
+      "zh": "乐手"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "SERVER",
+      "maxBytes": 20,
+      "en": "Server",
+      "zh": "服务员"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "BUSBOY",
+      "maxBytes": 20,
+      "en": "Busboy",
+      "zh": "收桌员"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "KITCHENP",
+      "maxBytes": 20,
+      "en": "Kitchen Porter",
+      "zh": "厨房杂工"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "CASHIER",
+      "maxBytes": 20,
+      "en": "Cashier",
+      "zh": "收银员"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "RECEPT",
+      "maxBytes": 20,
+      "en": "Receptionist",
+      "zh": "迎宾员"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "PLAYER",
+      "maxBytes": 20,
+      "en": "Player",
+      "zh": "玩家"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "UQPLAYER",
+      "maxBytes": 20,
+      "en": "Unique Player",
+      "zh": "特殊玩家"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "PERFORM",
+      "maxBytes": 20,
+      "en": "Peformer",
+      "zh": "表演者"
+    }
+  ]
+}

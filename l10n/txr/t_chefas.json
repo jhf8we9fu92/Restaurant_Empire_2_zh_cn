@@ -1,0 +1,89 @@
+{
+  "file": "resource/t_chefas.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "CHEFASS",
+      "subId": 1,
+      "en": "ASSIGN A CHEF",
+      "zh": "指派厨师"
+    },
+    {
+      "id": 2,
+      "section": "CHEFASS",
+      "subId": 2,
+      "en": "REPUTATION",
+      "zh": "声誉"
+    },
+    {
+      "id": 3,
+      "section": "CHEFASS",
+      "subId": 3,
+      "en": "MORALE",
+      "zh": "士气"
+    },
+    {
+      "id": 4,
+      "section": "CHEFASS",
+      "subId": 4,
+      "en": "SKILL",
+      "zh": "技能"
+    },
+    {
+      "id": 5,
+      "section": "CHEFASS",
+      "subId": 5,
+      "en": "Years in service:",
+      "zh": "服务年限："
+    },
+    {
+      "id": 6,
+      "section": "CHEFASS",
+      "subId": 6,
+      "en": "Salary:",
+      "zh": "薪资："
+    },
+    {
+      "id": 7,
+      "section": "CHEFASS",
+      "subId": 7,
+      "en": "Age:",
+      "zh": "年龄："
+    },
+    {
+      "id": 8,
+      "section": "CHEFASS",
+      "subId": 8,
+      "en": "Assign this chef to cook selected recipe",
+      "zh": "指派这位厨师烹饪所选菜谱"
+    },
+    {
+      "id": 9,
+      "section": "CHEFASS",
+      "subId": 9,
+      "en": "CHEF INVENTORY",
+      "zh": "厨师物品栏"
+    },
+    {
+      "id": 10,
+      "section": "CHEFASS",
+      "subId": 10,
+      "en": "Reset ingredients",
+      "zh": "重置食材"
+    },
+    {
+      "id": 11,
+      "section": "CHEFASS",
+      "subId": 11,
+      "en": "N/A",
+      "zh": "无"
+    },
+    {
+      "id": 12,
+      "section": "CHEFASS",
+      "subId": 12,
+      "en": "CHEF & INGREDIENT ASSIGNMENTS",
+      "zh": "厨师与食材分配"
+    }
+  ]
+}

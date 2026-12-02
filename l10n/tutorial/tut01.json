@@ -1,0 +1,191 @@
+{
+  "file": "tutorial/tut01.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Through the tutorials, you will familiarize yourself with the basic aspects of running your very own restaurant empire!\n\nIt is important that you pay attention to the animated arrows that appear on the screen, as they will point to important buttons or other tutorial subjects.\n\nIf for any reason you would like to exit the game, press the _Esc_ key anytime to access the game menu.\n\n_Left-click_ on the _Next button_ to proceed.",
+      "zh": "通过这些教学，你将迅速掌握经营属于自己的 Restaurant Empire 的基础要领！\n\n请务必留意屏幕上出现的动态箭头，它们会为你指向关键按钮或教学目标。\n\n如果你随时想要退出游戏，按下 _Esc_ 键即可呼出游戏菜单。\n\n_左键点击_下方的_“下一步”按钮_继续。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "You can also _hold_ your _left mouse_ button on the tutorial window and _drag_ the tutorial box anywhere on the screen.\n\nGo ahead and give it a try and then _left-click_ on the _Next_ button to proceed.",
+      "zh": "你也可以在教学窗口上_按住鼠标左键_，将教学框_拖动_到屏幕上的任意位置。\n\n不妨先试一下，然后_左键点击__“下一步”_按钮继续。"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "Since this is your first taste of becoming a restaurateur, we will start easy, and work our way up the ladder of experience. This will smooth out your learning curve. You will have your chance later on to grow your single restaurant operation into a multinational conglomerate!\n\n_Left-click_ on the _Next button_ to proceed.",
+      "zh": "既然这是你初次踏入餐饮行业，我们将从最轻松的起步阶段开始，循序渐进地积累经验。很快你就有机会把一家小餐馆发展成享誉世界的跨国餐饮集团！\n\n_左键点击__“下一步”按钮_继续。"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "You are currently in the city view. You can zip around the city by moving the mouse to the screen edges or by using the arrow keys on your keyboard.  Go on - take a look around gay Paree!\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "你当前正处于城市视角。将鼠标移至屏幕边缘或使用键盘方向键即可在城市中自由漫游。去欣赏一下迷人的巴黎风光吧！\n\n_左键点击__“下一步”_按钮继续。"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "You can also look at the city from different angles and perspectives.  _Hold down the right mouse button_ while _moving your mouse left or right_.  This will rotate the view. If you want to change the viewing perspective or camera angle, simply _move your mouse up or down_ while _holding down the right mouse button_.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "你还可以从不同的角度和视角欣赏这座城市。_按住鼠标右键_的同时_左右移动鼠标_，即可旋转视角。如果想调整俯仰角度或镜头视角，只需在_按住鼠标右键_的同时_上下移动鼠标_即可。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "To zoom in or out of the city, _hold the right mouse button_ and _press_ the _Shift_ key. Then _ move the mouse away from you_ or _move the mouse towards you_ to view the city up close or from a distance. If you have a newer mouse with a scroll-wheel, you can also spin the wheel forward or back to zoom in and out.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "要拉近或拉远城市视角，请_按住鼠标右键_并_按下_ _Shift_ 键，然后_向前推鼠标_或_向后拉鼠标_，即可近距离观察或远眺整座城市。如果你的鼠标带有滚轮，也可以直接前后滚动滚轮来缩放视角。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_7",
+      "tag": "MESSAGE",
+      "en": "While we're at it, let's look at some items on the top menu bar.\n\nThere are two numeric displays to the left of the top menu bar. The display to the far left is the _Cash_ indicator. This shows you the total amount of money you have available.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "趁着现在，我们顺便看看顶部菜单栏上的几个项目。\n\n顶部菜单栏左侧有两个数值显示栏。最左边的是“_现金_”指示栏，它显示了你当前可供支配的资金总额。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_1",
+      "tag": "HINT",
+      "en": "0,0,104,22",
+      "zh": "0,0,104,22"
+    },
+    {
+      "id": "msg_8",
+      "tag": "MESSAGE",
+      "en": "Next is the _Profit_ indicator, which shows you how much money you actually made in the past month. Be careful! If you ever see the numbers displayed in red, it means you are losing money - you should take remedial actions immediately before all your hard-earned cash is used up!\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "旁边是“_利润_”指示栏，它显示了你在过去一个月里实际赚到的钱。小心！如果你发现数字变成了红色，就说明你正在亏本——必须立刻采取补救措施，免得辛辛苦苦攒下的资金消耗殆尽！\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_2",
+      "tag": "HINT",
+      "en": "142,0,243,22",
+      "zh": "142,0,243,22"
+    },
+    {
+      "id": "msg_9",
+      "tag": "MESSAGE",
+      "en": "Now let's go into your restaurant. The area indicated by the arrows is the _Restaurant Indicator_. Once you start owning more and more restaurants, you can use the square _arrow_ buttons to cycle through the different restaurants in your possession.\n\nTo enter Treize à table, _left-click_ on either one of the arrow buttons located to the sides of the _Restaurant Indicator_ at the top of the screen.",
+      "zh": "现在我们进餐厅看看吧。箭头所指的区域就是“_餐厅指示栏_”。等你日后拥有的餐厅越来越多，就可以用两侧的方形_箭头_按钮，在你名下的各家餐厅之间来回切换。\n\n要进入“十三人餐桌”，请_左键点击_屏幕顶部“_餐厅指示栏_”两侧的任意一个箭头按钮。"
+    },
+    {
+      "id": "hint_3",
+      "tag": "HINT",
+      "en": "304,0,590,22",
+      "zh": "304,0,590,22"
+    },
+    {
+      "id": "msg_10",
+      "tag": "MESSAGE",
+      "en": "This is the interior view of your restaurant. If you ever want to leave the restaurant, _left-click_ on the _Leave Restaurant_ button. This will take you out of the restaurant and back to the city view. Go ahead and try it. ",
+      "zh": "这就是你餐厅的室内视角。如果你想离开餐厅，只需_左键点击_“_离开餐厅_”按钮，就能退出餐厅并回到城市视角。快去试一下吧。"
+    },
+    {
+      "id": "hint_4",
+      "tag": "HINT",
+      "en": "568,2,588,22",
+      "zh": "568,2,588,22"
+    },
+    {
+      "id": "msg_11",
+      "tag": "MESSAGE",
+      "en": "You can also _double-click_ on any restaurant that you own to enter. Give it a try.",
+      "zh": "你也可以直接_双击_名下的任意一家餐厅进入室内。来试试看吧。"
+    },
+    {
+      "id": "hint_5",
+      "tag": "HINT",
+      "en": "568,2,588,22",
+      "zh": "568,2,588,22"
+    },
+    {
+      "id": "msg_12",
+      "tag": "MESSAGE",
+      "en": "If you are ever doubtful about a button's function, simply _mouse-over_ the button, or an interface element. A brief pop-up describing the button or interface function will appear. Extended help will be displayed if you _mouse-over_ the button a bit longer.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "如果你对某个按钮的功能拿不准，只需_将鼠标悬停_在按钮或界面元素上，就会弹出一条简短提示，说明该按钮或界面的作用。如果_将鼠标悬停_得稍微久一点，还会显示更详细的帮助说明。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_13",
+      "tag": "MESSAGE",
+      "en": "Your customers like to look at interesting objects while eating. Decoration adds ambience to the dining experience, so let's make your restaurant more attractive. _Left-click_ on the _Interior Panel_ button when you are ready for the next step.",
+      "zh": "顾客们在用餐时喜欢欣赏有趣别致的摆设。精美的装潢能为用餐体验增添氛围，所以让我们把你的餐厅打扮得更迷人一些吧。准备好进入下一步时，请_左键点击_“_室内装潢面板_”按钮。"
+    },
+    {
+      "id": "hint_6",
+      "tag": "HINT",
+      "en": "550,559,588,598",
+      "zh": "550,559,588,598"
+    },
+    {
+      "id": "msg_14",
+      "tag": "MESSAGE",
+      "en": "These are the main categories of items that you may place in your restaurants. There are _Seating Arrangements_, _Decoration_, _Rooms & Textures_, _Lighting_ and _Accessories_. Clicking on any of these buttons will bring up that item category as well as their subcategories. Let's spice things up in this dismally bland restaurant now, shall we? _Left-click_ on the _Decoration_ button to continue.",
+      "zh": "这些是你可以在餐厅内摆放的主要物品类别，包括“_座椅布置_”、“_装潢装饰_”、“_房间与材质_”、“_照明灯光_”和“_配套设施_”。点击其中任意一个按钮，就能打开该物品大类及其子分类。现在就让我们给这家略显单调的餐厅添点生气吧！_左键点击_“_装潢装饰_”按钮继续。"
+    },
+    {
+      "id": "hint_7",
+      "tag": "HINT",
+      "en": "147,377,308,414",
+      "zh": "147,377,308,414"
+    },
+    {
+      "id": "msg_15",
+      "tag": "MESSAGE",
+      "en": "There are _Wall-Mounted_, _Floor-Mounted_ and _Tabletop-Mounted_ subcategories. For now, let's focus on _Wall-Mounted_ items - the button is already highlighted in yellow.\n\n_Left-click_ on the _Next button_ when you are ready for the next step.",
+      "zh": "装潢装饰下分为“_壁挂装饰_”、“_落地装饰_”和“_桌面装饰_”三个子分类。现在我们先来看看“_壁挂装饰_”——这个按钮已经以黄色高亮显示了。\n\n准备好进行下一步时，请_左键点击_“_下一步_”按钮。"
+    },
+    {
+      "id": "hint_8",
+      "tag": "HINT",
+      "en": "372,383,473,411",
+      "zh": "372,383,473,411"
+    },
+    {
+      "id": "msg_16",
+      "tag": "MESSAGE",
+      "en": "All decoration items have at least one attribute, and at most two. Some increase a restaurant's comfort rating, while others may increase the decoration rating of your restaurant. These are indicated by their corresponding attribute bars. Higher-rated attributes are desirable traits, and the higher their ratings, the more they will benefit your restaurant's ratings.\n\nChoose an item to place in your restaurant now by _left-clicking_ on an item thumbnail.",
+      "zh": "每件装饰物品都至少拥有一项属性，最多两项。有些能提升餐厅的舒适度评分，有些则能提升餐厅的装潢评分，具体数值都会通过对应的属性条显示出来。属性评分越高越好，数值越高，对餐厅整体评分的加成也就越大。\n\n现在请_左键点击_任意一件物品的缩略图，挑选一件装饰摆放到你的餐厅里吧。"
+    },
+    {
+      "id": "msg_17",
+      "tag": "MESSAGE",
+      "en": "Now drag the object in hand onto the restaurant floor. Do you see a colored box below the item? That's the item's bounding box - the physical space the item you're holding occupies. You cannot place the item when the box is red. Line the item up against a wall. Don't worry if the item is not properly aligned - items will line themselves up correctly when next to a wall.\n\nNotice that the help message that appears near the top of the screen will indicate when an item can be placed. Find a place to add this item and _left-click_ to mount it.",
+      "zh": "现在把选中的物品拖到餐厅地面区域。看到物品下方的彩色方框了吗？那是物品的占地框，用来显示这件物品实际占据的空间。方框呈红色时无法放置物品。把物品移到墙边对准——不用担心没对齐，靠近墙壁时物品会自动贴齐墙面。\n\n留意屏幕上方出现的提示信息，它会告诉你何时可以放置物品。找个合适的位置，_左键点击_把它挂上墙吧。"
+    },
+    {
+      "id": "msg_18",
+      "tag": "MESSAGE",
+      "en": "While you're at it, place a few more items on the walls. When you feel you've got the hang of it, _left-click_ on the _Next button_.",
+      "zh": "趁热打铁，再往墙上多挂几件装饰吧。等你觉得已经熟练掌握了，就_左键点击_“_下一步_”按钮。"
+    },
+    {
+      "id": "msg_19",
+      "tag": "MESSAGE",
+      "en": "Good going! Now that there are a few more items placed on your restaurant walls, let's see what we can do about the floor. _Left-Click_ on the _Floor-Mounted_ button. This will bring up the available decoration items that can be placed on the floor.",
+      "zh": "干得漂亮！既然墙上已经添置了不少装饰，接下来我们再看看地面能做点什么。_左键点击_“_落地装饰_”按钮，就能查看可以摆放在地面上的装饰物品。"
+    },
+    {
+      "id": "hint_9",
+      "tag": "HINT",
+      "en": "407,386,438,408",
+      "zh": "407,386,438,408"
+    },
+    {
+      "id": "msg_20",
+      "tag": "MESSAGE",
+      "en": "Placing items on a restaurant floor is similar to mounting items on walls. Pick a few items that catch your fancy, then place them on the restaurant floor.\n\nWhen you are satisfied with the amount of decoration you have in your restaurant, _left-click_ on the _Next button_ to continue.",
+      "zh": "在餐厅地面摆放物品的方法和挂墙装饰差不多。挑几件合你眼缘的摆件，把它们放到餐厅的地面上吧。\n\n等你对餐厅里的装潢布置感到满意后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_21",
+      "tag": "MESSAGE",
+      "en": "You are obviously a quick learner! Remember, whenever you need help, you can seek me out. Simply _left-click_ on the _Adventure Mode_ button at the bottom left corner of the screen. The adventure mode interface will appear. _All you have to do after this tutorial is to locate my house on the location list and double-click on my name (the one that says \"Michel LeBoeuf's home\")._ I will be waiting for you there so we can continue your crash course in restaurant management!\n\nSee you soon!",
+      "zh": "你果然学得很快！记住，只要你需要帮忙，随时都可以来找我。只需_左键点击_屏幕左下角的“_冒险模式_”按钮，就会弹出冒险模式界面。_本次教学结束后，你只需在地点列表中找到我家，然后双击我的名字（显示为“米歇尔·勒布夫的家”那一项）即可。_ 我会在那里等你，继续给你上餐厅经营速成课！\n\n回头见！"
+    },
+    {
+      "id": "hint_10",
+      "tag": "HINT",
+      "en": "2,563,37,594",
+      "zh": "2,563,37,594"
+    }
+  ]
+}

@@ -1,0 +1,1507 @@
+{
+  "table": "RECIPE",
+  "category": "recipes",
+  "columns": {
+    "NAME": {
+      "maxBytes": 60
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "CREAMYFR",
+      "maxBytes": 60,
+      "en": "Creamy Fresh Strawberry Rolls",
+      "zh": "奶油鲜草莓卷"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "BERRIESA",
+      "maxBytes": 60,
+      "en": "Berries and Cream Pasta Stack",
+      "zh": "浆果奶油千层酥"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "PEACHESW",
+      "maxBytes": 60,
+      "en": "Peaches with Shortcake Topping",
+      "zh": "酥饼蜜桃派"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "FRENCHAP",
+      "maxBytes": 60,
+      "en": "French Apple Tart",
+      "zh": "法式苹果塔"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "ALMONDCO",
+      "maxBytes": 60,
+      "en": "Almond Cookies",
+      "zh": "杏仁曲奇"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "STRAWBER",
+      "maxBytes": 60,
+      "en": "Strawberries Jubilee",
+      "zh": "火焰酒酿草莓"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "CHOCOWAL",
+      "maxBytes": 60,
+      "en": "Chocolate-Walnut Pie",
+      "zh": "巧克力核桃派"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "GUILTFRE",
+      "maxBytes": 60,
+      "en": "Guilt Free Cappuccino Sundaes",
+      "zh": "轻盈卡布奇诺圣代"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "DEVILSFO",
+      "maxBytes": 60,
+      "en": "Devil's Food Cake with Brown Sugar Buttercream",
+      "zh": "红糖奶油霜恶魔巧克力蛋糕"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "STRAWBE2",
+      "maxBytes": 60,
+      "en": "Strawberry-Lemon Curd Tart",
+      "zh": "草莓柠檬凝乳塔"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "COFFEETO",
+      "maxBytes": 60,
+      "en": "Coffee-Toffee Ice-cream Tart",
+      "zh": "咖啡太妃冰淇淋塔"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "BLUEBERM",
+      "maxBytes": 60,
+      "en": "Blueberry Muffins",
+      "zh": "蓝莓马芬"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "MOCHAICE",
+      "maxBytes": 60,
+      "en": "Mocha Ice-Cream Sundaes",
+      "zh": "摩卡冰淇淋圣代"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "FRUITTER",
+      "maxBytes": 60,
+      "en": "Fruit Terrine with Almond Mousse",
+      "zh": "杏仁慕斯水果冻糕"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "DELICATE",
+      "maxBytes": 60,
+      "en": "Delicate Coffee Parfait",
+      "zh": "精致咖啡芭菲"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "MERINGUE",
+      "maxBytes": 60,
+      "en": "Meringue with Forest Fruits",
+      "zh": "森林莓果蛋白酥"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "CHOCOLAT",
+      "maxBytes": 60,
+      "en": "Chocolate Tart",
+      "zh": "巧克力塔"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "NOUGATPA",
+      "maxBytes": 60,
+      "en": "Nougat Parfait with Honey",
+      "zh": "蜂蜜牛轧糖芭菲"
+    },
+    {
+      "row": 18,
+      "col": "NAME",
+      "key": "TIRAMISU",
+      "maxBytes": 60,
+      "en": "Tiramisu",
+      "zh": "提拉米苏"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "SLOEGINS",
+      "maxBytes": 60,
+      "en": "Sloe Gin Soufflé with Mango",
+      "zh": "黑刺李金酒芒果舒芙蕾"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "MANGOFAN",
+      "maxBytes": 60,
+      "en": "Mango Fans with Vanilla Ice-Cream",
+      "zh": "芒果扇配香草冰淇淋"
+    },
+    {
+      "row": 21,
+      "col": "NAME",
+      "key": "QUARKTAR",
+      "maxBytes": 60,
+      "en": "Quark Tart on Peach Sauce",
+      "zh": "夸克奶酪塔配蜜桃酱"
+    },
+    {
+      "row": 22,
+      "col": "NAME",
+      "key": "FRUITGRA",
+      "maxBytes": 60,
+      "en": "Fruit Gratin with Almonds",
+      "zh": "杏仁焗水果"
+    },
+    {
+      "row": 23,
+      "col": "NAME",
+      "key": "CHOCOLAP",
+      "maxBytes": 60,
+      "en": "Bittersweet Chocolate Pyramids",
+      "zh": "苦甜巧克力金字塔"
+    },
+    {
+      "row": 24,
+      "col": "NAME",
+      "key": "ALMONDWA",
+      "maxBytes": 60,
+      "en": "Almond Waffles with Strawberries",
+      "zh": "草莓杏仁华夫饼"
+    },
+    {
+      "row": 25,
+      "col": "NAME",
+      "key": "GRAPEFRU",
+      "maxBytes": 60,
+      "en": "Grapefruit Gratin with Roasted Almonds",
+      "zh": "烤杏仁焗西柚"
+    },
+    {
+      "row": 26,
+      "col": "NAME",
+      "key": "CREPESMA",
+      "maxBytes": 60,
+      "en": "Crepes Marcie",
+      "zh": "玛茜可丽饼"
+    },
+    {
+      "row": 27,
+      "col": "NAME",
+      "key": "PEARSHER",
+      "maxBytes": 60,
+      "en": "Fruit Sherbet",
+      "zh": "水果雪葩"
+    },
+    {
+      "row": 28,
+      "col": "NAME",
+      "key": "BLUEBERS",
+      "maxBytes": 60,
+      "en": "Blueberry Smoothie",
+      "zh": "蓝莓果昔"
+    },
+    {
+      "row": 29,
+      "col": "NAME",
+      "key": "SEAFOODQ",
+      "maxBytes": 60,
+      "en": "Seafood Quiche",
+      "zh": "海鲜法式咸派"
+    },
+    {
+      "row": 30,
+      "col": "NAME",
+      "key": "CINNAMON",
+      "maxBytes": 60,
+      "en": "Cinnamon Streusel Buns",
+      "zh": "肉桂酥粒卷"
+    },
+    {
+      "row": 31,
+      "col": "NAME",
+      "key": "CREAMBI",
+      "maxBytes": 60,
+      "en": "Cream Biscuits With Bacon And Roasted Onions",
+      "zh": "培根烤洋葱奶油比司吉"
+    },
+    {
+      "row": 32,
+      "col": "NAME",
+      "key": "CREAMDR",
+      "maxBytes": 60,
+      "en": "Cream Drop Biscuits",
+      "zh": "手舀奶油比司吉"
+    },
+    {
+      "row": 33,
+      "col": "NAME",
+      "key": "CREAMYSC",
+      "maxBytes": 60,
+      "en": "Creamy Scrambled Eggs With Smoked Trout And Green Onions",
+      "zh": "烟熏鳟鱼香葱奶油滑蛋"
+    },
+    {
+      "row": 34,
+      "col": "NAME",
+      "key": "FRIEDEGG",
+      "maxBytes": 60,
+      "en": "Fried Eggs With Vegetable Confetti",
+      "zh": "缤纷彩蔬煎蛋"
+    },
+    {
+      "row": 35,
+      "col": "NAME",
+      "key": "HOMEFRIE",
+      "maxBytes": 60,
+      "en": "Home Fries With Wild Mushrooms",
+      "zh": "野菌农家煎土豆"
+    },
+    {
+      "row": 36,
+      "col": "NAME",
+      "key": "HOMINYGR",
+      "maxBytes": 60,
+      "en": "Hominy Grits Soufflé",
+      "zh": "粗玉米糊舒芙蕾"
+    },
+    {
+      "row": 37,
+      "col": "NAME",
+      "key": "SCONESA",
+      "maxBytes": 60,
+      "en": "Scones",
+      "zh": "司康饼"
+    },
+    {
+      "row": 38,
+      "col": "NAME",
+      "key": "SAGEBUTT",
+      "maxBytes": 60,
+      "en": "Sage Buttermilk Biscuits With Sausage And Cheddar",
+      "zh": "鼠尾草酪乳比司吉配香肠切达"
+    },
+    {
+      "row": 39,
+      "col": "NAME",
+      "key": "SALMONWR",
+      "maxBytes": 60,
+      "en": "Salmon Wrapped Poached Eggs",
+      "zh": "三文鱼卷水波蛋"
+    },
+    {
+      "row": 40,
+      "col": "NAME",
+      "key": "SHORTCUT",
+      "maxBytes": 60,
+      "en": "Shortcut Cinnamon Buns",
+      "zh": "快手肉桂卷"
+    },
+    {
+      "row": 41,
+      "col": "NAME",
+      "key": "BAKEDEGG",
+      "maxBytes": 60,
+      "en": "Baked Eggs with Cheese",
+      "zh": "奶酪焗蛋"
+    },
+    {
+      "row": 42,
+      "col": "NAME",
+      "key": "CLASSICB",
+      "maxBytes": 60,
+      "en": "Classic Bolognese",
+      "zh": "经典博洛尼亚肉酱面"
+    },
+    {
+      "row": 43,
+      "col": "NAME",
+      "key": "NAPOLITA",
+      "maxBytes": 60,
+      "en": "Napolitana",
+      "zh": "那不勒斯番茄意面"
+    },
+    {
+      "row": 44,
+      "col": "NAME",
+      "key": "CARBONAR",
+      "maxBytes": 60,
+      "en": "Carbonara",
+      "zh": "意式奶油培根面"
+    },
+    {
+      "row": 45,
+      "col": "NAME",
+      "key": "SPAGHETT",
+      "maxBytes": 60,
+      "en": "Spaghetti Marinara",
+      "zh": "海鲜番茄意式细面"
+    },
+    {
+      "row": 46,
+      "col": "NAME",
+      "key": "BAKEDCRE",
+      "maxBytes": 60,
+      "en": "Baked Creamy Cheesy Pasta",
+      "zh": "奶油奶酪焗意面"
+    },
+    {
+      "row": 47,
+      "col": "NAME",
+      "key": "TUNASTEA",
+      "maxBytes": 60,
+      "en": "Tuna Steaks with Tapenade",
+      "zh": "黑橄榄酱金枪鱼排"
+    },
+    {
+      "row": 48,
+      "col": "NAME",
+      "key": "LEMONAND",
+      "maxBytes": 60,
+      "en": "Lemon and Herb Fish",
+      "zh": "柠檬香草鱼柳"
+    },
+    {
+      "row": 49,
+      "col": "NAME",
+      "key": "SALMONWI",
+      "maxBytes": 60,
+      "en": "Salmon with Dill Cream",
+      "zh": "莳萝奶油三文鱼"
+    },
+    {
+      "row": 50,
+      "col": "NAME",
+      "key": "FISHWITH",
+      "maxBytes": 60,
+      "en": "Fish with Garlic Breadcrumbs",
+      "zh": "蒜香面包糠鱼柳"
+    },
+    {
+      "row": 51,
+      "col": "NAME",
+      "key": "FISHWELL",
+      "maxBytes": 60,
+      "en": "Fish Wellington",
+      "zh": "威灵顿鱼排"
+    },
+    {
+      "row": 52,
+      "col": "NAME",
+      "key": "MACARONI",
+      "maxBytes": 60,
+      "en": "Macaroni and Cheese with Tomatoes",
+      "zh": "番茄奶酪通心粉"
+    },
+    {
+      "row": 53,
+      "col": "NAME",
+      "key": "SANTAFEM",
+      "maxBytes": 60,
+      "en": "Santa Fe Meat Loaf",
+      "zh": "圣菲风味烤肉饼"
+    },
+    {
+      "row": 54,
+      "col": "NAME",
+      "key": "SUNSHINE",
+      "maxBytes": 60,
+      "en": "Sunshine Pork Ribs",
+      "zh": "阳光烤猪肋排"
+    },
+    {
+      "row": 55,
+      "col": "NAME",
+      "key": "AMERICAS",
+      "maxBytes": 60,
+      "en": "America's Favorite Pork Chops",
+      "zh": "美式经典猪排"
+    },
+    {
+      "row": 56,
+      "col": "NAME",
+      "key": "SWEET&SP",
+      "maxBytes": 60,
+      "en": "Sweet & Spicy Pork Tenderloin",
+      "zh": "甜辣猪里脊"
+    },
+    {
+      "row": 57,
+      "col": "NAME",
+      "key": "FRENCHRO",
+      "maxBytes": 60,
+      "en": "French Roast Pork with Prunes",
+      "zh": "法式西梅烤猪肉"
+    },
+    {
+      "row": 58,
+      "col": "NAME",
+      "key": "HONEYGAR",
+      "maxBytes": 60,
+      "en": "Honey-Garlic America's Cut",
+      "zh": "蜜汁蒜香美式厚切猪排"
+    },
+    {
+      "row": 59,
+      "col": "NAME",
+      "key": "ITALIANS",
+      "maxBytes": 60,
+      "en": "Italian Sausage Garden Skillet",
+      "zh": "意式香肠田园铁锅"
+    },
+    {
+      "row": 60,
+      "col": "NAME",
+      "key": "ROASTED2",
+      "maxBytes": 60,
+      "en": "Roasted Vegetable Lasagna",
+      "zh": "烤时蔬千层面"
+    },
+    {
+      "row": 61,
+      "col": "NAME",
+      "key": "FRIEDITA",
+      "maxBytes": 60,
+      "en": "Fried Italian Ravioli",
+      "zh": "酥炸意式方饺"
+    },
+    {
+      "row": 62,
+      "col": "NAME",
+      "key": "EASYPEPP",
+      "maxBytes": 60,
+      "en": "Gourmet Pizza",
+      "zh": "美食家披萨"
+    },
+    {
+      "row": 63,
+      "col": "NAME",
+      "key": "SMOKEDSA",
+      "maxBytes": 60,
+      "en": "Smoked Salmon Pizza",
+      "zh": "烟熏三文鱼披萨"
+    },
+    {
+      "row": 64,
+      "col": "NAME",
+      "key": "FISHBURG",
+      "maxBytes": 60,
+      "en": "Fish Burgers with Spicy Sauce",
+      "zh": "香辣酱鲜鱼汉堡"
+    },
+    {
+      "row": 65,
+      "col": "NAME",
+      "key": "GRILLEDS",
+      "maxBytes": 60,
+      "en": "Grilled Salmon Steak with Lemon Butter",
+      "zh": "柠檬黄油烤三文鱼排"
+    },
+    {
+      "row": 66,
+      "col": "NAME",
+      "key": "BAKEDBRO",
+      "maxBytes": 60,
+      "en": "Baked Broccoli with Macaroni and Cheese",
+      "zh": "奶酪焗西兰花通心粉"
+    },
+    {
+      "row": 67,
+      "col": "NAME",
+      "key": "CRUNCHYT",
+      "maxBytes": 60,
+      "en": "Crunchy Chicken Cutlets",
+      "zh": "脆皮鸡排"
+    },
+    {
+      "row": 68,
+      "col": "NAME",
+      "key": "ASPARAGU",
+      "maxBytes": 60,
+      "en": "Asparagus and Cheese Omelet",
+      "zh": "芦笋奶酪煎蛋卷"
+    },
+    {
+      "row": 69,
+      "col": "NAME",
+      "key": "GRILLEDV",
+      "maxBytes": 60,
+      "en": "Grilled Veal Chop with Bacon and Cheese",
+      "zh": "培根奶酪烤小牛肋排"
+    },
+    {
+      "row": 70,
+      "col": "NAME",
+      "key": "GRILLEDL",
+      "maxBytes": 60,
+      "en": "Grilled Lamb Chops with Mint",
+      "zh": "薄荷烤羊排"
+    },
+    {
+      "row": 71,
+      "col": "NAME",
+      "key": "CRISPYLA",
+      "maxBytes": 60,
+      "en": "Crispy Lamb Chops with Almond",
+      "zh": "杏仁脆皮羊排"
+    },
+    {
+      "row": 72,
+      "col": "NAME",
+      "key": "ROASTLER",
+      "maxBytes": 60,
+      "en": "Roast Leg of Rosemary Lamb",
+      "zh": "迷迭香烤羊腿"
+    },
+    {
+      "row": 73,
+      "col": "NAME",
+      "key": "LASAGNAF",
+      "maxBytes": 60,
+      "en": "Lasagna Florentine",
+      "zh": "佛罗伦萨菠菜千层面"
+    },
+    {
+      "row": 74,
+      "col": "NAME",
+      "key": "ROASTED3",
+      "maxBytes": 60,
+      "en": "Roasted Vegetable Pizza",
+      "zh": "烤时蔬披萨"
+    },
+    {
+      "row": 75,
+      "col": "NAME",
+      "key": "CREOFBRO",
+      "maxBytes": 60,
+      "en": "Cream of Broccoli Baked Potato",
+      "zh": "奶油西兰花烤土豆"
+    },
+    {
+      "row": 76,
+      "col": "NAME",
+      "key": "BRAISEDC",
+      "maxBytes": 60,
+      "en": "Braised Chicken with Shallots",
+      "zh": "红葱头焖鸡"
+    },
+    {
+      "row": 77,
+      "col": "NAME",
+      "key": "SLICEDST",
+      "maxBytes": 60,
+      "en": "Sliced Steak with Roasted-Corn",
+      "zh": "切片牛排配烤玉米"
+    },
+    {
+      "row": 78,
+      "col": "NAME",
+      "key": "STEAMEDC",
+      "maxBytes": 60,
+      "en": "Steamed Clams in Wine",
+      "zh": "葡萄酒蒸蛤蜊"
+    },
+    {
+      "row": 79,
+      "col": "NAME",
+      "key": "GRILLEDR",
+      "maxBytes": 60,
+      "en": "Grilled Shrimp with Roasted-Garlic Herb Sauce",
+      "zh": "炭烤鲜虾配烤蒜香草酱"
+    },
+    {
+      "row": 80,
+      "col": "NAME",
+      "key": "LOUISIAN",
+      "maxBytes": 60,
+      "en": "Louisiana Deviled Crab Cakes",
+      "zh": "路易斯安那香辣蟹饼"
+    },
+    {
+      "row": 81,
+      "col": "NAME",
+      "key": "CRISPYOV",
+      "maxBytes": 60,
+      "en": "Crispy Oven-Fried Cod",
+      "zh": "炉烤脆皮鳕鱼"
+    },
+    {
+      "row": 82,
+      "col": "NAME",
+      "key": "GRILLEDE",
+      "maxBytes": 60,
+      "en": "Grilled Eggplant and Mozzarella Sandwiches",
+      "zh": "烤茄子马苏里拉三明治"
+    },
+    {
+      "row": 83,
+      "col": "NAME",
+      "key": "CHICKENM",
+      "maxBytes": 60,
+      "en": "Chicken Marinated in Garlic",
+      "zh": "蒜香秘制腌鸡"
+    },
+    {
+      "row": 84,
+      "col": "NAME",
+      "key": "SWEETAND",
+      "maxBytes": 60,
+      "en": "Sweet and Smoky Back Ribs with BBQ Sauce",
+      "zh": "烟熏甜香烧烤猪肋排"
+    },
+    {
+      "row": 85,
+      "col": "NAME",
+      "key": "GRILLED2",
+      "maxBytes": 60,
+      "en": "Grilled Summer Lobster",
+      "zh": "夏日烤龙虾"
+    },
+    {
+      "row": 86,
+      "col": "NAME",
+      "key": "SPICYOVE",
+      "maxBytes": 60,
+      "en": "Spicy Oven Fried Chicken",
+      "zh": "香辣炉烤脆鸡"
+    },
+    {
+      "row": 87,
+      "col": "NAME",
+      "key": "BAKEDPOT",
+      "maxBytes": 60,
+      "en": "Baked Potatoes with Spiced Beef Chili",
+      "zh": "香辣牛肉酱烤土豆"
+    },
+    {
+      "row": 88,
+      "col": "NAME",
+      "key": "SALMONWE",
+      "maxBytes": 60,
+      "en": "Salmon Wellington",
+      "zh": "威灵顿三文鱼"
+    },
+    {
+      "row": 89,
+      "col": "NAME",
+      "key": "PASTAWIT",
+      "maxBytes": 60,
+      "en": "Pasta with Sausage, Eggplant and Basil",
+      "zh": "香肠茄子罗勒意面"
+    },
+    {
+      "row": 90,
+      "col": "NAME",
+      "key": "ROASTEDD",
+      "maxBytes": 60,
+      "en": "Roasted Double Veal Chops",
+      "zh": "香烤双厚小牛肋排"
+    },
+    {
+      "row": 91,
+      "col": "NAME",
+      "key": "EGGPLANT",
+      "maxBytes": 60,
+      "en": "Eggplant, Zucchini, Red Pepper and Parmesan Torte",
+      "zh": "茄子西葫芦红椒帕玛森咸派"
+    },
+    {
+      "row": 92,
+      "col": "NAME",
+      "key": "CREAMEDC",
+      "maxBytes": 60,
+      "en": "Creamed Chicken with Corn and Bacon over Polenta",
+      "zh": "玉米培根奶油鸡配意式玉米糊"
+    },
+    {
+      "row": 93,
+      "col": "NAME",
+      "key": "PENNEWIT",
+      "maxBytes": 60,
+      "en": "Penne with Wilted Arugula and Smoked Mozzarella",
+      "zh": "烟熏马苏里拉芝麻菜斜管面"
+    },
+    {
+      "row": 94,
+      "col": "NAME",
+      "key": "GOATCHEE",
+      "maxBytes": 60,
+      "en": "Arugula Ravioli with Tomato Pancetta Butter",
+      "zh": "芝麻菜方饺配番茄意式培根黄油"
+    },
+    {
+      "row": 95,
+      "col": "NAME",
+      "key": "BEEFTEND",
+      "maxBytes": 60,
+      "en": "Beef Tenderloin with Red-wine",
+      "zh": "红酒牛里脊"
+    },
+    {
+      "row": 96,
+      "col": "NAME",
+      "key": "CHICKENC",
+      "maxBytes": 60,
+      "en": "Chicken Crepes with Asparagus and Mushrooms",
+      "zh": "芦笋蘑菇鸡肉可丽饼"
+    },
+    {
+      "row": 97,
+      "col": "NAME",
+      "key": "CHICKENT",
+      "maxBytes": 60,
+      "en": "Chicken with Tarragon Vinegar Sauce",
+      "zh": "龙蒿醋汁嫩鸡"
+    },
+    {
+      "row": 98,
+      "col": "NAME",
+      "key": "TURKEYCH",
+      "maxBytes": 60,
+      "en": "Turkey, Chicken Liver and Mushroom Pate",
+      "zh": "火鸡鸡肝蘑菇肉酱"
+    },
+    {
+      "row": 99,
+      "col": "NAME",
+      "key": "GRILLEDP",
+      "maxBytes": 60,
+      "en": "Grilled Steaks with Mixed Green Salad",
+      "zh": "炭烤牛排配什锦绿叶沙拉"
+    },
+    {
+      "row": 100,
+      "col": "NAME",
+      "key": "GRATINNE",
+      "maxBytes": 60,
+      "en": "Gratineed Chicken in Cream Sauce",
+      "zh": "奶油酱焗鸡"
+    },
+    {
+      "row": 101,
+      "col": "NAME",
+      "key": "STEAMEDM",
+      "maxBytes": 60,
+      "en": "Steamed Mussels",
+      "zh": "清蒸青口贝"
+    },
+    {
+      "row": 102,
+      "col": "NAME",
+      "key": "CHICKENV",
+      "maxBytes": 60,
+      "en": "Chicken Vesuvio",
+      "zh": "维苏威烤鸡"
+    },
+    {
+      "row": 103,
+      "col": "NAME",
+      "key": "DUCKALOR",
+      "maxBytes": 60,
+      "en": "Duck A L'Orange",
+      "zh": "法式香橙鸭"
+    },
+    {
+      "row": 104,
+      "col": "NAME",
+      "key": "DUCKWITH",
+      "maxBytes": 60,
+      "en": "Duck with Honey",
+      "zh": "蜂蜜烤鸭"
+    },
+    {
+      "row": 105,
+      "col": "NAME",
+      "key": "BEEFDAUB",
+      "maxBytes": 60,
+      "en": "Beef Daube",
+      "zh": "普罗旺斯红酒炖牛肉"
+    },
+    {
+      "row": 106,
+      "col": "NAME",
+      "key": "STUFFEDP",
+      "maxBytes": 60,
+      "en": "Stuffed Peppers",
+      "zh": "香烤酿甜椒"
+    },
+    {
+      "row": 107,
+      "col": "NAME",
+      "key": "ROASTLEL",
+      "maxBytes": 60,
+      "en": "Roast Leg of Lamb with Potatoes and Onions",
+      "zh": "土豆洋葱烤羊腿"
+    },
+    {
+      "row": 108,
+      "col": "NAME",
+      "key": "PORKROAS",
+      "maxBytes": 60,
+      "en": "Pork Roast Tangerine",
+      "zh": "柑橘烤猪里脊"
+    },
+    {
+      "row": 109,
+      "col": "NAME",
+      "key": "CHIVESOM",
+      "maxBytes": 60,
+      "en": "Chives Omelet with Bacon",
+      "zh": "细香葱培根煎蛋卷"
+    },
+    {
+      "row": 110,
+      "col": "NAME",
+      "key": "DRIEDBEA",
+      "maxBytes": 60,
+      "en": "Dried Bean Casserole",
+      "zh": "法式炖豆砂锅"
+    },
+    {
+      "row": 111,
+      "col": "NAME",
+      "key": "LOBSTERT",
+      "maxBytes": 60,
+      "en": "Lobster Thermidor",
+      "zh": "热月焗龙虾"
+    },
+    {
+      "row": 112,
+      "col": "NAME",
+      "key": "QUAILSWI",
+      "maxBytes": 60,
+      "en": "Quails with Figs and Savoy Cabbage",
+      "zh": "无花果皱叶甘蓝烤鹌鹑"
+    },
+    {
+      "row": 113,
+      "col": "NAME",
+      "key": "SWEETBRE",
+      "maxBytes": 60,
+      "en": "Veal Chops with Capers",
+      "zh": "刺山柑小牛肋排"
+    },
+    {
+      "row": 114,
+      "col": "NAME",
+      "key": "FILLETOF",
+      "maxBytes": 60,
+      "en": "Fillet of Beef with Foie Gras and Truffles",
+      "zh": "鹅肝松露牛柳"
+    },
+    {
+      "row": 115,
+      "col": "NAME",
+      "key": "BRAISEDR",
+      "maxBytes": 60,
+      "en": "Braised Pork with Garganelli al Pettine",
+      "zh": "焖猪肉配意式梳纹管面"
+    },
+    {
+      "row": 116,
+      "col": "NAME",
+      "key": "ROSETTES",
+      "maxBytes": 60,
+      "en": "Rosettes of Lamb with Truffles",
+      "zh": "松露玫瑰羊柳"
+    },
+    {
+      "row": 117,
+      "col": "NAME",
+      "key": "PROVENCA",
+      "maxBytes": 60,
+      "en": "Provencal Rib Steak with Spring Vegetables",
+      "zh": "普罗旺斯肋眼牛排配春季时蔬"
+    },
+    {
+      "row": 118,
+      "col": "NAME",
+      "key": "STUFFEDL",
+      "maxBytes": 60,
+      "en": "Stuffed Lamb in a Potato Crust with Truffles",
+      "zh": "松露土豆酥皮酿羊肉"
+    },
+    {
+      "row": 119,
+      "col": "NAME",
+      "key": "DUCKWITC",
+      "maxBytes": 60,
+      "en": "Duck with Coriander",
+      "zh": "芫荽烤鸭"
+    },
+    {
+      "row": 120,
+      "col": "NAME",
+      "key": "SADDLEOF",
+      "maxBytes": 60,
+      "en": "Saddle of Lamb in Spiced Pastry",
+      "zh": "香料酥皮羊鞍排"
+    },
+    {
+      "row": 121,
+      "col": "NAME",
+      "key": "MUSCOVYD",
+      "maxBytes": 60,
+      "en": "Duckling with Lemon and Honey Sauce",
+      "zh": "柠檬蜂蜜汁嫩鸭"
+    },
+    {
+      "row": 122,
+      "col": "NAME",
+      "key": "DUCKLING",
+      "maxBytes": 60,
+      "en": "Duckling with Orange and Coriander Sauce",
+      "zh": "香橙芫荽汁嫩鸭"
+    },
+    {
+      "row": 123,
+      "col": "NAME",
+      "key": "CHICKENW",
+      "maxBytes": 60,
+      "en": "Chicken with Oyster Mushrooms",
+      "zh": "平菇烩鸡"
+    },
+    {
+      "row": 124,
+      "col": "NAME",
+      "key": "DUCKWITB",
+      "maxBytes": 60,
+      "en": "Duck with Balsamic Vinegar",
+      "zh": "意式黑醋烤鸭"
+    },
+    {
+      "row": 125,
+      "col": "NAME",
+      "key": "MIXEDCAS",
+      "maxBytes": 60,
+      "en": "Mixed Casserole of Pork",
+      "zh": "法式什锦猪肉砂锅"
+    },
+    {
+      "row": 126,
+      "col": "NAME",
+      "key": "MEDALLIO",
+      "maxBytes": 60,
+      "en": "Medallions of Veal with Foie Gras",
+      "zh": "鹅肝小牛柳圆排"
+    },
+    {
+      "row": 127,
+      "col": "NAME",
+      "key": "WARMOYST",
+      "maxBytes": 60,
+      "en": "Baked Oysters",
+      "zh": "焗烤生蚝"
+    },
+    {
+      "row": 128,
+      "col": "NAME",
+      "key": "LOCHFYNE",
+      "maxBytes": 60,
+      "en": "Mussels with Salmon Filling",
+      "zh": "三文鱼酿青口贝"
+    },
+    {
+      "row": 129,
+      "col": "NAME",
+      "key": "CRABMEAT",
+      "maxBytes": 60,
+      "en": "Crabmeat Crapiau with Cream",
+      "zh": "奶油蟹肉土豆煎饼"
+    },
+    {
+      "row": 130,
+      "col": "NAME",
+      "key": "PRAWNSWI",
+      "maxBytes": 60,
+      "en": "Prawns with Fried Snow Peas",
+      "zh": "脆炒荷兰豆大虾"
+    },
+    {
+      "row": 131,
+      "col": "NAME",
+      "key": "SALMONAN",
+      "maxBytes": 60,
+      "en": "Salmon with Caviar Cream",
+      "zh": "鱼子酱奶油三文鱼"
+    },
+    {
+      "row": 132,
+      "col": "NAME",
+      "key": "STUFFEDS",
+      "maxBytes": 60,
+      "en": "Stuffed Spider Crab",
+      "zh": "酿蜘蛛蟹"
+    },
+    {
+      "row": 133,
+      "col": "NAME",
+      "key": "DUCKSLIV",
+      "maxBytes": 60,
+      "en": "Duck's Liver Tart",
+      "zh": "鸭肝塔"
+    },
+    {
+      "row": 134,
+      "col": "NAME",
+      "key": "WHITEFIS",
+      "maxBytes": 60,
+      "en": "Whitefish Roe with Potato Cake",
+      "zh": "白鲑鱼籽配土豆饼"
+    },
+    {
+      "row": 135,
+      "col": "NAME",
+      "key": "COLDSPAG",
+      "maxBytes": 60,
+      "en": "Cold Spaghetti Salad",
+      "zh": "意式冷面沙拉"
+    },
+    {
+      "row": 136,
+      "col": "NAME",
+      "key": "GRILLEDT",
+      "maxBytes": 60,
+      "en": "Grilled Tuna Gazpacho",
+      "zh": "烤金枪鱼西班牙冷汤"
+    },
+    {
+      "row": 137,
+      "col": "NAME",
+      "key": "LANGOUST",
+      "maxBytes": 60,
+      "en": "Langoustines with Asparagus",
+      "zh": "芦笋海螯虾"
+    },
+    {
+      "row": 138,
+      "col": "NAME",
+      "key": "FRIEDDUC",
+      "maxBytes": 60,
+      "en": "Fried Duck Liver with Asparagus Tips",
+      "zh": "香煎鸭肝配芦笋尖"
+    },
+    {
+      "row": 139,
+      "col": "NAME",
+      "key": "OYSTERPL",
+      "maxBytes": 60,
+      "en": "Hot and Cold Oyster Platter",
+      "zh": "冷热双拼生蚝拼盘"
+    },
+    {
+      "row": 140,
+      "col": "NAME",
+      "key": "VEALANDB",
+      "maxBytes": 60,
+      "en": "Veal and Bacon Roulade",
+      "zh": "培根小牛肉卷"
+    },
+    {
+      "row": 141,
+      "col": "NAME",
+      "key": "CHEESSUN",
+      "maxBytes": 60,
+      "en": "Cheese and Sun-dried Tomato Tartines",
+      "zh": "奶酪番茄干开放吐司"
+    },
+    {
+      "row": 142,
+      "col": "NAME",
+      "key": "POACHEDS",
+      "maxBytes": 60,
+      "en": "Poached Salmon with Truffles and Shrimp",
+      "zh": "嫩煮三文鱼配松露鲜虾"
+    },
+    {
+      "row": 143,
+      "col": "NAME",
+      "key": "SEAREDMA",
+      "maxBytes": 60,
+      "en": "Seared Marinated Tuna with Black Olive Vinaigrette",
+      "zh": "黑橄榄油醋汁炙煎金枪鱼"
+    },
+    {
+      "row": 144,
+      "col": "NAME",
+      "key": "FRESHPAS",
+      "maxBytes": 60,
+      "en": "Fresh Pasta Tubes with Prawns",
+      "zh": "鲜制大虾意式管面"
+    },
+    {
+      "row": 145,
+      "col": "NAME",
+      "key": "RISOTTOW",
+      "maxBytes": 60,
+      "en": "Risotto with Zucchini and Mussel Ragout",
+      "zh": "青口贝西葫芦意式烩饭"
+    },
+    {
+      "row": 146,
+      "col": "NAME",
+      "key": "ARTICHOK",
+      "maxBytes": 60,
+      "en": "Artichoke Crepes with Langoustines",
+      "zh": "洋蓟小龙虾可丽饼"
+    },
+    {
+      "row": 147,
+      "col": "NAME",
+      "key": "RIBBONNO",
+      "maxBytes": 60,
+      "en": "Ribbon Pasta with Mussels and Zucchini",
+      "zh": "青口贝西葫芦意式宽面"
+    },
+    {
+      "row": 148,
+      "col": "NAME",
+      "key": "SMALLPOT",
+      "maxBytes": 60,
+      "en": "Small Potato Gnocchi with Mushrooms",
+      "zh": "蘑菇意式土豆小团子"
+    },
+    {
+      "row": 149,
+      "col": "NAME",
+      "key": "TAGLIOIN",
+      "maxBytes": 60,
+      "en": "Tagliarini with Artichokes and Shrimps",
+      "zh": "洋蓟鲜虾意式细扁面"
+    },
+    {
+      "row": 150,
+      "col": "NAME",
+      "key": "MACAINRA",
+      "maxBytes": 60,
+      "en": "Macaroni in Meat Sauce",
+      "zh": "肉酱通心粉"
+    },
+    {
+      "row": 151,
+      "col": "NAME",
+      "key": "SPAGARTI",
+      "maxBytes": 60,
+      "en": "Spaghetti with Artichokes",
+      "zh": "洋蓟意式细面"
+    },
+    {
+      "row": 152,
+      "col": "NAME",
+      "key": "LASAGNAW",
+      "maxBytes": 60,
+      "en": "Lasagna with Oregano and Pork",
+      "zh": "牛至猪肉千层面"
+    },
+    {
+      "row": 153,
+      "col": "NAME",
+      "key": "SPICYMAR",
+      "maxBytes": 60,
+      "en": "Spicy Marinated Mozzarella with Oregano and Capers",
+      "zh": "香辣牛至刺山柑腌马苏里拉"
+    },
+    {
+      "row": 154,
+      "col": "NAME",
+      "key": "GREENPEA",
+      "maxBytes": 60,
+      "en": "Green Pea Ravioli with Lemon Broth",
+      "zh": "青豌豆意式方饺配柠檬清汤"
+    },
+    {
+      "row": 155,
+      "col": "NAME",
+      "key": "MIXEDSEA",
+      "maxBytes": 60,
+      "en": "Mixed Seafood Salad",
+      "zh": "什锦海鲜沙拉"
+    },
+    {
+      "row": 156,
+      "col": "NAME",
+      "key": "ASPARAG2",
+      "maxBytes": 60,
+      "en": "Asparagus Salad with Oysters",
+      "zh": "生蚝芦笋沙拉"
+    },
+    {
+      "row": 157,
+      "col": "NAME",
+      "key": "GARDENSA",
+      "maxBytes": 60,
+      "en": "Garden Salad",
+      "zh": "田园沙拉"
+    },
+    {
+      "row": 158,
+      "col": "NAME",
+      "key": "SNOWPEAS",
+      "maxBytes": 60,
+      "en": "Snow Pea Salad",
+      "zh": "荷兰豆沙拉"
+    },
+    {
+      "row": 159,
+      "col": "NAME",
+      "key": "TURKEYSU",
+      "maxBytes": 60,
+      "en": "Turkey Super Salad",
+      "zh": "火鸡超级沙拉"
+    },
+    {
+      "row": 160,
+      "col": "NAME",
+      "key": "LEMONBLU",
+      "maxBytes": 60,
+      "en": "Lemon, Blueberry and Chicken Salad",
+      "zh": "柠檬蓝莓鸡肉沙拉"
+    },
+    {
+      "row": 161,
+      "col": "NAME",
+      "key": "COBBSALA",
+      "maxBytes": 60,
+      "en": "Cobb Salad",
+      "zh": "科布沙拉"
+    },
+    {
+      "row": 162,
+      "col": "NAME",
+      "key": "ITALIANC",
+      "maxBytes": 60,
+      "en": "Italian Celery Salad",
+      "zh": "意式西芹沙拉"
+    },
+    {
+      "row": 163,
+      "col": "NAME",
+      "key": "CARIBBEA",
+      "maxBytes": 60,
+      "en": "Caribbean Fruit Salad",
+      "zh": "加勒比水果沙拉"
+    },
+    {
+      "row": 164,
+      "col": "NAME",
+      "key": "CRABSALA",
+      "maxBytes": 60,
+      "en": "Crab Salad",
+      "zh": "蟹肉沙拉"
+    },
+    {
+      "row": 165,
+      "col": "NAME",
+      "key": "CAESARSA",
+      "maxBytes": 60,
+      "en": "Caesar Salad",
+      "zh": "凯撒沙拉"
+    },
+    {
+      "row": 166,
+      "col": "NAME",
+      "key": "MINESTRO",
+      "maxBytes": 60,
+      "en": "Minestrone",
+      "zh": "意式杂菜汤"
+    },
+    {
+      "row": 167,
+      "col": "NAME",
+      "key": "LOBSTERB",
+      "maxBytes": 60,
+      "en": "Lobster Bisque",
+      "zh": "法式龙虾浓汤"
+    },
+    {
+      "row": 168,
+      "col": "NAME",
+      "key": "SPICYTOM",
+      "maxBytes": 60,
+      "en": "Spicy Tomato and Corn Soup",
+      "zh": "香辣番茄玉米汤"
+    },
+    {
+      "row": 169,
+      "col": "NAME",
+      "key": "POTOTACR",
+      "maxBytes": 60,
+      "en": "Cream of Mushroom",
+      "zh": "奶油蘑菇浓汤"
+    },
+    {
+      "row": 170,
+      "col": "NAME",
+      "key": "CHICKENA",
+      "maxBytes": 60,
+      "en": "Chicken and Corn Soup",
+      "zh": "鸡肉玉米汤"
+    },
+    {
+      "row": 171,
+      "col": "NAME",
+      "key": "CREAMYPU",
+      "maxBytes": 60,
+      "en": "Creamy Pumpkin Soup",
+      "zh": "奶油南瓜浓汤"
+    },
+    {
+      "row": 172,
+      "col": "NAME",
+      "key": "CREAMYPO",
+      "maxBytes": 60,
+      "en": "Creamy Potato Soup",
+      "zh": "奶油土豆浓汤"
+    },
+    {
+      "row": 173,
+      "col": "NAME",
+      "key": "CREAMOFB",
+      "maxBytes": 60,
+      "en": "Cream of Broccoli Soup",
+      "zh": "奶油西兰花浓汤"
+    },
+    {
+      "row": 174,
+      "col": "NAME",
+      "key": "BROCCOLI",
+      "maxBytes": 60,
+      "en": "Broccoli and Cheese Soup",
+      "zh": "西兰花奶酪浓汤"
+    },
+    {
+      "row": 175,
+      "col": "NAME",
+      "key": "CHICKEN2",
+      "maxBytes": 60,
+      "en": "Chicken Noodle Soup",
+      "zh": "鸡肉面条汤"
+    },
+    {
+      "row": 176,
+      "col": "NAME",
+      "key": "NEWENGLA",
+      "maxBytes": 60,
+      "en": "New England Clam Chowder",
+      "zh": "新英格兰蛤蜊浓汤"
+    },
+    {
+      "row": 177,
+      "col": "NAME",
+      "key": "FRENCHON",
+      "maxBytes": 60,
+      "en": "French Onion Soup",
+      "zh": "法式洋葱汤"
+    },
+    {
+      "row": 178,
+      "col": "NAME",
+      "key": "TOMATOAN",
+      "maxBytes": 60,
+      "en": "Tomato and Celery-Infused Beef Consommé",
+      "zh": "番茄西芹牛肉清汤"
+    },
+    {
+      "row": 179,
+      "col": "NAME",
+      "key": "CREAMOFR",
+      "maxBytes": 60,
+      "en": "Cream of Red Bell Pepper Soup",
+      "zh": "奶油红甜椒浓汤"
+    },
+    {
+      "row": 180,
+      "col": "NAME",
+      "key": "VEGESOUP",
+      "maxBytes": 60,
+      "en": "Vegetable with Basil and Garlic Soup",
+      "zh": "罗勒蒜香蔬菜汤"
+    },
+    {
+      "row": 181,
+      "col": "NAME",
+      "key": "PEASOUPW",
+      "maxBytes": 60,
+      "en": "Pea Soup with Crème Fraîche",
+      "zh": "法式酸奶油豌豆汤"
+    },
+    {
+      "row": 182,
+      "col": "NAME",
+      "key": "CREMEOFA",
+      "maxBytes": 60,
+      "en": "Cream of Asparagus Soup",
+      "zh": "奶油芦笋浓汤"
+    },
+    {
+      "row": 183,
+      "col": "NAME",
+      "key": "FABIOSCR",
+      "maxBytes": 60,
+      "en": "Fabio's Creamless Creamy Squash Soup",
+      "zh": "法比奥无奶油绵密西葫芦汤"
+    },
+    {
+      "row": 184,
+      "col": "NAME",
+      "key": "TWICEBOI",
+      "maxBytes": 60,
+      "en": "Twice-boiled Vegetable Soup with White Beans",
+      "zh": "复煮白豆蔬菜汤"
+    },
+    {
+      "row": 185,
+      "col": "NAME",
+      "key": "FISHERMA",
+      "maxBytes": 60,
+      "en": "Fisherman's Soup",
+      "zh": "渔夫海鲜汤"
+    },
+    {
+      "row": 186,
+      "col": "NAME",
+      "key": "PASTAVEG",
+      "maxBytes": 60,
+      "en": "Pasta Vegetable Chowder",
+      "zh": "意面蔬菜浓汤"
+    }
+  ]
+}

@@ -1,0 +1,2851 @@
+{
+  "table": "INGRED",
+  "category": "core",
+  "columns": {
+    "NAME": {
+      "maxBytes": 24
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "ALMOND",
+      "maxBytes": 24,
+      "en": "Almond",
+      "zh": "杏仁"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "ALMONDEX",
+      "maxBytes": 24,
+      "en": "Almond extract",
+      "zh": "杏仁香精"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "ANCHOVY",
+      "maxBytes": 24,
+      "en": "Anchovy",
+      "zh": "鳀鱼"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "APPLE",
+      "maxBytes": 24,
+      "en": "Apple",
+      "zh": "苹果"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "APPLEJUC",
+      "maxBytes": 24,
+      "en": "Apple juice",
+      "zh": "苹果汁"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "APTNECTR",
+      "maxBytes": 24,
+      "en": "Apricot nectar",
+      "zh": "杏子浓汁"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "APRICOT",
+      "maxBytes": 24,
+      "en": "Apricot",
+      "zh": "杏子"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "ARTICHOK",
+      "maxBytes": 24,
+      "en": "Artichoke",
+      "zh": "洋蓟"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "ARUGULA",
+      "maxBytes": 24,
+      "en": "Arugula",
+      "zh": "芝麻菜"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "ASPARAGU",
+      "maxBytes": 24,
+      "en": "Asparagus",
+      "zh": "芦笋"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "AVOCADO",
+      "maxBytes": 24,
+      "en": "Avocado",
+      "zh": "牛油果"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "BACON",
+      "maxBytes": 24,
+      "en": "Bacon",
+      "zh": "培根"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "BACONRAS",
+      "maxBytes": 24,
+      "en": "Bacon rasher",
+      "zh": "培根片"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "BAKINGPO",
+      "maxBytes": 24,
+      "en": "Baking powder",
+      "zh": "泡打粉"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "BALSAMIC",
+      "maxBytes": 24,
+      "en": "Balsamic vinegar",
+      "zh": "意式黑醋"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "BANANA",
+      "maxBytes": 24,
+      "en": "Banana",
+      "zh": "香蕉"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "BANANAL",
+      "maxBytes": 24,
+      "en": "Banana Liquer",
+      "zh": "香蕉利口酒"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "BASIL",
+      "maxBytes": 24,
+      "en": "Basil",
+      "zh": "罗勒"
+    },
+    {
+      "row": 18,
+      "col": "NAME",
+      "key": "BAYLEAVE",
+      "maxBytes": 24,
+      "en": "Bay leaves",
+      "zh": "月桂叶"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "BBQSAUCE",
+      "maxBytes": 24,
+      "en": "BBQ sauce",
+      "zh": "烧烤酱"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "BEAN",
+      "maxBytes": 24,
+      "en": "Bean",
+      "zh": "豆子"
+    },
+    {
+      "row": 21,
+      "col": "NAME",
+      "key": "BEEF",
+      "maxBytes": 24,
+      "en": "Beef",
+      "zh": "牛肉"
+    },
+    {
+      "row": 22,
+      "col": "NAME",
+      "key": "BEEFSTOC",
+      "maxBytes": 24,
+      "en": "Beef stock",
+      "zh": "牛肉高汤"
+    },
+    {
+      "row": 23,
+      "col": "NAME",
+      "key": "BEEFTEND",
+      "maxBytes": 24,
+      "en": "Beef tenderloin",
+      "zh": "牛里脊"
+    },
+    {
+      "row": 24,
+      "col": "NAME",
+      "key": "BEER",
+      "maxBytes": 24,
+      "en": "Beer",
+      "zh": "啤酒"
+    },
+    {
+      "row": 25,
+      "col": "NAME",
+      "key": "BLACKOLI",
+      "maxBytes": 24,
+      "en": "Black olive",
+      "zh": "黑橄榄"
+    },
+    {
+      "row": 26,
+      "col": "NAME",
+      "key": "BLACKPEP",
+      "maxBytes": 24,
+      "en": "Black pepper",
+      "zh": "黑胡椒"
+    },
+    {
+      "row": 27,
+      "col": "NAME",
+      "key": "BLACKPE1",
+      "maxBytes": 24,
+      "en": "Black peppercorn",
+      "zh": "黑胡椒粒"
+    },
+    {
+      "row": 28,
+      "col": "NAME",
+      "key": "BLDSAU",
+      "maxBytes": 24,
+      "en": "Blood sausage",
+      "zh": "血肠"
+    },
+    {
+      "row": 29,
+      "col": "NAME",
+      "key": "BLUEBERR",
+      "maxBytes": 24,
+      "en": "Blueberries",
+      "zh": "蓝莓"
+    },
+    {
+      "row": 30,
+      "col": "NAME",
+      "key": "BLUEBYOG",
+      "maxBytes": 24,
+      "en": "Blueberry yogurt",
+      "zh": "蓝莓酸奶"
+    },
+    {
+      "row": 31,
+      "col": "NAME",
+      "key": "BRANDY",
+      "maxBytes": 24,
+      "en": "Brandy",
+      "zh": "白兰地"
+    },
+    {
+      "row": 32,
+      "col": "NAME",
+      "key": "BREADCRU",
+      "maxBytes": 24,
+      "en": "Bread crumbs",
+      "zh": "面包糠"
+    },
+    {
+      "row": 33,
+      "col": "NAME",
+      "key": "BREAD",
+      "maxBytes": 24,
+      "en": "Bread",
+      "zh": "面包"
+    },
+    {
+      "row": 34,
+      "col": "NAME",
+      "key": "BROCCOLI",
+      "maxBytes": 24,
+      "en": "Broccoli",
+      "zh": "西兰花"
+    },
+    {
+      "row": 35,
+      "col": "NAME",
+      "key": "BROWNRSY",
+      "maxBytes": 24,
+      "en": "Brown rice syrup",
+      "zh": "糙米糖浆"
+    },
+    {
+      "row": 36,
+      "col": "NAME",
+      "key": "BROWNSUG",
+      "maxBytes": 24,
+      "en": "Brown sugar",
+      "zh": "红糖"
+    },
+    {
+      "row": 37,
+      "col": "NAME",
+      "key": "BUTTER",
+      "maxBytes": 24,
+      "en": "Butter",
+      "zh": "黄油"
+    },
+    {
+      "row": 38,
+      "col": "NAME",
+      "key": "CABBAGE",
+      "maxBytes": 24,
+      "en": "Cabbage",
+      "zh": "卷心菜"
+    },
+    {
+      "row": 39,
+      "col": "NAME",
+      "key": "CANDCANE",
+      "maxBytes": 24,
+      "en": "Candy cane",
+      "zh": "拐杖糖"
+    },
+    {
+      "row": 40,
+      "col": "NAME",
+      "key": "CANTALPE",
+      "maxBytes": 24,
+      "en": "Cantaloupe",
+      "zh": "哈密瓜"
+    },
+    {
+      "row": 41,
+      "col": "NAME",
+      "key": "CAPER",
+      "maxBytes": 24,
+      "en": "Caper",
+      "zh": "刺山柑"
+    },
+    {
+      "row": 42,
+      "col": "NAME",
+      "key": "CARASACE",
+      "maxBytes": 24,
+      "en": "Caramel sauce",
+      "zh": "焦糖酱"
+    },
+    {
+      "row": 43,
+      "col": "NAME",
+      "key": "CARATOPG",
+      "maxBytes": 24,
+      "en": "Caramel topping",
+      "zh": "焦糖淋酱"
+    },
+    {
+      "row": 44,
+      "col": "NAME",
+      "key": "CARASEED",
+      "maxBytes": 24,
+      "en": "Caraway seed",
+      "zh": "葛缕子"
+    },
+    {
+      "row": 45,
+      "col": "NAME",
+      "key": "CARDPODS",
+      "maxBytes": 24,
+      "en": "Cardomom pods",
+      "zh": "小豆蔻荚"
+    },
+    {
+      "row": 46,
+      "col": "NAME",
+      "key": "CARROT",
+      "maxBytes": 24,
+      "en": "Carrot",
+      "zh": "胡萝卜"
+    },
+    {
+      "row": 47,
+      "col": "NAME",
+      "key": "CASING",
+      "maxBytes": 24,
+      "en": "Casing",
+      "zh": "肠衣"
+    },
+    {
+      "row": 48,
+      "col": "NAME",
+      "key": "CAUFLOWR",
+      "maxBytes": 24,
+      "en": "Cauliflower",
+      "zh": "花椰菜"
+    },
+    {
+      "row": 49,
+      "col": "NAME",
+      "key": "CAVIAR",
+      "maxBytes": 24,
+      "en": "Caviar",
+      "zh": "鱼子酱"
+    },
+    {
+      "row": 50,
+      "col": "NAME",
+      "key": "CAYENNE",
+      "maxBytes": 24,
+      "en": "Cayenne",
+      "zh": "卡宴辣椒粉"
+    },
+    {
+      "row": 51,
+      "col": "NAME",
+      "key": "CELERY",
+      "maxBytes": 24,
+      "en": "Celery",
+      "zh": "西芹"
+    },
+    {
+      "row": 52,
+      "col": "NAME",
+      "key": "CHAMMILE",
+      "maxBytes": 24,
+      "en": "Chamomile",
+      "zh": "洋甘菊"
+    },
+    {
+      "row": 53,
+      "col": "NAME",
+      "key": "CHANELLE",
+      "maxBytes": 24,
+      "en": "Chanterelle",
+      "zh": "鸡油菌"
+    },
+    {
+      "row": 54,
+      "col": "NAME",
+      "key": "CHERRY",
+      "maxBytes": 24,
+      "en": "Cheery",
+      "zh": "樱桃"
+    },
+    {
+      "row": 55,
+      "col": "NAME",
+      "key": "CHEESE",
+      "maxBytes": 24,
+      "en": "Cheese",
+      "zh": "奶酪"
+    },
+    {
+      "row": 56,
+      "col": "NAME",
+      "key": "CHEESEBL",
+      "maxBytes": 24,
+      "en": "Cheese, blue",
+      "zh": "蓝纹奶酪"
+    },
+    {
+      "row": 57,
+      "col": "NAME",
+      "key": "CHEESECH",
+      "maxBytes": 24,
+      "en": "Cheese, cheddar",
+      "zh": "切达奶酪"
+    },
+    {
+      "row": 58,
+      "col": "NAME",
+      "key": "CHEESEFE",
+      "maxBytes": 24,
+      "en": "Cheese, feta",
+      "zh": "菲达奶酪"
+    },
+    {
+      "row": 59,
+      "col": "NAME",
+      "key": "CHEESEMO",
+      "maxBytes": 24,
+      "en": "Cheese, mozzarella",
+      "zh": "马苏里拉奶酪"
+    },
+    {
+      "row": 60,
+      "col": "NAME",
+      "key": "CHEESEPA",
+      "maxBytes": 24,
+      "en": "Cheese, parmesan",
+      "zh": "帕玛森奶酪"
+    },
+    {
+      "row": 61,
+      "col": "NAME",
+      "key": "CHEESERI",
+      "maxBytes": 24,
+      "en": "Cheese, ricotta",
+      "zh": "里科塔奶酪"
+    },
+    {
+      "row": 62,
+      "col": "NAME",
+      "key": "CHEESESW",
+      "maxBytes": 24,
+      "en": "Cheese, Swiss",
+      "zh": "瑞士奶酪"
+    },
+    {
+      "row": 63,
+      "col": "NAME",
+      "key": "CHERRYTO",
+      "maxBytes": 24,
+      "en": "Cherry tomato",
+      "zh": "樱桃番茄"
+    },
+    {
+      "row": 64,
+      "col": "NAME",
+      "key": "CHERVIL",
+      "maxBytes": 24,
+      "en": "Chervil",
+      "zh": "细叶芹"
+    },
+    {
+      "row": 65,
+      "col": "NAME",
+      "key": "CHICKEN",
+      "maxBytes": 24,
+      "en": "Chicken",
+      "zh": "鸡肉"
+    },
+    {
+      "row": 66,
+      "col": "NAME",
+      "key": "CHICKENB",
+      "maxBytes": 24,
+      "en": "Chicken breast",
+      "zh": "鸡胸肉"
+    },
+    {
+      "row": 67,
+      "col": "NAME",
+      "key": "CHICKEN1",
+      "maxBytes": 24,
+      "en": "Chicken broth",
+      "zh": "鸡汤"
+    },
+    {
+      "row": 68,
+      "col": "NAME",
+      "key": "CHICKENL",
+      "maxBytes": 24,
+      "en": "Chicken liver",
+      "zh": "鸡肝"
+    },
+    {
+      "row": 69,
+      "col": "NAME",
+      "key": "CHICKRJU",
+      "maxBytes": 24,
+      "en": "Chicken roasting juices",
+      "zh": "烤鸡肉汁"
+    },
+    {
+      "row": 70,
+      "col": "NAME",
+      "key": "CHICKSTK",
+      "maxBytes": 24,
+      "en": "Chicken stock",
+      "zh": "鸡高汤"
+    },
+    {
+      "row": 71,
+      "col": "NAME",
+      "key": "CHICORY",
+      "maxBytes": 24,
+      "en": "Chicory",
+      "zh": "菊苣"
+    },
+    {
+      "row": 72,
+      "col": "NAME",
+      "key": "CHILIPOW",
+      "maxBytes": 24,
+      "en": "Chili powder",
+      "zh": "辣椒粉"
+    },
+    {
+      "row": 73,
+      "col": "NAME",
+      "key": "CHIVES",
+      "maxBytes": 24,
+      "en": "Chives",
+      "zh": "细香葱"
+    },
+    {
+      "row": 74,
+      "col": "NAME",
+      "key": "CHOCOLAT",
+      "maxBytes": 24,
+      "en": "Chocolate",
+      "zh": "巧克力"
+    },
+    {
+      "row": 75,
+      "col": "NAME",
+      "key": "CHOCOCKS",
+      "maxBytes": 24,
+      "en": "Chocolate cream cookies",
+      "zh": "巧克力夹心饼干"
+    },
+    {
+      "row": 76,
+      "col": "NAME",
+      "key": "CHOCOICE",
+      "maxBytes": 24,
+      "en": "Chocolate ice cream",
+      "zh": "巧克力冰淇淋"
+    },
+    {
+      "row": 77,
+      "col": "NAME",
+      "key": "CHOCOSYP",
+      "maxBytes": 24,
+      "en": "Chocolate syrup",
+      "zh": "巧克力糖浆"
+    },
+    {
+      "row": 78,
+      "col": "NAME",
+      "key": "CHOCOLA1",
+      "maxBytes": 24,
+      "en": "Chocolate wafer cookies",
+      "zh": "巧克力威化饼干"
+    },
+    {
+      "row": 79,
+      "col": "NAME",
+      "key": "CILANTRO",
+      "maxBytes": 24,
+      "en": "Cilantro",
+      "zh": "香菜"
+    },
+    {
+      "row": 80,
+      "col": "NAME",
+      "key": "CINNAMON",
+      "maxBytes": 24,
+      "en": "Cinnamon",
+      "zh": "肉桂"
+    },
+    {
+      "row": 81,
+      "col": "NAME",
+      "key": "CINNMSTK",
+      "maxBytes": 24,
+      "en": "Cinnamon stick",
+      "zh": "肉桂棒"
+    },
+    {
+      "row": 82,
+      "col": "NAME",
+      "key": "CLAM",
+      "maxBytes": 24,
+      "en": "Clam",
+      "zh": "蛤蜊"
+    },
+    {
+      "row": 83,
+      "col": "NAME",
+      "key": "CLAY",
+      "maxBytes": 24,
+      "en": "Clay",
+      "zh": "烹饪陶泥"
+    },
+    {
+      "row": 84,
+      "col": "NAME",
+      "key": "CLOVE",
+      "maxBytes": 24,
+      "en": "Clove",
+      "zh": "丁香"
+    },
+    {
+      "row": 85,
+      "col": "NAME",
+      "key": "CLUBSODA",
+      "maxBytes": 24,
+      "en": "Club soda",
+      "zh": "气泡苏打水"
+    },
+    {
+      "row": 86,
+      "col": "NAME",
+      "key": "COCOAPOW",
+      "maxBytes": 24,
+      "en": "Cocoa powder",
+      "zh": "可可粉"
+    },
+    {
+      "row": 87,
+      "col": "NAME",
+      "key": "COCONUT",
+      "maxBytes": 24,
+      "en": "Coconut",
+      "zh": "椰子"
+    },
+    {
+      "row": 88,
+      "col": "NAME",
+      "key": "COCOCM",
+      "maxBytes": 24,
+      "en": "Coconut crème",
+      "zh": "椰浆"
+    },
+    {
+      "row": 89,
+      "col": "NAME",
+      "key": "COFFBEAN",
+      "maxBytes": 24,
+      "en": "Coffee beans",
+      "zh": "咖啡豆"
+    },
+    {
+      "row": 90,
+      "col": "NAME",
+      "key": "COFFEEIC",
+      "maxBytes": 24,
+      "en": "Coffee ice-cream",
+      "zh": "咖啡冰淇淋"
+    },
+    {
+      "row": 91,
+      "col": "NAME",
+      "key": "COGNAC",
+      "maxBytes": 24,
+      "en": "Cognac",
+      "zh": "干邑白兰地"
+    },
+    {
+      "row": 92,
+      "col": "NAME",
+      "key": "COINTREU",
+      "maxBytes": 24,
+      "en": "Cointreau",
+      "zh": "君度橙酒"
+    },
+    {
+      "row": 93,
+      "col": "NAME",
+      "key": "CONDMILK",
+      "maxBytes": 24,
+      "en": "Condensed milk",
+      "zh": "炼乳"
+    },
+    {
+      "row": 94,
+      "col": "NAME",
+      "key": "COOKIE",
+      "maxBytes": 24,
+      "en": "Cookie",
+      "zh": "曲奇"
+    },
+    {
+      "row": 95,
+      "col": "NAME",
+      "key": "CORIANDE",
+      "maxBytes": 24,
+      "en": "Coriander seed",
+      "zh": "香菜籽"
+    },
+    {
+      "row": 96,
+      "col": "NAME",
+      "key": "CORN",
+      "maxBytes": 24,
+      "en": "Corn",
+      "zh": "玉米"
+    },
+    {
+      "row": 97,
+      "col": "NAME",
+      "key": "CORNSTAR",
+      "maxBytes": 24,
+      "en": "Cornstarch",
+      "zh": "玉米淀粉"
+    },
+    {
+      "row": 98,
+      "col": "NAME",
+      "key": "COWTONGU",
+      "maxBytes": 24,
+      "en": "Cow tongue",
+      "zh": "牛舌"
+    },
+    {
+      "row": 99,
+      "col": "NAME",
+      "key": "CREMEFRA",
+      "maxBytes": 24,
+      "en": "Crème fraiche",
+      "zh": "法式酸奶油"
+    },
+    {
+      "row": 100,
+      "col": "NAME",
+      "key": "CRAB",
+      "maxBytes": 24,
+      "en": "Crab",
+      "zh": "螃蟹"
+    },
+    {
+      "row": 101,
+      "col": "NAME",
+      "key": "CRANBERY",
+      "maxBytes": 24,
+      "en": "Cranberry",
+      "zh": "蔓越莓"
+    },
+    {
+      "row": 102,
+      "col": "NAME",
+      "key": "CRAYFISH",
+      "maxBytes": 24,
+      "en": "Crayfish",
+      "zh": "小龙虾"
+    },
+    {
+      "row": 103,
+      "col": "NAME",
+      "key": "CREAMHEA",
+      "maxBytes": 24,
+      "en": "Cream, heavy",
+      "zh": "浓鲜奶油"
+    },
+    {
+      "row": 104,
+      "col": "NAME",
+      "key": "CREAMLGT",
+      "maxBytes": 24,
+      "en": "Cream, light",
+      "zh": "低脂鲜奶油"
+    },
+    {
+      "row": 105,
+      "col": "NAME",
+      "key": "CREAMSOU",
+      "maxBytes": 24,
+      "en": "Cream, sour",
+      "zh": "酸奶油"
+    },
+    {
+      "row": 106,
+      "col": "NAME",
+      "key": "CREAMWHI",
+      "maxBytes": 24,
+      "en": "Cream, whipped",
+      "zh": "鲜奶油"
+    },
+    {
+      "row": 107,
+      "col": "NAME",
+      "key": "CUCUMBER",
+      "maxBytes": 24,
+      "en": "Cucumber",
+      "zh": "黄瓜"
+    },
+    {
+      "row": 108,
+      "col": "NAME",
+      "key": "CUMINSEE",
+      "maxBytes": 24,
+      "en": "Cumin seed",
+      "zh": "孜然籽"
+    },
+    {
+      "row": 109,
+      "col": "NAME",
+      "key": "DAIREGGG",
+      "maxBytes": 24,
+      "en": "Dairy eggnog",
+      "zh": "鲜蛋奶"
+    },
+    {
+      "row": 110,
+      "col": "NAME",
+      "key": "DARTLEAF",
+      "maxBytes": 24,
+      "en": "Darjeeling tea leaves",
+      "zh": "大吉岭茶叶"
+    },
+    {
+      "row": 111,
+      "col": "NAME",
+      "key": "DAKCMCOA",
+      "maxBytes": 24,
+      "en": "Dark cream de cocoa",
+      "zh": "黑可可利口酒"
+    },
+    {
+      "row": 112,
+      "col": "NAME",
+      "key": "DFCFBEAN",
+      "maxBytes": 24,
+      "en": "Decaf coffee beans",
+      "zh": "低因咖啡豆"
+    },
+    {
+      "row": 113,
+      "col": "NAME",
+      "key": "DFEGLEAF",
+      "maxBytes": 24,
+      "en": "Decaf earl grey leaves",
+      "zh": "低因伯爵茶叶"
+    },
+    {
+      "row": 114,
+      "col": "NAME",
+      "key": "DILL",
+      "maxBytes": 24,
+      "en": "Dill",
+      "zh": "莳萝"
+    },
+    {
+      "row": 115,
+      "col": "NAME",
+      "key": "DUCKBREA",
+      "maxBytes": 24,
+      "en": "Duck breast",
+      "zh": "鸭胸肉"
+    },
+    {
+      "row": 116,
+      "col": "NAME",
+      "key": "DUCKFOGR",
+      "maxBytes": 24,
+      "en": "Duck's foie gras",
+      "zh": "肥鸭肝"
+    },
+    {
+      "row": 117,
+      "col": "NAME",
+      "key": "DUCKSLIV",
+      "maxBytes": 24,
+      "en": "Duck's liver",
+      "zh": "鸭肝"
+    },
+    {
+      "row": 118,
+      "col": "NAME",
+      "key": "DUCKLING",
+      "maxBytes": 24,
+      "en": "Duckling",
+      "zh": "嫩鸭"
+    },
+    {
+      "row": 119,
+      "col": "NAME",
+      "key": "EAGYLEAF",
+      "maxBytes": 24,
+      "en": "Earl grey leaves",
+      "zh": "伯爵茶叶"
+    },
+    {
+      "row": 120,
+      "col": "NAME",
+      "key": "EGG",
+      "maxBytes": 24,
+      "en": "Egg",
+      "zh": "鸡蛋"
+    },
+    {
+      "row": 121,
+      "col": "NAME",
+      "key": "EGGWHITE",
+      "maxBytes": 24,
+      "en": "Egg whites",
+      "zh": "蛋白"
+    },
+    {
+      "row": 122,
+      "col": "NAME",
+      "key": "EGGYOLK",
+      "maxBytes": 24,
+      "en": "Egg yolk",
+      "zh": "蛋黄"
+    },
+    {
+      "row": 123,
+      "col": "NAME",
+      "key": "EGGPLANT",
+      "maxBytes": 24,
+      "en": "Eggplant",
+      "zh": "茄子"
+    },
+    {
+      "row": 124,
+      "col": "NAME",
+      "key": "ENGBFLAF",
+      "maxBytes": 24,
+      "en": "English breakfast leaves",
+      "zh": "英式早餐茶叶"
+    },
+    {
+      "row": 125,
+      "col": "NAME",
+      "key": "FIG",
+      "maxBytes": 24,
+      "en": "Fig",
+      "zh": "无花果"
+    },
+    {
+      "row": 126,
+      "col": "NAME",
+      "key": "FISHBROT",
+      "maxBytes": 24,
+      "en": "Fish broth",
+      "zh": "鱼汤"
+    },
+    {
+      "row": 127,
+      "col": "NAME",
+      "key": "FISHSTOC",
+      "maxBytes": 24,
+      "en": "Fish stock",
+      "zh": "鱼高汤"
+    },
+    {
+      "row": 128,
+      "col": "NAME",
+      "key": "FLOUR",
+      "maxBytes": 24,
+      "en": "Flour",
+      "zh": "面粉"
+    },
+    {
+      "row": 129,
+      "col": "NAME",
+      "key": "FOESGRAS",
+      "maxBytes": 24,
+      "en": "Foie gras",
+      "zh": "法式鹅肝"
+    },
+    {
+      "row": 130,
+      "col": "NAME",
+      "key": "FOODCOLR",
+      "maxBytes": 24,
+      "en": "Food coloring",
+      "zh": "食用色素"
+    },
+    {
+      "row": 131,
+      "col": "NAME",
+      "key": "FRENCHBR",
+      "maxBytes": 24,
+      "en": "French bread",
+      "zh": "法式面包"
+    },
+    {
+      "row": 132,
+      "col": "NAME",
+      "key": "FUDESACE",
+      "maxBytes": 24,
+      "en": "Fudge sauce",
+      "zh": "浓巧克力酱"
+    },
+    {
+      "row": 133,
+      "col": "NAME",
+      "key": "GARLICCL",
+      "maxBytes": 24,
+      "en": "Garlic clove",
+      "zh": "蒜瓣"
+    },
+    {
+      "row": 134,
+      "col": "NAME",
+      "key": "GARLICPO",
+      "maxBytes": 24,
+      "en": "Garlic powder",
+      "zh": "大蒜粉"
+    },
+    {
+      "row": 135,
+      "col": "NAME",
+      "key": "GELATIN",
+      "maxBytes": 24,
+      "en": "Gelatin",
+      "zh": "吉利丁"
+    },
+    {
+      "row": 136,
+      "col": "NAME",
+      "key": "GNEROTCU",
+      "maxBytes": 24,
+      "en": "Ginerroot (crushed)",
+      "zh": "姜蓉"
+    },
+    {
+      "row": 137,
+      "col": "NAME",
+      "key": "GINGER",
+      "maxBytes": 24,
+      "en": "Ginger",
+      "zh": "生姜"
+    },
+    {
+      "row": 138,
+      "col": "NAME",
+      "key": "GINGEALE",
+      "maxBytes": 24,
+      "en": "Ginger ale",
+      "zh": "姜汁汽水"
+    },
+    {
+      "row": 139,
+      "col": "NAME",
+      "key": "GOSELIVE",
+      "maxBytes": 24,
+      "en": "Goose liver",
+      "zh": "鹅肝"
+    },
+    {
+      "row": 140,
+      "col": "NAME",
+      "key": "GRANDMAR",
+      "maxBytes": 24,
+      "en": "Grand Marnier",
+      "zh": "柑曼怡橙酒"
+    },
+    {
+      "row": 141,
+      "col": "NAME",
+      "key": "GRAPE",
+      "maxBytes": 24,
+      "en": "Grape",
+      "zh": "葡萄"
+    },
+    {
+      "row": 142,
+      "col": "NAME",
+      "key": "GRAPEFRU",
+      "maxBytes": 24,
+      "en": "Grapefruit",
+      "zh": "西柚"
+    },
+    {
+      "row": 143,
+      "col": "NAME",
+      "key": "GTDASPIE",
+      "maxBytes": 24,
+      "en": "Grated allspice",
+      "zh": "多香果粉"
+    },
+    {
+      "row": 144,
+      "col": "NAME",
+      "key": "GTDCHOCO",
+      "maxBytes": 24,
+      "en": "Grated chocolate",
+      "zh": "巧克力碎"
+    },
+    {
+      "row": 145,
+      "col": "NAME",
+      "key": "GTDOPEEL",
+      "maxBytes": 24,
+      "en": "Grated orange peel",
+      "zh": "橙皮屑"
+    },
+    {
+      "row": 146,
+      "col": "NAME",
+      "key": "GREENBEA",
+      "maxBytes": 24,
+      "en": "Green bean",
+      "zh": "四季豆"
+    },
+    {
+      "row": 147,
+      "col": "NAME",
+      "key": "GREENOAK",
+      "maxBytes": 24,
+      "en": "Green oak-leaf lettuce",
+      "zh": "绿橡叶生菜"
+    },
+    {
+      "row": 148,
+      "col": "NAME",
+      "key": "GREENPEA",
+      "maxBytes": 24,
+      "en": "Green pea",
+      "zh": "青豌豆"
+    },
+    {
+      "row": 149,
+      "col": "NAME",
+      "key": "GREENPEP",
+      "maxBytes": 24,
+      "en": "Green pepper",
+      "zh": "青椒"
+    },
+    {
+      "row": 150,
+      "col": "NAME",
+      "key": "GREENPE1",
+      "maxBytes": 24,
+      "en": "Green peppercorn",
+      "zh": "青胡椒粒"
+    },
+    {
+      "row": 151,
+      "col": "NAME",
+      "key": "GRENDINE",
+      "maxBytes": 24,
+      "en": "Grenadine",
+      "zh": "红石榴糖浆"
+    },
+    {
+      "row": 152,
+      "col": "NAME",
+      "key": "GNDCHICY",
+      "maxBytes": 24,
+      "en": "Ground chicory",
+      "zh": "菊苣粉"
+    },
+    {
+      "row": 153,
+      "col": "NAME",
+      "key": "GNDCINMO",
+      "maxBytes": 24,
+      "en": "Ground cinnamon",
+      "zh": "肉桂粉"
+    },
+    {
+      "row": 154,
+      "col": "NAME",
+      "key": "GNDNTMEG",
+      "maxBytes": 24,
+      "en": "Ground nutmeg",
+      "zh": "肉豆蔻粉"
+    },
+    {
+      "row": 155,
+      "col": "NAME",
+      "key": "GUINFOWL",
+      "maxBytes": 24,
+      "en": "Guinea fowl",
+      "zh": "珍珠鸡"
+    },
+    {
+      "row": 156,
+      "col": "NAME",
+      "key": "HAM",
+      "maxBytes": 24,
+      "en": "Ham",
+      "zh": "火腿"
+    },
+    {
+      "row": 157,
+      "col": "NAME",
+      "key": "HAZELIQR",
+      "maxBytes": 24,
+      "en": "Hazelnut liquer",
+      "zh": "榛子利口酒"
+    },
+    {
+      "row": 158,
+      "col": "NAME",
+      "key": "HAZELNUT",
+      "maxBytes": 24,
+      "en": "Hazelnut",
+      "zh": "榛子"
+    },
+    {
+      "row": 159,
+      "col": "NAME",
+      "key": "HONEY",
+      "maxBytes": 24,
+      "en": "Honey",
+      "zh": "蜂蜜"
+    },
+    {
+      "row": 160,
+      "col": "NAME",
+      "key": "HORSERAD",
+      "maxBytes": 24,
+      "en": "Horseradish",
+      "zh": "辣根"
+    },
+    {
+      "row": 161,
+      "col": "NAME",
+      "key": "HOTCHOLE",
+      "maxBytes": 24,
+      "en": "Hot chocolate",
+      "zh": "热巧克力"
+    },
+    {
+      "row": 162,
+      "col": "NAME",
+      "key": "IRCMLQR",
+      "maxBytes": 24,
+      "en": "Irish cream liquer",
+      "zh": "爱尔兰奶油利口酒"
+    },
+    {
+      "row": 163,
+      "col": "NAME",
+      "key": "IRCMSYP",
+      "maxBytes": 24,
+      "en": "Irish cream syrup",
+      "zh": "爱尔兰奶油糖浆"
+    },
+    {
+      "row": 164,
+      "col": "NAME",
+      "key": "IRWHSKY",
+      "maxBytes": 24,
+      "en": "Irish whiskey",
+      "zh": "爱尔兰威士忌"
+    },
+    {
+      "row": 165,
+      "col": "NAME",
+      "key": "ITALIANS",
+      "maxBytes": 24,
+      "en": "Italian sausage",
+      "zh": "意式香肠"
+    },
+    {
+      "row": 166,
+      "col": "NAME",
+      "key": "ITALIAN1",
+      "maxBytes": 24,
+      "en": "Italian seasoning",
+      "zh": "意式综合香料"
+    },
+    {
+      "row": 167,
+      "col": "NAME",
+      "key": "JATELEAF",
+      "maxBytes": 24,
+      "en": "Jasmine tea leaves",
+      "zh": "茉莉花茶叶"
+    },
+    {
+      "row": 168,
+      "col": "NAME",
+      "key": "JUNIBERR",
+      "maxBytes": 24,
+      "en": "Juniper berries",
+      "zh": "杜松子"
+    },
+    {
+      "row": 169,
+      "col": "NAME",
+      "key": "KAHLUA",
+      "maxBytes": 24,
+      "en": "Kahlua",
+      "zh": "甘露咖啡酒"
+    },
+    {
+      "row": 170,
+      "col": "NAME",
+      "key": "KIWI",
+      "maxBytes": 24,
+      "en": "Kiwi",
+      "zh": "猕猴桃"
+    },
+    {
+      "row": 171,
+      "col": "NAME",
+      "key": "KOHLRABI",
+      "maxBytes": 24,
+      "en": "Kohlrabi",
+      "zh": "苤蓝"
+    },
+    {
+      "row": 172,
+      "col": "NAME",
+      "key": "LADYFING",
+      "maxBytes": 24,
+      "en": "Ladyfingers",
+      "zh": "手指饼干"
+    },
+    {
+      "row": 173,
+      "col": "NAME",
+      "key": "LAMBCHOP",
+      "maxBytes": 24,
+      "en": "Lamb chop",
+      "zh": "羊排"
+    },
+    {
+      "row": 174,
+      "col": "NAME",
+      "key": "LAMBSIRL",
+      "maxBytes": 24,
+      "en": "Lamb sirloin",
+      "zh": "羊后腰肉"
+    },
+    {
+      "row": 175,
+      "col": "NAME",
+      "key": "LAMBSLEG",
+      "maxBytes": 24,
+      "en": "Lamb's leg",
+      "zh": "羊腿"
+    },
+    {
+      "row": 176,
+      "col": "NAME",
+      "key": "LARD",
+      "maxBytes": 24,
+      "en": "Lard",
+      "zh": "猪油"
+    },
+    {
+      "row": 177,
+      "col": "NAME",
+      "key": "LASAGNE",
+      "maxBytes": 24,
+      "en": "Lasagne",
+      "zh": "千层面皮"
+    },
+    {
+      "row": 178,
+      "col": "NAME",
+      "key": "LAVENDER",
+      "maxBytes": 24,
+      "en": "Lavender",
+      "zh": "薰衣草"
+    },
+    {
+      "row": 179,
+      "col": "NAME",
+      "key": "LEANPORK",
+      "maxBytes": 24,
+      "en": "Lean pork",
+      "zh": "猪瘦肉"
+    },
+    {
+      "row": 180,
+      "col": "NAME",
+      "key": "LEEK",
+      "maxBytes": 24,
+      "en": "Leek",
+      "zh": "韭葱"
+    },
+    {
+      "row": 181,
+      "col": "NAME",
+      "key": "LEMON",
+      "maxBytes": 24,
+      "en": "Lemon",
+      "zh": "柠檬"
+    },
+    {
+      "row": 182,
+      "col": "NAME",
+      "key": "LEMONJUI",
+      "maxBytes": 24,
+      "en": "Lemon juice",
+      "zh": "柠檬汁"
+    },
+    {
+      "row": 183,
+      "col": "NAME",
+      "key": "LEMONPEL",
+      "maxBytes": 24,
+      "en": "Lemon peel",
+      "zh": "柠檬皮"
+    },
+    {
+      "row": 184,
+      "col": "NAME",
+      "key": "LEMOSOLE",
+      "maxBytes": 24,
+      "en": "Lemon sole",
+      "zh": "柠檬鳎鱼"
+    },
+    {
+      "row": 185,
+      "col": "NAME",
+      "key": "LEMOWDGE",
+      "maxBytes": 24,
+      "en": "Lemon wedge",
+      "zh": "柠檬角"
+    },
+    {
+      "row": 186,
+      "col": "NAME",
+      "key": "LEMONADE",
+      "maxBytes": 24,
+      "en": "Lemonade",
+      "zh": "柠檬水"
+    },
+    {
+      "row": 187,
+      "col": "NAME",
+      "key": "LENTIL",
+      "maxBytes": 24,
+      "en": "Lentil",
+      "zh": "小扁豆"
+    },
+    {
+      "row": 188,
+      "col": "NAME",
+      "key": "LETTUCE",
+      "maxBytes": 24,
+      "en": "Lettuce",
+      "zh": "生菜"
+    },
+    {
+      "row": 189,
+      "col": "NAME",
+      "key": "LGTCM",
+      "maxBytes": 24,
+      "en": "Light cream",
+      "zh": "稀奶油"
+    },
+    {
+      "row": 190,
+      "col": "NAME",
+      "key": "LIME",
+      "maxBytes": 24,
+      "en": "Lime",
+      "zh": "青柠"
+    },
+    {
+      "row": 191,
+      "col": "NAME",
+      "key": "LIMEJUIC",
+      "maxBytes": 24,
+      "en": "Lime juice",
+      "zh": "青柠汁"
+    },
+    {
+      "row": 192,
+      "col": "NAME",
+      "key": "LOBSTER",
+      "maxBytes": 24,
+      "en": "Lobster",
+      "zh": "龙虾"
+    },
+    {
+      "row": 193,
+      "col": "NAME",
+      "key": "LOINPORK",
+      "maxBytes": 24,
+      "en": "Loin pork chop",
+      "zh": "猪里脊排"
+    },
+    {
+      "row": 194,
+      "col": "NAME",
+      "key": "MACARONI",
+      "maxBytes": 24,
+      "en": "Macaroni",
+      "zh": "通心粉"
+    },
+    {
+      "row": 195,
+      "col": "NAME",
+      "key": "MTMKPWD",
+      "maxBytes": 24,
+      "en": "Malted milk powder",
+      "zh": "麦芽奶粉"
+    },
+    {
+      "row": 196,
+      "col": "NAME",
+      "key": "MANDARIN",
+      "maxBytes": 24,
+      "en": "Mandarin",
+      "zh": "柑橘"
+    },
+    {
+      "row": 197,
+      "col": "NAME",
+      "key": "MANGO",
+      "maxBytes": 24,
+      "en": "Mango",
+      "zh": "芒果"
+    },
+    {
+      "row": 198,
+      "col": "NAME",
+      "key": "MACYJUCE",
+      "maxBytes": 24,
+      "en": "Maraschino cherry juice",
+      "zh": "马拉斯奇诺樱桃汁"
+    },
+    {
+      "row": 199,
+      "col": "NAME",
+      "key": "MARACHRY",
+      "maxBytes": 24,
+      "en": "Maraschino cherry",
+      "zh": "马拉斯奇诺樱桃"
+    },
+    {
+      "row": 200,
+      "col": "NAME",
+      "key": "MARJORAM",
+      "maxBytes": 24,
+      "en": "Marjoram",
+      "zh": "马郁兰"
+    },
+    {
+      "row": 201,
+      "col": "NAME",
+      "key": "MARSHLOW",
+      "maxBytes": 24,
+      "en": "Marshmallow",
+      "zh": "棉花糖"
+    },
+    {
+      "row": 202,
+      "col": "NAME",
+      "key": "MASCARPO",
+      "maxBytes": 24,
+      "en": "Mascarpone",
+      "zh": "马斯卡彭奶酪"
+    },
+    {
+      "row": 203,
+      "col": "NAME",
+      "key": "MAYONNAI",
+      "maxBytes": 24,
+      "en": "Mayonnaise",
+      "zh": "蛋黄酱"
+    },
+    {
+      "row": 204,
+      "col": "NAME",
+      "key": "MILK",
+      "maxBytes": 24,
+      "en": "Milk",
+      "zh": "牛奶"
+    },
+    {
+      "row": 205,
+      "col": "NAME",
+      "key": "MILKBALL",
+      "maxBytes": 24,
+      "en": "Milk malt balls",
+      "zh": "牛奶麦芽球"
+    },
+    {
+      "row": 206,
+      "col": "NAME",
+      "key": "MINWATER",
+      "maxBytes": 24,
+      "en": "Mineral water",
+      "zh": "矿泉水"
+    },
+    {
+      "row": 207,
+      "col": "NAME",
+      "key": "MINTLEAV",
+      "maxBytes": 24,
+      "en": "Mint leaf",
+      "zh": "薄荷叶"
+    },
+    {
+      "row": 208,
+      "col": "NAME",
+      "key": "MIXFRUIT",
+      "maxBytes": 24,
+      "en": "Mixed fruit",
+      "zh": "什锦水果"
+    },
+    {
+      "row": 209,
+      "col": "NAME",
+      "key": "MIXEDLET",
+      "maxBytes": 24,
+      "en": "Mixed lettuce",
+      "zh": "什锦生菜"
+    },
+    {
+      "row": 210,
+      "col": "NAME",
+      "key": "MONKFISH",
+      "maxBytes": 24,
+      "en": "Monkfish",
+      "zh": "安康鱼"
+    },
+    {
+      "row": 211,
+      "col": "NAME",
+      "key": "MUSHROOM",
+      "maxBytes": 24,
+      "en": "Mushroom",
+      "zh": "蘑菇"
+    },
+    {
+      "row": 212,
+      "col": "NAME",
+      "key": "MUSSEL",
+      "maxBytes": 24,
+      "en": "Mussel",
+      "zh": "青口贝"
+    },
+    {
+      "row": 213,
+      "col": "NAME",
+      "key": "MUSTARD",
+      "maxBytes": 24,
+      "en": "Mustard",
+      "zh": "黄芥末"
+    },
+    {
+      "row": 214,
+      "col": "NAME",
+      "key": "NUTMEG",
+      "maxBytes": 24,
+      "en": "Nutmeg",
+      "zh": "肉豆蔻"
+    },
+    {
+      "row": 215,
+      "col": "NAME",
+      "key": "OLIVEOIL",
+      "maxBytes": 24,
+      "en": "Olive oil",
+      "zh": "橄榄油"
+    },
+    {
+      "row": 216,
+      "col": "NAME",
+      "key": "ONION",
+      "maxBytes": 24,
+      "en": "Onion",
+      "zh": "洋葱"
+    },
+    {
+      "row": 217,
+      "col": "NAME",
+      "key": "ORANGE",
+      "maxBytes": 24,
+      "en": "Orange",
+      "zh": "橙子"
+    },
+    {
+      "row": 218,
+      "col": "NAME",
+      "key": "ORANJCEC",
+      "maxBytes": 24,
+      "en": "Orange juice",
+      "zh": "橙汁"
+    },
+    {
+      "row": 219,
+      "col": "NAME",
+      "key": "ORANPEES",
+      "maxBytes": 24,
+      "en": "Orange peel strips",
+      "zh": "橙皮条"
+    },
+    {
+      "row": 220,
+      "col": "NAME",
+      "key": "ORANSHBT",
+      "maxBytes": 24,
+      "en": "Orange sherbet",
+      "zh": "香橙雪葩"
+    },
+    {
+      "row": 221,
+      "col": "NAME",
+      "key": "ORANWDGE",
+      "maxBytes": 24,
+      "en": "Orange wedges",
+      "zh": "香橙角"
+    },
+    {
+      "row": 222,
+      "col": "NAME",
+      "key": "OREGANO",
+      "maxBytes": 24,
+      "en": "Oregano",
+      "zh": "牛至"
+    },
+    {
+      "row": 223,
+      "col": "NAME",
+      "key": "OYSTER",
+      "maxBytes": 24,
+      "en": "Oyster",
+      "zh": "生蚝"
+    },
+    {
+      "row": 224,
+      "col": "NAME",
+      "key": "PAPRIKA",
+      "maxBytes": 24,
+      "en": "Paprika",
+      "zh": "红甜椒粉"
+    },
+    {
+      "row": 225,
+      "col": "NAME",
+      "key": "PARSLEY",
+      "maxBytes": 24,
+      "en": "Parsley",
+      "zh": "欧芹"
+    },
+    {
+      "row": 226,
+      "col": "NAME",
+      "key": "PASSIONF",
+      "maxBytes": 24,
+      "en": "Passionfruit",
+      "zh": "百香果"
+    },
+    {
+      "row": 227,
+      "col": "NAME",
+      "key": "PASTA",
+      "maxBytes": 24,
+      "en": "Pasta",
+      "zh": "意大利面"
+    },
+    {
+      "row": 228,
+      "col": "NAME",
+      "key": "PASTRY",
+      "maxBytes": 24,
+      "en": "Pastry",
+      "zh": "酥皮"
+    },
+    {
+      "row": 229,
+      "col": "NAME",
+      "key": "PEACH",
+      "maxBytes": 24,
+      "en": "Peach",
+      "zh": "桃子"
+    },
+    {
+      "row": 230,
+      "col": "NAME",
+      "key": "PEANUTOI",
+      "maxBytes": 24,
+      "en": "Peanut oil",
+      "zh": "花生油"
+    },
+    {
+      "row": 231,
+      "col": "NAME",
+      "key": "PECTIN",
+      "maxBytes": 24,
+      "en": "Pectin",
+      "zh": "果胶"
+    },
+    {
+      "row": 232,
+      "col": "NAME",
+      "key": "PEPPER",
+      "maxBytes": 24,
+      "en": "Pepper",
+      "zh": "胡椒"
+    },
+    {
+      "row": 233,
+      "col": "NAME",
+      "key": "PEPPCORN",
+      "maxBytes": 24,
+      "en": "Pepper corn",
+      "zh": "胡椒粒"
+    },
+    {
+      "row": 234,
+      "col": "NAME",
+      "key": "PEPPSYUP",
+      "maxBytes": 24,
+      "en": "Peppermint syrup",
+      "zh": "薄荷糖浆"
+    },
+    {
+      "row": 235,
+      "col": "NAME",
+      "key": "PIKEFILE",
+      "maxBytes": 24,
+      "en": "Pike fillet",
+      "zh": "狗鱼柳"
+    },
+    {
+      "row": 236,
+      "col": "NAME",
+      "key": "PIKEPERH",
+      "maxBytes": 24,
+      "en": "Pikeperch",
+      "zh": "梭鲈"
+    },
+    {
+      "row": 237,
+      "col": "NAME",
+      "key": "PINENUT",
+      "maxBytes": 24,
+      "en": "Pine nut",
+      "zh": "松子"
+    },
+    {
+      "row": 238,
+      "col": "NAME",
+      "key": "PINEAPPL",
+      "maxBytes": 24,
+      "en": "Pineapple",
+      "zh": "菠萝"
+    },
+    {
+      "row": 239,
+      "col": "NAME",
+      "key": "PINEAPLC",
+      "maxBytes": 24,
+      "en": "Pineapple (crushed)",
+      "zh": "菠萝碎"
+    },
+    {
+      "row": 240,
+      "col": "NAME",
+      "key": "PINEJUCE",
+      "maxBytes": 24,
+      "en": "Pineapple juice",
+      "zh": "菠萝汁"
+    },
+    {
+      "row": 241,
+      "col": "NAME",
+      "key": "PINESHBT",
+      "maxBytes": 24,
+      "en": "Pineapple sherbet",
+      "zh": "菠萝雪葩"
+    },
+    {
+      "row": 242,
+      "col": "NAME",
+      "key": "POPYSEED",
+      "maxBytes": 24,
+      "en": "Poppy seed",
+      "zh": "罂粟籽"
+    },
+    {
+      "row": 243,
+      "col": "NAME",
+      "key": "PORCINI",
+      "maxBytes": 24,
+      "en": "Porcini",
+      "zh": "牛肝菌"
+    },
+    {
+      "row": 244,
+      "col": "NAME",
+      "key": "PORKBACK",
+      "maxBytes": 24,
+      "en": "Pork back rib",
+      "zh": "猪肋排"
+    },
+    {
+      "row": 245,
+      "col": "NAME",
+      "key": "PORKCAUL",
+      "maxBytes": 24,
+      "en": "Pork caul",
+      "zh": "猪网油"
+    },
+    {
+      "row": 246,
+      "col": "NAME",
+      "key": "PORKKUKE",
+      "maxBytes": 24,
+      "en": "Pork Kunuckle",
+      "zh": "猪肘"
+    },
+    {
+      "row": 247,
+      "col": "NAME",
+      "key": "PORKLOIN",
+      "maxBytes": 24,
+      "en": "Pork loin",
+      "zh": "猪外脊"
+    },
+    {
+      "row": 248,
+      "col": "NAME",
+      "key": "PORKSAUS",
+      "maxBytes": 24,
+      "en": "Pork sausage",
+      "zh": "猪肉香肠"
+    },
+    {
+      "row": 249,
+      "col": "NAME",
+      "key": "PORKTEND",
+      "maxBytes": 24,
+      "en": "Pork tenderloin",
+      "zh": "猪里脊"
+    },
+    {
+      "row": 250,
+      "col": "NAME",
+      "key": "PORT",
+      "maxBytes": 24,
+      "en": "Port",
+      "zh": "波特酒"
+    },
+    {
+      "row": 251,
+      "col": "NAME",
+      "key": "POTATO",
+      "maxBytes": 24,
+      "en": "Potato",
+      "zh": "土豆"
+    },
+    {
+      "row": 252,
+      "col": "NAME",
+      "key": "POTPUREE",
+      "maxBytes": 24,
+      "en": "Potato puree",
+      "zh": "土豆泥"
+    },
+    {
+      "row": 253,
+      "col": "NAME",
+      "key": "POUSSIN",
+      "maxBytes": 24,
+      "en": "Poussin",
+      "zh": "春鸡"
+    },
+    {
+      "row": 254,
+      "col": "NAME",
+      "key": "PRAWN",
+      "maxBytes": 24,
+      "en": "Prawn",
+      "zh": "大虾"
+    },
+    {
+      "row": 255,
+      "col": "NAME",
+      "key": "PRIKPEAR",
+      "maxBytes": 24,
+      "en": "Pricky pear",
+      "zh": "仙人掌果"
+    },
+    {
+      "row": 256,
+      "col": "NAME",
+      "key": "PRUNE",
+      "maxBytes": 24,
+      "en": "Prune",
+      "zh": "西梅干"
+    },
+    {
+      "row": 257,
+      "col": "NAME",
+      "key": "PUMPKIN",
+      "maxBytes": 24,
+      "en": "Pumpkin",
+      "zh": "南瓜"
+    },
+    {
+      "row": 258,
+      "col": "NAME",
+      "key": "QUAIL",
+      "maxBytes": 24,
+      "en": "Quail",
+      "zh": "鹌鹑"
+    },
+    {
+      "row": 259,
+      "col": "NAME",
+      "key": "RBTBACK",
+      "maxBytes": 24,
+      "en": "Rabbit back",
+      "zh": "兔背肉"
+    },
+    {
+      "row": 260,
+      "col": "NAME",
+      "key": "RADICCHI",
+      "maxBytes": 24,
+      "en": "Radicchio lettuce",
+      "zh": "紫菊苣"
+    },
+    {
+      "row": 261,
+      "col": "NAME",
+      "key": "RAISIN",
+      "maxBytes": 24,
+      "en": "Raisin",
+      "zh": "葡萄干"
+    },
+    {
+      "row": 262,
+      "col": "NAME",
+      "key": "RAPESEED",
+      "maxBytes": 24,
+      "en": "Rapeseed oil",
+      "zh": "菜籽油"
+    },
+    {
+      "row": 263,
+      "col": "NAME",
+      "key": "RASPBERR",
+      "maxBytes": 24,
+      "en": "Raspberries",
+      "zh": "覆盆子"
+    },
+    {
+      "row": 264,
+      "col": "NAME",
+      "key": "RASPEXCT",
+      "maxBytes": 24,
+      "en": "Raspberry extract",
+      "zh": "覆盆子香精"
+    },
+    {
+      "row": 265,
+      "col": "NAME",
+      "key": "REDBEET",
+      "maxBytes": 24,
+      "en": "Red beet",
+      "zh": "红菜头"
+    },
+    {
+      "row": 266,
+      "col": "NAME",
+      "key": "REDCURRT",
+      "maxBytes": 24,
+      "en": "Red Currant",
+      "zh": "红醋栗"
+    },
+    {
+      "row": 267,
+      "col": "NAME",
+      "key": "REDLANGO",
+      "maxBytes": 24,
+      "en": "Red langoustine",
+      "zh": "红海螯虾"
+    },
+    {
+      "row": 268,
+      "col": "NAME",
+      "key": "REDONION",
+      "maxBytes": 24,
+      "en": "Red onion",
+      "zh": "红洋葱"
+    },
+    {
+      "row": 269,
+      "col": "NAME",
+      "key": "REDPEPPE",
+      "maxBytes": 24,
+      "en": "Red pepper",
+      "zh": "红甜椒"
+    },
+    {
+      "row": 270,
+      "col": "NAME",
+      "key": "REDWINE",
+      "maxBytes": 24,
+      "en": "Red wine",
+      "zh": "红葡萄酒"
+    },
+    {
+      "row": 271,
+      "col": "NAME",
+      "key": "REDWINEV",
+      "maxBytes": 24,
+      "en": "Red wine vinegar",
+      "zh": "红葡萄酒醋"
+    },
+    {
+      "row": 272,
+      "col": "NAME",
+      "key": "RIBSTEAK",
+      "maxBytes": 24,
+      "en": "Rib steak",
+      "zh": "肋眼牛排"
+    },
+    {
+      "row": 273,
+      "col": "NAME",
+      "key": "RICE",
+      "maxBytes": 24,
+      "en": "Rice",
+      "zh": "大米"
+    },
+    {
+      "row": 274,
+      "col": "NAME",
+      "key": "RIESLING",
+      "maxBytes": 24,
+      "en": "Riesling",
+      "zh": "雷司令白葡萄酒"
+    },
+    {
+      "row": 275,
+      "col": "NAME",
+      "key": "ROMAINEL",
+      "maxBytes": 24,
+      "en": "Romaine lettuce",
+      "zh": "罗马生菜"
+    },
+    {
+      "row": 276,
+      "col": "NAME",
+      "key": "ROSEPETL",
+      "maxBytes": 24,
+      "en": "Rose petals",
+      "zh": "玫瑰花瓣"
+    },
+    {
+      "row": 277,
+      "col": "NAME",
+      "key": "ROSEMARY",
+      "maxBytes": 24,
+      "en": "Rosemary",
+      "zh": "迷迭香"
+    },
+    {
+      "row": 278,
+      "col": "NAME",
+      "key": "RUM",
+      "maxBytes": 24,
+      "en": "Rum",
+      "zh": "朗姆酒"
+    },
+    {
+      "row": 279,
+      "col": "NAME",
+      "key": "SALMON",
+      "maxBytes": 24,
+      "en": "Salmon",
+      "zh": "三文鱼"
+    },
+    {
+      "row": 280,
+      "col": "NAME",
+      "key": "SALT",
+      "maxBytes": 24,
+      "en": "Salt",
+      "zh": "盐"
+    },
+    {
+      "row": 281,
+      "col": "NAME",
+      "key": "SAUSAGE",
+      "maxBytes": 24,
+      "en": "Sausage",
+      "zh": "香肠"
+    },
+    {
+      "row": 282,
+      "col": "NAME",
+      "key": "SCALLION",
+      "maxBytes": 24,
+      "en": "Scallion",
+      "zh": "青葱"
+    },
+    {
+      "row": 283,
+      "col": "NAME",
+      "key": "SCALLOP",
+      "maxBytes": 24,
+      "en": "Scallop",
+      "zh": "扇贝"
+    },
+    {
+      "row": 284,
+      "col": "NAME",
+      "key": "SCORFISH",
+      "maxBytes": 24,
+      "en": "Scorpion fish",
+      "zh": "鲉鱼"
+    },
+    {
+      "row": 285,
+      "col": "NAME",
+      "key": "SESAME",
+      "maxBytes": 24,
+      "en": "Sesame",
+      "zh": "芝麻"
+    },
+    {
+      "row": 286,
+      "col": "NAME",
+      "key": "SHALLOT",
+      "maxBytes": 24,
+      "en": "Shallot",
+      "zh": "红葱头"
+    },
+    {
+      "row": 287,
+      "col": "NAME",
+      "key": "SHERRYWI",
+      "maxBytes": 24,
+      "en": "Sherry wine vinegar",
+      "zh": "雪莉酒醋"
+    },
+    {
+      "row": 288,
+      "col": "NAME",
+      "key": "SHRECOCO",
+      "maxBytes": 24,
+      "en": "Shredded coconut",
+      "zh": "椰丝"
+    },
+    {
+      "row": 289,
+      "col": "NAME",
+      "key": "SHREOGPL",
+      "maxBytes": 24,
+      "en": "Shredded orange peel",
+      "zh": "橙皮丝"
+    },
+    {
+      "row": 290,
+      "col": "NAME",
+      "key": "SIRLOINS",
+      "maxBytes": 24,
+      "en": "Sirloin steak",
+      "zh": "西冷牛排"
+    },
+    {
+      "row": 291,
+      "col": "NAME",
+      "key": "SMOKSQUD",
+      "maxBytes": 24,
+      "en": "Smoked squid",
+      "zh": "烟熏鱿鱼"
+    },
+    {
+      "row": 292,
+      "col": "NAME",
+      "key": "SMOKSTUR",
+      "maxBytes": 24,
+      "en": "Smoked sturgeon",
+      "zh": "烟熏鲟鱼"
+    },
+    {
+      "row": 293,
+      "col": "NAME",
+      "key": "SNAIL",
+      "maxBytes": 24,
+      "en": "Snail",
+      "zh": "蜗牛"
+    },
+    {
+      "row": 294,
+      "col": "NAME",
+      "key": "SNOWPEA",
+      "maxBytes": 24,
+      "en": "Snow pea",
+      "zh": "荷兰豆"
+    },
+    {
+      "row": 295,
+      "col": "NAME",
+      "key": "SODAWATR",
+      "maxBytes": 24,
+      "en": "Soda water",
+      "zh": "苏打水"
+    },
+    {
+      "row": 296,
+      "col": "NAME",
+      "key": "SOYCOBEN",
+      "maxBytes": 24,
+      "en": "Soy coffee beans",
+      "zh": "大豆咖啡豆"
+    },
+    {
+      "row": 297,
+      "col": "NAME",
+      "key": "SOYSAUCE",
+      "maxBytes": 24,
+      "en": "Soy sauce",
+      "zh": "酱油"
+    },
+    {
+      "row": 298,
+      "col": "NAME",
+      "key": "SPAGHETT",
+      "maxBytes": 24,
+      "en": "Spaghetti",
+      "zh": "意式细面"
+    },
+    {
+      "row": 299,
+      "col": "NAME",
+      "key": "SPINACH",
+      "maxBytes": 24,
+      "en": "Spinach",
+      "zh": "菠菜"
+    },
+    {
+      "row": 300,
+      "col": "NAME",
+      "key": "SQUID",
+      "maxBytes": 24,
+      "en": "Squid",
+      "zh": "鱿鱼"
+    },
+    {
+      "row": 301,
+      "col": "NAME",
+      "key": "STRAWBER",
+      "maxBytes": 24,
+      "en": "Strawberries",
+      "zh": "草莓"
+    },
+    {
+      "row": 302,
+      "col": "NAME",
+      "key": "STRAYOGT",
+      "maxBytes": 24,
+      "en": "Strawberry yogurt",
+      "zh": "草莓酸奶"
+    },
+    {
+      "row": 303,
+      "col": "NAME",
+      "key": "SUCKPIG",
+      "maxBytes": 24,
+      "en": "Suckling Pig",
+      "zh": "乳猪"
+    },
+    {
+      "row": 304,
+      "col": "NAME",
+      "key": "SUGAR",
+      "maxBytes": 24,
+      "en": "Sugar",
+      "zh": "糖"
+    },
+    {
+      "row": 305,
+      "col": "NAME",
+      "key": "SUGARSYR",
+      "maxBytes": 24,
+      "en": "Sugar syrup",
+      "zh": "糖浆"
+    },
+    {
+      "row": 306,
+      "col": "NAME",
+      "key": "SWMUWINE",
+      "maxBytes": 24,
+      "en": "Sweet muscat wine",
+      "zh": "莫斯卡托甜酒"
+    },
+    {
+      "row": 307,
+      "col": "NAME",
+      "key": "TAPPEARL",
+      "maxBytes": 24,
+      "en": "Tapioca pearls",
+      "zh": "木薯珍珠"
+    },
+    {
+      "row": 308,
+      "col": "NAME",
+      "key": "TARRAGON",
+      "maxBytes": 24,
+      "en": "Tarragon",
+      "zh": "龙蒿"
+    },
+    {
+      "row": 309,
+      "col": "NAME",
+      "key": "TEALEB",
+      "maxBytes": 24,
+      "en": "Tea leaves(Black)",
+      "zh": "红茶叶"
+    },
+    {
+      "row": 310,
+      "col": "NAME",
+      "key": "TEALEG",
+      "maxBytes": 24,
+      "en": "Tea leaves(Green)",
+      "zh": "绿茶叶"
+    },
+    {
+      "row": 311,
+      "col": "NAME",
+      "key": "TEALER",
+      "maxBytes": 24,
+      "en": "Tea leaves(Red)",
+      "zh": "南非红茶叶"
+    },
+    {
+      "row": 312,
+      "col": "NAME",
+      "key": "TEAPDG",
+      "maxBytes": 24,
+      "en": "Tea powder(Green)",
+      "zh": "绿茶粉"
+    },
+    {
+      "row": 313,
+      "col": "NAME",
+      "key": "TEQUILA",
+      "maxBytes": 24,
+      "en": "Tequila",
+      "zh": "龙舌兰酒"
+    },
+    {
+      "row": 314,
+      "col": "NAME",
+      "key": "THYME",
+      "maxBytes": 24,
+      "en": "Thyme",
+      "zh": "百里香"
+    },
+    {
+      "row": 315,
+      "col": "NAME",
+      "key": "TOMATO",
+      "maxBytes": 24,
+      "en": "Tomato",
+      "zh": "番茄"
+    },
+    {
+      "row": 316,
+      "col": "NAME",
+      "key": "TOMATOPA",
+      "maxBytes": 24,
+      "en": "Tomato paste",
+      "zh": "番茄膏"
+    },
+    {
+      "row": 317,
+      "col": "NAME",
+      "key": "TOMATOPU",
+      "maxBytes": 24,
+      "en": "Tomato puree",
+      "zh": "番茄泥"
+    },
+    {
+      "row": 318,
+      "col": "NAME",
+      "key": "TRIPESEC",
+      "maxBytes": 24,
+      "en": "Triple sec",
+      "zh": "白橙皮利口酒"
+    },
+    {
+      "row": 319,
+      "col": "NAME",
+      "key": "TRUFFLE",
+      "maxBytes": 24,
+      "en": "Truffle",
+      "zh": "松露"
+    },
+    {
+      "row": 320,
+      "col": "NAME",
+      "key": "TRUJUICE",
+      "maxBytes": 24,
+      "en": "Truffle juice",
+      "zh": "松露汁"
+    },
+    {
+      "row": 321,
+      "col": "NAME",
+      "key": "TRUOIL",
+      "maxBytes": 24,
+      "en": "Truffle oil",
+      "zh": "松露油"
+    },
+    {
+      "row": 322,
+      "col": "NAME",
+      "key": "TUNA",
+      "maxBytes": 24,
+      "en": "Tuna",
+      "zh": "金枪鱼"
+    },
+    {
+      "row": 323,
+      "col": "NAME",
+      "key": "TURKEY",
+      "maxBytes": 24,
+      "en": "Turkey",
+      "zh": "火鸡"
+    },
+    {
+      "row": 324,
+      "col": "NAME",
+      "key": "TURTOP",
+      "maxBytes": 24,
+      "en": "Turnip top",
+      "zh": "芜菁叶"
+    },
+    {
+      "row": 325,
+      "col": "NAME",
+      "key": "UNFAVYGT",
+      "maxBytes": 24,
+      "en": "Unflavored yogurt",
+      "zh": "原味酸奶"
+    },
+    {
+      "row": 326,
+      "col": "NAME",
+      "key": "VANILLAB",
+      "maxBytes": 24,
+      "en": "Vanilla bean",
+      "zh": "香草荚"
+    },
+    {
+      "row": 327,
+      "col": "NAME",
+      "key": "VANILLAC",
+      "maxBytes": 24,
+      "en": "Vanilla creamer",
+      "zh": "香草奶精"
+    },
+    {
+      "row": 328,
+      "col": "NAME",
+      "key": "VANILLAE",
+      "maxBytes": 24,
+      "en": "Vanilla extract",
+      "zh": "香草精"
+    },
+    {
+      "row": 329,
+      "col": "NAME",
+      "key": "VANILLAI",
+      "maxBytes": 24,
+      "en": "Vanilla ice-cream",
+      "zh": "香草冰淇淋"
+    },
+    {
+      "row": 330,
+      "col": "NAME",
+      "key": "VANILLAS",
+      "maxBytes": 24,
+      "en": "Vanilla syrup",
+      "zh": "香草糖浆"
+    },
+    {
+      "row": 331,
+      "col": "NAME",
+      "key": "VANILLAY",
+      "maxBytes": 24,
+      "en": "Vanilla yogurt",
+      "zh": "香草酸奶"
+    },
+    {
+      "row": 332,
+      "col": "NAME",
+      "key": "VEALBONE",
+      "maxBytes": 24,
+      "en": "Veal bone",
+      "zh": "小牛骨"
+    },
+    {
+      "row": 333,
+      "col": "NAME",
+      "key": "VEALCHOP",
+      "maxBytes": 24,
+      "en": "Veal chop",
+      "zh": "小牛肋排"
+    },
+    {
+      "row": 334,
+      "col": "NAME",
+      "key": "VEALSTOC",
+      "maxBytes": 24,
+      "en": "Veal stock",
+      "zh": "小牛高汤"
+    },
+    {
+      "row": 335,
+      "col": "NAME",
+      "key": "VEGETABL",
+      "maxBytes": 24,
+      "en": "Vegetable oil",
+      "zh": "植物油"
+    },
+    {
+      "row": 336,
+      "col": "NAME",
+      "key": "VEGETAB1",
+      "maxBytes": 24,
+      "en": "Vegetable stock",
+      "zh": "蔬菜高汤"
+    },
+    {
+      "row": 337,
+      "col": "NAME",
+      "key": "VENBONE",
+      "maxBytes": 24,
+      "en": "Venison, Bone",
+      "zh": "鹿骨"
+    },
+    {
+      "row": 338,
+      "col": "NAME",
+      "key": "VENLOIN",
+      "maxBytes": 24,
+      "en": "Venison, Loin",
+      "zh": "鹿里脊"
+    },
+    {
+      "row": 339,
+      "col": "NAME",
+      "key": "VERMOUTH",
+      "maxBytes": 24,
+      "en": "Vermouth",
+      "zh": "味美思"
+    },
+    {
+      "row": 340,
+      "col": "NAME",
+      "key": "VINEGAR",
+      "maxBytes": 24,
+      "en": "Vinegar",
+      "zh": "醋"
+    },
+    {
+      "row": 341,
+      "col": "NAME",
+      "key": "WALNUT",
+      "maxBytes": 24,
+      "en": "Walnut",
+      "zh": "核桃"
+    },
+    {
+      "row": 342,
+      "col": "NAME",
+      "key": "WATER",
+      "maxBytes": 24,
+      "en": "Water",
+      "zh": "水"
+    },
+    {
+      "row": 343,
+      "col": "NAME",
+      "key": "WATERCRE",
+      "maxBytes": 24,
+      "en": "Watercress sprig",
+      "zh": "西洋菜枝"
+    },
+    {
+      "row": 344,
+      "col": "NAME",
+      "key": "WATERLON",
+      "maxBytes": 24,
+      "en": "Watermelon",
+      "zh": "西瓜"
+    },
+    {
+      "row": 345,
+      "col": "NAME",
+      "key": "WHIPCRM",
+      "maxBytes": 24,
+      "en": "Whipped cream",
+      "zh": "打发奶油"
+    },
+    {
+      "row": 346,
+      "col": "NAME",
+      "key": "WHITECHO",
+      "maxBytes": 24,
+      "en": "White chocolate",
+      "zh": "白巧克力"
+    },
+    {
+      "row": 347,
+      "col": "NAME",
+      "key": "WHITEFIS",
+      "maxBytes": 24,
+      "en": "White fish fillet",
+      "zh": "白肉鱼柳"
+    },
+    {
+      "row": 348,
+      "col": "NAME",
+      "key": "WHITEPEP",
+      "maxBytes": 24,
+      "en": "White pepper",
+      "zh": "白胡椒"
+    },
+    {
+      "row": 349,
+      "col": "NAME",
+      "key": "WHITEWIN",
+      "maxBytes": 24,
+      "en": "White wine",
+      "zh": "白葡萄酒"
+    },
+    {
+      "row": 350,
+      "col": "NAME",
+      "key": "WHITEWI1",
+      "maxBytes": 24,
+      "en": "White wine vinegar",
+      "zh": "白葡萄酒醋"
+    },
+    {
+      "row": 351,
+      "col": "NAME",
+      "key": "WHITEFI1",
+      "maxBytes": 24,
+      "en": "Whitefish roe",
+      "zh": "白鲑鱼籽"
+    },
+    {
+      "row": 352,
+      "col": "NAME",
+      "key": "WORCESTE",
+      "maxBytes": 24,
+      "en": "Worcestershire sauce",
+      "zh": "伍斯特酱"
+    },
+    {
+      "row": 353,
+      "col": "NAME",
+      "key": "ZANCURT",
+      "maxBytes": 24,
+      "en": "Zante currants",
+      "zh": "黑加仑葡萄干"
+    },
+    {
+      "row": 354,
+      "col": "NAME",
+      "key": "ZUCCHINI",
+      "maxBytes": 24,
+      "en": "Zucchini",
+      "zh": "西葫芦"
+    }
+  ]
+}

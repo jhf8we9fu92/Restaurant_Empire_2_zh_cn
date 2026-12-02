@@ -1,0 +1,147 @@
+{
+  "table": "RECIPTYP",
+  "category": "core",
+  "columns": {
+    "NAME": {
+      "maxBytes": 20
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "BREAKFAS",
+      "maxBytes": 20,
+      "en": "Breakfast",
+      "zh": "早餐"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "APPETIZE",
+      "maxBytes": 20,
+      "en": "Appetizers",
+      "zh": "开胃菜"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "SOUPS",
+      "maxBytes": 20,
+      "en": "Soups",
+      "zh": "汤品"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "MAINCOUR",
+      "maxBytes": 20,
+      "en": "Main Courses",
+      "zh": "主菜"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "DESSERTS",
+      "maxBytes": 20,
+      "en": "Desserts",
+      "zh": "甜点"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "HCOFFEE",
+      "maxBytes": 20,
+      "en": "Hot Coffee",
+      "zh": "热咖啡"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "COFFEE",
+      "maxBytes": 20,
+      "en": "Iced Coffee",
+      "zh": "冰咖啡"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "TEA",
+      "maxBytes": 20,
+      "en": "Tea",
+      "zh": "茶饮"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "OCOFFEE",
+      "maxBytes": 20,
+      "en": "Other Drinks",
+      "zh": "其他饮品"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "FOOD",
+      "maxBytes": 20,
+      "en": "Food",
+      "zh": "餐点"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "CAKE",
+      "maxBytes": 20,
+      "en": "Cakes, Pies & Tarts",
+      "zh": "蛋糕派塔"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "PASTRIES",
+      "maxBytes": 20,
+      "en": "Cookies & Pastries",
+      "zh": "曲奇糕点"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "SORBETS",
+      "maxBytes": 20,
+      "en": "Ice Cream & Sorbets",
+      "zh": "冰淇淋与雪葩"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "ODESSERT",
+      "maxBytes": 20,
+      "en": "Puddings & Gelatin",
+      "zh": "布丁与果冻"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "BDESSERT",
+      "maxBytes": 20,
+      "en": "Beverages",
+      "zh": "饮品"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "BEVERAGE",
+      "maxBytes": 20,
+      "en": "Cold Beverages",
+      "zh": "冷饮"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "HBEVERAG",
+      "maxBytes": 20,
+      "en": "Hot Beverages",
+      "zh": "热饮"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "table": "FSUPPL",
+  "category": "catalog",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "RAQ_FS01",
+      "maxBytes": 32,
+      "en": "Ocean Island Decors",
+      "zh": "海岛风情装潢"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "RAQ_FS02",
+      "maxBytes": 32,
+      "en": "Pacific Pond Designs",
+      "zh": "太平洋水景设计"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "RAQ_FS03",
+      "maxBytes": 32,
+      "en": "Briny Deep Fixtures",
+      "zh": "蔚蓝深海陈设"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "RAQ_FS04",
+      "maxBytes": 32,
+      "en": "Atlantean Furnishings",
+      "zh": "亚特兰蒂斯家具"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "RCT_FS01",
+      "maxBytes": 32,
+      "en": "Flo's  Woodcrafts and Antiquitie",
+      "zh": "弗洛木艺古董行"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "RCT_FS02",
+      "maxBytes": 32,
+      "en": "LeTorneau's Vintage",
+      "zh": "勒图尔诺复古家居"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "RCT_FS03",
+      "maxBytes": 32,
+      "en": "Concept Furniture",
+      "zh": "概念家具"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "RCS_FS01",
+      "maxBytes": 32,
+      "en": "Ideas from 5th and Hudson",
+      "zh": "第五街哈德逊创意"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "RCS_FS02",
+      "maxBytes": 32,
+      "en": "Product of Styl",
+      "zh": "风尚出品"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "RCS_FS03",
+      "maxBytes": 32,
+      "en": "New Wood Furnishings",
+      "zh": "新木家具"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "RCS_FS04",
+      "maxBytes": 32,
+      "en": "OSO Interiors",
+      "zh": "OSO室内设计"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "RDH_FS01",
+      "maxBytes": 32,
+      "en": "Delicious Designer Decor",
+      "zh": "甜美名师装潢"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "RDH_FS02",
+      "maxBytes": 32,
+      "en": "House of Color",
+      "zh": "色彩之家"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "RDH_FS03",
+      "maxBytes": 32,
+      "en": "UK Paradigm",
+      "zh": "英伦典范"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "RDF_FS01",
+      "maxBytes": 32,
+      "en": "Delish Trimmings Ltd.",
+      "zh": "甜趣装饰有限公司"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "RDF_FS02",
+      "maxBytes": 32,
+      "en": "Martha's Customized Style",
+      "zh": "玛莎定制风格"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "RDF_FS03",
+      "maxBytes": 32,
+      "en": "Glassy Molds",
+      "zh": "琉璃塑艺工坊"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "RDF_FS04",
+      "maxBytes": 32,
+      "en": "Designs of Good Taste",
+      "zh": "好品味设计坊"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "RF1_FS01",
+      "maxBytes": 32,
+      "en": "Race One",
+      "zh": "极速一号"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "RF1_FS02",
+      "maxBytes": 32,
+      "en": "Tail Light Fixtures",
+      "zh": "尾灯装潢工坊"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "RF1_FS03",
+      "maxBytes": 32,
+      "en": "Custom Cockpit",
+      "zh": "定制驾驶舱"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "RGM_FS01",
+      "maxBytes": 32,
+      "en": "Oliver's Oldies",
+      "zh": "奥利弗怀旧家具"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAM",
+      "key": "RGM_FS02",
+      "maxBytes": 32,
+      "en": "Mr. Zola's Classics",
+      "zh": "佐拉先生经典家居"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAM",
+      "key": "RGM_FS03",
+      "maxBytes": 32,
+      "en": "Passau Furnishing Association",
+      "zh": "帕绍家具协会"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "RRF_FS01",
+      "maxBytes": 32,
+      "en": "Wild Wonders Limited",
+      "zh": "野趣奇观有限公司"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAM",
+      "key": "RRF_FS02",
+      "maxBytes": 32,
+      "en": "Ventura Hinterlands",
+      "zh": "文图拉秘境风情"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAM",
+      "key": "RRF_FS03",
+      "maxBytes": 32,
+      "en": "Wilderness Customs",
+      "zh": "荒野定制工坊"
+    }
+  ]
+}

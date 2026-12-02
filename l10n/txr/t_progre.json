@@ -1,0 +1,40 @@
+{
+  "file": "resource/t_progre.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "PROGRESS",
+      "subId": 1,
+      "en": "RESTAURANT EMPIRE 2 IS LOADING",
+      "zh": "Restaurant Empire 2 正在载入"
+    },
+    {
+      "id": 2,
+      "section": "PROGRESS",
+      "subId": 2,
+      "en": "YOU ARE NOW LEAVING RESTAURANT EMPIRE 2",
+      "zh": "正在退出 Restaurant Empire 2"
+    },
+    {
+      "id": 3,
+      "section": "PROGRESS",
+      "subId": 3,
+      "en": "YOU ARE LEAVING THE GAME",
+      "zh": "正在退出游戏"
+    },
+    {
+      "id": 4,
+      "section": "PROGRESS",
+      "subId": 4,
+      "en": "YOUR GAME IS LOADING",
+      "zh": "正在载入游戏"
+    },
+    {
+      "id": 5,
+      "section": "PROGRESS",
+      "subId": 5,
+      "en": "YOUR NEW GAME IS STARTING",
+      "zh": "正在开启新游戏"
+    }
+  ]
+}

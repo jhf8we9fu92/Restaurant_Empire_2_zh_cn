@@ -1,0 +1,691 @@
+{
+  "table": "FLOOR_T",
+  "category": "catalog",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "ffloor01",
+      "maxBytes": 32,
+      "en": "French Floor",
+      "zh": "法式地板"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "ffloor02",
+      "maxBytes": 32,
+      "en": "French Floor",
+      "zh": "法式地板"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "ffloor03",
+      "maxBytes": 32,
+      "en": "French Floor",
+      "zh": "法式地板"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "ffloor04",
+      "maxBytes": 32,
+      "en": "French Floor",
+      "zh": "法式地板"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "ffloor05",
+      "maxBytes": 32,
+      "en": "French Floor",
+      "zh": "法式地板"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "kit-f",
+      "maxBytes": 32,
+      "en": "Kitchen Floor",
+      "zh": "厨房地板"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "kitchenf01",
+      "maxBytes": 32,
+      "en": "Kitchen Floor",
+      "zh": "厨房地板"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "kitchenf02",
+      "maxBytes": 32,
+      "en": "Kitchen Floor",
+      "zh": "厨房地板"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "kitchenf03",
+      "maxBytes": 32,
+      "en": "Kitchen Floor",
+      "zh": "厨房地板"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "mfloor01",
+      "maxBytes": 32,
+      "en": "Music Floor",
+      "zh": "音乐餐厅地板"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "mfloor02",
+      "maxBytes": 32,
+      "en": "Music Floor",
+      "zh": "音乐餐厅地板"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "mfloor03",
+      "maxBytes": 32,
+      "en": "Music Floor",
+      "zh": "音乐餐厅地板"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "mfloor04",
+      "maxBytes": 32,
+      "en": "Music Floor",
+      "zh": "音乐餐厅地板"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "mfloor05",
+      "maxBytes": 32,
+      "en": "Music Floor",
+      "zh": "音乐餐厅地板"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "mfloor06",
+      "maxBytes": 32,
+      "en": "Music Floor",
+      "zh": "音乐餐厅地板"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "pfloor01",
+      "maxBytes": 32,
+      "en": "Italian Floor",
+      "zh": "意式地板"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "pfloor02",
+      "maxBytes": 32,
+      "en": "Italian Floor",
+      "zh": "意式地板"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "pfloor03",
+      "maxBytes": 32,
+      "en": "Italian Floor",
+      "zh": "意式地板"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "pfloor04",
+      "maxBytes": 32,
+      "en": "Italian Floor",
+      "zh": "意式地板"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "pfloor05",
+      "maxBytes": 32,
+      "en": "Italian Floor",
+      "zh": "意式地板"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "pfloor06",
+      "maxBytes": 32,
+      "en": "Italian Floor",
+      "zh": "意式地板"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "RAQ_floor_01",
+      "maxBytes": 32,
+      "en": "Aqua Floor",
+      "zh": "水族餐厅地板"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAM",
+      "key": "RAQ_floor_02",
+      "maxBytes": 32,
+      "en": "Aqua Floor",
+      "zh": "水族餐厅地板"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAM",
+      "key": "RAQ_floor_03",
+      "maxBytes": 32,
+      "en": "Aqua Floor",
+      "zh": "水族餐厅地板"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "RAQ_floor_04",
+      "maxBytes": 32,
+      "en": "Aqua Floor",
+      "zh": "水族餐厅地板"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAM",
+      "key": "RAQ_floor_05",
+      "maxBytes": 32,
+      "en": "Aqua Floor",
+      "zh": "水族餐厅地板"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAM",
+      "key": "RAQ_floor_06",
+      "maxBytes": 32,
+      "en": "Aqua Floor",
+      "zh": "水族餐厅地板"
+    },
+    {
+      "row": 27,
+      "col": "DISPNAM",
+      "key": "RCS_FLOOR_01",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Floor",
+      "zh": "现代咖啡馆地板"
+    },
+    {
+      "row": 28,
+      "col": "DISPNAM",
+      "key": "RCS_FLOOR_02",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Floor",
+      "zh": "现代咖啡馆地板"
+    },
+    {
+      "row": 29,
+      "col": "DISPNAM",
+      "key": "RCS_FLOOR_03",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Floor",
+      "zh": "现代咖啡馆地板"
+    },
+    {
+      "row": 30,
+      "col": "DISPNAM",
+      "key": "RCS_FLOOR_04",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Floor",
+      "zh": "现代咖啡馆地板"
+    },
+    {
+      "row": 31,
+      "col": "DISPNAM",
+      "key": "RCS_FLOOR_05",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Floor",
+      "zh": "现代咖啡馆地板"
+    },
+    {
+      "row": 32,
+      "col": "DISPNAM",
+      "key": "RCS_FLOOR_06",
+      "maxBytes": 32,
+      "en": "Modern Coffee Shop Floor",
+      "zh": "现代咖啡馆地板"
+    },
+    {
+      "row": 33,
+      "col": "DISPNAM",
+      "key": "RCT_floor_01",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Floor",
+      "zh": "传统咖啡馆地板"
+    },
+    {
+      "row": 34,
+      "col": "DISPNAM",
+      "key": "RCT_floor_02",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Floor",
+      "zh": "传统咖啡馆地板"
+    },
+    {
+      "row": 35,
+      "col": "DISPNAM",
+      "key": "RCT_floor_03",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Floor",
+      "zh": "传统咖啡馆地板"
+    },
+    {
+      "row": 36,
+      "col": "DISPNAM",
+      "key": "RCT_floor_04",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Floor",
+      "zh": "传统咖啡馆地板"
+    },
+    {
+      "row": 37,
+      "col": "DISPNAM",
+      "key": "RCT_floor_05",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Floor",
+      "zh": "传统咖啡馆地板"
+    },
+    {
+      "row": 38,
+      "col": "DISPNAM",
+      "key": "RCT_floor_06",
+      "maxBytes": 32,
+      "en": "Traditional Coffee Shop Floor",
+      "zh": "传统咖啡馆地板"
+    },
+    {
+      "row": 39,
+      "col": "DISPNAM",
+      "key": "RDF_floor_01",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Floor",
+      "zh": "梦幻甜品屋地板"
+    },
+    {
+      "row": 40,
+      "col": "DISPNAM",
+      "key": "RDF_floor_02",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Floor",
+      "zh": "梦幻甜品屋地板"
+    },
+    {
+      "row": 41,
+      "col": "DISPNAM",
+      "key": "RDF_floor_03",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Floor",
+      "zh": "梦幻甜品屋地板"
+    },
+    {
+      "row": 42,
+      "col": "DISPNAM",
+      "key": "RDF_floor_04",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Floor",
+      "zh": "梦幻甜品屋地板"
+    },
+    {
+      "row": 43,
+      "col": "DISPNAM",
+      "key": "RDF_floor_05",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Floor",
+      "zh": "梦幻甜品屋地板"
+    },
+    {
+      "row": 44,
+      "col": "DISPNAM",
+      "key": "RDF_floor_06",
+      "maxBytes": 32,
+      "en": "Fantasy Dessert House Floor",
+      "zh": "梦幻甜品屋地板"
+    },
+    {
+      "row": 45,
+      "col": "DISPNAM",
+      "key": "RDH_floor_01",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Floor",
+      "zh": "普通甜品屋地板"
+    },
+    {
+      "row": 46,
+      "col": "DISPNAM",
+      "key": "RDH_floor_02",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Floor",
+      "zh": "普通甜品屋地板"
+    },
+    {
+      "row": 47,
+      "col": "DISPNAM",
+      "key": "RDH_floor_03",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Floor",
+      "zh": "普通甜品屋地板"
+    },
+    {
+      "row": 48,
+      "col": "DISPNAM",
+      "key": "RDH_floor_04",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Floor",
+      "zh": "普通甜品屋地板"
+    },
+    {
+      "row": 49,
+      "col": "DISPNAM",
+      "key": "RDH_floor_05",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Floor",
+      "zh": "普通甜品屋地板"
+    },
+    {
+      "row": 50,
+      "col": "DISPNAM",
+      "key": "RDH_floor_06",
+      "maxBytes": 32,
+      "en": "Normal Dessert House Floor",
+      "zh": "普通甜品屋地板"
+    },
+    {
+      "row": 51,
+      "col": "DISPNAM",
+      "key": "rest-f",
+      "maxBytes": 32,
+      "en": "Restroom Floor",
+      "zh": "洗手间地板"
+    },
+    {
+      "row": 52,
+      "col": "DISPNAM",
+      "key": "restroomf01",
+      "maxBytes": 32,
+      "en": "Restroom Floor",
+      "zh": "洗手间地板"
+    },
+    {
+      "row": 53,
+      "col": "DISPNAM",
+      "key": "restroomf02",
+      "maxBytes": 32,
+      "en": "Restroom Floor",
+      "zh": "洗手间地板"
+    },
+    {
+      "row": 54,
+      "col": "DISPNAM",
+      "key": "restroomf03",
+      "maxBytes": 32,
+      "en": "Restroom Floor",
+      "zh": "洗手间地板"
+    },
+    {
+      "row": 55,
+      "col": "DISPNAM",
+      "key": "RF1_floor_01",
+      "maxBytes": 32,
+      "en": "Racing Floor",
+      "zh": "赛车主题地板"
+    },
+    {
+      "row": 56,
+      "col": "DISPNAM",
+      "key": "RF1_floor_02",
+      "maxBytes": 32,
+      "en": "Racing Floor",
+      "zh": "赛车主题地板"
+    },
+    {
+      "row": 57,
+      "col": "DISPNAM",
+      "key": "RF1_floor_03",
+      "maxBytes": 32,
+      "en": "Racing Floor",
+      "zh": "赛车主题地板"
+    },
+    {
+      "row": 58,
+      "col": "DISPNAM",
+      "key": "RF1_floor_04",
+      "maxBytes": 32,
+      "en": "Racing Floor",
+      "zh": "赛车主题地板"
+    },
+    {
+      "row": 59,
+      "col": "DISPNAM",
+      "key": "RF1_floor_05",
+      "maxBytes": 32,
+      "en": "Racing Floor",
+      "zh": "赛车主题地板"
+    },
+    {
+      "row": 60,
+      "col": "DISPNAM",
+      "key": "RF1_floor_06",
+      "maxBytes": 32,
+      "en": "Racing Floor",
+      "zh": "赛车主题地板"
+    },
+    {
+      "row": 61,
+      "col": "DISPNAM",
+      "key": "RGM_floor_01",
+      "maxBytes": 32,
+      "en": "German Floor",
+      "zh": "德式地板"
+    },
+    {
+      "row": 62,
+      "col": "DISPNAM",
+      "key": "RGM_floor_02",
+      "maxBytes": 32,
+      "en": "German Floor",
+      "zh": "德式地板"
+    },
+    {
+      "row": 63,
+      "col": "DISPNAM",
+      "key": "RGM_floor_03",
+      "maxBytes": 32,
+      "en": "German Floor",
+      "zh": "德式地板"
+    },
+    {
+      "row": 64,
+      "col": "DISPNAM",
+      "key": "RGM_floor_04",
+      "maxBytes": 32,
+      "en": "German Floor",
+      "zh": "德式地板"
+    },
+    {
+      "row": 65,
+      "col": "DISPNAM",
+      "key": "RGM_floor_05",
+      "maxBytes": 32,
+      "en": "German Floor",
+      "zh": "德式地板"
+    },
+    {
+      "row": 66,
+      "col": "DISPNAM",
+      "key": "RGM_floor_06",
+      "maxBytes": 32,
+      "en": "German Floor",
+      "zh": "德式地板"
+    },
+    {
+      "row": 67,
+      "col": "DISPNAM",
+      "key": "RRF_floor01",
+      "maxBytes": 32,
+      "en": "Rainforest Floor",
+      "zh": "雨林餐厅地板"
+    },
+    {
+      "row": 68,
+      "col": "DISPNAM",
+      "key": "RRF_floor02",
+      "maxBytes": 32,
+      "en": "Rainforest Floor",
+      "zh": "雨林餐厅地板"
+    },
+    {
+      "row": 69,
+      "col": "DISPNAM",
+      "key": "RRF_floor03",
+      "maxBytes": 32,
+      "en": "Rainforest Floor",
+      "zh": "雨林餐厅地板"
+    },
+    {
+      "row": 70,
+      "col": "DISPNAM",
+      "key": "RRF_floor04",
+      "maxBytes": 32,
+      "en": "Rainforest Floor",
+      "zh": "雨林餐厅地板"
+    },
+    {
+      "row": 71,
+      "col": "DISPNAM",
+      "key": "RRF_floor05",
+      "maxBytes": 32,
+      "en": "Rainforest Floor",
+      "zh": "雨林餐厅地板"
+    },
+    {
+      "row": 72,
+      "col": "DISPNAM",
+      "key": "RRF_floor06",
+      "maxBytes": 32,
+      "en": "Rainforest Floor",
+      "zh": "雨林餐厅地板"
+    },
+    {
+      "row": 73,
+      "col": "DISPNAM",
+      "key": "RST_floor01",
+      "maxBytes": 32,
+      "en": "Steakhouse Floor",
+      "zh": "牛排馆地板"
+    },
+    {
+      "row": 74,
+      "col": "DISPNAM",
+      "key": "RST_floor02",
+      "maxBytes": 32,
+      "en": "Steakhouse Floor",
+      "zh": "牛排馆地板"
+    },
+    {
+      "row": 75,
+      "col": "DISPNAM",
+      "key": "RST_floor03",
+      "maxBytes": 32,
+      "en": "Steakhouse Floor",
+      "zh": "牛排馆地板"
+    },
+    {
+      "row": 76,
+      "col": "DISPNAM",
+      "key": "sfloor01",
+      "maxBytes": 32,
+      "en": "Seafood Floor",
+      "zh": "海鲜餐厅地板"
+    },
+    {
+      "row": 77,
+      "col": "DISPNAM",
+      "key": "sfloor02",
+      "maxBytes": 32,
+      "en": "Seafood Floor",
+      "zh": "海鲜餐厅地板"
+    },
+    {
+      "row": 78,
+      "col": "DISPNAM",
+      "key": "sfloor03",
+      "maxBytes": 32,
+      "en": "Seafood Floor",
+      "zh": "海鲜餐厅地板"
+    },
+    {
+      "row": 79,
+      "col": "DISPNAM",
+      "key": "sfloor04",
+      "maxBytes": 32,
+      "en": "Seafood Floor",
+      "zh": "海鲜餐厅地板"
+    },
+    {
+      "row": 80,
+      "col": "DISPNAM",
+      "key": "sfloor05",
+      "maxBytes": 32,
+      "en": "Seafood Floor",
+      "zh": "海鲜餐厅地板"
+    },
+    {
+      "row": 81,
+      "col": "DISPNAM",
+      "key": "sfloor06",
+      "maxBytes": 32,
+      "en": "Seafood Floor",
+      "zh": "海鲜餐厅地板"
+    },
+    {
+      "row": 82,
+      "col": "DISPNAM",
+      "key": "shfloor01",
+      "maxBytes": 32,
+      "en": "Steakhouse Floor",
+      "zh": "牛排馆地板"
+    },
+    {
+      "row": 83,
+      "col": "DISPNAM",
+      "key": "shfloor02",
+      "maxBytes": 32,
+      "en": "Steakhouse Floor",
+      "zh": "牛排馆地板"
+    },
+    {
+      "row": 84,
+      "col": "DISPNAM",
+      "key": "shfloor03",
+      "maxBytes": 32,
+      "en": "Steakhouse Floor",
+      "zh": "牛排馆地板"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "file": "resource/t_new.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "GAME4",
+      "subId": 1,
+      "en": "This exercise will test your chef's ability to sort ingredients.",
+      "zh": "这项练习将考验您厨师分拣食材的能力。"
+    },
+    {
+      "id": 2,
+      "section": "GAME4",
+      "subId": 2,
+      "en": " At the top are six ingredients, with their equivalents at the bottom.",
+      "zh": "屏幕上方有六种食材，下方也有与之对应的食材。"
+    },
+    {
+      "id": 3,
+      "section": "GAME4",
+      "subId": 3,
+      "en": " Only thing is, the ingredients are jumbled!",
+      "zh": "只不过这些食材的顺序被打乱了！"
+    },
+    {
+      "id": 4,
+      "section": "GAME4",
+      "subId": 4,
+      "en": " An arrow at the top will highlight the first ingredient to be sorted.",
+      "zh": "顶部的箭头会标出第一种需要分拣的食材。"
+    },
+    {
+      "id": 5,
+      "section": "GAME4",
+      "subId": 5,
+      "en": " You have to find that ingredient at the bottom of the screen and click on it.",
+      "zh": "您需要在屏幕下方找到对应的食材并点击它。"
+    },
+    {
+      "id": 6,
+      "section": "GAME4",
+      "subId": 6,
+      "en": " Then the arrow will highlight the next ingredient to be sorted, and so forth, until your chef has sorted all the ingredients.",
+      "zh": "随后箭头会指向下一种需要分拣的食材，依此类推，直到厨师将所有食材全部分拣完毕。"
+    },
+    {
+      "id": 7,
+      "section": "GAME4",
+      "subId": 7,
+      "en": "Sort all the ingredients before the timer reaches zero, and your chef's ingredient rating will improve!",
+      "zh": "在倒计时归零前完成所有食材的分拣，厨师的食材评分就会提升！"
+    },
+    {
+      "id": 8,
+      "section": "CCCKSIN",
+      "subId": 1,
+      "en": "Stocked Ingredients",
+      "zh": "库存食材"
+    },
+    {
+      "id": 9,
+      "section": "CCCKSIN",
+      "subId": 2,
+      "en": "Left-click to view a list of ingredients that the competing chef can use to prepare the selected recipe for this round.",
+      "zh": "左键点击可查看参赛厨师在本回合烹制所选菜谱时可用的食材列表。"
+    },
+    {
+      "id": 10,
+      "section": "RECIPEIN",
+      "subId": 1,
+      "en": "Requires: %1s",
+      "zh": "需要：%1s"
+    },
+    {
+      "id": 11,
+      "section": "GAME5",
+      "subId": 1,
+      "en": "This is an exercise to test your cooking efficiency while under pressure.",
+      "zh": "这项练习旨在考验您厨师在压力下的烹饪效率。"
+    },
+    {
+      "id": 12,
+      "section": "GAME5",
+      "subId": 2,
+      "en": " All sorts of ingredients will start falling, and your chef has to pick up every ingredient with the plate before they fall on the ground.",
+      "zh": "各种食材会不断从上方掉落，您的厨师必须用盘子在它们落地前接住每一样食材。"
+    },
+    {
+      "id": 13,
+      "section": "GAME5",
+      "subId": 3,
+      "en": "The more ingredients you manage to pick up, the more efficient and faster your chef will be at preparing food, allowing more time to perfect the recipes!",
+      "zh": "接住的食材越多，厨师备餐的效率和速度就越高，从而留出更多时间将菜谱烹制得尽善尽美！"
+    },
+    {
+      "id": 14,
+      "section": "GAMEFILE",
+      "subId": 1,
+      "en": "The saved-game is incompatible.",
+      "zh": "该存档文件不兼容。"
+    },
+    {
+      "id": 15,
+      "section": "OPMENU",
+      "subId": 1,
+      "en": "Are you sure that you want to skip the tutorial? The tutorial contains important information that you must understand in order to complete the scenario.",
+      "zh": "确定要跳过教学吗？教学包含完成本关卡所必须了解的重要信息。"
+    },
+    {
+      "id": 16,
+      "section": "WINLOSIN",
+      "subId": 1,
+      "en": "OK",
+      "zh": "确定"
+    },
+    {
+      "id": 17,
+      "section": "MAINMENU",
+      "subId": 1,
+      "en": "DEMO VERSION",
+      "zh": "试玩版"
+    }
+  ]
+}

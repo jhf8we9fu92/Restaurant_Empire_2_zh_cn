@@ -1,0 +1,209 @@
+{
+  "file": "tutorial/tut06.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Congratulations on your new restaurant!\n\nIt seems nice and spacious. However, it also appears that whoever built this quaint \"ristorante\" forgot to add something - the restrooms! This is something that we have to remedy. First, let's open the _interior panel_ and then _left-click_ on the _Rooms and Textures_ button.",
+      "zh": "恭喜你拥有了自己的新餐厅！\n\n这里看起来宽敞又舒适。不过，修建这家古雅意式餐馆的人似乎忘了件大事——里面竟然没有洗手间！咱们必须赶紧补上。首先打开_室内装潢面板_，然后_左键点击_“_房间与材质_”按钮。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "Now, _left-click_ on the _Add Rooms_ button. You will notice that there are three options available: _Female Restroom_, _Male Restroom_, and _Kitchen_. Since this restaurant already has a kitchen, we won't be setting one up here. Suffice to say that most everything you learn here applies to both restrooms and kitchens.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "现在_左键点击_“_添加房间_”按钮。你会看到共有三个选项：_女洗手间_、_男洗手间_和_厨房_。因为这家餐厅已经有厨房了，这里就不必再建一个。不过放心，你今天学到的绝大多数操作同时适用于洗手间和厨房。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "Before we carry on, I want to remind you that context-sensitive help is available for all item placing actions. Simply look at the message bar at the top of the screen to view messages specific to your item placement if you find yourself unable to place an item. Chances are you will find the answer there.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "在继续之前我想提醒你一下，所有放置物品的操作都配有实时情境提示。如果你发现某件物品放不下去，只需抬头看看屏幕顶部的消息栏，就能看到针对当前放置操作的提示信息，多半能在那里找到原因。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "Think about where you are adding a restroom, or a kitchen, for that matter. You can, and should, add male and female restrooms to every restaurant, unless you want to trigger customer complaints about not being able to use restrooms in your establishment!\n\nLet's add a restroom. Ladies first! _Left-click_ on the _Female Restroom_ button. ",
+      "zh": "先想好要把洗手间（或是厨房）建在什么位置。每家餐厅都可以而且应该同时配备男洗手间和女洗手间，除非你想让顾客因为找不到洗手间而怨声载道！\n\n我们来先建一个洗手间吧，女士优先！_左键点击_“_女洗手间_”按钮。"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "You will notice that the cursor has changed. Now, to draw the first corner of the room, _left-click_ on the restaurant floor, but _keep the mouse button pressed_!\n\nSee the tiny red square? That is the starting corner of your restroom. Now, _drag the mouse_ towards any direction within the restaurant floor. You will notice the square grows in size. If the square is big enough, and not obstructed by any objects or rooms, the square will eventually turn green.\n\nTry it now. _Release_ the _left mouse button_ when the square turns green. If you have any trouble, you can always refer to the context-sensitive help located at the top of the screen.",
+      "zh": "你会发现鼠标指针改变了样式。现在要定下房间的第一个角落，请在餐厅地板上_单击左键_，但务必_按住鼠标左键不放_！\n\n看到那个红色小方格了吗？那就是洗手间的起始角落。现在在餐厅地板范围内朝任意方向_拖动鼠标_，方框会随之扩大。只要空间足够大且没有被任何物品或房间阻挡，方框最终就会变成绿色。\n\n现在动手试试吧！等方框变成绿色时，_松开鼠标左键_。如果遇到任何困难，随时可以查看屏幕顶部的情境帮助提示。"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "And there you go! Your first restroom! Now to make the restroom fully functional, you need to add some items, such as a _door_, some _sink sets_, and the ever-popular _stall_. But before you go and place all these items in your spanking-new restroom, we're going to see how to resize and move a restroom, or any other room.  _Left-click_ on the _Adjust Rooms_ button. You will notice the cursor change.",
+      "zh": "大功告成！你的第一个洗手间建好了！不过要想让洗手间真正投入使用，你还得添置一些设施，比如一扇_门_、几组_洗手池套装_，还有必不可少的_卫生间隔间_。但在往崭新的洗手间里摆放设施之前，我们先来学学如何调整洗手间（或其他任何房间）的大小与位置。_左键点击_“_调整房间_”按钮，你会看到鼠标指针随之变化。"
+    },
+    {
+      "id": "msg_7",
+      "tag": "MESSAGE",
+      "en": "Now _left-click_ on the restroom floor. You will see the floor start flashing white. You will also see four green squares, one on each corner. You can _resize_ the room or _move_ it somewhere else.\n\nTo _resize_ a room, _left-click_ on a green square and _keep the button down_. Then, _drag_ the green square to another location within your restaurant. When you _release_ the button, your room will be resized.\n\nGive it a try, then _left-click_ on the _Next_ button to continue.",
+      "zh": "现在_左键点击_洗手间的地板，地板会开始闪烁白光，四个角落也会各自出现一个绿色方块。这时你可以_调整大小_，也可以将房间_移动_到别处。\n\n若要_调整房间大小_，只需在任意绿色方块上_按住鼠标左键不放_，然后将绿色方块_拖动_到餐厅内的其他位置，最后_松开_按键，房间就会按新尺寸重塑。\n\n不妨动手试一下，完成后_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_8",
+      "tag": "MESSAGE",
+      "en": "Good! To _move_ an entire room, _left-click_ on the restroom floor again, then _left-click_ on the white area. Your room will appear to \"float\", and the white area will turn either green or red, depending on whether you can place the room there or not.\n\nProvided the area remains green, you can move the room to another area in your restaurant. To confirm the move, _left-click_ on the green area.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "很好！若要_移动_整个房间，请再次_左键点击_洗手间地板，接着_左键点击_白色闪烁区域。此时整个房间会呈“悬浮”状态，白色区域则会根据当前位置能否放置而变为绿色或红色。\n\n只要区域保持绿色，你就可以把房间移动到餐厅内的其他位置。要确认移动，只需在绿色区域上_左键点击_即可。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_9",
+      "tag": "MESSAGE",
+      "en": "Great! To delete a room, _left-click_ on the _Delete Rooms_ button. You will notice the cursor change. Then _double-click_ on the restroom floor to delete it.",
+      "zh": "太棒了！若要删除房间，请_左键点击_“_删除房间_”按钮，鼠标指针会随之改变，随后在洗手间地板上_双击_即可将其删除。"
+    },
+    {
+      "id": "msg_10",
+      "tag": "MESSAGE",
+      "en": "Excellent! You are really getting the hang of it! Now let's do it for real. Place two restrooms - a male and a female restroom, complete with door, two sink sets and three stalls each.\n\nWhen you are done, _left-click_ on the _Next_ button to continue.",
+      "zh": "非常出色！你已经越来越得心应手了！现在咱们动真格的：建造一男一女两个洗手间，并在每个洗手间内配齐一扇门、两组洗手池套装和三个卫生间隔间。\n\n布置完成后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_11",
+      "tag": "MESSAGE",
+      "en": "Fantastic! Now we're going to look at the _Item Detail_ interface. First, let's add a table to the restaurant. Second, add a wall light. They can be found under the _Restaurant Lighting & Facilities_ button.",
+      "zh": "漂亮极了！接下来我们来了解一下_物品详情_界面。首先在餐厅里摆放一张餐桌，然后再添加一盏壁灯——壁灯可以在“_餐厅照明与设施_”按钮下找到。"
+    },
+    {
+      "id": "msg_12",
+      "tag": "MESSAGE",
+      "en": "Now, _double-click_ on the table. ",
+      "zh": "现在，_双击_那张餐桌。"
+    },
+    {
+      "id": "msg_13",
+      "tag": "MESSAGE",
+      "en": "The _Item Detail_ interface will show up, displaying the table set name as well as a 3D model. It will also indicate the monthly maintenance cost of the item, as well as its comfort and decoration values, which count towards your restaurant rating.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "这时就会弹出_物品详情_界面，展示该餐桌套装的名称与 3D 模型，同时还会显示它的每月维护费用以及舒适度与装潢数值——这些都会计入你的餐厅评分。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_14",
+      "tag": "MESSAGE",
+      "en": "See the _arrow_ buttons and the _display bar_ between the arrows? You can use the arrows to view the different options available under _tabletop amenities_, but another, easier way to view items is to _left-click_ the _display bar_. Doing this will show a dropdown list of available amenities. Try it now, and _scroll down_ until you find the _Dining Table Light_ and _left-click_ on it.",
+      "zh": "看到那组_箭头_按钮和它们中间的_显示栏_了吗？你可以用左右箭头切换不同的_桌面摆设_选项，但还有一种更方便的查看方式：直接_左键点击_该_显示栏_，就能展开所有可用摆设的下拉列表。现在试试看，_向下滚动_找到“_餐桌灯_”并_左键点击_选中它。"
+    },
+    {
+      "id": "msg_15",
+      "tag": "MESSAGE",
+      "en": "You can see that the interface now shows a preview of the item next to the _left arrow_ button. That means the current lamp is selected.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "你可以看到，_左箭头_按钮旁边现在出现了该物品的预览图，这说明你已经选中了这盏灯。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_16",
+      "tag": "MESSAGE",
+      "en": "Now note the other two _arrow_ buttons and _display bar_. Here you can choose whether to _Apply_ the _Dining Table Light_ _on this table only_, _Apply to similar tables_, or _Apply to all tables_. Place this light on all the tables to continue.",
+      "zh": "再留意一下另一组_箭头_按钮和_显示栏_。在这里你可以选择将_餐桌灯_设为“_仅应用于此餐桌_”、“_应用于同类餐桌_”或“_应用于所有餐桌_”。请将这盏灯应用到所有餐桌上以继续。"
+    },
+    {
+      "id": "msg_17",
+      "tag": "MESSAGE",
+      "en": "Good going! Now all the tables in the restaurant will sport the same light. Now _double-click_ on any wall lamp. The _Item Detail_ interface will appear again, this time indicating relevant information about the lamp. If you want to change the light's illumination radius or intensity, _left-click and drag the slider_ to adjust the settings. Once again, you can use the dropdown or arrows to choose how you want to apply the settings.\n\nWhen you are done with the light settings, _left-click_ on the _Next_ button to continue.",
+      "zh": "干得好！现在餐厅里每张餐桌都配上了同样的餐桌灯。接下来，_双击_任意一盏壁灯，_物品详情_界面会再次出现，显示这盏壁灯的相关参数。如果想调整灯光的照射半径或亮度，只需_左键按住并拖动滑块_进行调节。同样，你也可以通过下拉列表或箭头按钮选择设置的应用范围。\n\n调好灯光设置后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_18",
+      "tag": "MESSAGE",
+      "en": "Now I'm going to explain about assigning specific chefs to cook specific recipes. First, open the _recipe menu_ and add the _Spicy Marinated Mozzarella with Oregano and Capers_ recipe to your _Food menu_.",
+      "zh": "接下来我来讲解如何指派特定厨师专门烹制指定菜谱。首先打开_菜谱菜单_，将“_香辣牛至刺山柑腌马苏里拉奶酪_”这道菜谱添加到你的_餐厅菜单_中。"
+    },
+    {
+      "id": "msg_19",
+      "tag": "MESSAGE",
+      "en": "Now, open your _Food menu_, and _highlight_ the _Spicy Marinated Mozzarella with Oregano and Capers_ recipe. Notice the small chef icon? That is the _Assign Chef_ button. _Left-click_ it now. You will see the _Chef & Ingredient Assignments_ interface.",
+      "zh": "现在打开你的_餐厅菜单_，_选中高亮_“_香辣牛至刺山柑腌马苏里拉奶酪_”这道菜谱。看到那个小小的厨师图标了吗？那就是“_指派厨师_”按钮。现在_左键点击_它，你就会看到_厨师与食材分配_界面。"
+    },
+    {
+      "id": "msg_20",
+      "tag": "MESSAGE",
+      "en": "Notice the _display bar_? That's the currently highlighted chef. Right now, you cannot assign anyone else to prepare this recipe, because you only have one chef in this restaurant! If you had more chefs, you could use the _arrow_ buttons that normally appear to the sides of the _display bar_. For now, let's stick with Mario.\n\nTo assign young Corleone to cook this recipe, _left-click_ on the _Assign Chef_ checkbox to continue. A checkmark will appear to confirm, which means whenever a customer orders this recipe, Mario Corleone will prepare it, even if there are other chefs around.",
+      "zh": "看到那个_显示栏_了吗？里面显示的是当前选中的厨师。你目前还无法指派其他人来烹制这道菜，因为这家餐厅里现在只有一位厨师！等以后雇佣了更多厨师，你就可以用_显示栏_两侧出现的_箭头_按钮来切换人选。眼下就先让马里奥来负责吧。\n\n要指派小科莱昂烹制这道菜谱，请_左键点击_“_指派厨师_”复选框以继续。勾选后会出现一个对号作为确认，这意味着以后无论厨房里还有多少其他厨师，只要有顾客点这道菜，都会由马里奥·科莱昂亲自掌勺。"
+    },
+    {
+      "id": "msg_21",
+      "tag": "MESSAGE",
+      "en": "Now take a look at the right hand column of the interface. This is the _Stocked Ingredients_ column. You will notice many empty bars, except for one that says \"Caper\". That means Mario carries a required ingredient for the making of the recipe. If you want the chef to prepare the recipe with the stocked ingredient, then _left-click_ on the _checkbox_ next to the ingredient name. Try it now.",
+      "zh": "现在看看界面右侧这一栏，这就是_库存食材_栏。你会看到里面大多是空白的，只有一行写着“刺山柑”——这说明马里奥身上刚好备有制作这道菜谱所需的一种食材。如果你想让厨师在烹制时使用这份库存食材，只需_左键点击_食材名称旁边的_复选框_即可。现在试试看。"
+    },
+    {
+      "id": "msg_22",
+      "tag": "MESSAGE",
+      "en": "Why assign chefs and stocked ingredients, you ask? Simple! The more a chef dedicates his time and efforts to a recipe, the more experience he gains, and hence the better the recipe will taste! Stocked ingredients also tend to be of better quality, so it means your recipe can only get better with time.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "你或许会问，为什么要专门指派厨师和库存食材呢？很简单！厨师在某道菜谱上投入的时间与精力越多，积累的经验就越丰富，做出来的味道自然也就越出众！而且库存食材的品质往往更加上乘，久而久之，这道菜的水准只会越来越高。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_23",
+      "tag": "MESSAGE",
+      "en": "If you want to reset chef assignments, _left-click_ on the checkmark again to clear it. No chefs will be assigned to that recipe. If you want to reset ingredient assignments, _left-click_ on the _Uncheck All Ingredients_ button.\n\n_Left-click_ on the _OK_ to continue.",
+      "zh": "如果你想取消厨师指派，再次_左键点击_那个对号即可清除，之后便不再有特定厨师专责这道菜谱。如果想重置食材分配，只需_左键点击_“_取消勾选全部食材_”按钮。\n\n_左键点击_“_确定_”以继续。"
+    },
+    {
+      "id": "msg_24",
+      "tag": "MESSAGE",
+      "en": "Now I'm going to introduce an essential concept in the food and beverage industry - that of sourcing choice ingredients. We all know that to prepare quality recipes, you not only need quality chef skills, but also quality ingredients. During the course of your career as a restaurateur, you will encounter customers that may supply you with ingredient suppliers. These suppliers differ from normal suppliers in that their ingredients are invariably better. So you owe it to yourself to try to obtain these contacts! Every time you see a customers with a large, green arrow above their heads, _left-click_ on the customer and they will tell you not only special ingredient supplier locations, but may also let you in on culinary secrets.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "接下来我要向你介绍餐饮行业中至关重要的概念——采购精选食材。我们都知道，要做出高品质佳肴，光有精湛的厨艺还不够，还得有上等的食材。在你的餐饮经营生涯中，你会遇到一些能为你引荐食材供应商的顾客。这些供应商与普通货源不同，他们提供的食材品质总是更胜一筹，所以一定要尽量拿到这些宝贵的人脉！每当你看到头顶浮着大号绿色箭头的顾客时，就_左键点击_这位顾客——他们不仅会告诉你特约食材供应商的门路，有时还会向你透露独门烹饪秘诀。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_25",
+      "tag": "MESSAGE",
+      "en": "You can purchase quality ingredients from these suppliers simply by selecting recipes on the _Recipe Menu_ that have the _Special Supplier_ icon on the ingredient list, and _left-clicking_ on that button. The _Special Supplier_ interface will appear and you can make your special ingredient purchases there.",
+      "zh": "想要向这些供应商采购优质食材非常简单：只需在_菜谱菜单_中选中食材列表里带有_特约供应商_图标的菜谱，然后_左键点击_该按钮，即可打开_特约供应商_界面选购特色食材。"
+    },
+    {
+      "id": "msg_26",
+      "tag": "MESSAGE",
+      "en": "For the next few steps, you will have to open your restaurant first to allow customers in! Don't worry if at this point your restaurant is not completely set-up. Just make sure that you have a few recipes, some staff on board, and a few recipes for your customers to choose from.\n\nOnce you have setup the basic necessities of a restaurant, and you have some customers getting ready to eat, _left-click_ on the _Next_ button to continue, but remember that you will move on to the next step only if you have finished setting up the restaurant, open it for business, and have customers entering. You may want to minimize the tutorial window for this step.",
+      "zh": "接下来的几个步骤需要你先让餐厅开业迎客！别担心现在餐厅还没布置得十全十美，只要配齐必要设施、招好基本员工，并在菜单上备好几道菜谱供顾客点选就行了。\n\n当你做好餐厅的基础筹备并有顾客陆续进店用餐时，再_左键点击_“_下一步_”按钮继续。记住，只有完成基础布置、正式开业并迎来顾客后，才能进入下一步。这一步你可以先把教学窗口最小化。"
+    },
+    {
+      "id": "msg_27",
+      "tag": "MESSAGE",
+      "en": "The last concept I am going to explain to you is about customer satisfaction. There are many ways to gauge your customer satisfaction. First, let's take a look at your satisfaction ratings. To do so, _left-click_ on the _Customer Panel_ button.",
+      "zh": "最后要为你讲解的概念是顾客满意度。衡量顾客满意度的方法有很多，首先我们来看看满意度评级。请_左键点击_“_顾客面板_”按钮。"
+    },
+    {
+      "id": "msg_28",
+      "tag": "MESSAGE",
+      "en": "Now, _left-click_ on any customer from your customer list. Your new restaurant may not yet have any customers at this point. If you don't have any customers yet, minimize the tutorial window, and strive to attract some customers to your restaurant. When customers start entering, continue with this tutorial by selecting a customer in your customer list.",
+      "zh": "现在，在顾客列表中_左键点击_任意一位顾客。你的新餐厅此时可能还没有迎来客人；如果暂时没有顾客，可以先最小化教学窗口，想办法吸引一些客人光临。等有顾客进店后，再从顾客列表中选中一位客人继续本教学。"
+    },
+    {
+      "id": "msg_29",
+      "tag": "MESSAGE",
+      "en": "_Left-click_ on the _Customer Profile_ button. You will see a detailed breakdown of the selected customer.",
+      "zh": "_左键点击_“_顾客档案_”按钮，就能查看所选顾客的详细资料。"
+    },
+    {
+      "id": "msg_30",
+      "tag": "MESSAGE",
+      "en": "Pay special attention to the _Satisfaction_ rating indicator. The more happy faces, the more satisfied the customer is. You can also see the customer's _Quality Expectation_ just above the _Actual Food Quality_ and _Satisfaction_ indicators. A customer's satisfaction is high when the customer's food quality meets or surpasses the customer's expectation. Strive to make the _Actual Food Quality_ rating higher than the customer's expectations, and you'll be fine. If you see a customer with five happy faces, then you can safely say that the customer has discovered culinary nirvana!\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "请特别留意_满意度_评级指示器——笑脸越多，代表顾客越满意。你还能在_实际菜品品质_和_满意度_指示器正上方看到顾客的_品质期望_。当菜品品质达到甚至超出顾客的期望时，顾客满意度就会很高。只要努力让_实际菜品品质_高于顾客的期望，一切就稳妥了。如果你看到一位顾客亮出了五个笑脸，那简直可以说他已经品尝到了人间至味！\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_31",
+      "tag": "MESSAGE",
+      "en": "There are other ways to increase a customer's satisfaction levels in your restaurants. One of these is to lower the menu price. Some customers don't mind paying a premium for quality, but I'm sure nobody will mind it the same quality can be had for cheaper!\n\nNow _left-click_ on the _Customer Complaints_ button. You will see a list of complaints. One of the most effective ways to please customers is to address their individual complaints. Now while it's true that you just can't please everyone, you will see less sour faces if you actually do something about their complaints!\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "在餐厅里还有其他提升顾客满意度的方法，其中之一就是调低菜单售价。诚然有些顾客不介意为高品质多花点钱，但如果花更少的钱就能享受到同样出色的品质，相信没人会拒绝！\n\n现在_左键点击_“_顾客投诉_”按钮，你会看到一份投诉清单。取悦顾客最立竿见影的方法之一，就是逐一解决他们的不满。虽然众口难调、不可能让所有人都称心如意，但只要你切实针对投诉加以改进，店里拉长脸的客人肯定会少得多！\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_32",
+      "tag": "MESSAGE",
+      "en": "Another tip I can offer you is to remove recipes from your food menu that your chefs are not good at preparing. This will help your restaurant maintain a consistently high quality of food offered. You can see a summary of the quality of food sold in the Sales report in the Information Center.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "我再送你一条实用诀窍：把厨师们不擅长烹制的菜谱从菜单上撤下来。这样能让餐厅供应的菜品始终保持稳定的高水准。你可以在信息中心的销售报表中查看所有售出菜品的品质汇总。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_33",
+      "tag": "MESSAGE",
+      "en": "Before I leave you to it, here's a word of advice: the higher the restaurant's customer awareness, the more customers will come to the restaurant. You can view your restaurant's awareness levels and the expected daily customers on the _Restaurant Detail Panel_. \n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "在放手交给你打理之前，还有一句忠告：餐厅的知名度越高，慕名而来的顾客就越多。你可以在_餐厅详情面板_中查看餐厅的知名度以及预计每日客流量。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_34",
+      "tag": "MESSAGE",
+      "en": "Other factors that affect your expected daily customers include the restaurant's location, and the _Restaurant Rating_, which can be viewed in the _Information Center_ interface, under _Reports_.\n\nAim to please your customers, and your customers will please you with results that will benefit your restaurant, and your entire operation as a whole!",
+      "zh": "影响预计每日客流量的其他因素还包括餐厅所处的地段，以及可在_信息中心_界面“_报表_”栏目中查看的_餐厅评分_。\n\n用心让每一位顾客宾至如归，顾客们也必将用源源不断的回报，让你的餐厅乃至整个餐饮事业蒸蒸日上！"
+    }
+  ]
+}

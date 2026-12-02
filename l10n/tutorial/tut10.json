@@ -1,0 +1,17 @@
+{
+  "file": "tutorial/tut10.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "What do we have here? It seems you've just found yourself a new business partner. Let's take a look at what your new furniture supplier can offer you.\n\nTo do so, open the _Furniture Supplier List_ that is located under the _Report List_ of the _Information Center._",
+      "zh": "哟，瞧瞧这是谁来了？看来你刚刚结识了一位新的商业伙伴！让我们来看看这位新家具供应商能为你提供哪些好货吧。\n\n请打开_信息中心_“_报表列表_”下的“_家具供应商列表_”。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "The _Furniture Supplier List_ shows you a catalog of all the furniture supplier contacts that you have. To check the details of each supplier, simply highlight the supplier and their products will be revealed at the bottom of the window. Clicking the left and right buttons found on the sides of the catalog will allow you to browse through the entire collection.\n\nNote that once a supplier has been added to the supplier list, all the items offered from that company are automatically added to the _Interior Panel_.",
+      "zh": "“_家具供应商列表_”汇集了你目前掌握的所有家具供应商名录。想要查看某位供应商的详情，只需选中该供应商，窗口底部便会展示其旗下的全部产品；点击目录两侧的左右按钮，即可浏览整个系列。\n\n请注意：只要某家供应商加入列表，该公司提供的所有家具都会自动添加到_室内装潢面板_中供你选购。"
+    }
+  ]
+}

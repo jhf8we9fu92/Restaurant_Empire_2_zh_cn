@@ -1,0 +1,150 @@
+{
+  "file": "resource/credits.res",
+  "entries": [
+    {
+      "id": "line_12",
+      "en": "Trevor Chan",
+      "zh": "Trevor Chan"
+    },
+    {
+      "id": "line_13",
+      "en": "Development Director and",
+      "zh": "开发总监兼"
+    },
+    {
+      "id": "line_14",
+      "en": "Lead Game Designer",
+      "zh": "首席游戏设计师"
+    },
+    {
+      "id": "line_28",
+      "en": "Development Manager",
+      "zh": "开发经理"
+    },
+    {
+      "id": "line_29",
+      "en": "Chu Tim Kin",
+      "zh": "Chu Tim Kin"
+    },
+    {
+      "id": "line_43",
+      "en": "Technical Director",
+      "zh": "技术总监"
+    },
+    {
+      "id": "line_44",
+      "en": "Gilbert Luis",
+      "zh": "Gilbert Luis"
+    },
+    {
+      "id": "line_58",
+      "en": "Producer",
+      "zh": "制作人"
+    },
+    {
+      "id": "line_59",
+      "en": "Sunson Lin",
+      "zh": "Sunson Lin"
+    },
+    {
+      "id": "line_73",
+      "en": "Lead Programmer",
+      "zh": "首席程序员"
+    },
+    {
+      "id": "line_74",
+      "en": "Michael Wong",
+      "zh": "Michael Wong"
+    },
+    {
+      "id": "line_94",
+      "en": "Marwin So",
+      "zh": "Marwin So"
+    },
+    {
+      "id": "line_95",
+      "en": "Creative Writing and",
+      "zh": "创意文案与"
+    },
+    {
+      "id": "line_96",
+      "en": "Documentation",
+      "zh": "文档编写"
+    },
+    {
+      "id": "line_126",
+      "en": "Art Department Manager",
+      "zh": "美术部经理"
+    },
+    {
+      "id": "line_127",
+      "en": "Li Kai",
+      "zh": "Li Kai"
+    },
+    {
+      "id": "line_141",
+      "en": "Lead Interface Designer",
+      "zh": "首席界面设计师"
+    },
+    {
+      "id": "line_142",
+      "en": "Yan Wei",
+      "zh": "Yan Wei"
+    },
+    {
+      "id": "line_156",
+      "en": "Concept Art Designer",
+      "zh": "概念美术设计师"
+    },
+    {
+      "id": "line_157",
+      "en": "Zhu RongFang",
+      "zh": "Zhu RongFang"
+    },
+    {
+      "id": "line_158",
+      "en": "Liu DingRan",
+      "zh": "Liu DingRan"
+    },
+    {
+      "id": "line_172",
+      "en": "Lead 3D Modeller",
+      "zh": "首席3D建模师"
+    },
+    {
+      "id": "line_173",
+      "en": "Kendis Chan",
+      "zh": "Kendis Chan"
+    },
+    {
+      "id": "line_206",
+      "en": "Lead Map Designer",
+      "zh": "首席地图设计师"
+    },
+    {
+      "id": "line_207",
+      "en": "Eric Yi",
+      "zh": "Eric Yi"
+    },
+    {
+      "id": "line_226",
+      "en": "Lead Animator",
+      "zh": "首席动画师"
+    },
+    {
+      "id": "line_227",
+      "en": "Cheng Qiang",
+      "zh": "Cheng Qiang"
+    },
+    {
+      "id": "line_250",
+      "en": "Publishing Coordinator",
+      "zh": "发行统筹"
+    },
+    {
+      "id": "line_251",
+      "en": "Ron Leung",
+      "zh": "Ron Leung"
+    }
+  ]
+}

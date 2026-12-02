@@ -1,0 +1,173 @@
+{
+  "file": "resource/t_idetail.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "IDTABLE",
+      "subId": 1,
+      "en": "Apply to this table only.",
+      "zh": "仅应用于此餐桌。"
+    },
+    {
+      "id": 2,
+      "section": "IDTABLE",
+      "subId": 2,
+      "en": "Apply to similar tables.",
+      "zh": "应用于同类餐桌。"
+    },
+    {
+      "id": 3,
+      "section": "IDTABLE",
+      "subId": 3,
+      "en": "Apply to all tables.",
+      "zh": "应用于所有餐桌。"
+    },
+    {
+      "id": 4,
+      "section": "IDTABLE",
+      "subId": 4,
+      "en": "COST:",
+      "zh": "费用："
+    },
+    {
+      "id": 5,
+      "section": "IDTABLE",
+      "subId": 5,
+      "en": "AMENITIES:",
+      "zh": "桌面摆设："
+    },
+    {
+      "id": 6,
+      "section": "IDTABLE",
+      "subId": 6,
+      "en": "None",
+      "zh": "无"
+    },
+    {
+      "id": 7,
+      "section": "IDTABLE",
+      "subId": 7,
+      "en": "Candle light",
+      "zh": "烛台"
+    },
+    {
+      "id": 8,
+      "section": "IDTABLE",
+      "subId": 8,
+      "en": "Dining table light",
+      "zh": "餐桌灯"
+    },
+    {
+      "id": 9,
+      "section": "IDTABLE",
+      "subId": 9,
+      "en": "Flowers",
+      "zh": "鲜花"
+    },
+    {
+      "id": 10,
+      "section": "IDLIGHT",
+      "subId": 1,
+      "en": "Apply to this light only.",
+      "zh": "仅应用于此灯具。"
+    },
+    {
+      "id": 11,
+      "section": "IDLIGHT",
+      "subId": 2,
+      "en": "Apply to similar lights.",
+      "zh": "应用于同类灯具。"
+    },
+    {
+      "id": 12,
+      "section": "IDLIGHT",
+      "subId": 3,
+      "en": "Apply to all lights.",
+      "zh": "应用于所有灯具。"
+    },
+    {
+      "id": 13,
+      "section": "IDLIGHT",
+      "subId": 4,
+      "en": "INTENSITY",
+      "zh": "亮度"
+    },
+    {
+      "id": 14,
+      "section": "IDLIGHT",
+      "subId": 5,
+      "en": "RADIUS",
+      "zh": "半径"
+    },
+    {
+      "id": 15,
+      "section": "IDCOMMON",
+      "subId": 1,
+      "en": "Apply to all franchise restaurants.",
+      "zh": "应用于所有连锁餐厅。"
+    },
+    {
+      "id": 16,
+      "section": "IDCOMMON",
+      "subId": 2,
+      "en": "MONTHLY MAINTENANCE COST:",
+      "zh": "每月维护费用："
+    },
+    {
+      "id": 17,
+      "section": "IDCOMMON",
+      "subId": 3,
+      "en": "ATTRIBUTES:",
+      "zh": "属性："
+    },
+    {
+      "id": 18,
+      "section": "IDCOMMON",
+      "subId": 4,
+      "en": "COMFORT",
+      "zh": "舒适度"
+    },
+    {
+      "id": 19,
+      "section": "IDCOMMON",
+      "subId": 5,
+      "en": "DECORATION",
+      "zh": "装潢"
+    },
+    {
+      "id": 20,
+      "section": "",
+      "subId": 1,
+      "en": "NIL",
+      "zh": "无"
+    },
+    {
+      "id": 21,
+      "section": "",
+      "subId": 2,
+      "en": "Food %1p{Order|Orders}: %1d/%2d",
+      "zh": "%1p{菜品订单|菜品订单}：%1d/%2d"
+    },
+    {
+      "id": 22,
+      "section": "",
+      "subId": 3,
+      "en": "Food %1p{Order|Orders}: %1d",
+      "zh": "%1p{菜品订单|菜品订单}：%1d"
+    },
+    {
+      "id": 23,
+      "section": "",
+      "subId": 4,
+      "en": "Dirty %1p{Dish|Dishes}: %1d",
+      "zh": "%1p{待洗餐盘|待洗餐盘}：%1d"
+    },
+    {
+      "id": 24,
+      "section": "IDETAIIN",
+      "subId": 1,
+      "en": "ITEM DETAIL",
+      "zh": "物品详情"
+    }
+  ]
+}

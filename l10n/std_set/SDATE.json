@@ -1,0 +1,35 @@
+{
+  "table": "SDATE",
+  "category": "core",
+  "columns": {
+    "DATENAME": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DATENAME",
+      "key": "Valentine's Day",
+      "maxBytes": 32,
+      "en": "Valentine's Day",
+      "zh": "情人节"
+    },
+    {
+      "row": 1,
+      "col": "DATENAME",
+      "key": "Christmas",
+      "maxBytes": 32,
+      "en": "Christmas",
+      "zh": "圣诞节"
+    },
+    {
+      "row": 2,
+      "col": "DATENAME",
+      "key": "New Year's Eve",
+      "maxBytes": 32,
+      "en": "New Year's Eve",
+      "zh": "跨年夜"
+    }
+  ]
+}

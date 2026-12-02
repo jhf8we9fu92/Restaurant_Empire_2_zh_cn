@@ -1,0 +1,1139 @@
+{
+  "table": "RECIPECF",
+  "category": "recipes",
+  "columns": {
+    "NAME": {
+      "maxBytes": 60
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "ALICECFE",
+      "maxBytes": 60,
+      "en": "Almond Iced Coffee",
+      "zh": "杏仁冰咖啡"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "AMAMOCHA",
+      "maxBytes": 60,
+      "en": "Amaretto Mochaccino",
+      "zh": "杏仁甜酒摩卡奇诺"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "APLCRONT",
+      "maxBytes": 60,
+      "en": "Apple Croissant",
+      "zh": "苹果可颂"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "APRMITEA",
+      "maxBytes": 60,
+      "en": "Apricot-Mint Tea",
+      "zh": "杏子薄荷茶"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "APRSMOTE",
+      "maxBytes": 60,
+      "en": "Apricot Smoothie",
+      "zh": "杏子果昔"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "APTCRONT",
+      "maxBytes": 60,
+      "en": "Apricot Croissant",
+      "zh": "杏子可颂"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "BAHAMSWH",
+      "maxBytes": 60,
+      "en": "Bacon 'n Ham Cheese Sandwiches",
+      "zh": "培根火腿芝士三明治"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "BANBLUSE",
+      "maxBytes": 60,
+      "en": "Banana Blueberry Smoothie",
+      "zh": "香蕉蓝莓果昔"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "BANSTRSE",
+      "maxBytes": 60,
+      "en": "Banana Strawberry Smoothie",
+      "zh": "香蕉草莓果昔"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "BBBACCHE",
+      "maxBytes": 60,
+      "en": "Blueberry Bagel w/ cream cheese",
+      "zh": "蓝莓贝果配奶油芝士"
+    },
+    {
+      "row": 10,
+      "col": "NAME",
+      "key": "BBCHECKE",
+      "maxBytes": 60,
+      "en": "Blueberry Cheesecake",
+      "zh": "蓝莓芝士蛋糕"
+    },
+    {
+      "row": 11,
+      "col": "NAME",
+      "key": "BBDANISH",
+      "maxBytes": 60,
+      "en": "Blueberry Danish",
+      "zh": "蓝莓丹麦酥"
+    },
+    {
+      "row": 12,
+      "col": "NAME",
+      "key": "BBMUFFIN",
+      "maxBytes": 60,
+      "en": "Blueberry Muffin",
+      "zh": "蓝莓玛芬"
+    },
+    {
+      "row": 13,
+      "col": "NAME",
+      "key": "BKFORLTE",
+      "maxBytes": 60,
+      "en": "Black Forest Latte",
+      "zh": "黑森林拿铁"
+    },
+    {
+      "row": 14,
+      "col": "NAME",
+      "key": "BLTSANWH",
+      "maxBytes": 60,
+      "en": "BLT Sandwich",
+      "zh": "培根生菜番茄三明治"
+    },
+    {
+      "row": 15,
+      "col": "NAME",
+      "key": "BROWNIES",
+      "maxBytes": 60,
+      "en": "Brownies",
+      "zh": "布朗尼"
+    },
+    {
+      "row": 16,
+      "col": "NAME",
+      "key": "CAESRSLD",
+      "maxBytes": 60,
+      "en": "Caesar Salad",
+      "zh": "凯撒沙拉"
+    },
+    {
+      "row": 17,
+      "col": "NAME",
+      "key": "CAFALAIT",
+      "maxBytes": 60,
+      "en": "Café au Lait",
+      "zh": "欧蕾咖啡"
+    },
+    {
+      "row": 18,
+      "col": "NAME",
+      "key": "CAFAMENO",
+      "maxBytes": 60,
+      "en": "Café Americano",
+      "zh": "美式咖啡"
+    },
+    {
+      "row": 19,
+      "col": "NAME",
+      "key": "CAFBORGA",
+      "maxBytes": 60,
+      "en": "Café Borgia",
+      "zh": "波吉亚咖啡"
+    },
+    {
+      "row": 20,
+      "col": "NAME",
+      "key": "CAFCHOMT",
+      "maxBytes": 60,
+      "en": "Café Chocomalt",
+      "zh": "巧克力麦芽咖啡"
+    },
+    {
+      "row": 21,
+      "col": "NAME",
+      "key": "CAFCOLHE",
+      "maxBytes": 60,
+      "en": "Café Con Leche",
+      "zh": "西班牙牛奶咖啡"
+    },
+    {
+      "row": 22,
+      "col": "NAME",
+      "key": "CAFLATTE",
+      "maxBytes": 60,
+      "en": "Café Latte",
+      "zh": "拿铁咖啡"
+    },
+    {
+      "row": 23,
+      "col": "NAME",
+      "key": "CAFMEXCO",
+      "maxBytes": 60,
+      "en": "Café Mexicano",
+      "zh": "墨西哥咖啡"
+    },
+    {
+      "row": 24,
+      "col": "NAME",
+      "key": "CAFMOCHA",
+      "maxBytes": 60,
+      "en": "Café Mocha",
+      "zh": "摩卡咖啡"
+    },
+    {
+      "row": 25,
+      "col": "NAME",
+      "key": "CAFVANLA",
+      "maxBytes": 60,
+      "en": "Café Vanilla",
+      "zh": "香草咖啡"
+    },
+    {
+      "row": 26,
+      "col": "NAME",
+      "key": "CAMCINRL",
+      "maxBytes": 60,
+      "en": "Caramel Cinnamon Rolls",
+      "zh": "焦糖肉桂卷"
+    },
+    {
+      "row": 27,
+      "col": "NAME",
+      "key": "CANCALTE",
+      "maxBytes": 60,
+      "en": "Candy Cane Latte",
+      "zh": "拐杖糖拿铁"
+    },
+    {
+      "row": 28,
+      "col": "NAME",
+      "key": "CAPPUCNO",
+      "maxBytes": 60,
+      "en": "Cappuccino",
+      "zh": "卡布奇诺"
+    },
+    {
+      "row": 29,
+      "col": "NAME",
+      "key": "CARMACTO",
+      "maxBytes": 60,
+      "en": "Caramel Macchiato",
+      "zh": "焦糖玛奇朵"
+    },
+    {
+      "row": 30,
+      "col": "NAME",
+      "key": "CARTCAKE",
+      "maxBytes": 60,
+      "en": "Carrot Cake",
+      "zh": "胡萝卜蛋糕"
+    },
+    {
+      "row": 31,
+      "col": "NAME",
+      "key": "CAUCHEQE",
+      "maxBytes": 60,
+      "en": "Cauliflower and Cheese Quiche",
+      "zh": "花椰菜芝士咸派"
+    },
+    {
+      "row": 32,
+      "col": "NAME",
+      "key": "CFEFLOAT",
+      "maxBytes": 60,
+      "en": "Coffee Float",
+      "zh": "漂浮冰咖啡"
+    },
+    {
+      "row": 33,
+      "col": "NAME",
+      "key": "CHAICHAI",
+      "maxBytes": 60,
+      "en": "Chai",
+      "zh": "印度香料茶"
+    },
+    {
+      "row": 34,
+      "col": "NAME",
+      "key": "CHAMIILE",
+      "maxBytes": 60,
+      "en": "Chamomile",
+      "zh": "洋甘菊茶"
+    },
+    {
+      "row": 35,
+      "col": "NAME",
+      "key": "CHEFSALD",
+      "maxBytes": 60,
+      "en": "Chef Salad",
+      "zh": "主厨沙拉"
+    },
+    {
+      "row": 36,
+      "col": "NAME",
+      "key": "CHEROBCT",
+      "maxBytes": 60,
+      "en": "Cheese & Roast Beef Croissant",
+      "zh": "芝士烤牛肉可颂"
+    },
+    {
+      "row": 37,
+      "col": "NAME",
+      "key": "CHIKCCRT",
+      "maxBytes": 60,
+      "en": "Chicken Club Croissant",
+      "zh": "鸡肉总汇可颂"
+    },
+    {
+      "row": 38,
+      "col": "NAME",
+      "key": "CHIKCSLD",
+      "maxBytes": 60,
+      "en": "Chicken Caesar Salad",
+      "zh": "鸡肉凯撒沙拉"
+    },
+    {
+      "row": 39,
+      "col": "NAME",
+      "key": "CHIKSDCT",
+      "maxBytes": 60,
+      "en": "Chicken Salad Croissant",
+      "zh": "鸡肉沙拉可颂"
+    },
+    {
+      "row": 40,
+      "col": "NAME",
+      "key": "CHOBISCT",
+      "maxBytes": 60,
+      "en": "Chocolate Biscotti",
+      "zh": "巧克力意式脆饼"
+    },
+    {
+      "row": 41,
+      "col": "NAME",
+      "key": "CHOCCHAI",
+      "maxBytes": 60,
+      "en": "Chocolate Chai",
+      "zh": "巧克力香料茶"
+    },
+    {
+      "row": 42,
+      "col": "NAME",
+      "key": "CHOCHBGL",
+      "maxBytes": 60,
+      "en": "Chocolate Chip Bagel",
+      "zh": "巧克力豆贝果"
+    },
+    {
+      "row": 43,
+      "col": "NAME",
+      "key": "CHOCHEKE",
+      "maxBytes": 60,
+      "en": "Chocolate Cheesecake",
+      "zh": "巧克力芝士蛋糕"
+    },
+    {
+      "row": 44,
+      "col": "NAME",
+      "key": "CHODONUT",
+      "maxBytes": 60,
+      "en": "Chocolate Donut",
+      "zh": "巧克力甜甜圈"
+    },
+    {
+      "row": 45,
+      "col": "NAME",
+      "key": "CHRSDSUP",
+      "maxBytes": 60,
+      "en": "Christmas Salad Supreme",
+      "zh": "至尊圣诞沙拉"
+    },
+    {
+      "row": 46,
+      "col": "NAME",
+      "key": "CINHOTCH",
+      "maxBytes": 60,
+      "en": "Cinnamon Hot Chocolate",
+      "zh": "肉桂热巧克力"
+    },
+    {
+      "row": 47,
+      "col": "NAME",
+      "key": "CINSGBCK",
+      "maxBytes": 60,
+      "en": "Cinnamon Sugar Butter Cookies",
+      "zh": "肉桂糖黄油曲奇"
+    },
+    {
+      "row": 48,
+      "col": "NAME",
+      "key": "CMICVANC",
+      "maxBytes": 60,
+      "en": "Creamy Iced Vanilla Caramel Coffee",
+      "zh": "奶油香草焦糖冰咖啡"
+    },
+    {
+      "row": 49,
+      "col": "NAME",
+      "key": "COCACPNO",
+      "maxBytes": 60,
+      "en": "Cocoa-cabana Cappuccino",
+      "zh": "热带可可卡布奇诺"
+    },
+    {
+      "row": 50,
+      "col": "NAME",
+      "key": "COKCMCAP",
+      "maxBytes": 60,
+      "en": "Cookies 'n' Cream Iced Cappuccino",
+      "zh": "曲奇奶油冰卡布奇诺"
+    },
+    {
+      "row": 51,
+      "col": "NAME",
+      "key": "CRANATEA",
+      "maxBytes": 60,
+      "en": "Cranberry-Apple Tea",
+      "zh": "蔓越莓苹果茶"
+    },
+    {
+      "row": 52,
+      "col": "NAME",
+      "key": "CRANBTEA",
+      "maxBytes": 60,
+      "en": "Cranberry Tea",
+      "zh": "蔓越莓茶"
+    },
+    {
+      "row": 53,
+      "col": "NAME",
+      "key": "CUCUMELE",
+      "maxBytes": 60,
+      "en": "Cucumber-Melon Cooler",
+      "zh": "黄瓜甜瓜冰饮"
+    },
+    {
+      "row": 54,
+      "col": "NAME",
+      "key": "DARJEING",
+      "maxBytes": 60,
+      "en": "Darjeeling",
+      "zh": "大吉岭红茶"
+    },
+    {
+      "row": 55,
+      "col": "NAME",
+      "key": "DEEAGREY",
+      "maxBytes": 60,
+      "en": "Decaf Earl Grey",
+      "zh": "低因伯爵红茶"
+    },
+    {
+      "row": 56,
+      "col": "NAME",
+      "key": "DEENBKFT",
+      "maxBytes": 60,
+      "en": "DeCaf English Breakfast",
+      "zh": "低因英式早餐茶"
+    },
+    {
+      "row": 57,
+      "col": "NAME",
+      "key": "DUMOMLTE",
+      "maxBytes": 60,
+      "en": "Dutch Mocha Mint Latte",
+      "zh": "荷兰摩卡薄荷拿铁"
+    },
+    {
+      "row": 58,
+      "col": "NAME",
+      "key": "EARLGREY",
+      "maxBytes": 60,
+      "en": "Earl Grey",
+      "zh": "伯爵红茶"
+    },
+    {
+      "row": 59,
+      "col": "NAME",
+      "key": "EGSDSDWH",
+      "maxBytes": 60,
+      "en": "Egg Salad Sandwich",
+      "zh": "鸡蛋沙拉三明治"
+    },
+    {
+      "row": 60,
+      "col": "NAME",
+      "key": "ENGBKTEA",
+      "maxBytes": 60,
+      "en": "English Breakfast Tea",
+      "zh": "英式早餐茶"
+    },
+    {
+      "row": 61,
+      "col": "NAME",
+      "key": "ESPCOCER",
+      "maxBytes": 60,
+      "en": "Espresso-Cocoa Cooler",
+      "zh": "浓缩可可冰饮"
+    },
+    {
+      "row": 62,
+      "col": "NAME",
+      "key": "ESPCONPA",
+      "maxBytes": 60,
+      "en": "Espresso con Panna",
+      "zh": "康宝蓝咖啡"
+    },
+    {
+      "row": 63,
+      "col": "NAME",
+      "key": "ESPDECAF",
+      "maxBytes": 60,
+      "en": "Espresso DeCaf",
+      "zh": "低因浓缩咖啡"
+    },
+    {
+      "row": 64,
+      "col": "NAME",
+      "key": "ESPDOBDK",
+      "maxBytes": 60,
+      "en": "Espresso Double Dark",
+      "zh": "双份深烘浓缩咖啡"
+    },
+    {
+      "row": 65,
+      "col": "NAME",
+      "key": "ESPMACTO",
+      "maxBytes": 60,
+      "en": "Espresso Macchiato",
+      "zh": "浓缩玛奇朵"
+    },
+    {
+      "row": 66,
+      "col": "NAME",
+      "key": "ESPMOCFR",
+      "maxBytes": 60,
+      "en": "Espresso Mocha Freeze",
+      "zh": "浓缩摩卡冰沙"
+    },
+    {
+      "row": 67,
+      "col": "NAME",
+      "key": "ESPRESSO",
+      "maxBytes": 60,
+      "en": "Espresso",
+      "zh": "意式浓缩咖啡"
+    },
+    {
+      "row": 68,
+      "col": "NAME",
+      "key": "ESPSPRTR",
+      "maxBytes": 60,
+      "en": "Espresso Spritzer",
+      "zh": "浓缩气泡咖啡"
+    },
+    {
+      "row": 69,
+      "col": "NAME",
+      "key": "FREMANCO",
+      "maxBytes": 60,
+      "en": "Fresh Mango Lassi Cooler",
+      "zh": "鲜芒拉西酸奶冰饮"
+    },
+    {
+      "row": 70,
+      "col": "NAME",
+      "key": "FROCAPNO",
+      "maxBytes": 60,
+      "en": "Frozen Cappuccino",
+      "zh": "卡布奇诺冰沙"
+    },
+    {
+      "row": 71,
+      "col": "NAME",
+      "key": "FROMMCAP",
+      "maxBytes": 60,
+      "en": "Frozen Mocha Mint Cappuccino",
+      "zh": "薄荷摩卡卡布奇诺冰沙"
+    },
+    {
+      "row": 72,
+      "col": "NAME",
+      "key": "FRUITPCH",
+      "maxBytes": 60,
+      "en": "Fruity Punch",
+      "zh": "鲜果宾治"
+    },
+    {
+      "row": 73,
+      "col": "NAME",
+      "key": "FRUITSSE",
+      "maxBytes": 60,
+      "en": "Fruit Smoothie",
+      "zh": "鲜果果昔"
+    },
+    {
+      "row": 74,
+      "col": "NAME",
+      "key": "FRUITTEA",
+      "maxBytes": 60,
+      "en": "Fruit Tea",
+      "zh": "水果茶"
+    },
+    {
+      "row": 75,
+      "col": "NAME",
+      "key": "GADNSALD",
+      "maxBytes": 60,
+      "en": "Garden Salad",
+      "zh": "田园沙拉"
+    },
+    {
+      "row": 76,
+      "col": "NAME",
+      "key": "GENICTEA",
+      "maxBytes": 60,
+      "en": "Green Iced Tea",
+      "zh": "冰绿茶"
+    },
+    {
+      "row": 77,
+      "col": "NAME",
+      "key": "GENTEALM",
+      "maxBytes": 60,
+      "en": "Green Tea Lemonade",
+      "zh": "绿茶柠檬饮"
+    },
+    {
+      "row": 78,
+      "col": "NAME",
+      "key": "GINGCAKE",
+      "maxBytes": 60,
+      "en": "Ginger Cake",
+      "zh": "姜汁蛋糕"
+    },
+    {
+      "row": 79,
+      "col": "NAME",
+      "key": "HAZECOFE",
+      "maxBytes": 60,
+      "en": "Hazelnut Coffee",
+      "zh": "榛果咖啡"
+    },
+    {
+      "row": 80,
+      "col": "NAME",
+      "key": "HOTCHOTE",
+      "maxBytes": 60,
+      "en": "Hot Chocolate",
+      "zh": "热巧克力"
+    },
+    {
+      "row": 81,
+      "col": "NAME",
+      "key": "ICEAMERO",
+      "maxBytes": 60,
+      "en": "Iced Americano",
+      "zh": "冰美式咖啡"
+    },
+    {
+      "row": 82,
+      "col": "NAME",
+      "key": "ICEBKFMO",
+      "maxBytes": 60,
+      "en": "Iced Black Forest Mochaccino",
+      "zh": "冰黑森林摩卡奇诺"
+    },
+    {
+      "row": 83,
+      "col": "NAME",
+      "key": "ICECAPNO",
+      "maxBytes": 60,
+      "en": "Iced Cappuccino",
+      "zh": "冰卡布奇诺"
+    },
+    {
+      "row": 84,
+      "col": "NAME",
+      "key": "ICECFEMA",
+      "maxBytes": 60,
+      "en": "Iced Café Mocha",
+      "zh": "冰摩卡咖啡"
+    },
+    {
+      "row": 85,
+      "col": "NAME",
+      "key": "ICEESPSO",
+      "maxBytes": 60,
+      "en": "Iced Espresso",
+      "zh": "冰浓缩咖啡"
+    },
+    {
+      "row": 86,
+      "col": "NAME",
+      "key": "ICEFTEAP",
+      "maxBytes": 60,
+      "en": "Iced Fruit Tea Punch",
+      "zh": "冰水果茶宾治"
+    },
+    {
+      "row": 87,
+      "col": "NAME",
+      "key": "ICEGETEA",
+      "maxBytes": 60,
+      "en": "Iced Ginger Tea",
+      "zh": "冰姜茶"
+    },
+    {
+      "row": 88,
+      "col": "NAME",
+      "key": "ICEGTELT",
+      "maxBytes": 60,
+      "en": "Iced Green Tea Latte",
+      "zh": "冰绿茶拿铁"
+    },
+    {
+      "row": 89,
+      "col": "NAME",
+      "key": "ICELATTE",
+      "maxBytes": 60,
+      "en": "Iced Latte",
+      "zh": "冰拿铁咖啡"
+    },
+    {
+      "row": 90,
+      "col": "NAME",
+      "key": "ICEMGTEA",
+      "maxBytes": 60,
+      "en": "Iced Mint-Green Tea",
+      "zh": "冰薄荷绿茶"
+    },
+    {
+      "row": 91,
+      "col": "NAME",
+      "key": "ICEMOMNT",
+      "maxBytes": 60,
+      "en": "Iced Mocha with Mint",
+      "zh": "薄荷冰摩卡"
+    },
+    {
+      "row": 92,
+      "col": "NAME",
+      "key": "ICEORMNO",
+      "maxBytes": 60,
+      "en": "Iced Orange Mochaccino",
+      "zh": "冰香橙摩卡奇诺"
+    },
+    {
+      "row": 93,
+      "col": "NAME",
+      "key": "ICETELEM",
+      "maxBytes": 60,
+      "en": "Iced Tea with Lemon",
+      "zh": "冰柠檬茶"
+    },
+    {
+      "row": 94,
+      "col": "NAME",
+      "key": "ICETHAIC",
+      "maxBytes": 60,
+      "en": "Iced Thai Coffee",
+      "zh": "泰式冰咖啡"
+    },
+    {
+      "row": 95,
+      "col": "NAME",
+      "key": "ICEVALTE",
+      "maxBytes": 60,
+      "en": "Iced Vanilla Latte",
+      "zh": "冰香草拿铁"
+    },
+    {
+      "row": 96,
+      "col": "NAME",
+      "key": "IRSHCAPO",
+      "maxBytes": 60,
+      "en": "Irish cream cappuccino",
+      "zh": "爱尔兰奶油卡布奇诺"
+    },
+    {
+      "row": 97,
+      "col": "NAME",
+      "key": "IRSHCLTE",
+      "maxBytes": 60,
+      "en": "Irish Cream Latte",
+      "zh": "爱尔兰奶油拿铁"
+    },
+    {
+      "row": 98,
+      "col": "NAME",
+      "key": "IRSHCOFE",
+      "maxBytes": 60,
+      "en": "Irish Coffee",
+      "zh": "爱尔兰咖啡"
+    },
+    {
+      "row": 99,
+      "col": "NAME",
+      "key": "JASMETEA",
+      "maxBytes": 60,
+      "en": "Jasmine Tea",
+      "zh": "茉莉花茶"
+    },
+    {
+      "row": 100,
+      "col": "NAME",
+      "key": "LAMINGTN",
+      "maxBytes": 60,
+      "en": "Lamington",
+      "zh": "莱明顿蛋糕"
+    },
+    {
+      "row": 101,
+      "col": "NAME",
+      "key": "LAVENTEA",
+      "maxBytes": 60,
+      "en": "Lavender Tea",
+      "zh": "薰衣草茶"
+    },
+    {
+      "row": 102,
+      "col": "NAME",
+      "key": "LEMONTEA",
+      "maxBytes": 60,
+      "en": "Lemon Tea",
+      "zh": "柠檬茶"
+    },
+    {
+      "row": 103,
+      "col": "NAME",
+      "key": "MANMILKE",
+      "maxBytes": 60,
+      "en": "Mango Milkshake",
+      "zh": "芒果奶昔"
+    },
+    {
+      "row": 104,
+      "col": "NAME",
+      "key": "MANMKISS",
+      "maxBytes": 60,
+      "en": "Mango Mandarin Kiss",
+      "zh": "芒果柑橘之吻"
+    },
+    {
+      "row": 105,
+      "col": "NAME",
+      "key": "MIFUTDAH",
+      "maxBytes": 60,
+      "en": "Mixed Fruit Danish",
+      "zh": "什锦水果丹麦酥"
+    },
+    {
+      "row": 106,
+      "col": "NAME",
+      "key": "MKCHOWCK",
+      "maxBytes": 60,
+      "en": "Milk Chocolate & Walnuts Cookies",
+      "zh": "牛奶巧克力核桃曲奇"
+    },
+    {
+      "row": 107,
+      "col": "NAME",
+      "key": "MNMAGTEA",
+      "maxBytes": 60,
+      "en": "Minted Mango Tea",
+      "zh": "薄荷芒果茶"
+    },
+    {
+      "row": 108,
+      "col": "NAME",
+      "key": "MNTCHOCO",
+      "maxBytes": 60,
+      "en": "Mint Chocolate Cappuccino",
+      "zh": "薄荷巧克力卡布奇诺"
+    },
+    {
+      "row": 109,
+      "col": "NAME",
+      "key": "MNTSMTEA",
+      "maxBytes": 60,
+      "en": "Mint Smoothied Tea",
+      "zh": "薄荷冰沙茶"
+    },
+    {
+      "row": 110,
+      "col": "NAME",
+      "key": "MOCFEFLT",
+      "maxBytes": 60,
+      "en": "Mocha Coffee Float",
+      "zh": "漂浮摩卡冰咖啡"
+    },
+    {
+      "row": 111,
+      "col": "NAME",
+      "key": "MORFRUSK",
+      "maxBytes": 60,
+      "en": "Morning Fruit Shake",
+      "zh": "晨光鲜果奶昔"
+    },
+    {
+      "row": 112,
+      "col": "NAME",
+      "key": "NLSCONES",
+      "maxBytes": 60,
+      "en": "Scones",
+      "zh": "司康饼"
+    },
+    {
+      "row": 113,
+      "col": "NAME",
+      "key": "ORASPLSH",
+      "maxBytes": 60,
+      "en": "Orange Splash",
+      "zh": "鲜橙特饮"
+    },
+    {
+      "row": 114,
+      "col": "NAME",
+      "key": "OTRAICKE",
+      "maxBytes": 60,
+      "en": "Oatmeal Raisin Cookies",
+      "zh": "燕麦葡萄干曲奇"
+    },
+    {
+      "row": 115,
+      "col": "NAME",
+      "key": "PINAPGGE",
+      "maxBytes": 60,
+      "en": "Pineapple Ginger Splash",
+      "zh": "菠萝姜汁特饮"
+    },
+    {
+      "row": 116,
+      "col": "NAME",
+      "key": "PINECOOL",
+      "maxBytes": 60,
+      "en": "Pineapple Cooler",
+      "zh": "菠萝冰饮"
+    },
+    {
+      "row": 117,
+      "col": "NAME",
+      "key": "PINKJUIC",
+      "maxBytes": 60,
+      "en": "Pink Perfection Juice",
+      "zh": "完美粉红果汁"
+    },
+    {
+      "row": 118,
+      "col": "NAME",
+      "key": "PNBGCMCE",
+      "maxBytes": 60,
+      "en": "Plain Bagel w/ cream cheese",
+      "zh": "原味贝果配奶油芝士"
+    },
+    {
+      "row": 119,
+      "col": "NAME",
+      "key": "POPSDBAG",
+      "maxBytes": 60,
+      "en": "Poppy Seed Bagel",
+      "zh": "罂粟籽贝果"
+    },
+    {
+      "row": 120,
+      "col": "NAME",
+      "key": "RAICINRL",
+      "maxBytes": 60,
+      "en": "Raisin Cinnamon Roll",
+      "zh": "葡萄干肉桂卷"
+    },
+    {
+      "row": 121,
+      "col": "NAME",
+      "key": "RASBSPZE",
+      "maxBytes": 60,
+      "en": "Raspberry Spritzer",
+      "zh": "覆盆子气泡饮"
+    },
+    {
+      "row": 122,
+      "col": "NAME",
+      "key": "REDCTSCS",
+      "maxBytes": 60,
+      "en": "Red Currant Scones",
+      "zh": "红醋栗司康饼"
+    },
+    {
+      "row": 123,
+      "col": "NAME",
+      "key": "ROSEETEA",
+      "maxBytes": 60,
+      "en": "Rose Tea",
+      "zh": "玫瑰花茶"
+    },
+    {
+      "row": 124,
+      "col": "NAME",
+      "key": "ROTBFSDH",
+      "maxBytes": 60,
+      "en": "Roast Beef Sandwich",
+      "zh": "烤牛肉三明治"
+    },
+    {
+      "row": 125,
+      "col": "NAME",
+      "key": "SLDNICSE",
+      "maxBytes": 60,
+      "en": "Salad Nicoise",
+      "zh": "尼斯沙拉"
+    },
+    {
+      "row": 126,
+      "col": "NAME",
+      "key": "SMEBACCH",
+      "maxBytes": 60,
+      "en": "Sesame Bagel w/ cream cheese",
+      "zh": "芝麻贝果配奶油芝士"
+    },
+    {
+      "row": 127,
+      "col": "NAME",
+      "key": "SPYCOFEE",
+      "maxBytes": 60,
+      "en": "Spicy Coffee",
+      "zh": "辛香咖啡"
+    },
+    {
+      "row": 128,
+      "col": "NAME",
+      "key": "STRBCOOL",
+      "maxBytes": 60,
+      "en": "Strawberry Cooler",
+      "zh": "草莓冰饮"
+    },
+    {
+      "row": 129,
+      "col": "NAME",
+      "key": "STWLAMTN",
+      "maxBytes": 60,
+      "en": "Strawberry Lamington",
+      "zh": "草莓莱明顿蛋糕"
+    },
+    {
+      "row": 130,
+      "col": "NAME",
+      "key": "SUMAPLEM",
+      "maxBytes": 60,
+      "en": "Summery Apple Lemonade",
+      "zh": "夏日苹果柠檬饮"
+    },
+    {
+      "row": 131,
+      "col": "NAME",
+      "key": "SYCOFFEE",
+      "maxBytes": 60,
+      "en": "Soy Coffee",
+      "zh": "大豆咖啡"
+    },
+    {
+      "row": 132,
+      "col": "NAME",
+      "key": "TANMANGO",
+      "maxBytes": 60,
+      "en": "Tango Mango",
+      "zh": "芒果探戈"
+    },
+    {
+      "row": 133,
+      "col": "NAME",
+      "key": "TNASDSWH",
+      "maxBytes": 60,
+      "en": "Tuna Salad Sandwich",
+      "zh": "金枪鱼沙拉三明治"
+    },
+    {
+      "row": 134,
+      "col": "NAME",
+      "key": "TRODREAM",
+      "maxBytes": 60,
+      "en": "Tropical Dream",
+      "zh": "热带之梦"
+    },
+    {
+      "row": 135,
+      "col": "NAME",
+      "key": "TUKYSDWH",
+      "maxBytes": 60,
+      "en": "Turkey Sandwich",
+      "zh": "火鸡三明治"
+    },
+    {
+      "row": 136,
+      "col": "NAME",
+      "key": "VANABLTE",
+      "maxBytes": 60,
+      "en": "Vanilla Berry Latte",
+      "zh": "香草浆果拿铁"
+    },
+    {
+      "row": 137,
+      "col": "NAME",
+      "key": "WATSLUSH",
+      "maxBytes": 60,
+      "en": "Watermelon Slush",
+      "zh": "西瓜冰沙"
+    },
+    {
+      "row": 138,
+      "col": "NAME",
+      "key": "WHICHOCO",
+      "maxBytes": 60,
+      "en": "White Chocolate Cappuccino",
+      "zh": "白巧克力卡布奇诺"
+    },
+    {
+      "row": 139,
+      "col": "NAME",
+      "key": "WINDESPO",
+      "maxBytes": 60,
+      "en": "Winter's Day Espresso",
+      "zh": "冬日浓缩咖啡"
+    },
+    {
+      "row": 140,
+      "col": "NAME",
+      "key": "WITCHONT",
+      "maxBytes": 60,
+      "en": "White Chocolate Macadamia Nut Cookies",
+      "zh": "白巧克力夏威夷果曲奇"
+    }
+  ]
+}

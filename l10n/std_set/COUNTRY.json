@@ -1,0 +1,43 @@
+{
+  "table": "COUNTRY",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 20
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "FRENCH",
+      "maxBytes": 20,
+      "en": "France",
+      "zh": "法国"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "ITALY",
+      "maxBytes": 20,
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "AMERICA",
+      "maxBytes": 20,
+      "en": "USA",
+      "zh": "美国"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "GERMANY",
+      "maxBytes": 20,
+      "en": "Germany",
+      "zh": "德国"
+    }
+  ]
+}

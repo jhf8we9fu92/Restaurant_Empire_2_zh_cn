@@ -1,0 +1,138 @@
+{
+  "file": "resource/t_help.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "[HELP]",
+      "subId": 1,
+      "en": "This is a help message!",
+      "zh": "这是一条帮助信息！"
+    },
+    {
+      "id": 2,
+      "section": "CHEFIN",
+      "subId": 1,
+      "en": "The job skill rating of the selected staff member is %1d%%",
+      "zh": "所选员工的岗位技能评分为 %1d%%"
+    },
+    {
+      "id": 3,
+      "section": "CHEFIN",
+      "subId": 2,
+      "en": "JOB SKILL",
+      "zh": "岗位技能"
+    },
+    {
+      "id": 4,
+      "section": "CHEFIN",
+      "subId": 3,
+      "en": "RECIPE NAME",
+      "zh": "菜谱名称"
+    },
+    {
+      "id": 5,
+      "section": "RESTAUIN",
+      "subId": 1,
+      "en": "Single-click on a restaurant name to go to the restaurant's location. Double-click on a restaurant name to see the interior of the restaurant.",
+      "zh": "单击餐厅名称可前往该餐厅位置；双击餐厅名称可查看餐厅内部。"
+    },
+    {
+      "id": 6,
+      "section": "REPOREPO",
+      "subId": 1,
+      "en": "%1s Checkbox",
+      "zh": "%1s 复选框"
+    },
+    {
+      "id": 7,
+      "section": "REPOREPO",
+      "subId": 2,
+      "en": "Left-click on the checkbox to track %1s changes through time.",
+      "zh": "左键单击此复选框，可追踪%1s随时间的变化趋势。"
+    },
+    {
+      "id": 8,
+      "section": "REPOREPO",
+      "subId": 3,
+      "en": "Monthly Profit",
+      "zh": "月利润"
+    },
+    {
+      "id": 9,
+      "section": "REPOREPO",
+      "subId": 4,
+      "en": "Monthly Revenue",
+      "zh": "月营收"
+    },
+    {
+      "id": 10,
+      "section": "REPOREPO",
+      "subId": 5,
+      "en": "Monthly Expense",
+      "zh": "月支出"
+    },
+    {
+      "id": 11,
+      "section": "REPOREPO",
+      "subId": 6,
+      "en": "Customer Satisfaction",
+      "zh": "顾客满意度"
+    },
+    {
+      "id": 12,
+      "section": "REPOREPO",
+      "subId": 7,
+      "en": "Customer Turnover",
+      "zh": "翻台率"
+    },
+    {
+      "id": 13,
+      "section": "REPOREPO",
+      "subId": 8,
+      "en": "Customer Count",
+      "zh": "顾客人数"
+    },
+    {
+      "id": 14,
+      "section": "BINGREIN",
+      "subId": 1,
+      "en": "Left-click on the checkbox to add the maximum amount of %1s to your purchase. ",
+      "zh": "左键单击此复选框，可将%1s的采购量设为最大。"
+    },
+    {
+      "id": 15,
+      "section": "BINGREIN",
+      "subId": 2,
+      "en": "Left-click on the checkbox to completely remove this ingredient. ",
+      "zh": "左键单击此复选框，可完全移除此食材。"
+    },
+    {
+      "id": 16,
+      "section": "BINGREIN",
+      "subId": 3,
+      "en": "Increase Purchase Amount",
+      "zh": "增加采购量"
+    },
+    {
+      "id": 17,
+      "section": "BINGREIN",
+      "subId": 4,
+      "en": "Left-click to increase the amount of %1s you purchase.",
+      "zh": "单击左键增加%1s的采购量。"
+    },
+    {
+      "id": 18,
+      "section": "BINGREIN",
+      "subId": 5,
+      "en": "Lower Purchase Amount",
+      "zh": "减少采购量"
+    },
+    {
+      "id": 19,
+      "section": "BINGREIN",
+      "subId": 6,
+      "en": "Left-click to lower the amount of %1s you purchase.",
+      "zh": "单击左键减少%1s的采购量。"
+    }
+  ]
+}

@@ -1,0 +1,1427 @@
+{
+  "table": "TIPS",
+  "category": "core",
+  "columns": {
+    "DETAIL": {
+      "maxBytes": 200
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DETAIL",
+      "key": "SANDBOX",
+      "maxBytes": 200,
+      "en": "Don't like your restaurant? You can always sell it, then build a new one.",
+      "zh": "对现有餐厅不满意？随时可以将其出售，再建一家新的。"
+    },
+    {
+      "row": 1,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Set the radius and intensity of your restaurant lighting by double-clicking directly on the lamp.",
+      "zh": "直接双击灯具，即可调节餐厅灯光的照射范围与亮度。"
+    },
+    {
+      "row": 2,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Customers might not eat in your restaurant if it lacks either a reception desk or receptionist.",
+      "zh": "如果餐厅缺少接待台或接待员，顾客可能不会进店用餐。"
+    },
+    {
+      "row": 3,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "The monthly profit is calculated by subtracting your expenses from the total revenue.",
+      "zh": "月度利润的计算方式为总营收减去各项支出。"
+    },
+    {
+      "row": 4,
+      "col": "DETAIL",
+      "key": "SANDBOX",
+      "maxBytes": 200,
+      "en": "In sandbox mode, you can choose to play with more than one city at a time.",
+      "zh": "在沙盒模式中，你可以同时选择多个城市进行游玩。"
+    },
+    {
+      "row": 5,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Follow any staff or customer around the restaurant by double clicking their preview in the detail window.",
+      "zh": "在详情窗口中双击员工或顾客的预览画面，即可在餐厅内跟随他们的视角。"
+    },
+    {
+      "row": 6,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "See how many recipes are awaiting delivery by double-clicking on the waiting station.",
+      "zh": "双击备餐台，即可查看当前有多少道菜品正在等待上菜。"
+    },
+    {
+      "row": 7,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "In the information center interface, you can sort your restaurant list by directly clicking on the field you want to sort.",
+      "zh": "在信息中心界面中，直接点击对应栏位即可对餐厅列表进行排序。"
+    },
+    {
+      "row": 8,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "\"See through\" walls by left-clicking the Wall Visibility Toggle button on the bottom interface bar.",
+      "zh": "左键点击底部界面栏的“墙体显示切换”按钮，即可透视墙体。"
+    },
+    {
+      "row": 9,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "If there are messages in the queue, you can press the \"ENTER\" key to bring up the message interface.",
+      "zh": "当消息队列中有未读消息时，可按回车键（ENTER）快速打开消息界面。"
+    },
+    {
+      "row": 10,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Always look out for the alarm icon. If it flashes, special customers  you can interact with can be found in one of your restaurants.",
+      "zh": "请随时留意警报图标。一旦它开始闪烁，说明你的某家餐厅里来了可以互动的特殊顾客。"
+    },
+    {
+      "row": 11,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Higher quality table sets not only provide customers with greater comfort, they also increase your comfort ratings.",
+      "zh": "高品质的餐桌椅不仅能让顾客坐得更舒服，还能提升餐厅的舒适度评分。"
+    },
+    {
+      "row": 12,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Shortcut keys allow you to access most menus and interfaces with just one keystroke.",
+      "zh": "善用快捷键，只需轻轻一按就能快速打开绝大多数菜单与界面。"
+    },
+    {
+      "row": 13,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Double click your dumb waiter to check how many dishes are awaiting delivery.",
+      "zh": "双击传菜梯，即可查看有多少道菜品正在等待传菜。"
+    },
+    {
+      "row": 14,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "If you find the game runs too slowly while viewing the interior, you can go to the Option menu and enable the option \"Minimize exterior rendering while viewing the interior\".",
+      "zh": "如果在查看室内时觉得游戏运行过慢，可前往选项菜单并启用“查看室内时精简室外渲染”选项。"
+    },
+    {
+      "row": 15,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Do customers block your way when you redecorate your restaurant? Just close it down for a while until renovations are done.",
+      "zh": "重新装修餐厅时嫌顾客挡路？不妨先暂停营业，等装修完毕后再重新开业。"
+    },
+    {
+      "row": 16,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "When placing table sets, leave your customers with enough space to get in and out of their seats.",
+      "zh": "摆放餐桌椅时，请为顾客留出充足的空间以便进出座位。"
+    },
+    {
+      "row": 17,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Increasing your food menu prices can increase your profit.",
+      "zh": "提高菜单上的菜品售价有助于增加利润。"
+    },
+    {
+      "row": 18,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Lowering the wages of your employees also lowers your monthly expenses.",
+      "zh": "下调员工薪资也能降低你的月度支出。"
+    },
+    {
+      "row": 19,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "You can only build one kitchen per restaurant.",
+      "zh": "每家餐厅只能建造一间厨房。"
+    },
+    {
+      "row": 20,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Food rating , service rating and environment rating all have positive effects on the your restaurant's overall ratings.",
+      "zh": "菜品评分、服务评分与环境评分都会对餐厅的综合评分产生积极影响。"
+    },
+    {
+      "row": 21,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "If a recipe's rank is N/A, it means your restaurant does not offer the recipe in the menu.",
+      "zh": "如果某道菜谱的排名显示为 N/A，说明你的餐厅菜单尚未供应这道菜。"
+    },
+    {
+      "row": 22,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "The more a chef prepares the same dish, the more their recipe skills for that recipe will increase.",
+      "zh": "厨师烹制同一道菜的次数越多，对该菜谱的熟练度就越高。"
+    },
+    {
+      "row": 23,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Want to know what your customer is eating? Check their detail page or double-click on the dish itself.",
+      "zh": "想知道顾客正在吃什么？查看其详情页或直接双击桌上的菜品即可。"
+    },
+    {
+      "row": 24,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Double-click on the dish washing machine or dish washing unit to how many dirty dishes are left to wash.",
+      "zh": "双击洗碗机或洗碗台，即可查看还剩多少脏盘子待清洗。"
+    },
+    {
+      "row": 25,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Monthly reports are displayed after all your restaurants close for the day.",
+      "zh": "月度报告会在你名下所有餐厅当日打烊后显示。"
+    },
+    {
+      "row": 26,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Pay special attention to the new event button. It often leads to interesting new opportunities.",
+      "zh": "请多加留意新事件按钮，它往往能带来有趣的新机遇。"
+    },
+    {
+      "row": 27,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "A clear path between the kitchen and tables shortens delivery times.",
+      "zh": "保持厨房与餐桌之间的通道畅通无阻，可以缩短上菜时间。"
+    },
+    {
+      "row": 28,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "A restaurant's star status can be increased by upgrading your exterior decoration.",
+      "zh": "升级餐厅的外观装潢有助于提升餐厅星级。"
+    },
+    {
+      "row": 29,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Complaints have great negative effects to your restaurant rating.",
+      "zh": "顾客投诉会对餐厅评分造成严重的负面影响。"
+    },
+    {
+      "row": 30,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Left-click on the country bar to view a list of cities you can go to.",
+      "zh": "左键点击国家栏，即可查看所有可前往的城市列表。"
+    },
+    {
+      "row": 31,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Left-click on the name bar to view a list of your restaurants.",
+      "zh": "左键点击名称栏，即可查看你拥有的餐厅列表。"
+    },
+    {
+      "row": 32,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Hate waiting for your food menu to flip page by page? Disable the food menu flipping function under game options.",
+      "zh": "讨厌等待菜单一页页翻动？可以在游戏选项中关闭菜单翻页功能。"
+    },
+    {
+      "row": 33,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "If both dish washing machines and dish washing units are in your kitchen, the dirty dish count is shared.",
+      "zh": "如果厨房里同时放有洗碗机和洗碗台，两者的待洗脏盘数量是共用的。"
+    },
+    {
+      "row": 34,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Cycle through all your restaurants by pressing spacebar the or shift-spacebar keys.",
+      "zh": "按下空格键或 Shift+空格键，即可在名下所有餐厅间循环切换。"
+    },
+    {
+      "row": 35,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Find out what your chef is cooking by checking their status in the chef detail panel.",
+      "zh": "在厨师详情面板中查看状态，即可了解厨师正在烹制哪道菜。"
+    },
+    {
+      "row": 36,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Add both two-seat and four-seat table sets - some customers dine in groups larger than two.",
+      "zh": "餐厅里应同时配备双人桌和四人桌，因为不少顾客会超过两人结伴用餐。"
+    },
+    {
+      "row": 37,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "The candle radius cannot be adjusted.",
+      "zh": "蜡烛的照明范围无法调节。"
+    },
+    {
+      "row": 38,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Read your messages regularly - they will give you an idea of what is going on with your restaurant group.",
+      "zh": "请养成定期查看消息的习惯，以便随时掌握餐饮集团的运营动态。"
+    },
+    {
+      "row": 39,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Some items can help reduce a restaurant's noise levels, such as the fine Chinois screen or partitions.",
+      "zh": "部分家具物品可以降低餐厅噪音，例如精致中式屏风或隔断。"
+    },
+    {
+      "row": 40,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Poor placement of kitchen items will result in poor traffic flow, thus lowering your staff efficiency.",
+      "zh": "厨房设备摆放不当会造成动线拥堵，从而降低员工的工作效率。"
+    },
+    {
+      "row": 41,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "The environment rating is further broken down into decoration, comfort and exterior view ratings.",
+      "zh": "环境评分由装潢评分、舒适度评分和室外景观评分共同构成。"
+    },
+    {
+      "row": 42,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Placing table amenities can increase your restaurant's decoration level.",
+      "zh": "在餐桌上放置桌面摆件可以提升餐厅的装潢水准。"
+    },
+    {
+      "row": 43,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "A restaurant's overall rating will decrease if the price rating is too high.",
+      "zh": "如果价格评分过高（定价偏高），餐厅的综合评分将会下降。"
+    },
+    {
+      "row": 44,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "Only main character can travel around the world to participate in any cooking contest - provided he qualifies for the contest!",
+      "zh": "只有主角才能前往世界各地参加各类烹饪大赛——前提是他符合参赛资格！"
+    },
+    {
+      "row": 45,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "You can double-click on a staff unit inside the restaurant to view the staff unit's details.",
+      "zh": "双击餐厅内的任意员工，即可查看该员工的详细信息。"
+    },
+    {
+      "row": 46,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "If you're not sure about your staff performance, look into your staff service levels in the Information Center. If you notice that your staff skill levels are low, you can invest in some training.",
+      "zh": "若想了解员工表现，可在信息中心查看员工的服务水准；如果发现技能偏低，不妨投入资金安排培训。"
+    },
+    {
+      "row": 47,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "To assign a chef to prepare a specific recipe, simply left-click on the recipe entry in your menu, then click on the chef icon.",
+      "zh": "要指派厨师烹制特定菜品，只需在菜单中左键点击该菜谱，再点击厨师图标即可。"
+    },
+    {
+      "row": 48,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Left-click on the customize list display button to show or hide fields when viewing the restaurant list.",
+      "zh": "查看餐厅列表时，左键点击“自定义列表显示”按钮即可显示或隐藏各项栏位。"
+    },
+    {
+      "row": 49,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Drag the monthly spending bar to train your staff. You can find staff training in the information center interface.",
+      "zh": "在信息中心界面找到员工培训选项，拖动月度支出滑条即可投入培训经费。"
+    },
+    {
+      "row": 50,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Left-click on the recipe button when in city view mode to view all the recipes you know for all cuisine.",
+      "zh": "在城市视图模式下左键点击菜谱按钮，即可查看你已掌握的全部菜系菜谱。"
+    },
+    {
+      "row": 51,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "If you want to know what your competitor is preparing, left-click on the opponent during a cooking contest.",
+      "zh": "在烹饪大赛中，左键点击对手即可查看对方正在烹制什么菜品。"
+    },
+    {
+      "row": 52,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "Click on different chefs during a cooking contest to see them in action.",
+      "zh": "在烹饪大赛中点击不同的厨师，即可观看他们大显身手的烹调过程。"
+    },
+    {
+      "row": 53,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "Mini games can help you gain the winning edge in cooking contests.",
+      "zh": "玩好小游戏能帮助你在烹饪大赛中赢得制胜优势。"
+    },
+    {
+      "row": 54,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "Wining cooking contests is the only way to increase a chef's reputation.",
+      "zh": "赢得烹饪大赛是提升厨师声誉的唯一途径。"
+    },
+    {
+      "row": 55,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "You can double-click on a customer inside the restaurant to view the customer's details.",
+      "zh": "双击餐厅内的顾客，即可查看该顾客的详细信息。"
+    },
+    {
+      "row": 56,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "When you delete an item from your restaurant, you will get 80% of the original value back.",
+      "zh": "从餐厅中移除家具或设备时，可按原价的 80% 获得退款。"
+    },
+    {
+      "row": 57,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Try to address customer complaints. Your restaurant rating and staff morale will suffer if there are too many complaints.",
+      "zh": "请尽量处理顾客的投诉。投诉过多会导致餐厅评分下滑，也会打击员工士气。"
+    },
+    {
+      "row": 58,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "If you forget to save your game, you can always restart your scenario by accessing the game options menu.",
+      "zh": "如果忘记保存进度，随时可以通过游戏选项菜单重新开始当前关卡。"
+    },
+    {
+      "row": 59,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Advertising can increase your customer awareness. However, it is also expensive to maintain advertising campaigns.",
+      "zh": "投放广告可以提升餐厅知名度，但持续维持广告宣传也是一笔不小的开支。"
+    },
+    {
+      "row": 60,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "If you fail a scenario, you can restart the scenario with easier goals. The icon for this is just next to the icon for restarting the scenario with the default goals.",
+      "zh": "如果关卡失败，你可以选择以更简单的目标重新开始。该图标就位于“以默认目标重开本关”图标旁边。"
+    },
+    {
+      "row": 61,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Training your staff can improve your staff skills, but training can also be expensive.",
+      "zh": "培训员工能够提升他们的技能，但培训费用也相当昂贵。"
+    },
+    {
+      "row": 62,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "To advertise your restaurant, drag the bar under monthly spending. This can be found in the information center interface.",
+      "zh": "若要为餐厅投放广告，请在信息中心界面拖动月度支出下方的广告滑条。"
+    },
+    {
+      "row": 63,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Having better facilities in your toilets can improve customer comfort ratings.",
+      "zh": "为洗手间配备更高档的设施，可以提升顾客的舒适度评分。"
+    },
+    {
+      "row": 64,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Table sharing in restaurants can pack in more customers, but at the expense of your restaurant's comfort ratings.",
+      "zh": "允许拼桌可以容纳更多顾客，但会以牺牲餐厅的舒适度评分为代价。"
+    },
+    {
+      "row": 65,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Loans from your friendly local bank are always available. Just remember to pay them back or your credit can be cut.",
+      "zh": "当地银行随时乐意为你提供贷款，但请务必按时偿还，否则你的信用额度会被削减。"
+    },
+    {
+      "row": 66,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Kitchens can also be built on the 2nd floor of your restaurant.",
+      "zh": "厨房也可以建造在餐厅的二楼。"
+    },
+    {
+      "row": 67,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Dumb waiters are the best way to deliver food if the kitchen and tables are on different floors.",
+      "zh": "当厨房与餐桌不在同一楼层时，传菜梯是最高效的上菜方式。"
+    },
+    {
+      "row": 68,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "If you are not satisfied with your current progress, you can restart the scenario by accessing the game options menu.",
+      "zh": "如果你对目前的进展不满意，随时可以在游戏选项菜单中重新开始本关。"
+    },
+    {
+      "row": 69,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Buy items with high comfort levels to get higher comfort ratings in your restaurant.",
+      "zh": "选购舒适度高的家具与设施，可以有效提高餐厅的舒适度评分。"
+    },
+    {
+      "row": 70,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Successfully resolving complaints can net you higher customer satisfaction levels.",
+      "zh": "妥善解决顾客投诉，能够为你赢得更高的顾客满意度。"
+    },
+    {
+      "row": 71,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Adding optional ingredient to a recipe can greatly increase a recipe's food quality.",
+      "zh": "为菜谱添加可选食材，可以大幅提升菜品品质。"
+    },
+    {
+      "row": 72,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "It is a good idea to exchange recipes with chefs when the opportunity arises. It is a quick, easy and cheap way to broaden your list of recipes.",
+      "zh": "一有机会就和其他厨师交换菜谱吧，这是快速、轻松又省钱地扩充菜谱库的好方法。"
+    },
+    {
+      "row": 73,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Kitchen porters prioritize delivering recipes to the dumb waiter before washing the dirty dishes.",
+      "zh": "厨房帮工会优先把做好的菜品送上传菜梯，然后再去清洗脏盘子。"
+    },
+    {
+      "row": 74,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "An experienced kitchen porter can still wash dishes faster than a dish washing machine.",
+      "zh": "经验丰富的厨房帮工洗碗的速度甚至比洗碗机还要快。"
+    },
+    {
+      "row": 75,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "When choosing chefs for competition, try to choose one that excels in all the required recipes or area of expertise needed.",
+      "zh": "挑选参赛厨师时，尽量选择精通所有指定菜谱或擅长对应领域的厨师。"
+    },
+    {
+      "row": 76,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Addressing customer complaints will also increase customer satisfaction.",
+      "zh": "及时处理顾客投诉同样能够提升顾客满意度。"
+    },
+    {
+      "row": 77,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "You can double-click on a food dish on a table that a customer is eating to view detailed information on their food course.",
+      "zh": "双击餐桌上顾客正在享用的菜品，即可查看该道菜的详细信息。"
+    },
+    {
+      "row": 78,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Placing higher quality interior items will increase customer satisfaction.",
+      "zh": "摆放更高档的室内家具与饰品，能够提升顾客满意度。"
+    },
+    {
+      "row": 79,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Customer like it when there is ample space around their seats when they eat.",
+      "zh": "顾客用餐时更喜欢座位周围宽敞舒适、留有充足空间。"
+    },
+    {
+      "row": 80,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Every restaurant theme has several exterior upgrades available, and can greatly improve your exterior and view ratings.",
+      "zh": "每种餐厅主题都有多种外观升级方案，升级后能显著提升外观与景观评分。"
+    },
+    {
+      "row": 81,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "A recipe costs more if you enable optional ingredients in your recipes.",
+      "zh": "在菜谱中启用可选食材会增加该菜品的制作成本。"
+    },
+    {
+      "row": 82,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Increase a recipe's overall rating by using ingredients sourced from special suppliers.",
+      "zh": "采用来自特殊供应商的食材，可以提高菜谱的综合评分。"
+    },
+    {
+      "row": 83,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Try to leave enough cash in your coffers to purchase recipes and ingredients from special customers.",
+      "zh": "尽量在手头留足现金，以便随时向特殊顾客购买珍稀菜谱与食材。"
+    },
+    {
+      "row": 84,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Assign your chefs to cook the recipes that they are good at.",
+      "zh": "请安排厨师负责烹制他们各自擅长的菜谱。"
+    },
+    {
+      "row": 85,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "Your uncle is a great mentor, but other NPCs can, and will, provide you with other useful information as well.",
+      "zh": "叔叔是一位出色的导师，但其他角色也同样会为你提供各种宝贵的情报与建议。"
+    },
+    {
+      "row": 86,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "The higher your chefs' morale, the faster they cook.",
+      "zh": "厨师的士气越高，做菜的速度就越快。"
+    },
+    {
+      "row": 87,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "The more your chefs cook a recipe, the higher their skills become for preparing that recipe.",
+      "zh": "厨师烹制某道菜谱的次数越多，他们制作这道菜的技艺就越精湛。"
+    },
+    {
+      "row": 88,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Staff will resign if their morale drops too low.",
+      "zh": "如果员工的士气跌得过低，他们就会辞职离去。"
+    },
+    {
+      "row": 89,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Long working hours will hurt staff morale.",
+      "zh": "工作时间过长会严重打击员工士气。"
+    },
+    {
+      "row": 90,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "If you find it too slow switching from one restaurant to another restaurant, you can go to the Option menu and turn off the option \"Flying Camera\".",
+      "zh": "如果觉得在餐厅之间切换太慢，可前往选项菜单关闭“飞行镜头”功能。"
+    },
+    {
+      "row": 91,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "Chefs do better in cooking contests if they prepare recipes they are skilled in.",
+      "zh": "厨师在烹饪大赛中烹制自己擅长的菜谱，往往能发挥得更出色。"
+    },
+    {
+      "row": 92,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "When picking chefs for cooking contests, choose chefs that have special ingredients from their own inventories.",
+      "zh": "挑选烹饪大赛的参赛厨师时，优先选择随身物品栏里备有特殊食材的厨师。"
+    },
+    {
+      "row": 93,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "If you are not good with a mini game, you can quit by left-clicking on the \"Quit mini game\" button.",
+      "zh": "如果你不擅长某个小游戏，可以左键点击“退出小游戏”按钮直接退出。"
+    },
+    {
+      "row": 94,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Supplier locations are most likely revealed by special customers, so it's a good idea to see what they have to offer.",
+      "zh": "特殊供应商的所在地大多会由特殊顾客透露，不妨多看看他们有什么好东西。"
+    },
+    {
+      "row": 95,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Lowering ingredient costs decreases expenses, but can also lower your food rating.",
+      "zh": "压低食材成本虽然能减少开支，但也可能拉低餐厅的菜品评分。"
+    },
+    {
+      "row": 96,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Add items with high decoration ratings in your restaurant to increase your decoration rating.",
+      "zh": "在餐厅里增添装潢分值高的物品，可以有效提升装潢评分。"
+    },
+    {
+      "row": 97,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Use special supplier ingredients when possible since their ingredients are always better than normal ingredients.",
+      "zh": "条件允许时尽量选用特殊供应商的食材，其品质永远优于普通食材。"
+    },
+    {
+      "row": 98,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "If you cannot pass a scenario, talk to your contacts and friends. Chances are they can guide you towards meeting your goals.",
+      "zh": "如果在某一关遇到瓶颈，不妨多和熟人与朋友聊聊，他们往往能为你指明通关方向。"
+    },
+    {
+      "row": 99,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Salary raises can boost staff morale.",
+      "zh": "加薪能够有效提振员工士气。"
+    },
+    {
+      "row": 100,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Too many customer complaints will hurt staff morale.",
+      "zh": "顾客投诉过多会挫伤员工士气。"
+    },
+    {
+      "row": 101,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "Does it take a long while when traveling to and from different locations? Disabling the flying camera shortens your waiting time.",
+      "zh": "觉得在不同地点之间往返耗时太久？关闭“飞行镜头”即可大幅缩短等待时间。"
+    },
+    {
+      "row": 102,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "Always carry as many ingredients in your inventory as you can, you just might need them to win cooking contests.",
+      "zh": "平时尽量多在随身物品栏里储备食材，说不定在烹饪大赛中就能派上大用场。"
+    },
+    {
+      "row": 103,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "When purchasing ingredients from any customer, the ingredients purchased will be shared among all chefs in the restaurant.",
+      "zh": "向顾客购得的食材会由该餐厅的所有厨师共享使用。"
+    },
+    {
+      "row": 104,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "If the bill amount on top of a customer is green, their satisfaction is over 50%; if it's red, their satisfaction is below 50%.",
+      "zh": "若顾客头顶显示的账单金额为绿色，代表满意度超过 50%；若为红色，则说明满意度低于 50%。"
+    },
+    {
+      "row": 105,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "A customer's satisfaction rating is high when the quality of the food the customer ate meets or surpasses the customer's expectation.",
+      "zh": "当顾客吃到的菜品品质达到甚至超越其预期时，顾客满意度就会很高。"
+    },
+    {
+      "row": 106,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "You can always get a loan for a restaurant upgrade or interior decoration if you run out of cash.",
+      "zh": "如果手头资金不足，随时可以申请贷款来进行餐厅升级或室内装潢。"
+    },
+    {
+      "row": 107,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Landmarks not only look nice, they boost the surrounding environment rating as well as attract high-income customers.",
+      "zh": "地标建筑不仅美观大方，还能提升周边环境评分，并吸引高收入顾客光临。"
+    },
+    {
+      "row": 108,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Adding high-quality recipes to your menu increases your restaurant rating.",
+      "zh": "在菜单中加入高品质菜谱，能够提升餐厅评分。"
+    },
+    {
+      "row": 109,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Add and update your food menu when you get new recipes or ingredients from your customers.",
+      "zh": "从顾客手中获得新菜谱或新食材后，记得及时将其加入并更新到菜单中。"
+    },
+    {
+      "row": 110,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "A well-trained staff knows how to handle demanding customers, so the clientele will complain less about the service.",
+      "zh": "训练有素的员工懂得应对挑剔的顾客，从而大幅减少有关服务的投诉。"
+    },
+    {
+      "row": 111,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Raising salaries will boost your staff morale while decreasing their salaries will result in a drop in their morale.",
+      "zh": "提高薪资能鼓舞员工士气，而降薪则会导致士气下滑。"
+    },
+    {
+      "row": 112,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "A high customer awareness will see your restaurant greet more customers, and catapult your restaurant to fame.",
+      "zh": "高知名度能为餐厅招揽更多食客，让你的餐厅迅速声名远扬。"
+    },
+    {
+      "row": 113,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "When talking to special customers, you can choose a chef to deal with them by left-clicking on the chef button on the interface.",
+      "zh": "与特殊顾客交谈时，左键点击界面上的厨师按钮即可选择由哪位厨师出面接待。"
+    },
+    {
+      "row": 114,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "When you are viewing a customer's list of complaints, look at the number of angry faces following each complaint. The more angry faces, the more serious the complaint.",
+      "zh": "查看顾客的投诉列表时，请留意每条投诉后的怒脸图标数量：怒脸越多，说明问题越严重。"
+    },
+    {
+      "row": 115,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Traffic also equates to customer flow, so it is a good idea to build restaurants in areas with heavy traffic flow.",
+      "zh": "街区人流量直接决定客流量，因此最好把餐厅开在繁华热闹的地段。"
+    },
+    {
+      "row": 116,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "When purchasing land, pick locations with a good view to give your new restaurant an added boost to its view rating.",
+      "zh": "购买地皮时，挑选风景优美的地段可为新餐厅带来额外的景观评分加成。"
+    },
+    {
+      "row": 117,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "In the information center's sales report you can see which recipe was your best-selling recipe for the past month.",
+      "zh": "在信息中心的销售报告里，你可以查看上个月最畅销的菜品。"
+    },
+    {
+      "row": 118,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "Remember to enter adventure mode whenever you can. There are many interesting place and people await you. Some can actually help you, for a price.",
+      "zh": "只要有空就记得进入冒险模式逛逛。那里有许多有趣的地点和人物等着你，其中一些人还能帮上你的忙——当然，要付出一定代价。"
+    },
+    {
+      "row": 119,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "When special customers visit your restaurant, offer them your best recipes, and they might reward you with surprises.",
+      "zh": "特殊顾客光临餐厅时，请用你的拿手好菜款待他们，说不定会收获意外惊喜。"
+    },
+    {
+      "row": 120,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "The higher your staff morale, the more efficient they will be at their duties.",
+      "zh": "员工士气越高，履行职责时的工作效率就越高。"
+    },
+    {
+      "row": 121,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "When staff morale is high, their skill will increase over time.",
+      "zh": "员工保持高昂士气时，他们的技能会随着时间不断精进。"
+    },
+    {
+      "row": 122,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Larger kitchens can accommodate more chef and staff to increase your kitchen's overall efficiency.",
+      "zh": "更大的厨房能够容纳更多厨师与员工，从而提高厨房的整体运作效率。"
+    },
+    {
+      "row": 123,
+      "col": "DETAIL",
+      "key": "CONTROL",
+      "maxBytes": 200,
+      "en": "You can rename your restaurant by accessing restaurant policies in the information center.",
+      "zh": "前往信息中心的餐厅政策界面，即可为你的餐厅更改名称。"
+    },
+    {
+      "row": 124,
+      "col": "DETAIL",
+      "key": "COOKCON",
+      "maxBytes": 200,
+      "en": "Using better ingredient in cooking contests can greatly improve your recipes.",
+      "zh": "在烹饪大赛中选用更优质的食材，能大幅提升菜品表现。"
+    },
+    {
+      "row": 125,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Keep offering customers their favorite food to keep them happy.",
+      "zh": "持续为顾客提供他们喜爱的菜品，就能让他们始终满意开心。"
+    },
+    {
+      "row": 126,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Always try to offer your customers their favorite food to raise their satisfaction ratings.",
+      "zh": "尽量为顾客供应他们钟爱的菜品，以提高他们的满意度评分。"
+    },
+    {
+      "row": 127,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "More customers means more market share. You should transfer at least one of your best chefs to the new restaurant to increase it's food quality.",
+      "zh": "顾客越多，市场份额就越大。开新店时不妨至少调派一名得力主厨前去坐镇，以保证菜品水准。"
+    },
+    {
+      "row": 128,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Two-floor restaurant are more difficult to manage than single-floor ones, but they also allow you to serve more customers.",
+      "zh": "双层餐厅虽然比单层餐厅更难打理，但也能接待更多顾客。"
+    },
+    {
+      "row": 129,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Make sure the view rating of a new restaurant location is in line with your restaurant expansion plans.",
+      "zh": "选址开新店时，请确保地块的景观评分符合你的餐厅扩张规划。"
+    },
+    {
+      "row": 130,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Make sure you add a lot of recipes into your new restaurant food menu. This way you will have a higher chance to have customers ordering their favorite food.",
+      "zh": "记得在新餐厅的菜单里多加入些菜谱，这样顾客点到心仪菜品的概率就会大大提高。"
+    },
+    {
+      "row": 131,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Placing waiting stations near the kitchen entrance can save your servers time during food deliveries.",
+      "zh": "将备餐台摆放在厨房入口附近，可以为服务员节省不少传菜时间。"
+    },
+    {
+      "row": 132,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Your cuisine may be excellent, but even food ratings will be affected if your service is less than stellar.",
+      "zh": "就算菜肴再美味，如果服务质量欠佳，连菜品评分也会受到拖累。"
+    },
+    {
+      "row": 133,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "High customer satisfaction ratings will boost the your restaurant staff's morale.",
+      "zh": "高昂的顾客满意度能够提振全店员工的士气。"
+    },
+    {
+      "row": 134,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "The lower the food price is, the higher the customer's satisfaction.",
+      "zh": "菜品定价越亲民，顾客满意度就越高。"
+    },
+    {
+      "row": 135,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Customers are always picky. If you don't take time to personally attend to their needs, they will never be 100% satisfied.",
+      "zh": "顾客总是很挑剔。若不花时间亲自照料他们的需求，他们就很难达到 100% 满意。"
+    },
+    {
+      "row": 136,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "It is hard to convince customers to accept your favorite food offers if they have already ordered food through a captain.",
+      "zh": "一旦顾客已经通过领班点好餐，就很难再说服他们接受你推荐的心仪菜品了。"
+    },
+    {
+      "row": 137,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Changing your wall and floor textures periodically gives your customer a good, refreshing image of your restaurant.",
+      "zh": "定期更换墙纸与地板样式，能给顾客带来耳目一新的良好印象。"
+    },
+    {
+      "row": 138,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Don't place your restaurants too close to each other, as this creates unnecessary competition against your own restaurants.",
+      "zh": "不要把自家餐厅开得太近，以免造成不必要的内部竞争。"
+    },
+    {
+      "row": 139,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Always add the best items that money can buy.! If the item price is high, chances are the decoration rating is high as well, which means your decoration rating is bound to go up.",
+      "zh": "尽量添置预算内最好的物品！如果物品价格较高，它的装潢评分通常也很高，从而让你的餐厅装潢评分水涨船高。"
+    },
+    {
+      "row": 140,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "The closer your restaurant is to a landmark, the better your restaurant's view rating, but also the pricier the location.",
+      "zh": "餐厅离地标建筑越近，景观评分越高，但地段的价格也越昂贵。"
+    },
+    {
+      "row": 141,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "The exterior rating does not just weigh your exterior façade, it's also weighs your exterior view rating and location.",
+      "zh": "外观评分不仅取决于建筑门面本身，还会综合考量室外景观评分与所处地段。"
+    },
+    {
+      "row": 142,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "You can use your inventory's special ingredients in everyday restaurant operations to increase your food quality.",
+      "zh": "你可以在日常营业中使用库存里的特殊食材，以提升菜品品质。"
+    },
+    {
+      "row": 143,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Having few or no customers in your restaurant will have a negative impact on staff morale.",
+      "zh": "餐厅门可罗雀甚至无人问津时，会对员工士气产生负面影响。"
+    },
+    {
+      "row": 144,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Customers sometimes complain about trivial matters, but once in a while, their complaints can be very serious. You should address these serious issues right away.",
+      "zh": "顾客有时只是为些鸡毛蒜皮的小事抱怨，但偶尔也会提出十分严重的投诉，这类问题务必立即处理。"
+    },
+    {
+      "row": 145,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Achieving 100% customer satisfaction means word will spread about your restaurant, and that translates to more customers, which translates to more revenue.",
+      "zh": "达到 100% 顾客满意度后，餐厅的好口碑便会口耳相传，为你带来更多客源与更丰厚的营收。"
+    },
+    {
+      "row": 146,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Leave enough space between tables - customers do not want to be bothered by the conversation on the next table.",
+      "zh": "餐桌之间要留出足够间距，顾客可不想被邻桌的谈话声打扰。"
+    },
+    {
+      "row": 147,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "A chef's recipe skills increases in proportion to the number of times the chef has prepared that particular recipe.",
+      "zh": "厨师对某道菜谱的熟练度会随着烹制次数的增加而稳步提升。"
+    },
+    {
+      "row": 148,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Be sure to stock up on special ingredients whenever you can - you never know when you will need them!",
+      "zh": "一有机会就多囤些特殊食材吧——你永远不知道什么时候就会急需它们！"
+    },
+    {
+      "row": 149,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Offering set lunches and dinners is a great way to sell several recipes at once to a customer, hence netting you more money.",
+      "zh": "推出午间和晚间套餐，可以一次性向顾客售出多道菜品，让你赚得更多。"
+    },
+    {
+      "row": 150,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Remove food from your menu that you are not skilled at making. This helps maintain a consistent high quality food standard in your restaurant.",
+      "zh": "把不擅长制作的菜品从菜单中撤下，有助于维持餐厅稳定、高品质的菜品水准。"
+    },
+    {
+      "row": 151,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "A main course, appetizer, soup, dessert and beverage can all be added to a set lunch or dinner.",
+      "zh": "主菜、开胃菜、汤品、甜点和饮品都可以编入午间或晚间套餐中。"
+    },
+    {
+      "row": 152,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Chef and staff can be transferred to any restaurant you own.",
+      "zh": "厨师与其他员工可以调派至你名下的任意一家餐厅。"
+    },
+    {
+      "row": 153,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "A quick way to pause the game anytime is by pressing the \"0\" or \"P\" key.",
+      "zh": "想要随时快速暂停游戏，只需按下“0”键或“P”键即可。"
+    },
+    {
+      "row": 154,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "When placing table sets, leave your customers with enough space to get in and out of their seats.",
+      "zh": "摆放餐桌椅时，请为顾客留出充足的空间以便进出座位。"
+    },
+    {
+      "row": 155,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Personally attend to your customers' needs. Double-click on customers and offer them their favorite recipe.",
+      "zh": "亲自照料顾客的需求吧：双击顾客，向他们推荐其最喜爱的菜品。"
+    },
+    {
+      "row": 156,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "To increase comfort rating, don't place uncomfortable seats for demanding customers to sit on. When choosing seating, always check their comfort ratings.",
+      "zh": "想提高舒适度评分，千万别给挑剔的顾客安排不舒服的椅子；选购座椅时请务必查看其舒适度数值。"
+    },
+    {
+      "row": 157,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Lower the price of your set lunches and dinners to make them more attractive to potential customers.",
+      "zh": "适当调低午间与晚间套餐的价格，能对潜在顾客产生更强的吸引力。"
+    },
+    {
+      "row": 158,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Better profit margins can be gained if you serve alcoholic beverages in your restaurants.",
+      "zh": "在餐厅里供应酒类饮品可以带来更高的利润率。"
+    },
+    {
+      "row": 159,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "A chef can learn from higher-skilled chefs if the chefs are in the same kitchen.",
+      "zh": "在同一间厨房共事时，厨师可以从技艺更高的厨师身上学到本领。"
+    },
+    {
+      "row": 160,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "A small, functional washroom may be enough, but a large washroom looks more impressive and appealing to a customer.",
+      "zh": "实用紧凑的小洗手间虽够用，但宽敞气派的大洗手间在顾客眼中更有档次、更受欢迎。"
+    },
+    {
+      "row": 161,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Since customers consider set lunches and dinners are a better deal, they tend to order these before ordering a la carte.",
+      "zh": "由于顾客觉得午间和晚间套餐更划算，他们通常会优先点套餐，其次才考虑单点。"
+    },
+    {
+      "row": 162,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Customers tend to order set meals, when they're available on the menu if the price is reasonable.",
+      "zh": "只要菜单上有供应且定价合理，顾客往往更倾向于点套餐。"
+    },
+    {
+      "row": 163,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "If you assign a chef to prepare set lunches and dinners, their skills for the set recipes will increase at a faster rate.",
+      "zh": "指派厨师负责制作午间与晚间套餐，他们对套餐内各道菜谱的熟练度会提升得更快。"
+    },
+    {
+      "row": 164,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Lowering the price on your less-popular recipes can increase their sales and can also increase the recipes' popularity.",
+      "zh": "降低冷门菜品的售价不仅能带动销量，还能逐步提升这些菜品的人气。"
+    },
+    {
+      "row": 165,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Check the your staff list regularly. If an employee's skill is lacking, consider hiring higher-skilled staff.",
+      "zh": "定期检查你的员工列表；若发现某名员工技能不足，不妨考虑雇佣技艺更高的新人。"
+    },
+    {
+      "row": 166,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Make sure you have enough cooking facilities in your kitchen for your chefs to prepare their meals with.",
+      "zh": "请确保厨房内配备了充足的烹饪设备，好让厨师们顺利大展厨艺。"
+    },
+    {
+      "row": 167,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Hire enough servers to shorten your food delivery time.",
+      "zh": "雇佣足够数量的服务员，有助于缩短上菜时间。"
+    },
+    {
+      "row": 168,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "Staff morale will affect the quality of their service. Staff with high morale will deliver higher quality service.",
+      "zh": "员工士气会直接影响服务质量，士气高昂的员工能提供更优质的服务。"
+    },
+    {
+      "row": 169,
+      "col": "DETAIL",
+      "key": "CUSTOMER",
+      "maxBytes": 200,
+      "en": "Try to offer a bit of everything - appetizer, soup, main course and dessert for your set lunches and dinners.",
+      "zh": "午间与晚间套餐尽量搭配齐全——开胃菜、汤品、主菜和甜点最好一应俱全。"
+    },
+    {
+      "row": 170,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "If you finish all the scenarios in the RPG, the special characters you that you met will be available in the sandbox game.",
+      "zh": "完成剧情战役中的所有关卡后，你在途中结识的特殊角色也会在沙盒模式中登场。"
+    },
+    {
+      "row": 171,
+      "col": "DETAIL",
+      "key": "GENERAL",
+      "maxBytes": 200,
+      "en": "Different locations have different view and traffic ratings. The higher these ratings, the more the purchase price, but also the more that customers are bound to pass by the restaurant.",
+      "zh": "不同地段的景观评分与客流量评分各异；评分越高，地价越贵，但路过餐厅的潜在顾客也越多。"
+    },
+    {
+      "row": 172,
+      "col": "DETAIL",
+      "key": "RATING",
+      "maxBytes": 200,
+      "en": "Overcharging your customers can greatly reduce your restaurant's ratings.",
+      "zh": "漫天要价会大幅拉低餐厅评分。"
+    },
+    {
+      "row": 173,
+      "col": "DETAIL",
+      "key": "RECIPE",
+      "maxBytes": 200,
+      "en": "Set lunches and dinners can include two appetizers.",
+      "zh": "午间与晚间套餐里可以包含两道开胃菜。"
+    },
+    {
+      "row": 174,
+      "col": "DETAIL",
+      "key": "SCENARIO",
+      "maxBytes": 200,
+      "en": "Some cooking contests require that you possess required recipes or ingredients that can only be sourced by interacting with the different characters that you will meet in the RPG.",
+      "zh": "部分烹饪大赛需要特定菜谱或食材，而它们只能通过与剧情战役中结识的各色人物互动来获取。"
+    },
+    {
+      "row": 175,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "If a chef wins a cooking contest, the morale of all the staff working in the same restaurant will increase.",
+      "zh": "只要有厨师赢得烹饪大赛，同一家餐厅里所有员工的士气都会随之提升。"
+    },
+    {
+      "row": 176,
+      "col": "DETAIL",
+      "key": "STAFF",
+      "maxBytes": 200,
+      "en": "The only way to increase a chef's reputation is by winning more cooking contests.",
+      "zh": "提升厨师声誉的唯一途径，就是赢得更多烹饪大赛。"
+    }
+  ]
+}

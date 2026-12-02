@@ -1,0 +1,555 @@
+{
+  "table": "SUPPLIER",
+  "category": "catalog",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 40
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "AMERICA",
+      "maxBytes": 40,
+      "en": "American Pie & Pastry Shop",
+      "zh": "美式派与糕点铺"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "BARTS",
+      "maxBytes": 40,
+      "en": "Bart's Butchery",
+      "zh": "巴特肉铺"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "BEN",
+      "maxBytes": 40,
+      "en": "Ben's Bottled Imports",
+      "zh": "本氏瓶装进口商行"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "BILL",
+      "maxBytes": 40,
+      "en": "Bill's Butchery",
+      "zh": "比尔肉铺"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "CARMINA",
+      "maxBytes": 40,
+      "en": "Carmina's Confectionery",
+      "zh": "卡米娜糖果甜点铺"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "CONCOC",
+      "maxBytes": 40,
+      "en": "Concoctions by Lucrezia",
+      "zh": "卢克雷齐娅秘制工坊"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "CRAIG",
+      "maxBytes": 40,
+      "en": "Craig's Crustaceans",
+      "zh": "克雷格虾蟹海鲜铺"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "DANNY",
+      "maxBytes": 40,
+      "en": "Danny's Discount Drop Shop",
+      "zh": "丹尼特价批发铺"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "DELICIA",
+      "maxBytes": 40,
+      "en": "Delicia Romana",
+      "zh": "罗马珍馐坊"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "DOMINIC",
+      "maxBytes": 40,
+      "en": "Dominic's Deli",
+      "zh": "多米尼克熟食店"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "DOUGH",
+      "maxBytes": 40,
+      "en": "Doug's Delicatessen",
+      "zh": "道格精品熟食店"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "EMILIO",
+      "maxBytes": 40,
+      "en": "Emilio's Emporium",
+      "zh": "埃米利奥百货商行"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "FOURSE",
+      "maxBytes": 40,
+      "en": "Four Seas Importer",
+      "zh": "四海进口商行"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "FRANK",
+      "maxBytes": 40,
+      "en": "Frank's Hydro Fruits",
+      "zh": "弗兰克水培果行"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "FRANKFR",
+      "maxBytes": 40,
+      "en": "Frank's Fresh Fruits and Legumes",
+      "zh": "弗兰克鲜果豆蔬行"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "FRED",
+      "maxBytes": 40,
+      "en": "Fred's Feathery Fowls",
+      "zh": "弗雷德飞羽家禽铺"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "HERB",
+      "maxBytes": 40,
+      "en": "Herb's Spice Rack",
+      "zh": "赫布香料架"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "HIP",
+      "maxBytes": 40,
+      "en": "Hip Organic Veggies",
+      "zh": "时尚有机蔬菜"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "KURTS",
+      "maxBytes": 40,
+      "en": "Kurt's Slaughterhouse No 9",
+      "zh": "库尔特9号屠宰场"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAM",
+      "key": "MACHIAV",
+      "maxBytes": 40,
+      "en": "Machiavellian Meats",
+      "zh": "马基雅维利肉行"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAM",
+      "key": "MARE",
+      "maxBytes": 40,
+      "en": "Mare Nostrum Seafood Supplies",
+      "zh": "地中海海鲜供应行"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAM",
+      "key": "MARKS",
+      "maxBytes": 40,
+      "en": "Mark's Meats",
+      "zh": "马克肉行"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAM",
+      "key": "MIGUEL",
+      "maxBytes": 40,
+      "en": "Miguel's Meats",
+      "zh": "米格尔肉行"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAM",
+      "key": "REDZUCC",
+      "maxBytes": 40,
+      "en": "Red Zucchini",
+      "zh": "红西葫芦"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAM",
+      "key": "ROMAN",
+      "maxBytes": 40,
+      "en": "Roman Agricultural Supplies",
+      "zh": "罗马农产品供应行"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAM",
+      "key": "SALTAN",
+      "maxBytes": 40,
+      "en": "Salt and Pepper Condiments",
+      "zh": "盐与胡椒调味行"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAM",
+      "key": "SAM",
+      "maxBytes": 40,
+      "en": "Sam's Fresh Sea Produce",
+      "zh": "山姆生鲜海产行"
+    },
+    {
+      "row": 27,
+      "col": "DISPNAM",
+      "key": "SAMSEA",
+      "maxBytes": 40,
+      "en": "Sam's Seafood Supplies",
+      "zh": "山姆海鲜供应行"
+    },
+    {
+      "row": 28,
+      "col": "DISPNAM",
+      "key": "SECRET",
+      "maxBytes": 40,
+      "en": "SECRET company",
+      "zh": "神秘公司"
+    },
+    {
+      "row": 29,
+      "col": "DISPNAM",
+      "key": "THEFRU",
+      "maxBytes": 40,
+      "en": "The Fruit Factory",
+      "zh": "水果工厂"
+    },
+    {
+      "row": 30,
+      "col": "DISPNAM",
+      "key": "THEPRI",
+      "maxBytes": 40,
+      "en": "The Prize Catch Seafood Supplies",
+      "zh": "珍品渔获海鲜行"
+    },
+    {
+      "row": 31,
+      "col": "DISPNAM",
+      "key": "THEVAT",
+      "maxBytes": 40,
+      "en": "The Vatican Venison",
+      "zh": "梵蒂冈鹿肉行"
+    },
+    {
+      "row": 32,
+      "col": "DISPNAM",
+      "key": "TUTTI",
+      "maxBytes": 40,
+      "en": "Tutti Pasta",
+      "zh": "百味意面坊"
+    },
+    {
+      "row": 33,
+      "col": "DISPNAM",
+      "key": "VICTORS",
+      "maxBytes": 40,
+      "en": "Victor's Vegan Supplies",
+      "zh": "维克托纯素食材行"
+    },
+    {
+      "row": 34,
+      "col": "DISPNAM",
+      "key": "ZBOTTLE",
+      "maxBytes": 40,
+      "en": "The Bottled and Canned Goods Union",
+      "zh": "瓶装罐头食品联盟"
+    },
+    {
+      "row": 35,
+      "col": "DISPNAM",
+      "key": "ZDAIRY",
+      "maxBytes": 40,
+      "en": "The US Dairy Monopoly",
+      "zh": "美国乳制品垄断集团"
+    },
+    {
+      "row": 36,
+      "col": "DISPNAM",
+      "key": "ZFRUIT",
+      "maxBytes": 40,
+      "en": "The Fruit Producers Organization of LA",
+      "zh": "洛杉矶果品生产协会"
+    },
+    {
+      "row": 37,
+      "col": "DISPNAM",
+      "key": "ZHERBSPI",
+      "maxBytes": 40,
+      "en": "Association of Herb & Spice Growers",
+      "zh": "香草香料种植者协会"
+    },
+    {
+      "row": 38,
+      "col": "DISPNAM",
+      "key": "ZMEAT",
+      "maxBytes": 40,
+      "en": "The Californian Meat Producers Guild",
+      "zh": "加州肉类生产商公会"
+    },
+    {
+      "row": 39,
+      "col": "DISPNAM",
+      "key": "ZSEAFOOD",
+      "maxBytes": 40,
+      "en": "The West Coast Seafood Syndicate",
+      "zh": "西海岸海鲜联合集团"
+    },
+    {
+      "row": 40,
+      "col": "DISPNAM",
+      "key": "ZVEGETAB",
+      "maxBytes": 40,
+      "en": "The US Vegetable Suppliers Federation",
+      "zh": "美国蔬菜供应商联合会"
+    },
+    {
+      "row": 41,
+      "col": "DISPNAM",
+      "key": "ZZSUPER",
+      "maxBytes": 40,
+      "en": "RPG STORE",
+      "zh": "RPG商店"
+    },
+    {
+      "row": 42,
+      "col": "DISPNAM",
+      "key": "DUNNFOOD",
+      "maxBytes": 40,
+      "en": "Dunn's Foods",
+      "zh": "邓恩食品行"
+    },
+    {
+      "row": 43,
+      "col": "DISPNAM",
+      "key": "FLAVOR",
+      "maxBytes": 40,
+      "en": "Flavor Nation",
+      "zh": "风味国度"
+    },
+    {
+      "row": 44,
+      "col": "DISPNAM",
+      "key": "PNAPPLE",
+      "maxBytes": 40,
+      "en": "Pining Apple",
+      "zh": "相思苹果"
+    },
+    {
+      "row": 45,
+      "col": "DISPNAM",
+      "key": "EMORANGE",
+      "maxBytes": 40,
+      "en": "Emperors's Orange",
+      "zh": "帝王香橙"
+    },
+    {
+      "row": 46,
+      "col": "DISPNAM",
+      "key": "LEMONLOT",
+      "maxBytes": 40,
+      "en": "Lemony Lot",
+      "zh": "柠檬果园"
+    },
+    {
+      "row": 47,
+      "col": "DISPNAM",
+      "key": "SPIRIT",
+      "maxBytes": 40,
+      "en": "Captain's Spirit",
+      "zh": "船长烈酒行"
+    },
+    {
+      "row": 48,
+      "col": "DISPNAM",
+      "key": "SANLZR",
+      "maxBytes": 40,
+      "en": "San Lazaro",
+      "zh": "圣拉扎罗"
+    },
+    {
+      "row": 49,
+      "col": "DISPNAM",
+      "key": "CHMJUICE",
+      "maxBytes": 40,
+      "en": "Champion's Juice",
+      "zh": "冠军果汁"
+    },
+    {
+      "row": 50,
+      "col": "DISPNAM",
+      "key": "PORKFRD",
+      "maxBytes": 40,
+      "en": "Porky and Friends",
+      "zh": "小猪与伙伴肉行"
+    },
+    {
+      "row": 51,
+      "col": "DISPNAM",
+      "key": "WFMEAT",
+      "maxBytes": 40,
+      "en": "Win's Fine Meats",
+      "zh": "温氏精选肉行"
+    },
+    {
+      "row": 52,
+      "col": "DISPNAM",
+      "key": "MILKDR",
+      "maxBytes": 40,
+      "en": "Milky Milks and Dairy",
+      "zh": "醇香鲜奶乳品行"
+    },
+    {
+      "row": 53,
+      "col": "DISPNAM",
+      "key": "CRMCRP",
+      "maxBytes": 40,
+      "en": "The Cream of the Crop",
+      "zh": "百里挑一乳品行"
+    },
+    {
+      "row": 54,
+      "col": "DISPNAM",
+      "key": "LAURENTS",
+      "maxBytes": 40,
+      "en": "Laurent's Coffee Beans",
+      "zh": "洛朗咖啡豆行"
+    },
+    {
+      "row": 55,
+      "col": "DISPNAM",
+      "key": "KOPIKOM",
+      "maxBytes": 40,
+      "en": "The Kopi Kompany",
+      "zh": "酷啡咖啡公司"
+    },
+    {
+      "row": 56,
+      "col": "DISPNAM",
+      "key": "SYRUPYDL",
+      "maxBytes": 40,
+      "en": "Syrupy Delight",
+      "zh": "甜蜜糖浆坊"
+    },
+    {
+      "row": 57,
+      "col": "DISPNAM",
+      "key": "BROWNIE",
+      "maxBytes": 40,
+      "en": "Mrs. Brownie",
+      "zh": "布朗尼夫人"
+    },
+    {
+      "row": 58,
+      "col": "DISPNAM",
+      "key": "HEAVENDR",
+      "maxBytes": 40,
+      "en": "Heaven's Drop",
+      "zh": "天堂甘露"
+    },
+    {
+      "row": 59,
+      "col": "DISPNAM",
+      "key": "TKBREAD",
+      "maxBytes": 40,
+      "en": "Talking Bread",
+      "zh": "会说话的面包坊"
+    },
+    {
+      "row": 60,
+      "col": "DISPNAM",
+      "key": "GREENERY",
+      "maxBytes": 40,
+      "en": "The Greenery",
+      "zh": "绿意蔬果行"
+    },
+    {
+      "row": 61,
+      "col": "DISPNAM",
+      "key": "TRUFEATH",
+      "maxBytes": 40,
+      "en": "Truffled Feathers",
+      "zh": "松露飞羽"
+    },
+    {
+      "row": 62,
+      "col": "DISPNAM",
+      "key": "ONLYCINN",
+      "maxBytes": 40,
+      "en": "The Only Cinnamon",
+      "zh": "唯一肉桂"
+    },
+    {
+      "row": 63,
+      "col": "DISPNAM",
+      "key": "SPICEINC",
+      "maxBytes": 40,
+      "en": "Spicer Inc.",
+      "zh": "斯派瑟香料公司"
+    },
+    {
+      "row": 64,
+      "col": "DISPNAM",
+      "key": "STURHS",
+      "maxBytes": 40,
+      "en": "A Sturgeon in the House",
+      "zh": "鲟鱼之家"
+    },
+    {
+      "row": 65,
+      "col": "DISPNAM",
+      "key": "TEAOFF",
+      "maxBytes": 40,
+      "en": "Tea-ing Off",
+      "zh": "挥杆茶坊"
+    },
+    {
+      "row": 66,
+      "col": "DISPNAM",
+      "key": "TEALIB",
+      "maxBytes": 40,
+      "en": "Tea Library",
+      "zh": "茶叶图书馆"
+    },
+    {
+      "row": 67,
+      "col": "DISPNAM",
+      "key": "JUICYGD",
+      "maxBytes": 40,
+      "en": "Juicy Dried Goods",
+      "zh": "多汁干货铺"
+    }
+  ]
+}

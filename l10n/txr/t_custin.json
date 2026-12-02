@@ -1,0 +1,271 @@
+{
+  "file": "resource/t_custin.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "CUSTIN",
+      "subId": 1,
+      "en": "Time in restaurant:",
+      "zh": "在店时间："
+    },
+    {
+      "id": 2,
+      "section": "CUSTIN",
+      "subId": 2,
+      "en": "Budget",
+      "zh": "预算"
+    },
+    {
+      "id": 3,
+      "section": "CUSTIN",
+      "subId": 3,
+      "en": "Quality expectation",
+      "zh": "品质期望"
+    },
+    {
+      "id": 4,
+      "section": "CUSTIN",
+      "subId": 4,
+      "en": "Companions:",
+      "zh": "同伴："
+    },
+    {
+      "id": 5,
+      "section": "CUSTIN",
+      "subId": 5,
+      "en": "Satisfaction",
+      "zh": "满意度"
+    },
+    {
+      "id": 6,
+      "section": "CUSTIN",
+      "subId": 6,
+      "en": "Bill amount:",
+      "zh": "账单金额："
+    },
+    {
+      "id": 7,
+      "section": "CUSTIN",
+      "subId": 7,
+      "en": "Favorite food:",
+      "zh": "最爱菜品："
+    },
+    {
+      "id": 8,
+      "section": "CUSTIN",
+      "subId": 8,
+      "en": "In",
+      "zh": "在"
+    },
+    {
+      "id": 9,
+      "section": "CUSTIN",
+      "subId": 9,
+      "en": "Breakfast",
+      "zh": "早餐"
+    },
+    {
+      "id": 10,
+      "section": "CUSTIN",
+      "subId": 10,
+      "en": "Lunch",
+      "zh": "午餐"
+    },
+    {
+      "id": 11,
+      "section": "CUSTIN",
+      "subId": 11,
+      "en": "Afternoon Tea",
+      "zh": "下午茶"
+    },
+    {
+      "id": 12,
+      "section": "CUSTIN",
+      "subId": 12,
+      "en": "Dinner",
+      "zh": "晚餐"
+    },
+    {
+      "id": 13,
+      "section": "CUSTIN",
+      "subId": 13,
+      "en": "Having",
+      "zh": "正在享用"
+    },
+    {
+      "id": 14,
+      "section": "CUSTIN",
+      "subId": 14,
+      "en": "Waiting for:",
+      "zh": "正在等待："
+    },
+    {
+      "id": 15,
+      "section": "CUSTIN",
+      "subId": 15,
+      "en": "Now eating:",
+      "zh": "正在品尝："
+    },
+    {
+      "id": 16,
+      "section": "CUSTIN",
+      "subId": 16,
+      "en": "Now drinking:",
+      "zh": "正在饮用："
+    },
+    {
+      "id": 17,
+      "section": "CUSTIN",
+      "subId": 17,
+      "en": "SET MEAL",
+      "zh": "套餐"
+    },
+    {
+      "id": 18,
+      "section": "CUSTIN",
+      "subId": 18,
+      "en": "FOOD ORDERED",
+      "zh": "已点菜品"
+    },
+    {
+      "id": 19,
+      "section": "CUSTIN",
+      "subId": 19,
+      "en": "%1d %1p{mins|mins}",
+      "zh": "%1d%1p{分钟|分钟}"
+    },
+    {
+      "id": 20,
+      "section": "CUSTIN",
+      "subId": 20,
+      "en": "COMPLAINT",
+      "zh": "投诉"
+    },
+    {
+      "id": 21,
+      "section": "CUSTIN",
+      "subId": 21,
+      "en": "%1p{COMPLAINT|COMPLAINTS} Total: %1d",
+      "zh": "%1p{投诉|投诉}总计：%1d"
+    },
+    {
+      "id": 22,
+      "section": "CUSTIN",
+      "subId": 22,
+      "en": "Actual food quality",
+      "zh": "实际菜品品质"
+    },
+    {
+      "id": 23,
+      "section": "OFFERFD",
+      "subId": 1,
+      "en": "%1?{CUSTOMER:|CUSTOMER:}",
+      "zh": "%1?{顾客：|顾客：}"
+    },
+    {
+      "id": 24,
+      "section": "OFFERFD",
+      "subId": 2,
+      "en": "%1?{CUSTOMER'S FAVORITE FOOD:|CUSTOMER'S FAVORITE FOOD:}",
+      "zh": "%1?{顾客最爱的菜品：|顾客最爱的菜品：}"
+    },
+    {
+      "id": 25,
+      "section": "OFFERFD",
+      "subId": 3,
+      "en": "CHEF TO COOK:",
+      "zh": "负责厨师："
+    },
+    {
+      "id": 26,
+      "section": "OFFERFD",
+      "subId": 4,
+      "en": "PRICE",
+      "zh": "售价"
+    },
+    {
+      "id": 27,
+      "section": "OFFERFD",
+      "subId": 5,
+      "en": "%1?{Offer this recipe to the customer?|Offer this recipe to the customer?}",
+      "zh": "%1?{要向这位顾客推荐这道菜吗？|要向这位顾客推荐这道菜吗？}"
+    },
+    {
+      "id": 28,
+      "section": "OFFERFD",
+      "subId": 6,
+      "en": "%1?{The customer|The customer} gladly accepts your offer!",
+      "zh": "%1?{这位顾客|这位顾客}欣然接受了您的推荐！"
+    },
+    {
+      "id": 29,
+      "section": "OFFERFD",
+      "subId": 7,
+      "en": "%1?{The customer|The customer} unfortunately rejects your offer because %1?{he|she} has already ordered enough food to eat!",
+      "zh": "%1?{这位顾客|这位顾客}婉拒了您的推荐，因为%1?{他|她}已经点够食物了！"
+    },
+    {
+      "id": 30,
+      "section": "OFFERFD",
+      "subId": 8,
+      "en": "%1?{The customer|The customer} unfortunately rejects your offer because %1?{he|she} thinks that the offering price is too high!",
+      "zh": "%1?{这位顾客|这位顾客}婉拒了您的推荐，因为%1?{他|她}觉得这道菜的售价太高了！"
+    },
+    {
+      "id": 31,
+      "section": "OFFERFD",
+      "subId": 9,
+      "en": "%1?{The customer|The customer} unfortunately rejects your offer because %1?{he|she} has already finished %1?{his|her} meal!",
+      "zh": "%1?{这位顾客|这位顾客}婉拒了您的推荐，因为%1?{他|她}已经享用完%1?{他的|她的}餐点了！"
+    },
+    {
+      "id": 33,
+      "section": "OFFERFD",
+      "subId": 10,
+      "en": "%1?{The customer|The customer} unfortunately rejects your offer because %1?{he|she} already ordered the same recipe you are offering!",
+      "zh": "%1?{这位顾客|这位顾客}婉拒了您的推荐，因为%1?{他|她}已经点过您推荐的这道菜了！"
+    },
+    {
+      "id": 34,
+      "section": "OFFERFD",
+      "subId": 11,
+      "en": "%1?{The customer|The customer} unfortunately rejects your offer because %1?{he|she} has already ordered enough to eat for the current food course!",
+      "zh": "%1?{这位顾客|这位顾客}婉拒了您的推荐，因为%1?{他|她}当前菜类已经点够了！"
+    },
+    {
+      "id": 35,
+      "section": "CUSTIN",
+      "subId": 23,
+      "en": "DETAIL",
+      "zh": "详情"
+    },
+    {
+      "id": 36,
+      "section": "CUSTIN",
+      "subId": 24,
+      "en": "Total Customers:",
+      "zh": "顾客总数："
+    },
+    {
+      "id": 37,
+      "section": "CUSTIN",
+      "subId": 25,
+      "en": "Customers",
+      "zh": "顾客"
+    },
+    {
+      "id": 38,
+      "section": "OFFERFD",
+      "subId": 12,
+      "en": "OFFER FAVORITE FOOD",
+      "zh": "推荐最爱菜品"
+    },
+    {
+      "id": 39,
+      "section": "CUSTIN",
+      "subId": 26,
+      "en": "Has Ordered Favorite Food!",
+      "zh": "已点最爱菜品！"
+    }
+  ]
+}

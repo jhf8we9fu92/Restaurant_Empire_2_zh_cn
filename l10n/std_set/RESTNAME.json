@@ -1,0 +1,411 @@
+{
+  "table": "RESTNAME",
+  "category": "world",
+  "columns": {
+    "DISPNAME": {
+      "maxBytes": 64
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAME",
+      "key": "Delia's First Coffee Shop",
+      "maxBytes": 64,
+      "en": "Delia's First Coffee Shop",
+      "zh": "黛莉娅的首家咖啡馆"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAME",
+      "key": "Le Café Perdu",
+      "maxBytes": 64,
+      "en": "Le Café Perdu",
+      "zh": "遗落咖啡馆"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAME",
+      "key": "Delia's Aqua",
+      "maxBytes": 64,
+      "en": "Delia's Aqua",
+      "zh": "黛莉娅水族餐厅"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAME",
+      "key": "Delacourt Sunset",
+      "maxBytes": 64,
+      "en": "Delacourt Sunset",
+      "zh": "德拉库尔·日落"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAME",
+      "key": "Delacourt Rodeo",
+      "maxBytes": 64,
+      "en": "Delacourt Rodeo",
+      "zh": "德拉库尔·罗迪欧"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAME",
+      "key": "Rain and Forest Grill",
+      "maxBytes": 64,
+      "en": "Rain and Forest Grill",
+      "zh": "雨林烧烤餐厅"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAME",
+      "key": "The Congo Flame",
+      "maxBytes": 64,
+      "en": "The Congo Flame",
+      "zh": "刚果烈焰餐厅"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAME",
+      "key": "Amo La Torta",
+      "maxBytes": 64,
+      "en": "Amo La Torta",
+      "zh": "挚爱蛋糕屋"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAME",
+      "key": "I Heart Cake",
+      "maxBytes": 64,
+      "en": "I Heart Cake",
+      "zh": "我爱蛋糕"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAME",
+      "key": "The Speed Trap",
+      "maxBytes": 64,
+      "en": "The Speed Trap",
+      "zh": "极速陷阱餐厅"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAME",
+      "key": "Heiliger Klaus",
+      "maxBytes": 64,
+      "en": "Heiliger Klaus",
+      "zh": "圣克劳斯酒馆"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAME",
+      "key": "Le Palourde Chantante",
+      "maxBytes": 64,
+      "en": "Le Palourde Chantante",
+      "zh": "歌唱的蛤蜊"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAME",
+      "key": "La Lune Vague",
+      "maxBytes": 64,
+      "en": "La Lune Vague",
+      "zh": "朦胧之月"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAME",
+      "key": "Treize à table",
+      "maxBytes": 64,
+      "en": "Treize à table",
+      "zh": "十三人餐桌"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAME",
+      "key": "La Cosa Nostra",
+      "maxBytes": 64,
+      "en": "La Cosa Nostra",
+      "zh": "柯萨诺斯特拉"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAME",
+      "key": "Fontana di Trevi",
+      "maxBytes": 64,
+      "en": "Fontana di Trevi",
+      "zh": "特莱维喷泉"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAME",
+      "key": "La Villa Sconosciuta",
+      "maxBytes": 64,
+      "en": "La Villa Sconosciuta",
+      "zh": "无名庄园"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAME",
+      "key": "Wagons Ho!",
+      "maxBytes": 64,
+      "en": "Wagons Ho!",
+      "zh": "大篷车出发！"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAME",
+      "key": "The Nautilus",
+      "maxBytes": 64,
+      "en": "The Nautilus",
+      "zh": "鹦鹉螺号"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAME",
+      "key": "33 1/3",
+      "maxBytes": 64,
+      "en": "33 1/3",
+      "zh": "33 1/3转黑胶餐厅"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAME",
+      "key": "Raging Bull",
+      "maxBytes": 64,
+      "en": "Raging Bull",
+      "zh": "愤怒的公牛"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAME",
+      "key": "The Tar & Feather Inn",
+      "maxBytes": 64,
+      "en": "The Tar & Feather Inn",
+      "zh": "焦油与羽毛客栈"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAME",
+      "key": "Gentille Alouette",
+      "maxBytes": 64,
+      "en": "Gentille Alouette",
+      "zh": "温柔云雀"
+    },
+    {
+      "row": 23,
+      "col": "DISPNAME",
+      "key": "The Hope & Anchor",
+      "maxBytes": 64,
+      "en": "The Hope & Anchor",
+      "zh": "希望与铁锚"
+    },
+    {
+      "row": 24,
+      "col": "DISPNAME",
+      "key": "Funky Elvis",
+      "maxBytes": 64,
+      "en": "Funky Elvis",
+      "zh": "放克猫王"
+    },
+    {
+      "row": 25,
+      "col": "DISPNAME",
+      "key": "Frode Del Calcio",
+      "maxBytes": 64,
+      "en": "Frode Del Calcio",
+      "zh": "假球餐馆"
+    },
+    {
+      "row": 26,
+      "col": "DISPNAME",
+      "key": "L'Oliva Oleosa",
+      "maxBytes": 64,
+      "en": "L'Oliva Oleosa",
+      "zh": "油腻橄榄"
+    },
+    {
+      "row": 27,
+      "col": "DISPNAME",
+      "key": "La Lira Stabile",
+      "maxBytes": 64,
+      "en": "La Lira Stabile",
+      "zh": "稳健里拉"
+    },
+    {
+      "row": 28,
+      "col": "DISPNAME",
+      "key": "Tutta la Pasta Nel Mondo",
+      "maxBytes": 64,
+      "en": "Tutta la Pasta Nel Mondo",
+      "zh": "天下意面馆"
+    },
+    {
+      "row": 29,
+      "col": "DISPNAME",
+      "key": "Alimento dei dii",
+      "maxBytes": 64,
+      "en": "Alimento dei dii",
+      "zh": "众神珍馐"
+    },
+    {
+      "row": 30,
+      "col": "DISPNAME",
+      "key": "La Gioia di Pasta",
+      "maxBytes": 64,
+      "en": "La Gioia di Pasta",
+      "zh": "意面之乐"
+    },
+    {
+      "row": 31,
+      "col": "DISPNAME",
+      "key": "La Figue Abrasive",
+      "maxBytes": 64,
+      "en": "La Figue Abrasive",
+      "zh": "粗粝无花果"
+    },
+    {
+      "row": 32,
+      "col": "DISPNAME",
+      "key": "La Baguette Omnipresente",
+      "maxBytes": 64,
+      "en": "La Baguette Omnipresente",
+      "zh": "无处不在的法棍"
+    },
+    {
+      "row": 33,
+      "col": "DISPNAME",
+      "key": "Le Saucisson Aeroporte",
+      "maxBytes": 64,
+      "en": "Le Saucisson Aeroporte",
+      "zh": "空降香肠"
+    },
+    {
+      "row": 34,
+      "col": "DISPNAME",
+      "key": "L'Oignon Hurlant",
+      "maxBytes": 64,
+      "en": "L'Oignon Hurlant",
+      "zh": "咆哮洋葱"
+    },
+    {
+      "row": 35,
+      "col": "DISPNAME",
+      "key": "Le Champagne Joyeux",
+      "maxBytes": 64,
+      "en": "Le Champagne Joyeux",
+      "zh": "欢愉香槟"
+    },
+    {
+      "row": 36,
+      "col": "DISPNAME",
+      "key": "La Maison Du Manger",
+      "maxBytes": 64,
+      "en": "La Maison Du Manger",
+      "zh": "美食之家"
+    },
+    {
+      "row": 37,
+      "col": "DISPNAME",
+      "key": "The Raw Hide",
+      "maxBytes": 64,
+      "en": "The Raw Hide",
+      "zh": "生牛皮餐馆"
+    },
+    {
+      "row": 38,
+      "col": "DISPNAME",
+      "key": "The Tar 'n Feather Inn",
+      "maxBytes": 64,
+      "en": "The Tar 'n Feather Inn",
+      "zh": "焦油羽毛客栈"
+    },
+    {
+      "row": 39,
+      "col": "DISPNAME",
+      "key": "Shipwreck Cove",
+      "maxBytes": 64,
+      "en": "Shipwreck Cove",
+      "zh": "沉船湾"
+    },
+    {
+      "row": 40,
+      "col": "DISPNAME",
+      "key": "The Boorish Barracuda",
+      "maxBytes": 64,
+      "en": "The Boorish Barracuda",
+      "zh": "粗鲁梭鱼"
+    },
+    {
+      "row": 41,
+      "col": "DISPNAME",
+      "key": "The Hopping Needle",
+      "maxBytes": 64,
+      "en": "The Hopping Needle",
+      "zh": "跳动唱针"
+    },
+    {
+      "row": 42,
+      "col": "DISPNAME",
+      "key": "Villi Manilli's",
+      "maxBytes": 64,
+      "en": "Villi Manilli's",
+      "zh": "维利·马尼利餐厅"
+    },
+    {
+      "row": 43,
+      "col": "DISPNAME",
+      "key": "The Mighty Amp",
+      "maxBytes": 64,
+      "en": "The Mighty Amp",
+      "zh": "强力音箱"
+    },
+    {
+      "row": 44,
+      "col": "DISPNAME",
+      "key": "Razzmatazz Jazz's",
+      "maxBytes": 64,
+      "en": "Razzmatazz Jazz's",
+      "zh": "炫彩爵士吧"
+    },
+    {
+      "row": 45,
+      "col": "DISPNAME",
+      "key": "Groovy Tunes",
+      "maxBytes": 64,
+      "en": "Groovy Tunes",
+      "zh": "律动旋律"
+    },
+    {
+      "row": 46,
+      "col": "DISPNAME",
+      "key": "Jake's Country Kitchen",
+      "maxBytes": 64,
+      "en": "Jake's Country Kitchen",
+      "zh": "杰克的乡村厨房"
+    },
+    {
+      "row": 47,
+      "col": "DISPNAME",
+      "key": "The Beef Eater",
+      "maxBytes": 64,
+      "en": "The Beef Eater",
+      "zh": "牛肉老饕"
+    },
+    {
+      "row": 48,
+      "col": "DISPNAME",
+      "key": "Lean Mean Holstein",
+      "maxBytes": 64,
+      "en": "Lean Mean Holstein",
+      "zh": "精悍荷斯坦"
+    },
+    {
+      "row": 49,
+      "col": "DISPNAME",
+      "key": "The Oversized Oyster",
+      "maxBytes": 64,
+      "en": "The Oversized Oyster",
+      "zh": "巨无霸生蚝"
+    }
+  ]
+}

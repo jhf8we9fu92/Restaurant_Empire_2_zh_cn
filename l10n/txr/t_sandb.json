@@ -1,0 +1,180 @@
+{
+  "file": "resource/t_sandb.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "SANDBOXP",
+      "subId": 1,
+      "en": "PLAYER NAME",
+      "zh": "玩家姓名"
+    },
+    {
+      "id": 2,
+      "section": "SANDBOXP",
+      "subId": 2,
+      "en": "SPECIALIZATION",
+      "zh": "专长"
+    },
+    {
+      "id": 3,
+      "section": "SANDBOXP",
+      "subId": 3,
+      "en": "SELECT A CHEF",
+      "zh": "选择厨师"
+    },
+    {
+      "id": 4,
+      "section": "SANDBOXP",
+      "subId": 4,
+      "en": "Use the arrow buttons to view & select between chefs",
+      "zh": "使用箭头按钮浏览并选择厨师"
+    },
+    {
+      "id": 5,
+      "section": "SANDBOXP",
+      "subId": 5,
+      "en": "MAIN MENU",
+      "zh": "主菜单"
+    },
+    {
+      "id": 6,
+      "section": "SANDBOXP",
+      "subId": 6,
+      "en": "NEXT",
+      "zh": "下一步"
+    },
+    {
+      "id": 7,
+      "section": "SANDBOXP",
+      "subId": 7,
+      "en": "COMPANY NAME",
+      "zh": "公司名称"
+    },
+    {
+      "id": 8,
+      "section": "SANDBOXP",
+      "subId": 8,
+      "en": "COMPANY COLOR",
+      "zh": "公司颜色"
+    },
+    {
+      "id": 9,
+      "section": "SANDBOXP",
+      "subId": 9,
+      "en": "STARTUP CAPITAL",
+      "zh": "启动资金"
+    },
+    {
+      "id": 10,
+      "section": "SANDBOXP",
+      "subId": 10,
+      "en": "CITIES",
+      "zh": "城市"
+    },
+    {
+      "id": 11,
+      "section": "SANDBOXP",
+      "subId": 11,
+      "en": "BACK",
+      "zh": "返回"
+    },
+    {
+      "id": 12,
+      "section": "SANDBOXP",
+      "subId": 12,
+      "en": "PLAY GAME!",
+      "zh": "开始游戏！"
+    },
+    {
+      "id": 13,
+      "section": "SANDBOXP",
+      "subId": 13,
+      "en": "Player",
+      "zh": "玩家"
+    },
+    {
+      "id": 14,
+      "section": "SANDBOXP",
+      "subId": 14,
+      "en": "%1d/%2d",
+      "zh": "%1d/%2d"
+    },
+    {
+      "id": 15,
+      "section": "SANDBOXP",
+      "subId": 15,
+      "en": "%1s, %2s",
+      "zh": "%1s，%2s"
+    },
+    {
+      "id": 16,
+      "section": "SANDBOXP",
+      "subId": 16,
+      "en": "PLAYER CHARACTER CREATION",
+      "zh": "创建玩家角色"
+    },
+    {
+      "id": 17,
+      "section": "SANDBOXP",
+      "subId": 17,
+      "en": "STEP1: PLAYER CHARACTER SETUP",
+      "zh": "第一步：玩家角色设置"
+    },
+    {
+      "id": 18,
+      "section": "SANDBOXP",
+      "subId": 18,
+      "en": "STEP2: PLAYER COMPANY SETUP",
+      "zh": "第二步：玩家公司设置"
+    },
+    {
+      "id": 19,
+      "section": "SANDBOXP",
+      "subId": 19,
+      "en": "$",
+      "zh": "$"
+    },
+    {
+      "id": 20,
+      "section": "SANDBOXP",
+      "subId": 20,
+      "en": "French Cuisine",
+      "zh": "法式料理"
+    },
+    {
+      "id": 21,
+      "section": "SANDBOXP",
+      "subId": 21,
+      "en": "American Cuisine",
+      "zh": "美式料理"
+    },
+    {
+      "id": 22,
+      "section": "SANDBOXP",
+      "subId": 22,
+      "en": "Italian Cuisine",
+      "zh": "意式料理"
+    },
+    {
+      "id": 23,
+      "section": "SANDBOXP",
+      "subId": 23,
+      "en": "German Cuisine",
+      "zh": "德式料理"
+    },
+    {
+      "id": 24,
+      "section": "SANDBOXP",
+      "subId": 24,
+      "en": "Coffee Shop",
+      "zh": "咖啡馆"
+    },
+    {
+      "id": 25,
+      "section": "SANDBOXP",
+      "subId": 25,
+      "en": "Dessert House",
+      "zh": "甜品屋"
+    }
+  ]
+}

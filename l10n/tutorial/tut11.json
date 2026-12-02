@@ -1,0 +1,29 @@
+{
+  "file": "tutorial/tut11.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Let's talk about apprenticeships and how you can offer them to your chefs. \n\nBy offering apprenticeships, your apprentices can gradually learn from Armand's recipe skill and wisdom and eventually become as skillful as him.\n\nLet's take a look at this by opening the _Staff Panel_.",
+      "zh": "接下来我们聊聊收徒制度，以及如何向你的厨师传授厨艺。\n\n收下学徒后，他们会逐步汲取阿曼德的菜谱技艺与烹饪心得，假以时日也能练就与他比肩的精湛手艺。\n\n让我们打开_员工面板_来看看具体操作吧。"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "Under the _Staff Panel_, you can pick the chef that you wish to select as your apprentice. Go ahead and try to offer an apprenticeship to \"%s %s\".",
+      "zh": "在_员工面板_中，你可以挑选想要收入门下的厨师。现在就试试收“%s %s”为学徒吧。"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "Armand can offer a maximum of three chefs to become his apprentice. If you already have three and would like to offer another chef the opportunity, you may terminate a relationship with one of your current apprentices and then offer the empty slot to the new chef.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "阿曼德最多可以同时收三位厨师为徒。如果名额已满而你想提拔另一位厨师，可以先解除与现有某位学徒的师徒关系，再把空出的名额交给新厨师。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "Excellent! Now that you have learned how to take chefs under your wing, you may go ahead and play with it some more. Who knows? A future star chef may be in one of them!",
+      "zh": "太棒了！现在你已经掌握了收徒传艺的方法，不妨多多发掘有潜力的厨师。说不定未来的星级名厨就出自你的门下呢！"
+    }
+  ]
+}

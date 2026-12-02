@@ -1,0 +1,243 @@
+{
+  "table": "MESSAGE",
+  "category": "core",
+  "columns": {
+    "TITLE": {
+      "maxBytes": 64
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "TITLE",
+      "key": "GLOBAL|MINOR",
+      "maxBytes": 64,
+      "en": "Prepare for competition: A new restaurant has opened in town!",
+      "zh": "竞争来临：城里新开了一家餐厅！"
+    },
+    {
+      "row": 1,
+      "col": "TITLE",
+      "key": "GLOBAL|MINOR",
+      "maxBytes": 64,
+      "en": "A restauranteur's guild announcement: restaurant closes down.",
+      "zh": "餐饮公会公告：有餐厅关门歇业。"
+    },
+    {
+      "row": 2,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "High revenue forecast: record figures expected for this period.",
+      "zh": "高营收预测：本期营收有望创下新高。"
+    },
+    {
+      "row": 3,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Profit earning speculations indicate record yields possible.",
+      "zh": "盈利预测：本期利润有望再创新高。"
+    },
+    {
+      "row": 4,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Consumer alert: frequent customer complaints in restaurant!",
+      "zh": "顾客警报：餐厅近期投诉频发！"
+    },
+    {
+      "row": 5,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Staff resignation: another free agent joins the ranks.",
+      "zh": "员工辞职：又有员工辞职离去。"
+    },
+    {
+      "row": 6,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Financial report: restaurant running in the red!",
+      "zh": "财务报告：餐厅出现亏损！"
+    },
+    {
+      "row": 7,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Congratulations on your achievement!",
+      "zh": "恭喜你达成目标！"
+    },
+    {
+      "row": 8,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Deadline looms on horizon but goals still not achieved!",
+      "zh": "截止日期临近，目标尚未达成！"
+    },
+    {
+      "row": 9,
+      "col": "TITLE",
+      "key": "UNIT|URGENT",
+      "maxBytes": 64,
+      "en": "Kitchen facilities inadequate for specialized recipes.",
+      "zh": "厨房设备不足，无法烹制特色菜谱。"
+    },
+    {
+      "row": 10,
+      "col": "TITLE",
+      "key": "UNIT|URGENT",
+      "maxBytes": 64,
+      "en": "The verdict is in: customers today demand better food!",
+      "zh": "大众评价出炉：顾客期待更美味的菜品！"
+    },
+    {
+      "row": 11,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "No food deliveries due to a lack of waiting stations!",
+      "zh": "缺少出菜台，无法为顾客上菜！"
+    },
+    {
+      "row": 12,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Without a receptionist desk, customers may not enter!",
+      "zh": "没有迎宾台，顾客将无法入店！"
+    },
+    {
+      "row": 13,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Without a receptionist, customers may not enter!",
+      "zh": "没有迎宾员，顾客将无法入店！"
+    },
+    {
+      "row": 14,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Rumors of staff desertion in restaurant highly probable.",
+      "zh": "餐厅内传出员工打算辞职的风声。"
+    },
+    {
+      "row": 15,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Rumors confirmed: an employee resigns from restaurant!",
+      "zh": "传闻坐实：一名员工从餐厅辞职了！"
+    },
+    {
+      "row": 16,
+      "col": "TITLE",
+      "key": "FIRM|URGENT",
+      "maxBytes": 64,
+      "en": "Staff resignation imminent: an employee has decided to resign!",
+      "zh": "员工流失警报：一名员工已决定辞职！"
+    },
+    {
+      "row": 17,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Slow delivery draws complaints: customers gripe about cold food.",
+      "zh": "上菜太慢引发投诉：顾客抱怨菜都凉了。"
+    },
+    {
+      "row": 18,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Lack of tasty dishes raises more than a few customers' eyebrows.",
+      "zh": "缺少合口味的菜品，不少顾客颇有微词。"
+    },
+    {
+      "row": 19,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Consumer alert: food quality leaves much to be desired.",
+      "zh": "顾客警报：菜品品质有待提高。"
+    },
+    {
+      "row": 20,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Lack of seating forces customers to dine elsewhere.",
+      "zh": "座位不足，顾客被迫另寻他处用餐。"
+    },
+    {
+      "row": 21,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Outstanding! You have made a master performance on the TV show.",
+      "zh": "太精彩了！你在电视节目中献上了大师级表现。"
+    },
+    {
+      "row": 22,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Well done on the TV show.",
+      "zh": "你在电视节目中的表现很出色。"
+    },
+    {
+      "row": 23,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Try harder next time on the TV show.",
+      "zh": "下次上电视节目再接再厉吧。"
+    },
+    {
+      "row": 24,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "Your book is a hit!",
+      "zh": "你的新书大卖了！"
+    },
+    {
+      "row": 25,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "You have terminated an apprentice.",
+      "zh": "你已解雇一名学徒。"
+    },
+    {
+      "row": 26,
+      "col": "TITLE",
+      "key": "FIRM|NORMAL",
+      "maxBytes": 64,
+      "en": "You have lost your Grand Master title!",
+      "zh": "你失去了厨艺宗师称号！"
+    },
+    {
+      "row": 27,
+      "col": "TITLE",
+      "key": "GLOBAL|NORMAL",
+      "maxBytes": 64,
+      "en": "You got a new recipe!",
+      "zh": "你获得了新菜谱！"
+    },
+    {
+      "row": 28,
+      "col": "TITLE",
+      "key": "GLOBAL|NORMAL",
+      "maxBytes": 64,
+      "en": "You got an ultimate recipe!",
+      "zh": "你获得了终极菜谱！"
+    }
+  ]
+}

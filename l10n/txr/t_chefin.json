@@ -1,0 +1,705 @@
+{
+  "file": "resource/t_chefin.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "CHEFIN",
+      "subId": 1,
+      "en": "Hire this chef?",
+      "zh": "雇佣这位厨师？"
+    },
+    {
+      "id": 2,
+      "section": "CHEFIN",
+      "subId": 2,
+      "en": "Hire this %1s?",
+      "zh": "雇佣这位%1s？"
+    },
+    {
+      "id": 3,
+      "section": "CHEFIN",
+      "subId": 3,
+      "en": "There is no one to hire!",
+      "zh": "目前无人可雇佣！"
+    },
+    {
+      "id": 4,
+      "section": "CHEFIN",
+      "subId": 4,
+      "en": "Chef",
+      "zh": "厨师"
+    },
+    {
+      "id": 5,
+      "section": "CHEFIN",
+      "subId": 5,
+      "en": "N/A",
+      "zh": "无"
+    },
+    {
+      "id": 6,
+      "section": "CHEFIN",
+      "subId": 6,
+      "en": "You don't have any chefs!",
+      "zh": "你还没有任何厨师！"
+    },
+    {
+      "id": 7,
+      "section": "CHEFIN",
+      "subId": 7,
+      "en": "You don't have any waitstaff!",
+      "zh": "你还没有任何服务人员！"
+    },
+    {
+      "id": 8,
+      "section": "CHEFIN",
+      "subId": 8,
+      "en": "Cuisine class",
+      "zh": "菜系分类"
+    },
+    {
+      "id": 9,
+      "section": "CHEFIN",
+      "subId": 9,
+      "en": "Chef recipe skill",
+      "zh": "厨师菜谱技能"
+    },
+    {
+      "id": 10,
+      "section": "CHEFIN",
+      "subId": 10,
+      "en": "American",
+      "zh": "美式料理"
+    },
+    {
+      "id": 11,
+      "section": "CHEFIN",
+      "subId": 11,
+      "en": "French",
+      "zh": "法式料理"
+    },
+    {
+      "id": 12,
+      "section": "CHEFIN",
+      "subId": 12,
+      "en": "Italian",
+      "zh": "意式料理"
+    },
+    {
+      "id": 13,
+      "section": "CHEFIN",
+      "subId": 13,
+      "en": "Appetizer",
+      "zh": "开胃菜"
+    },
+    {
+      "id": 14,
+      "section": "CHEFIN",
+      "subId": 14,
+      "en": "Soup",
+      "zh": "汤品"
+    },
+    {
+      "id": 15,
+      "section": "CHEFIN",
+      "subId": 15,
+      "en": "Main Course",
+      "zh": "主菜"
+    },
+    {
+      "id": 16,
+      "section": "CHEFIN",
+      "subId": 16,
+      "en": "Dessert",
+      "zh": "甜点"
+    },
+    {
+      "id": 17,
+      "section": "CHEFIN",
+      "subId": 17,
+      "en": "Breakfast",
+      "zh": "早餐"
+    },
+    {
+      "id": 18,
+      "section": "CHEFIN",
+      "subId": 18,
+      "en": "You cannot transfer employees to another restaurant, as you currently only own one establishment!",
+      "zh": "你目前仅拥有一家餐厅，无法将员工调派至其他餐厅！"
+    },
+    {
+      "id": 19,
+      "section": "CHEFIN",
+      "subId": 19,
+      "en": "Currently Cooking:",
+      "zh": "正在烹饪："
+    },
+    {
+      "id": 20,
+      "section": "CHEFIN",
+      "subId": 20,
+      "en": "%1s is idling at the moment.",
+      "zh": "%1s目前正处于空闲状态。"
+    },
+    {
+      "id": 21,
+      "section": "CHEFIN",
+      "subId": 21,
+      "en": "You cannot hire any more chefs!",
+      "zh": "你无法再雇佣更多厨师了！"
+    },
+    {
+      "id": 22,
+      "section": "CHEFIN",
+      "subId": 22,
+      "en": "You have hired %1s as chef.",
+      "zh": "你已雇佣%1s担任厨师。"
+    },
+    {
+      "id": 23,
+      "section": "CHEFIN",
+      "subId": 23,
+      "en": "Your restaurant needs a kitchen first before you can hire a chef!",
+      "zh": "你的餐厅必须先建好厨房，才能雇佣厨师！"
+    },
+    {
+      "id": 24,
+      "section": "CHEFIN",
+      "subId": 24,
+      "en": "You cannot hire any more %1ss!",
+      "zh": "你无法再雇佣更多%1s了！"
+    },
+    {
+      "id": 25,
+      "section": "CHEFIN",
+      "subId": 25,
+      "en": "You have hired %1s as a %2s.",
+      "zh": "你已雇佣%1s担任%2s。"
+    },
+    {
+      "id": 26,
+      "section": "CHEFIN",
+      "subId": 26,
+      "en": " Your restaurant needs a kitchen first before you can hire a kitchen porter!",
+      "zh": "你的餐厅必须先建好厨房，才能雇佣厨房帮工！"
+    },
+    {
+      "id": 27,
+      "section": "CHEFIN",
+      "subId": 27,
+      "en": "%1s has been fired!",
+      "zh": "%1s已被解雇！"
+    },
+    {
+      "id": 28,
+      "section": "CHEFIN",
+      "subId": 28,
+      "en": "The target restaurant already has enough chefs!",
+      "zh": "目标餐厅的厨师人数已满！"
+    },
+    {
+      "id": 29,
+      "section": "CHEFIN",
+      "subId": 29,
+      "en": "Your restaurant needs a kitchen first before you can transfer any chefs!",
+      "zh": "你的餐厅必须先建好厨房，才能调派厨师！"
+    },
+    {
+      "id": 30,
+      "section": "CHEFIN",
+      "subId": 30,
+      "en": "The target restaurant already has enough staff!",
+      "zh": "目标餐厅的员工人数已满！"
+    },
+    {
+      "id": 31,
+      "section": "CHEFIN",
+      "subId": 31,
+      "en": " Your restaurant needs a kitchen first before you can transfer any kitchen porters!",
+      "zh": "你的餐厅必须先建好厨房，才能调派厨房帮工！"
+    },
+    {
+      "id": 32,
+      "section": "CHEFIN",
+      "subId": 32,
+      "en": "To transfer any employees, first select a restaurant to transfer staff to.",
+      "zh": "如需调派员工，请先选择要调往的目标餐厅。"
+    },
+    {
+      "id": 33,
+      "section": "CHEFIN",
+      "subId": 33,
+      "en": "You cannot fire this person!",
+      "zh": "你无法解雇此人！"
+    },
+    {
+      "id": 34,
+      "section": "CHEFIN",
+      "subId": 34,
+      "en": "You cannot transfer %1s - who’d be left to run the family business?",
+      "zh": "你无法调派%1s——不然谁来打理家族生意呢？"
+    },
+    {
+      "id": 35,
+      "section": "CHEFIN",
+      "subId": 35,
+      "en": "Hire Chef",
+      "zh": "雇佣厨师"
+    },
+    {
+      "id": 36,
+      "section": "CHEFIN",
+      "subId": 36,
+      "en": "Chef",
+      "zh": "厨师"
+    },
+    {
+      "id": 37,
+      "section": "CHEFIN",
+      "subId": 37,
+      "en": "Staff List ",
+      "zh": "员工列表"
+    },
+    {
+      "id": 38,
+      "section": "CHEFIN",
+      "subId": 38,
+      "en": "Hire Staff",
+      "zh": "雇佣员工"
+    },
+    {
+      "id": 39,
+      "section": "CHEFIN",
+      "subId": 39,
+      "en": "Waitstaff",
+      "zh": "服务人员"
+    },
+    {
+      "id": 40,
+      "section": "CHEFIN",
+      "subId": 40,
+      "en": "Expected",
+      "zh": "期望"
+    },
+    {
+      "id": 41,
+      "section": "CHEFIN",
+      "subId": 41,
+      "en": "Salary",
+      "zh": "薪资"
+    },
+    {
+      "id": 42,
+      "section": "CHEFIN",
+      "subId": 42,
+      "en": "Age",
+      "zh": "年龄"
+    },
+    {
+      "id": 43,
+      "section": "CHEFIN",
+      "subId": 43,
+      "en": "Reputation",
+      "zh": "声誉"
+    },
+    {
+      "id": 44,
+      "section": "CHEFIN",
+      "subId": 44,
+      "en": "Morale",
+      "zh": "士气"
+    },
+    {
+      "id": 45,
+      "section": "CHEFIN",
+      "subId": 45,
+      "en": "Years in service",
+      "zh": "服务年限"
+    },
+    {
+      "id": 46,
+      "section": "CHEFIN",
+      "subId": 46,
+      "en": "Fire Employee",
+      "zh": "解雇员工"
+    },
+    {
+      "id": 47,
+      "section": "CHEFIN",
+      "subId": 47,
+      "en": "Are you sure you want",
+      "zh": "你确定要"
+    },
+    {
+      "id": 48,
+      "section": "CHEFIN",
+      "subId": 48,
+      "en": "to fire this employee?",
+      "zh": "解雇这位员工吗？"
+    },
+    {
+      "id": 49,
+      "section": "CHEFIN",
+      "subId": 49,
+      "en": "Raise/Lower Salary",
+      "zh": "调整薪资"
+    },
+    {
+      "id": 50,
+      "section": "CHEFIN",
+      "subId": 50,
+      "en": "Raise or lower this",
+      "zh": "将该员工的"
+    },
+    {
+      "id": 51,
+      "section": "CHEFIN",
+      "subId": 51,
+      "en": "employee's salary to:",
+      "zh": "薪资调整为："
+    },
+    {
+      "id": 52,
+      "section": "CHEFIN",
+      "subId": 52,
+      "en": "Transfer Employee",
+      "zh": "调派员工"
+    },
+    {
+      "id": 53,
+      "section": "CHEFIN",
+      "subId": 53,
+      "en": "Transfer this",
+      "zh": "将该员工"
+    },
+    {
+      "id": 54,
+      "section": "CHEFIN",
+      "subId": 54,
+      "en": "employee to:",
+      "zh": "调派至："
+    },
+    {
+      "id": 55,
+      "section": "CHEFIN",
+      "subId": 55,
+      "en": "JOB SKILL",
+      "zh": "岗位技能"
+    },
+    {
+      "id": 56,
+      "section": "CHEFIN",
+      "subId": 56,
+      "en": "MAX.",
+      "zh": "上限"
+    },
+    {
+      "id": 57,
+      "section": "CHEFIN",
+      "subId": 57,
+      "en": "INVENTORY",
+      "zh": "物品栏"
+    },
+    {
+      "id": 58,
+      "section": "CHEFIN",
+      "subId": 58,
+      "en": "STATUS",
+      "zh": "状态"
+    },
+    {
+      "id": 59,
+      "section": "CHEFIN",
+      "subId": 59,
+      "en": "Inventory",
+      "zh": "物品栏"
+    },
+    {
+      "id": 60,
+      "section": "CHEFIN",
+      "subId": 60,
+      "en": "Status",
+      "zh": "状态"
+    },
+    {
+      "id": 61,
+      "section": "CHEFIN",
+      "subId": 61,
+      "en": "Skills",
+      "zh": "技能"
+    },
+    {
+      "id": 62,
+      "section": "CHEFIN",
+      "subId": 62,
+      "en": "RECIPE SKILLS",
+      "zh": "菜谱技能"
+    },
+    {
+      "id": 63,
+      "section": "CHEFIN",
+      "subId": 63,
+      "en": "CUISINE SKILLS",
+      "zh": "菜系技能"
+    },
+    {
+      "id": 64,
+      "section": "CHEFIN",
+      "subId": 64,
+      "en": "Chef",
+      "zh": "厨师"
+    },
+    {
+      "id": 65,
+      "section": "CHEFIN",
+      "subId": 65,
+      "en": "Captain",
+      "zh": "领班"
+    },
+    {
+      "id": 66,
+      "section": "CHEFIN",
+      "subId": 66,
+      "en": "Server",
+      "zh": "服务员"
+    },
+    {
+      "id": 67,
+      "section": "CHEFIN",
+      "subId": 67,
+      "en": "Kitchen Porter",
+      "zh": "厨房帮工"
+    },
+    {
+      "id": 68,
+      "section": "CHEFIN",
+      "subId": 68,
+      "en": "Receptionist",
+      "zh": "迎宾员"
+    },
+    {
+      "id": 69,
+      "section": "CHEFIN",
+      "subId": 69,
+      "en": "You cannot transfer %1s.",
+      "zh": "你无法调派%1s。"
+    },
+    {
+      "id": 70,
+      "section": "CHEFIN",
+      "subId": 70,
+      "en": "Total dishes queued for cooking:",
+      "zh": "待烹饪菜品总数："
+    },
+    {
+      "id": 71,
+      "section": "CHEFIN",
+      "subId": 71,
+      "en": "FLOOR ASSIGNMENT",
+      "zh": "楼层分配"
+    },
+    {
+      "id": 72,
+      "section": "CHEFIN",
+      "subId": 72,
+      "en": "Auto",
+      "zh": "自动"
+    },
+    {
+      "id": 73,
+      "section": "CHEFIN",
+      "subId": 73,
+      "en": "1st floor only",
+      "zh": "仅限一楼"
+    },
+    {
+      "id": 74,
+      "section": "CHEFIN",
+      "subId": 74,
+      "en": "2nd floor only",
+      "zh": "仅限二楼"
+    },
+    {
+      "id": 75,
+      "section": "CHEFIN",
+      "subId": 75,
+      "en": "TASK ASSIGNMENT",
+      "zh": "任务分配"
+    },
+    {
+      "id": 76,
+      "section": "CHEFIN",
+      "subId": 76,
+      "en": "Wash Dishes",
+      "zh": "清洗餐具"
+    },
+    {
+      "id": 77,
+      "section": "CHEFIN",
+      "subId": 77,
+      "en": "Operate Dumb Waiter",
+      "zh": "操作传菜电梯"
+    },
+    {
+      "id": 78,
+      "section": "CHEFIN",
+      "subId": 78,
+      "en": "OFFER APPRENTICESHIP",
+      "zh": "收为学徒"
+    },
+    {
+      "id": 79,
+      "section": "CHEFIN",
+      "subId": 79,
+      "en": "Offer %1s apprenticeship, confirm?",
+      "zh": "确认收%1s为学徒吗？"
+    },
+    {
+      "id": 80,
+      "section": "CHEFIN",
+      "subId": 80,
+      "en": "TERMINATE APPRENTICESHIP",
+      "zh": "解除师徒关系"
+    },
+    {
+      "id": 81,
+      "section": "CHEFIN",
+      "subId": 81,
+      "en": "Terminate %1s apprenticeship, confirm?",
+      "zh": "确认解除与%1s的师徒关系吗？"
+    },
+    {
+      "id": 82,
+      "section": "CHEFIN",
+      "subId": 82,
+      "en": "You cannot offer apprenticeship to this person!",
+      "zh": "你无法收此人为学徒！"
+    },
+    {
+      "id": 83,
+      "section": "CHEFIN",
+      "subId": 83,
+      "en": "You cannot terminate apprenticeship of this person!",
+      "zh": "你无法解除与此人的师徒关系！"
+    },
+    {
+      "id": 84,
+      "section": "CHEFIN",
+      "subId": 84,
+      "en": "Sorry, you can only have a maximum of %1d apprentices.",
+      "zh": "抱歉，你最多只能收%1d名学徒。"
+    },
+    {
+      "id": 85,
+      "section": "CHEFIN",
+      "subId": 85,
+      "en": "%1s: It would be my honor to serve under you, Chef.",
+      "zh": "%1s：能在您手下效劳是我的荣幸，主厨。"
+    },
+    {
+      "id": 86,
+      "section": "CHEFIN",
+      "subId": 86,
+      "en": "%1s: I don't know what to say, I must be daydreaming.",
+      "zh": "%1s：我真不知道该说什么好，我一定是在做梦吧。"
+    },
+    {
+      "id": 87,
+      "section": "CHEFIN",
+      "subId": 87,
+      "en": "%1s: Nothing will please me more. This is a dream come true.",
+      "zh": "%1s：没有比这更令我高兴的事了，真是梦想成真。"
+    },
+    {
+      "id": 88,
+      "section": "CHEFIN",
+      "subId": 88,
+      "en": "%1s is no longer your apprentice.",
+      "zh": "%1s不再是你的学徒了。"
+    },
+    {
+      "id": 89,
+      "section": "CHEFIN",
+      "subId": 89,
+      "en": "Offer Apprenticeship failed!",
+      "zh": "收徒失败！"
+    },
+    {
+      "id": 90,
+      "section": "CHEFIN",
+      "subId": 90,
+      "en": "Terminate Apprenticeship failed!",
+      "zh": "解除师徒关系失败！"
+    },
+    {
+      "id": 91,
+      "section": "CHEFIN",
+      "subId": 91,
+      "en": "USE MYSTERIOUS ITEM",
+      "zh": "使用神秘道具"
+    },
+    {
+      "id": 92,
+      "section": "CHEFIN",
+      "subId": 92,
+      "en": "Use this item on %1s now?",
+      "zh": "现在要对%1s使用该道具吗？"
+    },
+    {
+      "id": 93,
+      "section": "CHEFIN",
+      "subId": 93,
+      "en": "Use this item on this restaurant now?",
+      "zh": "现在要对这家餐厅使用该道具吗？"
+    },
+    {
+      "id": 94,
+      "section": "CHEFIN",
+      "subId": 94,
+      "en": "This item cannot be used on this staff!",
+      "zh": "该道具无法用于此员工！"
+    },
+    {
+      "id": 95,
+      "section": "CHEFIN",
+      "subId": 95,
+      "en": "Target: %1s",
+      "zh": "目标：%1s"
+    },
+    {
+      "id": 96,
+      "section": "CHEFIN",
+      "subId": 96,
+      "en": "Qty: %1d",
+      "zh": "数量：%1d"
+    },
+    {
+      "id": 97,
+      "section": "CHEFIN",
+      "subId": 97,
+      "en": "Any staff",
+      "zh": "任意员工"
+    },
+    {
+      "id": 98,
+      "section": "CHEFIN",
+      "subId": 98,
+      "en": "Chef",
+      "zh": "厨师"
+    },
+    {
+      "id": 99,
+      "section": "CHEFIN",
+      "subId": 99,
+      "en": "Non-chef staff",
+      "zh": "非厨师员工"
+    },
+    {
+      "id": 100,
+      "section": "CHEFIN",
+      "subId": 100,
+      "en": "Restaurant",
+      "zh": "餐厅"
+    }
+  ]
+}

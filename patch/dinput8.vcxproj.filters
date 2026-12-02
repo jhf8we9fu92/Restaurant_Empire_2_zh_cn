@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC1A7AE-EBCB-4393-8F65-6C5068D45878}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4B04-88EB-625FBE52EBFB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4C08-8B7A-83BB121AAD01}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\dinput8_proxy.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\font_hook.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClInclude Include="src\cjk_layout.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="src\font_hook.h"><Filter>Header Files</Filter></ClInclude>
+    <None Include="src\dinput8.def"><Filter>Source Files</Filter></None>
+    <None Include="assets\CODEPAGE.RES"><Filter>Resource Files</Filter></None>
+    <None Include="assets\re2_zh_cn.ini"><Filter>Resource Files</Filter></None>
+  </ItemGroup>
+</Project>

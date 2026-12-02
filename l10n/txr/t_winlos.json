@@ -1,0 +1,103 @@
+{
+  "file": "resource/t_winlos.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "WINLOSIN",
+      "subId": 1,
+      "en": "CONGRATULATIONS!",
+      "zh": "恭喜！"
+    },
+    {
+      "id": 2,
+      "section": "WINLOSIN",
+      "subId": 2,
+      "en": "YOU HAVE FAILED!",
+      "zh": "挑战失败！"
+    },
+    {
+      "id": 3,
+      "section": "WINLOSIN",
+      "subId": 3,
+      "en": "Scenario",
+      "zh": "关卡"
+    },
+    {
+      "id": 4,
+      "section": "WINLOSIN",
+      "subId": 4,
+      "en": "Entering scenario",
+      "zh": "进入关卡"
+    },
+    {
+      "id": 5,
+      "section": "WINLOSIN",
+      "subId": 5,
+      "en": "You have completed all the scenarios!",
+      "zh": "您已完成所有关卡！"
+    },
+    {
+      "id": 6,
+      "section": "WINLOSIN",
+      "subId": 6,
+      "en": "You only have this month left to reach your goals! Better hurry - time is ticking!",
+      "zh": "距离达成目标只剩最后一个月了！抓紧时间——分秒必争！"
+    },
+    {
+      "id": 7,
+      "section": "WINLOSIN",
+      "subId": 7,
+      "en": "You only have two months left before you have to meet the scenario goals!",
+      "zh": "距离达成关卡目标只剩两个月时间了！"
+    },
+    {
+      "id": 8,
+      "section": "WINLOSIN",
+      "subId": 8,
+      "en": "You only have three months left to reach your goals!",
+      "zh": "距离达成目标只剩三个月时间了！"
+    },
+    {
+      "id": 9,
+      "section": "WINLOSIN",
+      "subId": 9,
+      "en": "You still have %1d months to go.",
+      "zh": "您还有%1d个月的时间。"
+    },
+    {
+      "id": 10,
+      "section": "WINLOSIN",
+      "subId": 10,
+      "en": "YOUR MONTHLY GOAL REPORT",
+      "zh": "月度目标报告"
+    },
+    {
+      "id": 11,
+      "section": "WINLOSIN",
+      "subId": 11,
+      "en": "GOALS FOR SCENARIO %1d%2d:",
+      "zh": "第%1d%2d关目标："
+    },
+    {
+      "id": 12,
+      "section": "WINLOSIN",
+      "subId": 12,
+      "en": "Continue playing the game",
+      "zh": "继续游戏"
+    },
+    {
+      "id": 13,
+      "section": "WINLOSIN",
+      "subId": 13,
+      "en": "RESULTS",
+      "zh": "结果"
+    },
+    {
+      "id": 14,
+      "section": "WINLOSIN",
+      "subId": 14,
+      "en": "Do you want to restart the scenario with easier goals?",
+      "zh": "是否要以更简单的目标重新开始本关卡？"
+    }
+  ]
+}

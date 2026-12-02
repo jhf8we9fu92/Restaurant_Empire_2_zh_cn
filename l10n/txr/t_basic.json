@@ -1,0 +1,2469 @@
+{
+  "file": "resource/t_basic.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "DATE",
+      "subId": 1,
+      "en": "%2j{January|February|March|April|May|June|July|August|September|October|November|December} %1d, %3,4d",
+      "zh": "%3,4d年%2j{1|2|3|4|5|6|7|8|9|10|11|12}月%1d日"
+    },
+    {
+      "id": 2,
+      "section": "DATE",
+      "subId": 2,
+      "en": "%2j{Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec} %1d, %3,4d",
+      "zh": "%3,4d年%2j{1|2|3|4|5|6|7|8|9|10|11|12}月%1d日"
+    },
+    {
+      "id": 3,
+      "section": "DATE",
+      "subId": 3,
+      "en": "%1j{January|February|March|April|May|June|July|August|September|October|November|December}",
+      "zh": "%1j{一月|二月|三月|四月|五月|六月|七月|八月|九月|十月|十一月|十二月}"
+    },
+    {
+      "id": 4,
+      "section": "DATE",
+      "subId": 4,
+      "en": "%1j{Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec}",
+      "zh": "%1j{1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月}"
+    },
+    {
+      "id": 5,
+      "section": "DATE",
+      "subId": 5,
+      "en": "%1j{Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday}",
+      "zh": "%1j{星期一|星期二|星期三|星期四|星期五|星期六|星期日}"
+    },
+    {
+      "id": 6,
+      "section": "DATE",
+      "subId": 6,
+      "en": "%1j{Mon|Tue|Wed|Thur|Fri|Sat|Sun}",
+      "zh": "%1j{周一|周二|周三|周四|周五|周六|周日}"
+    },
+    {
+      "id": 7,
+      "section": "AMPM",
+      "subId": 1,
+      "en": "AM",
+      "zh": "上午"
+    },
+    {
+      "id": 8,
+      "section": "AMPM",
+      "subId": 2,
+      "en": "PM",
+      "zh": "下午"
+    },
+    {
+      "id": 9,
+      "section": "TSA",
+      "subId": 1,
+      "en": "%3d %3p{second|seconds}",
+      "zh": "%3d%3p{秒|秒}"
+    },
+    {
+      "id": 10,
+      "section": "TSA",
+      "subId": 2,
+      "en": "%2d %2p{minute|minutes}%3q{| and | and }%3z%3q{| second| seconds}",
+      "zh": "%2d%2p{分|分}%3q{钟||}%3z%3q{|秒|秒}"
+    },
+    {
+      "id": 11,
+      "section": "TSA",
+      "subId": 3,
+      "en": "%1d %1p{hour|hours}%2q{| and | and }%2z%2q{| minute| minutes}",
+      "zh": "%1d%1p{小时|小时}%2q{||}%2z%2q{|分钟|分钟}"
+    },
+    {
+      "id": 12,
+      "section": "T-A",
+      "subId": 1,
+      "en": "%1d %1p{hour|hours}%2q{|, |, }%2z%2q{| minute| minutes}%3q{| and | and }%3z%3q{| second| seconds}",
+      "zh": "%1d%1p{小时|小时}%2q{||}%2z%2q{|分|分}%3q{||}%3z%3q{|秒|秒}"
+    },
+    {
+      "id": 13,
+      "section": "TS",
+      "subId": 1,
+      "en": "%3d %3p{sec|secs}",
+      "zh": "%3d%3p{秒|秒}"
+    },
+    {
+      "id": 14,
+      "section": "TS",
+      "subId": 2,
+      "en": "%2d %2p{min|mins}%3q{| & | & }%3z%3q{| sec| secs}",
+      "zh": "%2d%2p{分|分}%3q{钟||}%3z%3q{|秒|秒}"
+    },
+    {
+      "id": 15,
+      "section": "TS",
+      "subId": 3,
+      "en": "%1d %1p{hr|hrs}%2q{| & | & }%2z%2q{| min| mins}",
+      "zh": "%1d%1p{小时|小时}%2q{||}%2z%2q{|分|分}"
+    },
+    {
+      "id": 16,
+      "section": "T",
+      "subId": 1,
+      "en": "%1d %1p{hr|hrs}%2q{|, |, }%2z%2q{| min| mins}%3q{| & | & }%3z%3q{| sec| secs}",
+      "zh": "%1d%1p{小时|小时}%2q{||}%2z%2q{|分|分}%3q{||}%3z%3q{|秒|秒}"
+    },
+    {
+      "id": 17,
+      "section": "DSA",
+      "subId": 1,
+      "en": "%3d %3p{day|days}",
+      "zh": "%3d%3p{天|天}"
+    },
+    {
+      "id": 18,
+      "section": "DSA",
+      "subId": 2,
+      "en": "%2d %2p{month|months}",
+      "zh": "%2d%2p{个月|个月}"
+    },
+    {
+      "id": 19,
+      "section": "DSA",
+      "subId": 3,
+      "en": "%1d %1p{year|years}%2q{| and | and }%2z%2q{| month| months}",
+      "zh": "%1d%1p{年|年}%2q{||}%2z%2q{|个月|个月}"
+    },
+    {
+      "id": 20,
+      "section": "D-A",
+      "subId": 1,
+      "en": "%1d %1p{year|years}%2q{|, |, }%2z%2q{| month| months}",
+      "zh": "%1d%1p{年|年}%2q{||}%2z%2q{|个月|个月}"
+    },
+    {
+      "id": 21,
+      "section": "DS",
+      "subId": 1,
+      "en": "%3d %3p{day|days}",
+      "zh": "%3d%3p{天|天}"
+    },
+    {
+      "id": 22,
+      "section": "DS",
+      "subId": 2,
+      "en": "%2d %2p{mth|mths}",
+      "zh": "%2d%2p{个月|个月}"
+    },
+    {
+      "id": 23,
+      "section": "DS",
+      "subId": 3,
+      "en": "%1d %1p{yr|yrs}%2q{| & | & }%2z%2q{| mth| mths}",
+      "zh": "%1d%1p{年|年}%2q{||}%2z%2q{|个月|个月}"
+    },
+    {
+      "id": 24,
+      "section": "D",
+      "subId": 1,
+      "en": "%1d %1p{yr|yrs}%2q{|, |, }%2z%2q{| mth| mths}",
+      "zh": "%1d%1p{年|年}%2q{||}%2z%2q{|个月|个月}"
+    },
+    {
+      "id": 25,
+      "section": "NAME",
+      "subId": 1,
+      "en": "New Player",
+      "zh": "新玩家"
+    },
+    {
+      "id": 26,
+      "section": "NAME",
+      "subId": 2,
+      "en": "Colossus Hotels",
+      "zh": "巨像酒店集团"
+    },
+    {
+      "id": 27,
+      "section": "NAME",
+      "subId": 3,
+      "en": "The Colossus",
+      "zh": "巨像酒店"
+    },
+    {
+      "id": 28,
+      "section": "BOX",
+      "subId": 1,
+      "en": "Ok",
+      "zh": "确定"
+    },
+    {
+      "id": 29,
+      "section": "BOX",
+      "subId": 2,
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    {
+      "id": 30,
+      "section": "YEAR",
+      "subId": 1,
+      "en": "Year",
+      "zh": "年"
+    },
+    {
+      "id": 68,
+      "section": "SUPPLIST",
+      "subId": 1,
+      "en": "SUPPLIER",
+      "zh": "供应商"
+    },
+    {
+      "id": 69,
+      "section": "SUPPLIST",
+      "subId": 2,
+      "en": "INGREDIENT",
+      "zh": "食材"
+    },
+    {
+      "id": 70,
+      "section": "SUPPLIST",
+      "subId": 3,
+      "en": "QUALITY",
+      "zh": "品质"
+    },
+    {
+      "id": 71,
+      "section": "SUPPLIST",
+      "subId": 4,
+      "en": "PRICE",
+      "zh": "价格"
+    },
+    {
+      "id": 72,
+      "section": "SUPPLIST",
+      "subId": 5,
+      "en": "PURCHASE",
+      "zh": "采购"
+    },
+    {
+      "id": 76,
+      "section": "BUILDIN",
+      "subId": 1,
+      "en": "LOCATION DETAILS",
+      "zh": "地段详情"
+    },
+    {
+      "id": 77,
+      "section": "BUILDIN",
+      "subId": 2,
+      "en": "Size:",
+      "zh": "面积："
+    },
+    {
+      "id": 78,
+      "section": "BUILDIN",
+      "subId": 3,
+      "en": "Building Price:",
+      "zh": "建筑价格："
+    },
+    {
+      "id": 79,
+      "section": "BUILDIN",
+      "subId": 4,
+      "en": "Land Price:",
+      "zh": "土地价格："
+    },
+    {
+      "id": 80,
+      "section": "BUILDIN",
+      "subId": 5,
+      "en": "LOCATION LIST",
+      "zh": "地段列表"
+    },
+    {
+      "id": 81,
+      "section": "BUILDIN",
+      "subId": 6,
+      "en": "INDEPENDENT RESTAURANT",
+      "zh": "独立餐厅"
+    },
+    {
+      "id": 82,
+      "section": "BUILDIN",
+      "subId": 7,
+      "en": "NUMBER OF FLOOR:",
+      "zh": "楼层数量："
+    },
+    {
+      "id": 83,
+      "section": "BUILDIN",
+      "subId": 8,
+      "en": "TOTAL COST:",
+      "zh": "总费用："
+    },
+    {
+      "id": 84,
+      "section": "BUILDIN",
+      "subId": 9,
+      "en": "FRANCHISE RESTAURANT",
+      "zh": "连锁餐厅"
+    },
+    {
+      "id": 85,
+      "section": "BUILDIN",
+      "subId": 10,
+      "en": "NUMBER OF RESTAURANTS:",
+      "zh": "餐厅数量："
+    },
+    {
+      "id": 86,
+      "section": "BUILDIN",
+      "subId": 11,
+      "en": "REVENUE PER RESTAURANT:",
+      "zh": "单店营收："
+    },
+    {
+      "id": 87,
+      "section": "BUILDIN",
+      "subId": 12,
+      "en": "PROFIT PER RESTAURANT:",
+      "zh": "单店利润："
+    },
+    {
+      "id": 89,
+      "section": "BUILDIN",
+      "subId": 13,
+      "en": "LAND COST:",
+      "zh": "土地费用："
+    },
+    {
+      "id": 90,
+      "section": "BUILDIN",
+      "subId": 14,
+      "en": "TOTAL COST:",
+      "zh": "总费用："
+    },
+    {
+      "id": 91,
+      "section": "BUILDIN",
+      "subId": 15,
+      "en": "Please enter the name for your",
+      "zh": "请命名你的"
+    },
+    {
+      "id": 92,
+      "section": "BUILDIN",
+      "subId": 16,
+      "en": "Suggested Names:",
+      "zh": "推荐名称："
+    },
+    {
+      "id": 93,
+      "section": "BUILDIN",
+      "subId": 17,
+      "en": "Existing buildings for sale",
+      "zh": "在售现有建筑"
+    },
+    {
+      "id": 94,
+      "section": "BUILDIN",
+      "subId": 18,
+      "en": "Empty land for sale",
+      "zh": "在售空地"
+    },
+    {
+      "id": 95,
+      "section": "DEFAULT",
+      "subId": 1,
+      "en": "Group",
+      "zh": "集团"
+    },
+    {
+      "id": 96,
+      "section": "REPORT",
+      "subId": 1,
+      "en": "All Restaurants",
+      "zh": "所有餐厅"
+    },
+    {
+      "id": 97,
+      "section": "REPORT",
+      "subId": 2,
+      "en": "Franchise",
+      "zh": "连锁品牌"
+    },
+    {
+      "id": 98,
+      "section": "REPORT",
+      "subId": 3,
+      "en": "MANAGEMENT - RESTAURANT POLICIES",
+      "zh": "管理 - 餐厅经营策略"
+    },
+    {
+      "id": 99,
+      "section": "REPORT",
+      "subId": 4,
+      "en": "OPENING HOURS:",
+      "zh": "开始营业："
+    },
+    {
+      "id": 100,
+      "section": "REPORT",
+      "subId": 5,
+      "en": "CLOSING HOURS:",
+      "zh": "打烊时间："
+    },
+    {
+      "id": 101,
+      "section": "REPORT",
+      "subId": 6,
+      "en": "LAST ORDER TIME:",
+      "zh": "最后点单时间："
+    },
+    {
+      "id": 102,
+      "section": "REPORT",
+      "subId": 7,
+      "en": "MANAGEMENT - LOANS",
+      "zh": "管理 - 贷款"
+    },
+    {
+      "id": 103,
+      "section": "REPORT",
+      "subId": 8,
+      "en": "TOTAL LOAN",
+      "zh": "贷款总额"
+    },
+    {
+      "id": 104,
+      "section": "REPORT",
+      "subId": 9,
+      "en": "MONTHLY INTEREST",
+      "zh": "每月利息"
+    },
+    {
+      "id": 105,
+      "section": "REPORT",
+      "subId": 10,
+      "en": "CREDIT LIMIT",
+      "zh": "信用额度"
+    },
+    {
+      "id": 106,
+      "section": "REPORT",
+      "subId": 11,
+      "en": "ANNUAL INTEREST RATE",
+      "zh": "年利率"
+    },
+    {
+      "id": 107,
+      "section": "REPORT",
+      "subId": 12,
+      "en": "BORROW",
+      "zh": "借款"
+    },
+    {
+      "id": 108,
+      "section": "REPORT",
+      "subId": 13,
+      "en": "REPAY",
+      "zh": "还款"
+    },
+    {
+      "id": 109,
+      "section": "REPORT",
+      "subId": 14,
+      "en": "YEARLY LOAN GRAPH",
+      "zh": "年度贷款趋势图"
+    },
+    {
+      "id": 110,
+      "section": "AMPM",
+      "subId": 3,
+      "en": "am",
+      "zh": "上午"
+    },
+    {
+      "id": 111,
+      "section": "AMPM",
+      "subId": 4,
+      "en": "pm",
+      "zh": "下午"
+    },
+    {
+      "id": 112,
+      "section": "COMMON",
+      "subId": 1,
+      "en": "restaurant:",
+      "zh": "餐厅："
+    },
+    {
+      "id": 113,
+      "section": "REPORT",
+      "subId": 15,
+      "en": "LIST - SPECIAL INGREDIENT SUPPLIER",
+      "zh": "列表 - 特色食材供应商"
+    },
+    {
+      "id": 114,
+      "section": "REPORT",
+      "subId": 16,
+      "en": "SUPPLIER",
+      "zh": "供应商"
+    },
+    {
+      "id": 115,
+      "section": "REPORT",
+      "subId": 17,
+      "en": "CITY",
+      "zh": "城市"
+    },
+    {
+      "id": 116,
+      "section": "REPORT",
+      "subId": 18,
+      "en": "LOCATION",
+      "zh": "位置"
+    },
+    {
+      "id": 117,
+      "section": "REPORT",
+      "subId": 19,
+      "en": "INVENTORY",
+      "zh": "库存"
+    },
+    {
+      "id": 118,
+      "section": "REPORT",
+      "subId": 20,
+      "en": "PRICE",
+      "zh": "价格"
+    },
+    {
+      "id": 119,
+      "section": "REPORT",
+      "subId": 21,
+      "en": "QUALITY",
+      "zh": "品质"
+    },
+    {
+      "id": 120,
+      "section": "REPORT",
+      "subId": 22,
+      "en": "LIST - STAR CHEFS",
+      "zh": "列表 - 星级名厨"
+    },
+    {
+      "id": 121,
+      "section": "REPORT",
+      "subId": 23,
+      "en": "ACHIEVEMENTS",
+      "zh": "成就"
+    },
+    {
+      "id": 122,
+      "section": "REPORT",
+      "subId": 24,
+      "en": "Reputation",
+      "zh": "声誉"
+    },
+    {
+      "id": 123,
+      "section": "REPORT",
+      "subId": 25,
+      "en": "Morale",
+      "zh": "士气"
+    },
+    {
+      "id": 124,
+      "section": "REPORT",
+      "subId": 26,
+      "en": "Age:",
+      "zh": "年龄："
+    },
+    {
+      "id": 134,
+      "section": "ENDMONTH",
+      "subId": 1,
+      "en": "REPORT %1s FOR",
+      "zh": "%1s报表："
+    },
+    {
+      "id": 135,
+      "section": "ENDMONTH",
+      "subId": 2,
+      "en": "DAILY",
+      "zh": "每日"
+    },
+    {
+      "id": 136,
+      "section": "ENDMONTH",
+      "subId": 3,
+      "en": "MONTHLY",
+      "zh": "每月"
+    },
+    {
+      "id": 137,
+      "section": "ENDMONTH",
+      "subId": 4,
+      "en": "REVENUE",
+      "zh": "营收"
+    },
+    {
+      "id": 138,
+      "section": "ENDMONTH",
+      "subId": 5,
+      "en": "Cost of Goods Sold",
+      "zh": "销售成本"
+    },
+    {
+      "id": 139,
+      "section": "ENDMONTH",
+      "subId": 6,
+      "en": "GROSS PROFIT",
+      "zh": "毛利润"
+    },
+    {
+      "id": 140,
+      "section": "ENDMONTH",
+      "subId": 7,
+      "en": "EXPENSE",
+      "zh": "支出"
+    },
+    {
+      "id": 141,
+      "section": "ENDMONTH",
+      "subId": 8,
+      "en": "Ingredients Costs",
+      "zh": "食材成本"
+    },
+    {
+      "id": 142,
+      "section": "ENDMONTH",
+      "subId": 9,
+      "en": "Drinks Costs",
+      "zh": "饮品成本"
+    },
+    {
+      "id": 143,
+      "section": "ENDMONTH",
+      "subId": 10,
+      "en": "Salaries",
+      "zh": "薪资"
+    },
+    {
+      "id": 144,
+      "section": "ENDMONTH",
+      "subId": 11,
+      "en": "Training",
+      "zh": "培训"
+    },
+    {
+      "id": 145,
+      "section": "ENDMONTH",
+      "subId": 12,
+      "en": "Advertising Expenses",
+      "zh": "广告费用"
+    },
+    {
+      "id": 146,
+      "section": "ENDMONTH",
+      "subId": 13,
+      "en": "Maintenance Costs",
+      "zh": "维护费用"
+    },
+    {
+      "id": 147,
+      "section": "ENDMONTH",
+      "subId": 14,
+      "en": "Write - offs",
+      "zh": "资产核销"
+    },
+    {
+      "id": 148,
+      "section": "ENDMONTH",
+      "subId": 15,
+      "en": "Adventure Cash Flow",
+      "zh": "剧情任务收支"
+    },
+    {
+      "id": 149,
+      "section": "ENDMONTH",
+      "subId": 16,
+      "en": "PROFIT",
+      "zh": "利润"
+    },
+    {
+      "id": 150,
+      "section": "DATE",
+      "subId": 7,
+      "en": "%1j{JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC}",
+      "zh": "%1j{1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月}"
+    },
+    {
+      "id": 151,
+      "section": "DATE",
+      "subId": 8,
+      "en": "%1j{JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER}",
+      "zh": "%1j{一月|二月|三月|四月|五月|六月|七月|八月|九月|十月|十一月|十二月}"
+    },
+    {
+      "id": 168,
+      "section": "BUYINGRE",
+      "subId": 1,
+      "en": "I'll Take it!",
+      "zh": "我买了！"
+    },
+    {
+      "id": 169,
+      "section": "BUYINGRE",
+      "subId": 2,
+      "en": "Forget it",
+      "zh": "算了"
+    },
+    {
+      "id": 170,
+      "section": "BUYINGRE",
+      "subId": 3,
+      "en": "TOTAL PRICE",
+      "zh": "总价"
+    },
+    {
+      "id": 171,
+      "section": "BUYINGRE",
+      "subId": 4,
+      "en": "Thanks!",
+      "zh": "谢谢！"
+    },
+    {
+      "id": 177,
+      "section": "REPORT",
+      "subId": 27,
+      "en": "REPORT - RESTAURANT RATINGS",
+      "zh": "报表 - 餐厅评分"
+    },
+    {
+      "id": 178,
+      "section": "REPORT",
+      "subId": 28,
+      "en": "OVERALL RATING",
+      "zh": "综合评分"
+    },
+    {
+      "id": 179,
+      "section": "REPORT",
+      "subId": 29,
+      "en": "Category",
+      "zh": "类别"
+    },
+    {
+      "id": 180,
+      "section": "REPORT",
+      "subId": 30,
+      "en": "Rating",
+      "zh": "评分"
+    },
+    {
+      "id": 181,
+      "section": "REPORT",
+      "subId": 31,
+      "en": "Weight",
+      "zh": "权重"
+    },
+    {
+      "id": 182,
+      "section": "REPORT",
+      "subId": 32,
+      "en": "Food",
+      "zh": "菜品"
+    },
+    {
+      "id": 183,
+      "section": "REPORT",
+      "subId": 33,
+      "en": "Environment",
+      "zh": "环境"
+    },
+    {
+      "id": 184,
+      "section": "REPORT",
+      "subId": 34,
+      "en": "Service",
+      "zh": "服务"
+    },
+    {
+      "id": 185,
+      "section": "REPORT",
+      "subId": 35,
+      "en": "Price",
+      "zh": "价格"
+    },
+    {
+      "id": 186,
+      "section": "REPORT",
+      "subId": 36,
+      "en": "Complaints",
+      "zh": "投诉"
+    },
+    {
+      "id": 187,
+      "section": "REPORT",
+      "subId": 37,
+      "en": "Franchise Consistence",
+      "zh": "连锁一致性"
+    },
+    {
+      "id": 188,
+      "section": "REPORT",
+      "subId": 38,
+      "en": "ENVIRONMENT RATING",
+      "zh": "环境评分"
+    },
+    {
+      "id": 189,
+      "section": "REPORT",
+      "subId": 39,
+      "en": "Decoration",
+      "zh": "装潢"
+    },
+    {
+      "id": 190,
+      "section": "REPORT",
+      "subId": 40,
+      "en": "Comfort",
+      "zh": "舒适度"
+    },
+    {
+      "id": 191,
+      "section": "REPORT",
+      "subId": 41,
+      "en": "Music and Entertainment",
+      "zh": "音乐与娱乐"
+    },
+    {
+      "id": 192,
+      "section": "REPORT",
+      "subId": 42,
+      "en": "Exterior and View",
+      "zh": "外观与景观"
+    },
+    {
+      "id": 193,
+      "section": "ENDMONTH",
+      "subId": 17,
+      "en": "Rents",
+      "zh": "租金"
+    },
+    {
+      "id": 194,
+      "section": "REPORT",
+      "subId": 43,
+      "en": "REPORT - INCOME STATEMENT",
+      "zh": "报表 - 损益表"
+    },
+    {
+      "id": 195,
+      "section": "REPORT",
+      "subId": 44,
+      "en": "Today",
+      "zh": "今日"
+    },
+    {
+      "id": 196,
+      "section": "REPORT",
+      "subId": 45,
+      "en": "Last Month",
+      "zh": "上月"
+    },
+    {
+      "id": 197,
+      "section": "REPORT",
+      "subId": 46,
+      "en": "This Year",
+      "zh": "今年"
+    },
+    {
+      "id": 198,
+      "section": "REPORT",
+      "subId": 47,
+      "en": "Last Year",
+      "zh": "去年"
+    },
+    {
+      "id": 199,
+      "section": "REPORT",
+      "subId": 48,
+      "en": "Lifetime",
+      "zh": "累计"
+    },
+    {
+      "id": 200,
+      "section": "ENDMONTH",
+      "subId": 18,
+      "en": "Miscellaneous",
+      "zh": "杂项"
+    },
+    {
+      "id": 201,
+      "section": "REPORT",
+      "subId": 49,
+      "en": "MANAGEMENT - STAFF TRAINING",
+      "zh": "管理 - 员工培训"
+    },
+    {
+      "id": 202,
+      "section": "REPORT",
+      "subId": 50,
+      "en": "FRANCHISE",
+      "zh": "连锁品牌"
+    },
+    {
+      "id": 203,
+      "section": "REPORT",
+      "subId": 51,
+      "en": "Monthly Spending",
+      "zh": "每月支出"
+    },
+    {
+      "id": 204,
+      "section": "REPORT",
+      "subId": 52,
+      "en": "Average Staff Skill",
+      "zh": "员工平均技能"
+    },
+    {
+      "id": 205,
+      "section": "REPORT",
+      "subId": 53,
+      "en": "RESTAURANT",
+      "zh": "餐厅"
+    },
+    {
+      "id": 206,
+      "section": "REPORT",
+      "subId": 54,
+      "en": "TOTAL MONTHLY SPENDING:",
+      "zh": "每月总支出："
+    },
+    {
+      "id": 207,
+      "section": "REPORT",
+      "subId": 55,
+      "en": "MANAGEMENT - ADVERTISING",
+      "zh": "管理 - 广告宣传"
+    },
+    {
+      "id": 208,
+      "section": "REPORT",
+      "subId": 56,
+      "en": "Customer Awareness",
+      "zh": "顾客知名度"
+    },
+    {
+      "id": 209,
+      "section": "REPORT",
+      "subId": 57,
+      "en": "REPORT - STATISTICS",
+      "zh": "报表 - 统计数据"
+    },
+    {
+      "id": 210,
+      "section": "REPORT",
+      "subId": 58,
+      "en": "Number Of Restaurants",
+      "zh": "餐厅数量"
+    },
+    {
+      "id": 211,
+      "section": "REPORT",
+      "subId": 59,
+      "en": "Number Of Franchise",
+      "zh": "连锁品牌数量"
+    },
+    {
+      "id": 212,
+      "section": "REPORT",
+      "subId": 60,
+      "en": "Average Restaurant Rating",
+      "zh": "餐厅平均评分"
+    },
+    {
+      "id": 213,
+      "section": "REPORT",
+      "subId": 61,
+      "en": "Average Customer Satisfaction",
+      "zh": "平均顾客满意度"
+    },
+    {
+      "id": 214,
+      "section": "REPORT",
+      "subId": 62,
+      "en": "Average Customer Awareness",
+      "zh": "平均顾客知名度"
+    },
+    {
+      "id": 215,
+      "section": "REPORT",
+      "subId": 63,
+      "en": "Total Number Of Customers Daily",
+      "zh": "每日顾客总数"
+    },
+    {
+      "id": 216,
+      "section": "REPORT",
+      "subId": 64,
+      "en": "Total Number Of Seats",
+      "zh": "座位总数"
+    },
+    {
+      "id": 217,
+      "section": "REPORT",
+      "subId": 65,
+      "en": "Total Number Of Courses Served",
+      "zh": "菜品供应总数"
+    },
+    {
+      "id": 218,
+      "section": "REPORT",
+      "subId": 66,
+      "en": "Total Number Of Drinks Served",
+      "zh": "饮品供应总数"
+    },
+    {
+      "id": 219,
+      "section": "REPORT",
+      "subId": 67,
+      "en": "Average Spending Per Customer",
+      "zh": "人均消费"
+    },
+    {
+      "id": 220,
+      "section": "REPORT",
+      "subId": 68,
+      "en": "Seat Occupancy",
+      "zh": "上座率"
+    },
+    {
+      "id": 221,
+      "section": "REPORT",
+      "subId": 69,
+      "en": "Customer Turnover",
+      "zh": "翻台率"
+    },
+    {
+      "id": 222,
+      "section": "REPORT",
+      "subId": 70,
+      "en": "Percentage Of Courses Served On Time",
+      "zh": "准时上菜率"
+    },
+    {
+      "id": 223,
+      "section": "REPORT",
+      "subId": 71,
+      "en": "Total Number Of Employees",
+      "zh": "员工总数"
+    },
+    {
+      "id": 224,
+      "section": "REPORT",
+      "subId": 72,
+      "en": "Total Assets",
+      "zh": "总资产"
+    },
+    {
+      "id": 225,
+      "section": "REPORT",
+      "subId": 73,
+      "en": "Operating Profit Margin",
+      "zh": "营业利润率"
+    },
+    {
+      "id": 226,
+      "section": "REPORT",
+      "subId": 74,
+      "en": "Average Profit Made Per Customer/Hour",
+      "zh": "每小时客均利润"
+    },
+    {
+      "id": 227,
+      "section": "REPORT",
+      "subId": 75,
+      "en": "Market Share",
+      "zh": "市场份额"
+    },
+    {
+      "id": 289,
+      "section": "REPORT",
+      "subId": 76,
+      "en": "REPORT - SALES REPORT",
+      "zh": "报表 - 销售报表"
+    },
+    {
+      "id": 290,
+      "section": "REPORT",
+      "subId": 77,
+      "en": "APPETIZER",
+      "zh": "开胃菜"
+    },
+    {
+      "id": 291,
+      "section": "REPORT",
+      "subId": 78,
+      "en": "MAIN COURSE",
+      "zh": "主菜"
+    },
+    {
+      "id": 292,
+      "section": "REPORT",
+      "subId": 79,
+      "en": "BREAKFAST",
+      "zh": "早餐"
+    },
+    {
+      "id": 293,
+      "section": "REPORT",
+      "subId": 80,
+      "en": "SOUP",
+      "zh": "汤品"
+    },
+    {
+      "id": 294,
+      "section": "REPORT",
+      "subId": 81,
+      "en": "DESSERT",
+      "zh": "甜点"
+    },
+    {
+      "id": 295,
+      "section": "REPORT",
+      "subId": 82,
+      "en": "COLD BEVERAGE",
+      "zh": "冷饮"
+    },
+    {
+      "id": 296,
+      "section": "REPORT",
+      "subId": 83,
+      "en": "HOT BEVERAGE",
+      "zh": "热饮"
+    },
+    {
+      "id": 297,
+      "section": "REPORT",
+      "subId": 84,
+      "en": "TOTAL:",
+      "zh": "总计："
+    },
+    {
+      "id": 298,
+      "section": "REPORT",
+      "subId": 85,
+      "en": "GOAL - SCORE",
+      "zh": "目标 - 得分"
+    },
+    {
+      "id": 299,
+      "section": "REPORT",
+      "subId": 86,
+      "en": "AVERAGE RESTAURANT RATING",
+      "zh": "餐厅平均评分"
+    },
+    {
+      "id": 300,
+      "section": "REPORT",
+      "subId": 87,
+      "en": "MONTHLY REVENUE",
+      "zh": "月营收"
+    },
+    {
+      "id": 301,
+      "section": "REPORT",
+      "subId": 88,
+      "en": "MONTHLY PROFIT",
+      "zh": "月利润"
+    },
+    {
+      "id": 302,
+      "section": "REPORT",
+      "subId": 89,
+      "en": "GOAL ACHIEVEMENT BONUS (ACCUMULATED)",
+      "zh": "目标达成奖励分（累计）"
+    },
+    {
+      "id": 303,
+      "section": "REPORT",
+      "subId": 90,
+      "en": "NUMBER OF STAR CHEFS",
+      "zh": "星级名厨数量"
+    },
+    {
+      "id": 304,
+      "section": "REPORT",
+      "subId": 91,
+      "en": "YOUR TOTAL SCORE:",
+      "zh": "你的总得分："
+    },
+    {
+      "id": 305,
+      "section": "REPORT",
+      "subId": 92,
+      "en": "GOAL - GOAL",
+      "zh": "目标 - 任务目标"
+    },
+    {
+      "id": 306,
+      "section": "REPORT",
+      "subId": 93,
+      "en": "MAIN GOAL (%1d out of %2d goal achieved)",
+      "zh": "主要目标（已达成 %1d/%2d 项）"
+    },
+    {
+      "id": 307,
+      "section": "REPORT",
+      "subId": 94,
+      "en": "SIDE GOAL (%1d out of %2d goal achieved)",
+      "zh": "次要目标（已达成 %1d/%2d 项）"
+    },
+    {
+      "id": 308,
+      "section": "REPORT",
+      "subId": 95,
+      "en": "GOAL",
+      "zh": "目标"
+    },
+    {
+      "id": 309,
+      "section": "REPORT",
+      "subId": 96,
+      "en": "TARGET",
+      "zh": "目标值"
+    },
+    {
+      "id": 310,
+      "section": "REPORT",
+      "subId": 97,
+      "en": "CURRENT",
+      "zh": "当前值"
+    },
+    {
+      "id": 311,
+      "section": "REPORT",
+      "subId": 98,
+      "en": "ACHIEVED",
+      "zh": "已达成"
+    },
+    {
+      "id": 312,
+      "section": "REPORT",
+      "subId": 99,
+      "en": "SCORE BONUS",
+      "zh": "奖励分"
+    },
+    {
+      "id": 313,
+      "section": "REPORT",
+      "subId": 100,
+      "en": "You have been playing for %1s",
+      "zh": "你已游玩 %1s"
+    },
+    {
+      "id": 314,
+      "section": "REPORT",
+      "subId": 101,
+      "en": "(Real playing time: %1s)",
+      "zh": "（实际游玩时间：%1s）"
+    },
+    {
+      "id": 315,
+      "section": "REPORT",
+      "subId": 102,
+      "en": "Game Started",
+      "zh": "游戏开始"
+    },
+    {
+      "id": 316,
+      "section": "REPORT",
+      "subId": 103,
+      "en": "Game Ends",
+      "zh": "游戏结束"
+    },
+    {
+      "id": 317,
+      "section": "REPORT",
+      "subId": 104,
+      "en": "REPORT - GRAPHS",
+      "zh": "报表 - 图表"
+    },
+    {
+      "id": 318,
+      "section": "REPORT",
+      "subId": 105,
+      "en": "Monthly Profit",
+      "zh": "月利润"
+    },
+    {
+      "id": 319,
+      "section": "REPORT",
+      "subId": 106,
+      "en": "Monthly Revenue",
+      "zh": "月营收"
+    },
+    {
+      "id": 320,
+      "section": "REPORT",
+      "subId": 107,
+      "en": "Monthly Expense",
+      "zh": "月支出"
+    },
+    {
+      "id": 321,
+      "section": "REPORT",
+      "subId": 108,
+      "en": "Customer Satisfaction",
+      "zh": "顾客满意度"
+    },
+    {
+      "id": 322,
+      "section": "REPORT",
+      "subId": 109,
+      "en": "Customer Turnover",
+      "zh": "翻台率"
+    },
+    {
+      "id": 323,
+      "section": "REPORT",
+      "subId": 110,
+      "en": "Number of Customers",
+      "zh": "顾客人数"
+    },
+    {
+      "id": 324,
+      "section": "REPORT",
+      "subId": 111,
+      "en": "LIST - RESTAURANT LIST",
+      "zh": "列表 - 餐厅列表"
+    },
+    {
+      "id": 325,
+      "section": "REPORT",
+      "subId": 112,
+      "en": "All Companies",
+      "zh": "所有公司"
+    },
+    {
+      "id": 326,
+      "section": "REPORT",
+      "subId": 113,
+      "en": "All Cities",
+      "zh": "所有城市"
+    },
+    {
+      "id": 327,
+      "section": "REPORT",
+      "subId": 114,
+      "en": "%1j{Restaurant Name|RESTAURANT NAME}",
+      "zh": "%1j{餐厅名称|餐厅名称}"
+    },
+    {
+      "id": 328,
+      "section": "REPORT",
+      "subId": 115,
+      "en": "%1j{Owner|OWNER}",
+      "zh": "%1j{所有者|所有者}"
+    },
+    {
+      "id": 329,
+      "section": "REPORT",
+      "subId": 116,
+      "en": "%1j{Location|LOCATION}",
+      "zh": "%1j{所在位置|位置}"
+    },
+    {
+      "id": 330,
+      "section": "REPORT",
+      "subId": 117,
+      "en": "%1j{City|CITY}",
+      "zh": "%1j{城市|城市}"
+    },
+    {
+      "id": 331,
+      "section": "REPORT",
+      "subId": 118,
+      "en": "%1j{Overall Rating|OVERALL RATING}",
+      "zh": "%1j{综合评分|综合评分}"
+    },
+    {
+      "id": 332,
+      "section": "REPORT",
+      "subId": 119,
+      "en": "%1j{Restaurant Type|RESTAURANT TYPE}",
+      "zh": "%1j{餐厅类型|餐厅类型}"
+    },
+    {
+      "id": 333,
+      "section": "REPORT",
+      "subId": 120,
+      "en": "%1j{Number of floors|# OF FLOORS}",
+      "zh": "%1j{楼层数量|楼层数}"
+    },
+    {
+      "id": 334,
+      "section": "REPORT",
+      "subId": 121,
+      "en": "%1j{Number of seats|# OF SEATS}",
+      "zh": "%1j{座位数量|座位数}"
+    },
+    {
+      "id": 335,
+      "section": "REPORT",
+      "subId": 122,
+      "en": "%1j{Customer satisfaction|CUST. SATISFACTION}",
+      "zh": "%1j{顾客满意度|满意度}"
+    },
+    {
+      "id": 336,
+      "section": "REPORT",
+      "subId": 123,
+      "en": "%1j{Customer awareness|CUST.  AWARENESS}",
+      "zh": "%1j{顾客知名度|知名度}"
+    },
+    {
+      "id": 337,
+      "section": "REPORT",
+      "subId": 124,
+      "en": "%1j{Last month revenue|LAST REVENUE}",
+      "zh": "%1j{上月营收|上月营收}"
+    },
+    {
+      "id": 338,
+      "section": "REPORT",
+      "subId": 125,
+      "en": "%1j{Last month profit|LAST PROFIT}",
+      "zh": "%1j{上月利润|上月利润}"
+    },
+    {
+      "id": 339,
+      "section": "REPORT",
+      "subId": 126,
+      "en": "%1j{Total number of customers daily|DAILY CUSTOMERS}",
+      "zh": "%1j{每日顾客总数|日客流量}"
+    },
+    {
+      "id": 340,
+      "section": "REPORT",
+      "subId": 127,
+      "en": "%1j{Total number of courses served|# OF FOOD}",
+      "zh": "%1j{菜品供应总数|菜品数}"
+    },
+    {
+      "id": 341,
+      "section": "REPORT",
+      "subId": 128,
+      "en": "%1j{Total number of drinks served|# OF DRINKS}",
+      "zh": "%1j{饮品供应总数|饮品数}"
+    },
+    {
+      "id": 342,
+      "section": "REPORT",
+      "subId": 129,
+      "en": "%1j{Seat occupancy|SEAT OCCU.}",
+      "zh": "%1j{上座率|上座率}"
+    },
+    {
+      "id": 343,
+      "section": "REPORT",
+      "subId": 130,
+      "en": "%1j{Customer turnover|TURNOVER}",
+      "zh": "%1j{翻台率|翻台率}"
+    },
+    {
+      "id": 344,
+      "section": "REPORT",
+      "subId": 131,
+      "en": "%1j{Percentage of courses served on time|% OF FOOD ON TIME}",
+      "zh": "%1j{准时上菜率|准时率}"
+    },
+    {
+      "id": 345,
+      "section": "REPORT",
+      "subId": 132,
+      "en": "%1j{Total number of employees|# OF EMPLOYEES}",
+      "zh": "%1j{员工总数|员工数}"
+    },
+    {
+      "id": 346,
+      "section": "REPORT",
+      "subId": 133,
+      "en": "%1j{Operating profit margin|PROFIT MARGIN}",
+      "zh": "%1j{营业利润率|利润率}"
+    },
+    {
+      "id": 347,
+      "section": "REPORT",
+      "subId": 134,
+      "en": "%1j{Average spending per customer|AVG SPENDING}",
+      "zh": "%1j{人均消费|人均消费}"
+    },
+    {
+      "id": 348,
+      "section": "REPORT",
+      "subId": 135,
+      "en": "%1j{Average profit made per customer/hour|AVG PROFIT/CUST.}",
+      "zh": "%1j{每小时客均利润|客均时利}"
+    },
+    {
+      "id": 349,
+      "section": "REPORT",
+      "subId": 136,
+      "en": "%1j{Opening date|OPENING DATE}",
+      "zh": "%1j{开业日期|开业日期}"
+    },
+    {
+      "id": 350,
+      "section": "REPORT",
+      "subId": 137,
+      "en": "AVAILABLE FIELDS:",
+      "zh": "可选字段："
+    },
+    {
+      "id": 351,
+      "section": "REPORT",
+      "subId": 138,
+      "en": "DATA OF LAST MONTH",
+      "zh": "上月数据"
+    },
+    {
+      "id": 354,
+      "section": "MESSAGE",
+      "subId": 1,
+      "en": "Take me there!",
+      "zh": "前往查看！"
+    },
+    {
+      "id": 355,
+      "section": "MESSAGE",
+      "subId": 2,
+      "en": "unread messages.",
+      "zh": "条未读消息。"
+    },
+    {
+      "id": 356,
+      "section": "EXTUP",
+      "subId": 1,
+      "en": "Apply to Franchise Restaurants",
+      "zh": "应用于旗下连锁餐厅"
+    },
+    {
+      "id": 357,
+      "section": "EXTUP",
+      "subId": 2,
+      "en": "Restaurant Rating:",
+      "zh": "餐厅评分："
+    },
+    {
+      "id": 358,
+      "section": "EXTUP",
+      "subId": 3,
+      "en": "Total Cost:",
+      "zh": "总费用："
+    },
+    {
+      "id": 359,
+      "section": "EXTUP",
+      "subId": 4,
+      "en": "Exterior Item",
+      "zh": "外观项目"
+    },
+    {
+      "id": 360,
+      "section": "EXTUP",
+      "subId": 5,
+      "en": "Cost",
+      "zh": "费用"
+    },
+    {
+      "id": 361,
+      "section": "EXTUP",
+      "subId": 6,
+      "en": "Required Rating",
+      "zh": "所需评分"
+    },
+    {
+      "id": 363,
+      "section": "TUTOR",
+      "subId": 1,
+      "en": "MAXIMIZE",
+      "zh": "最大化"
+    },
+    {
+      "id": 364,
+      "section": "TUTOR",
+      "subId": 2,
+      "en": "MINIMIZE",
+      "zh": "最小化"
+    },
+    {
+      "id": 365,
+      "section": "TUTOR",
+      "subId": 3,
+      "en": "NEXT",
+      "zh": "下一步"
+    },
+    {
+      "id": 369,
+      "section": "WINLOSIN",
+      "subId": 1,
+      "en": "RESULTS",
+      "zh": "结算结果"
+    },
+    {
+      "id": 370,
+      "section": "WINLOSIN",
+      "subId": 2,
+      "en": "You have unsuccessfully completed this scenario.  Try again - better luck next time!",
+      "zh": "你未能完成本关卡。再接再厉，祝你下次好运！"
+    },
+    {
+      "id": 371,
+      "section": "WINLOSIN",
+      "subId": 3,
+      "en": "Great job - you have successfully completed the %1s scenario!",
+      "zh": "干得好！你已成功完成“%1s”关卡！"
+    },
+    {
+      "id": 372,
+      "section": "WINLOSIN",
+      "subId": 4,
+      "en": "AUTO-SAVING...",
+      "zh": "正在自动保存……"
+    },
+    {
+      "id": 373,
+      "section": "WINLOSIN",
+      "subId": 5,
+      "en": "TRY AGAIN",
+      "zh": "再试一次"
+    },
+    {
+      "id": 374,
+      "section": "WINLOSIN",
+      "subId": 6,
+      "en": "QUIT TO MAIN MENU",
+      "zh": "返回主菜单"
+    },
+    {
+      "id": 375,
+      "section": "WINLOSIN",
+      "subId": 7,
+      "en": "CONTINUE",
+      "zh": "继续"
+    },
+    {
+      "id": 376,
+      "section": "WINLOSIN",
+      "subId": 8,
+      "en": "AUTO-SAVE COMPLETE",
+      "zh": "自动保存完成"
+    },
+    {
+      "id": 377,
+      "section": "WINLOSIN",
+      "subId": 9,
+      "en": "More adventures await you... Good luck on your next quest!",
+      "zh": "更多精彩冒险在前方等着你……祝你下一段旅程好运！"
+    },
+    {
+      "id": 382,
+      "section": "REPORT",
+      "subId": 140,
+      "en": "Sub Total",
+      "zh": "小计"
+    },
+    {
+      "id": 383,
+      "section": "BUILDIN",
+      "subId": 22,
+      "en": "Empty name is not allow.",
+      "zh": "名称不能为空。"
+    },
+    {
+      "id": 384,
+      "section": "BUILDIN",
+      "subId": 23,
+      "en": "Your firm name is used by other firm.",
+      "zh": "该餐厅名称已被其他餐厅使用。"
+    },
+    {
+      "id": 388,
+      "section": "OPMENU",
+      "subId": 1,
+      "en": "Are you sure you want to quit to the Main Menu?",
+      "zh": "确定要退回到主菜单吗？"
+    },
+    {
+      "id": 389,
+      "section": "OPMENU",
+      "subId": 2,
+      "en": "Are you sure you want to quit to Windows?",
+      "zh": "确定要退出到 Windows 吗？"
+    },
+    {
+      "id": 391,
+      "section": "TUTOR",
+      "subId": 4,
+      "en": "OK",
+      "zh": "确定"
+    },
+    {
+      "id": 392,
+      "section": "REPORT",
+      "subId": 141,
+      "en": "Scenario Started",
+      "zh": "关卡开始"
+    },
+    {
+      "id": 393,
+      "section": "REPORT",
+      "subId": 142,
+      "en": "Deadline",
+      "zh": "截止日期"
+    },
+    {
+      "id": 394,
+      "section": "TSA",
+      "subId": 4,
+      "en": "%1d %1p{minute|minutes}",
+      "zh": "%1d%1p{分钟|分钟}"
+    },
+    {
+      "id": 395,
+      "section": "REPORT",
+      "subId": 143,
+      "en": "1st Place",
+      "zh": "第一名"
+    },
+    {
+      "id": 396,
+      "section": "REPORT",
+      "subId": 144,
+      "en": "2nd Place",
+      "zh": "第二名"
+    },
+    {
+      "id": 397,
+      "section": "REPORT",
+      "subId": 145,
+      "en": "3rd Place",
+      "zh": "第三名"
+    },
+    {
+      "id": 398,
+      "section": "REPORT",
+      "subId": 146,
+      "en": "Won",
+      "zh": "获胜"
+    },
+    {
+      "id": 399,
+      "section": "REPORT",
+      "subId": 147,
+      "en": "Nil",
+      "zh": "无"
+    },
+    {
+      "id": 400,
+      "section": "BUILDIN",
+      "subId": 24,
+      "en": "View Rating:",
+      "zh": "景观评分："
+    },
+    {
+      "id": 401,
+      "section": "BUILDIN",
+      "subId": 25,
+      "en": "Traffic Volume:",
+      "zh": "人流量："
+    },
+    {
+      "id": 402,
+      "section": "BUILDIN",
+      "subId": 26,
+      "en": "Monthly Maintenance Cost:",
+      "zh": "每月维护费用："
+    },
+    {
+      "id": 403,
+      "section": "EXTUP",
+      "subId": 7,
+      "en": "Original Exterior and View Rating:",
+      "zh": "原外观与景观评分："
+    },
+    {
+      "id": 404,
+      "section": "EXTUP",
+      "subId": 8,
+      "en": "Exterior and View Rating with the Upgrade:",
+      "zh": "升级后外观与景观评分："
+    },
+    {
+      "id": 405,
+      "section": "SAVE",
+      "subId": 1,
+      "en": "Last Scenario Auto Save",
+      "zh": "上一关卡自动存档"
+    },
+    {
+      "id": 406,
+      "section": "REPORT",
+      "subId": 148,
+      "en": "LIST - POPULAR FOOD",
+      "zh": "列表 - 热门菜品"
+    },
+    {
+      "id": 407,
+      "section": "REPORT",
+      "subId": 149,
+      "en": "RECOGNITIONS",
+      "zh": "荣誉"
+    },
+    {
+      "id": 408,
+      "section": "REPORT",
+      "subId": 150,
+      "en": "Rank",
+      "zh": "排名"
+    },
+    {
+      "id": 409,
+      "section": "REPORT",
+      "subId": 151,
+      "en": "Food",
+      "zh": "菜品"
+    },
+    {
+      "id": 410,
+      "section": "REPORT",
+      "subId": 152,
+      "en": "Popularity",
+      "zh": "人气"
+    },
+    {
+      "id": 411,
+      "section": "REPORT",
+      "subId": 153,
+      "en": "REPORT - COMPLAINTS",
+      "zh": "报表 - 顾客投诉"
+    },
+    {
+      "id": 412,
+      "section": "REPORT",
+      "subId": 154,
+      "en": "COMPLAINTS",
+      "zh": "投诉内容"
+    },
+    {
+      "id": 413,
+      "section": "REPORT",
+      "subId": 155,
+      "en": "SERIOUSNESS",
+      "zh": "严重程度"
+    },
+    {
+      "id": 414,
+      "section": "REPORT",
+      "subId": 156,
+      "en": "Number of Complaints:",
+      "zh": "投诉次数："
+    },
+    {
+      "id": 415,
+      "section": "REPORT",
+      "subId": 157,
+      "en": "N/A",
+      "zh": "无"
+    },
+    {
+      "id": 416,
+      "section": "REPORT",
+      "subId": 158,
+      "en": "Your Restaurant Group:",
+      "zh": "你的餐饮集团："
+    },
+    {
+      "id": 417,
+      "section": "MAINMENU",
+      "subId": 1,
+      "en": "Copyright 2026 Enlight Software Limited. All rights reserved.",
+      "zh": "版权所有 2026 Enlight Software Limited。保留所有权利。"
+    },
+    {
+      "id": 418,
+      "section": "REPORT",
+      "subId": 159,
+      "en": "Customer Satisfaction",
+      "zh": "顾客满意度"
+    },
+    {
+      "id": 424,
+      "section": "DATE",
+      "subId": 9,
+      "en": "%1j{Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec} %2d",
+      "zh": "%1j{1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月}%2d日"
+    },
+    {
+      "id": 425,
+      "section": "REPORT",
+      "subId": 160,
+      "en": "Cannot rename a firm that is given by a NPC.",
+      "zh": "无法重命名由 NPC 提供的餐厅。"
+    },
+    {
+      "id": 426,
+      "section": "EXTUP",
+      "subId": 9,
+      "en": "You don't have enough cash on hand.",
+      "zh": "你手头的现金不足。"
+    },
+    {
+      "id": 427,
+      "section": "REPORT",
+      "subId": 161,
+      "en": "%1j{Food Rating|FOOD RATING}",
+      "zh": "%1j{菜品评分|菜品评分}"
+    },
+    {
+      "id": 428,
+      "section": "REPORT",
+      "subId": 162,
+      "en": "%1j{Environment Rating|ENV. RATING}",
+      "zh": "%1j{环境评分|环境评分}"
+    },
+    {
+      "id": 429,
+      "section": "REPORT",
+      "subId": 163,
+      "en": "%1j{Service Rating|SERVICE RATING}",
+      "zh": "%1j{服务评分|服务评分}"
+    },
+    {
+      "id": 430,
+      "section": "REPORT",
+      "subId": 164,
+      "en": "%1j{Price Rating|PRICE RATING}",
+      "zh": "%1j{价格评分|价格评分}"
+    },
+    {
+      "id": 431,
+      "section": "REPORT",
+      "subId": 165,
+      "en": "%1j{Complaint Rating|COMPLAINT RATING}",
+      "zh": "%1j{投诉评分|投诉评分}"
+    },
+    {
+      "id": 432,
+      "section": "TOPBAR",
+      "subId": 1,
+      "en": "%1d/%2d",
+      "zh": "%1d/%2d"
+    },
+    {
+      "id": 433,
+      "section": "TOPBAR",
+      "subId": 2,
+      "en": "CONGRATULATIONS!",
+      "zh": "恭喜！"
+    },
+    {
+      "id": 434,
+      "section": "TOPBAR",
+      "subId": 3,
+      "en": "Your restaurant's customer awareness has increased to %1d, thanks your improving track record...",
+      "zh": "得益于餐厅日渐提升的口碑，你的顾客知名度已提升至 %1d……"
+    },
+    {
+      "id": 435,
+      "section": "TOPBAR",
+      "subId": 4,
+      "en": "...and now you can expect a daily total of %1d customers in your restaurant!",
+      "zh": "……现在你的餐厅预计每天可迎来 %1d 位顾客！"
+    },
+    {
+      "id": 436,
+      "section": "REPORT",
+      "subId": 166,
+      "en": "%1j{Market share|MARKET SHARE}",
+      "zh": "%1j{市场份额|市场份额}"
+    },
+    {
+      "id": 437,
+      "section": "BUYINGRE",
+      "subId": 5,
+      "en": "%1s's inventory is fully stocked!  Please reduce the number of purchasing ingredients and try again.",
+      "zh": "%1s 的库存已满！请减少采购食材的数量后重试。"
+    },
+    {
+      "id": 438,
+      "section": "MAINMENU",
+      "subId": 2,
+      "en": "THIS IS A BETA VERSION. DISTRIBUTION OF IT IS STRICTLY PROHIBITED",
+      "zh": "本版本为测试版，严禁对外分发"
+    },
+    {
+      "id": 439,
+      "section": "REPORT",
+      "subId": 167,
+      "en": "YES",
+      "zh": "是"
+    },
+    {
+      "id": 440,
+      "section": "REPORT",
+      "subId": 168,
+      "en": "No",
+      "zh": "否"
+    },
+    {
+      "id": 441,
+      "section": "TOPBAR",
+      "subId": 5,
+      "en": "MAX",
+      "zh": "最大"
+    },
+    {
+      "id": 442,
+      "section": "ENDMONTH",
+      "subId": 19,
+      "en": "PROCEED",
+      "zh": "继续"
+    },
+    {
+      "id": 443,
+      "section": "MESSAGE",
+      "subId": 3,
+      "en": "MESSAGES",
+      "zh": "消息"
+    },
+    {
+      "id": 444,
+      "section": "MISC",
+      "subId": 1,
+      "en": "and",
+      "zh": "和"
+    },
+    {
+      "id": 445,
+      "section": "BUYINGRE",
+      "subId": 6,
+      "en": "INGREDIENTS",
+      "zh": "食材"
+    },
+    {
+      "id": 446,
+      "section": "REPORT",
+      "subId": 169,
+      "en": "INFORMATION CENTER",
+      "zh": "信息中心"
+    },
+    {
+      "id": 447,
+      "section": "EXTUP",
+      "subId": 10,
+      "en": "UPGRADE EXTERIOR",
+      "zh": "升级外观"
+    },
+    {
+      "id": 448,
+      "section": "REPORT",
+      "subId": 170,
+      "en": "%1j{(Projected)|(Projected)}",
+      "zh": "%1j{（预估）|（预估）}"
+    },
+    {
+      "id": 449,
+      "section": "MINIMAP",
+      "subId": 1,
+      "en": "MAP",
+      "zh": "地图"
+    },
+    {
+      "id": 450,
+      "section": "BUILDIN",
+      "subId": 27,
+      "en": "RESTAURANT TYPE AND DETAILS",
+      "zh": "餐厅类型与详情"
+    },
+    {
+      "id": 451,
+      "section": "MAINMENU",
+      "subId": 3,
+      "en": "NEW GAME",
+      "zh": "新游戏"
+    },
+    {
+      "id": 452,
+      "section": "MAINMENU",
+      "subId": 4,
+      "en": "SANDBOX GAME",
+      "zh": "沙盒模式"
+    },
+    {
+      "id": 453,
+      "section": "MAINMENU",
+      "subId": 5,
+      "en": "LOAD A SAVED GAME",
+      "zh": "载入存档"
+    },
+    {
+      "id": 454,
+      "section": "MAINMENU",
+      "subId": 6,
+      "en": "CREDITS",
+      "zh": "制作人员"
+    },
+    {
+      "id": 455,
+      "section": "MAINMENU",
+      "subId": 7,
+      "en": "EXIT",
+      "zh": "退出"
+    },
+    {
+      "id": 456,
+      "section": "BUILDIN",
+      "subId": 28,
+      "en": "LOCATION",
+      "zh": "地段"
+    },
+    {
+      "id": 458,
+      "section": "ENDMONTH",
+      "subId": 20,
+      "en": "ALL YOUR RESTAURANTS",
+      "zh": "旗下所有餐厅"
+    },
+    {
+      "id": 459,
+      "section": "REPORT",
+      "subId": 171,
+      "en": "MAIN GOALS (%1d out of %2d goals achieved)",
+      "zh": "主要目标（已达成 %1d/%2d 项）"
+    },
+    {
+      "id": 460,
+      "section": "REPORT",
+      "subId": 172,
+      "en": "SIDE GOALS (%1d out of %2d goals achieved)",
+      "zh": "次要目标（已达成 %1d/%2d 项）"
+    },
+    {
+      "id": 461,
+      "section": "REPORT",
+      "subId": 173,
+      "en": "Restaurant Overall Rating",
+      "zh": "餐厅综合评分"
+    },
+    {
+      "id": 463,
+      "section": "REPORT",
+      "subId": 174,
+      "en": "CUSTOMERS SHARING TABLES:",
+      "zh": "允许顾客拼桌："
+    },
+    {
+      "id": 464,
+      "section": "REPORT",
+      "subId": 175,
+      "en": "NO",
+      "zh": "否"
+    },
+    {
+      "id": 465,
+      "section": "TOPBAR",
+      "subId": 6,
+      "en": "You have met the goal of",
+      "zh": "你已达成"
+    },
+    {
+      "id": 466,
+      "section": "TOPBAR",
+      "subId": 7,
+      "en": "customer satisfaction!",
+      "zh": "顾客满意度目标！"
+    },
+    {
+      "id": 467,
+      "section": "MISC",
+      "subId": 2,
+      "en": "The arrow indicator is red! That means the customer is currently busy with another activity. Try again when the arrow indicator turns green.",
+      "zh": "箭头指示器为红色！这表示该顾客目前正忙于其他活动，请等箭头指示器变为绿色后再试。"
+    },
+    {
+      "id": 468,
+      "section": "REPORT",
+      "subId": 176,
+      "en": "Work at:",
+      "zh": "任职于："
+    },
+    {
+      "id": 469,
+      "section": "EXTUP",
+      "subId": 11,
+      "en": "Restaurant Name",
+      "zh": "餐厅名称"
+    },
+    {
+      "id": 470,
+      "section": "EXTUP",
+      "subId": 12,
+      "en": "City",
+      "zh": "城市"
+    },
+    {
+      "id": 471,
+      "section": "EXTUP",
+      "subId": 13,
+      "en": "Cuisine",
+      "zh": "菜系"
+    },
+    {
+      "id": 472,
+      "section": "EXTUP",
+      "subId": 14,
+      "en": "Rating",
+      "zh": "评分"
+    },
+    {
+      "id": 473,
+      "section": "REPORT",
+      "subId": 177,
+      "en": "SET MEAL",
+      "zh": "套餐"
+    },
+    {
+      "id": 474,
+      "section": "REPORT",
+      "subId": 178,
+      "en": "Set Lunch",
+      "zh": "午餐套餐"
+    },
+    {
+      "id": 475,
+      "section": "REPORT",
+      "subId": 179,
+      "en": "Set Dinner",
+      "zh": "晚餐套餐"
+    },
+    {
+      "id": 476,
+      "section": "CUSTIN",
+      "subId": 1,
+      "en": "%1d %1p{min|mins}",
+      "zh": "%1d%1p{分钟|分钟}"
+    },
+    {
+      "id": 477,
+      "section": "MAINMENU",
+      "subId": 10,
+      "en": "Version %s",
+      "zh": "版本 %s"
+    },
+    {
+      "id": 478,
+      "section": "DATE",
+      "subId": 10,
+      "en": "%1dyear%2dmonth%3dday",
+      "zh": "%1d年%2d月%3d日"
+    },
+    {
+      "id": 479,
+      "section": "REPORT",
+      "subId": 180,
+      "en": "LIST - PERFORMANCE LIST",
+      "zh": "列表 - 演出列表"
+    },
+    {
+      "id": 480,
+      "section": "REPORT",
+      "subId": 181,
+      "en": "PERFORMANCE TYPE",
+      "zh": "演出类型"
+    },
+    {
+      "id": 481,
+      "section": "REPORT",
+      "subId": 182,
+      "en": "PERFORMER(S)",
+      "zh": "表演者"
+    },
+    {
+      "id": 482,
+      "section": "REPORT",
+      "subId": 183,
+      "en": "HOURLY RATE",
+      "zh": "小时费用"
+    },
+    {
+      "id": 483,
+      "section": "REPORT",
+      "subId": 184,
+      "en": "RATING",
+      "zh": "评分"
+    },
+    {
+      "id": 484,
+      "section": "REPORT",
+      "subId": 185,
+      "en": "AVAILABILITY",
+      "zh": "可用状态"
+    },
+    {
+      "id": 488,
+      "section": "REPORT",
+      "subId": 189,
+      "en": "Live Performance",
+      "zh": "现场演出"
+    },
+    {
+      "id": 489,
+      "section": "ENDMONTH",
+      "subId": 21,
+      "en": "Live Performance",
+      "zh": "现场演出"
+    },
+    {
+      "id": 490,
+      "section": "REPORT",
+      "subId": 192,
+      "en": "LIST - SPECIAL FURNITURE SUPPLIER",
+      "zh": "列表 - 特色家具供应商"
+    },
+    {
+      "id": 491,
+      "section": "REPORT",
+      "subId": 193,
+      "en": "DESIGNER",
+      "zh": "设计师"
+    },
+    {
+      "id": 493,
+      "section": "REPORT",
+      "subId": 195,
+      "en": "SPECIALIZED FURNITURE TYPE",
+      "zh": "特色家具类型"
+    },
+    {
+      "id": 494,
+      "section": "MAINMENU",
+      "subId": 11,
+      "en": "CAMPAIGN RE1",
+      "zh": "战役1"
+    },
+    {
+      "id": 495,
+      "section": "MAINMENU",
+      "subId": 12,
+      "en": "CAMPAIGN RE2",
+      "zh": "战役2"
+    },
+    {
+      "id": 496,
+      "section": "MAINMENU",
+      "subId": 13,
+      "en": "BACK",
+      "zh": "返回"
+    },
+    {
+      "id": 497,
+      "section": "REPORT",
+      "subId": 196,
+      "en": "MANAGEMENT - STAFF UNIFORM",
+      "zh": "管理 - 员工制服"
+    },
+    {
+      "id": 498,
+      "section": "REPORT",
+      "subId": 197,
+      "en": "MALE",
+      "zh": "男性"
+    },
+    {
+      "id": 499,
+      "section": "REPORT",
+      "subId": 198,
+      "en": "FEMALE",
+      "zh": "女性"
+    },
+    {
+      "id": 500,
+      "section": "REPORT",
+      "subId": 199,
+      "en": "MANAGEMENT - RECIPE RESEARCH",
+      "zh": "管理 - 菜谱研发"
+    },
+    {
+      "id": 501,
+      "section": "ENDMONTH",
+      "subId": 22,
+      "en": "Recipe Research",
+      "zh": "菜谱研发"
+    },
+    {
+      "id": 502,
+      "section": "REPORT",
+      "subId": 200,
+      "en": "Cuisine",
+      "zh": "菜系"
+    },
+    {
+      "id": 503,
+      "section": "REPORT",
+      "subId": 201,
+      "en": "Recipe Type",
+      "zh": "菜谱类型"
+    },
+    {
+      "id": 504,
+      "section": "REPORT",
+      "subId": 202,
+      "en": "Grade",
+      "zh": "等级"
+    },
+    {
+      "id": 505,
+      "section": "REPORT",
+      "subId": 203,
+      "en": "Monthly Spending",
+      "zh": "每月支出"
+    },
+    {
+      "id": 506,
+      "section": "REPORT",
+      "subId": 204,
+      "en": "Research Progress",
+      "zh": "研发进度"
+    },
+    {
+      "id": 507,
+      "section": "SELCMP",
+      "subId": 1,
+      "en": "If this is your first time playing Restaurant Empire, please select Campaign 1 which will guide you through a series of tutorials. Do you still want to start Campaign 2 now?",
+      "zh": "如果这是你第一次游玩 Restaurant Empire，建议先选择包含完整教学关卡的“战役1”。你确定现在就要直接开始“战役2”吗？"
+    },
+    {
+      "id": 508,
+      "section": "SELCMP",
+      "subId": 2,
+      "en": "Fresh out of culinary school, young Armand Lebouf travels to Paris to see Uncle Michel - renowned chef and owner of famed brasserie the Treize a table. Little does he know, all is not well with the Leboufs in Paris. Driven out of business by a ruthless competitor, the restaurant is no more. Armand is determined to settle the score and restore this iconic restaurant back to prominence. But it will take more than just smarts and cooking talent to topple a juggernaut. He will need friends.",
+      "zh": "刚从厨艺学院毕业的年轻厨师阿曼德来到巴黎，探望大名鼎鼎的米歇尔叔叔——著名法式餐馆“十三人餐桌”的主理人。然而他并不知道，叔叔的餐馆已惨遭冷酷商业对手的打压而倒闭。阿曼德决心重振家族招牌，但这不仅需要商业头脑与烹饪天赋，更需要志同道合的伙伴。"
+    },
+    {
+      "id": 509,
+      "section": "SELCMP",
+      "subId": 3,
+      "en": "With OmniFood ruined and success firmly in hand, Armand and Delia finally get hitched. But, like any other marriage, it is not bound to be all roses in the Lebouf house. As the lure of celebrity tugs at Armand and Delia carves her own professional path, their careers will soon be at odds and their marriage put to the test. With OmniFood, the enemy was staring right at them, the problem was simple. Now that it's just the two of them, it won't be so easy.",
+      "zh": "击败对手、事业有成之后，阿曼德与黛莉娅终于步入婚姻殿堂。但随着名声渐起、两人各自追求事业理想，他们的职业道路逐渐产生分歧，婚姻也迎来严峻考验。这一次没有外敌，真正的挑战来自彼此之间。"
+    }
+  ]
+}

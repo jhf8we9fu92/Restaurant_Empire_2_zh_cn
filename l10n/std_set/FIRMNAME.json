@@ -1,0 +1,2803 @@
+{
+  "table": "FIRMNAME",
+  "category": "world",
+  "columns": {
+    "REST": {
+      "maxBytes": 48
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "REST",
+      "key": "STEAK|AH001",
+      "maxBytes": 48,
+      "en": "Ponderosa",
+      "zh": "庞德罗萨牛排馆"
+    },
+    {
+      "row": 1,
+      "col": "REST",
+      "key": "STEAK|AH002",
+      "maxBytes": 48,
+      "en": "The Alamo",
+      "zh": "阿拉莫牛排馆"
+    },
+    {
+      "row": 2,
+      "col": "REST",
+      "key": "STEAK|AH003",
+      "maxBytes": 48,
+      "en": "Custer's Last Stand",
+      "zh": "卡斯特的最后一战"
+    },
+    {
+      "row": 3,
+      "col": "REST",
+      "key": "STEAK|AH004",
+      "maxBytes": 48,
+      "en": "Arapahoe",
+      "zh": "阿拉帕霍牛排屋"
+    },
+    {
+      "row": 4,
+      "col": "REST",
+      "key": "STEAK|AH005",
+      "maxBytes": 48,
+      "en": "Too Tall Totems",
+      "zh": "高耸图腾屋"
+    },
+    {
+      "row": 5,
+      "col": "REST",
+      "key": "STEAK|AH006",
+      "maxBytes": 48,
+      "en": "Colt.45",
+      "zh": "柯尔特45"
+    },
+    {
+      "row": 6,
+      "col": "REST",
+      "key": "STEAK|AH007",
+      "maxBytes": 48,
+      "en": "The Bodacious Bovine",
+      "zh": "霸气公牛馆"
+    },
+    {
+      "row": 7,
+      "col": "REST",
+      "key": "STEAK|AH008",
+      "maxBytes": 48,
+      "en": "The Tender Loin",
+      "zh": "鲜嫩里脊馆"
+    },
+    {
+      "row": 8,
+      "col": "REST",
+      "key": "STEAK|AH009",
+      "maxBytes": 48,
+      "en": "Wild Frontier",
+      "zh": "狂野边疆"
+    },
+    {
+      "row": 9,
+      "col": "REST",
+      "key": "STEAK|AH010",
+      "maxBytes": 48,
+      "en": "Ole Blue Yonder",
+      "zh": "蔚蓝远方"
+    },
+    {
+      "row": 10,
+      "col": "REST",
+      "key": "STEAK|AH011",
+      "maxBytes": 48,
+      "en": "Roadrunner's",
+      "zh": "走鹃烧烤屋"
+    },
+    {
+      "row": 11,
+      "col": "REST",
+      "key": "STEAK|AH012",
+      "maxBytes": 48,
+      "en": "The Sizzling Sirloin",
+      "zh": "滋滋西冷牛排"
+    },
+    {
+      "row": 12,
+      "col": "REST",
+      "key": "STEAK|AH013",
+      "maxBytes": 48,
+      "en": "Sunset Grill",
+      "zh": "落日烧烤"
+    },
+    {
+      "row": 13,
+      "col": "REST",
+      "key": "STEAK|AH014",
+      "maxBytes": 48,
+      "en": "Prairie Creek",
+      "zh": "草原溪畔"
+    },
+    {
+      "row": 14,
+      "col": "REST",
+      "key": "STEAK|AH015",
+      "maxBytes": 48,
+      "en": "Hickory House",
+      "zh": "山核桃木烤屋"
+    },
+    {
+      "row": 15,
+      "col": "REST",
+      "key": "STEAK|AH016",
+      "maxBytes": 48,
+      "en": "The Holistic Holstein",
+      "zh": "原生荷斯坦"
+    },
+    {
+      "row": 16,
+      "col": "REST",
+      "key": "STEAK|AH017",
+      "maxBytes": 48,
+      "en": "The Ozark Smokehouse",
+      "zh": "欧扎克烟熏屋"
+    },
+    {
+      "row": 17,
+      "col": "REST",
+      "key": "STEAK|AH018",
+      "maxBytes": 48,
+      "en": "The Coyote Cave",
+      "zh": "郊狼洞窟"
+    },
+    {
+      "row": 18,
+      "col": "REST",
+      "key": "STEAK|AH019",
+      "maxBytes": 48,
+      "en": "The Gold Rush",
+      "zh": "淘金热"
+    },
+    {
+      "row": 19,
+      "col": "REST",
+      "key": "STEAK|AH020",
+      "maxBytes": 48,
+      "en": "Mesquite Smoke",
+      "zh": "牧豆木烟熏"
+    },
+    {
+      "row": 20,
+      "col": "REST",
+      "key": "STEAK|AH021",
+      "maxBytes": 48,
+      "en": "Jake's Country Kitchen",
+      "zh": "杰克乡村厨房"
+    },
+    {
+      "row": 21,
+      "col": "REST",
+      "key": "STEAK|AH022",
+      "maxBytes": 48,
+      "en": "The Beef Eater",
+      "zh": "食牛饕客"
+    },
+    {
+      "row": 22,
+      "col": "REST",
+      "key": "STEAK|AH023",
+      "maxBytes": 48,
+      "en": "Lean Mean Holstein",
+      "zh": "劲瘦荷斯坦"
+    },
+    {
+      "row": 23,
+      "col": "REST",
+      "key": "STEAK|AH024",
+      "maxBytes": 48,
+      "en": "The Moosehead",
+      "zh": "驼鹿头酒馆"
+    },
+    {
+      "row": 24,
+      "col": "REST",
+      "key": "STEAK|AH025",
+      "maxBytes": 48,
+      "en": "Sequoia",
+      "zh": "红杉牛排屋"
+    },
+    {
+      "row": 25,
+      "col": "REST",
+      "key": "MUSIC|AM001",
+      "maxBytes": 48,
+      "en": "Rocka Rolla",
+      "zh": "摇滚狂潮"
+    },
+    {
+      "row": 26,
+      "col": "REST",
+      "key": "MUSIC|AM002",
+      "maxBytes": 48,
+      "en": "Outrageous Glam",
+      "zh": "炫目华丽摇滚"
+    },
+    {
+      "row": 27,
+      "col": "REST",
+      "key": "MUSIC|AM003",
+      "maxBytes": 48,
+      "en": "Intense Dub",
+      "zh": "重拍混音屋"
+    },
+    {
+      "row": 28,
+      "col": "REST",
+      "key": "MUSIC|AM004",
+      "maxBytes": 48,
+      "en": "Wrecking Riffs",
+      "zh": "狂飙吉他段"
+    },
+    {
+      "row": 29,
+      "col": "REST",
+      "key": "MUSIC|AM006",
+      "maxBytes": 48,
+      "en": "The Sonic Boom",
+      "zh": "音爆餐厅"
+    },
+    {
+      "row": 30,
+      "col": "REST",
+      "key": "MUSIC|AM007",
+      "maxBytes": 48,
+      "en": "Graceland Guitar",
+      "zh": "雅园吉他"
+    },
+    {
+      "row": 31,
+      "col": "REST",
+      "key": "MUSIC|AM008",
+      "maxBytes": 48,
+      "en": "Groovy Grooves",
+      "zh": "摇摆律动"
+    },
+    {
+      "row": 32,
+      "col": "REST",
+      "key": "MUSIC|AM009",
+      "maxBytes": 48,
+      "en": "Flashy MC's",
+      "zh": "炫酷MC俱乐部"
+    },
+    {
+      "row": 33,
+      "col": "REST",
+      "key": "MUSIC|AM010",
+      "maxBytes": 48,
+      "en": "The Sonic Boom",
+      "zh": "超音速音爆"
+    },
+    {
+      "row": 34,
+      "col": "REST",
+      "key": "MUSIC|AM011",
+      "maxBytes": 48,
+      "en": "The Blue Note",
+      "zh": "蓝调音符"
+    },
+    {
+      "row": 35,
+      "col": "REST",
+      "key": "MUSIC|AM012",
+      "maxBytes": 48,
+      "en": "Mansion of Music",
+      "zh": "音乐公馆"
+    },
+    {
+      "row": 36,
+      "col": "REST",
+      "key": "MUSIC|AM013",
+      "maxBytes": 48,
+      "en": "Tasty Vinyl",
+      "zh": "美味黑胶"
+    },
+    {
+      "row": 37,
+      "col": "REST",
+      "key": "MUSIC|AM014",
+      "maxBytes": 48,
+      "en": "Amped",
+      "zh": "燃音功放"
+    },
+    {
+      "row": 38,
+      "col": "REST",
+      "key": "MUSIC|AM015",
+      "maxBytes": 48,
+      "en": "Concerto",
+      "zh": "协奏曲餐厅"
+    },
+    {
+      "row": 39,
+      "col": "REST",
+      "key": "MUSIC|AM016",
+      "maxBytes": 48,
+      "en": "Loops",
+      "zh": "循环节拍"
+    },
+    {
+      "row": 40,
+      "col": "REST",
+      "key": "MUSIC|AM017",
+      "maxBytes": 48,
+      "en": "Soundscapes",
+      "zh": "声景餐吧"
+    },
+    {
+      "row": 41,
+      "col": "REST",
+      "key": "MUSIC|AM018",
+      "maxBytes": 48,
+      "en": "Roadshow",
+      "zh": "巡演餐吧"
+    },
+    {
+      "row": 42,
+      "col": "REST",
+      "key": "MUSIC|AM019",
+      "maxBytes": 48,
+      "en": "45 RPM",
+      "zh": "45转唱片"
+    },
+    {
+      "row": 43,
+      "col": "REST",
+      "key": "MUSIC|AM020",
+      "maxBytes": 48,
+      "en": "Pump Up the Volume",
+      "zh": "音量全开"
+    },
+    {
+      "row": 44,
+      "col": "REST",
+      "key": "MUSIC|AM021",
+      "maxBytes": 48,
+      "en": "Razzmatazz Jazz",
+      "zh": "炫彩爵士吧"
+    },
+    {
+      "row": 45,
+      "col": "REST",
+      "key": "MUSIC|AM022",
+      "maxBytes": 48,
+      "en": "Groovy Tunes",
+      "zh": "摩登乐调"
+    },
+    {
+      "row": 46,
+      "col": "REST",
+      "key": "MUSIC|AM023",
+      "maxBytes": 48,
+      "en": "The Studio Session",
+      "zh": "录音棚现场"
+    },
+    {
+      "row": 47,
+      "col": "REST",
+      "key": "MUSIC|AM024",
+      "maxBytes": 48,
+      "en": "Boombox",
+      "zh": "街头音箱"
+    },
+    {
+      "row": 48,
+      "col": "REST",
+      "key": "MUSIC|AM025",
+      "maxBytes": 48,
+      "en": "Soul Food",
+      "zh": "灵魂美食"
+    },
+    {
+      "row": 49,
+      "col": "REST",
+      "key": "SEAFOOD|AS001",
+      "maxBytes": 48,
+      "en": "The Ravenous Prawn",
+      "zh": "馋嘴大虾"
+    },
+    {
+      "row": 50,
+      "col": "REST",
+      "key": "SEAFOOD|AS002",
+      "maxBytes": 48,
+      "en": "Ocean's Bounty",
+      "zh": "海洋馈赠"
+    },
+    {
+      "row": 51,
+      "col": "REST",
+      "key": "SEAFOOD|AS003",
+      "maxBytes": 48,
+      "en": "Treasure Island",
+      "zh": "金银岛"
+    },
+    {
+      "row": 52,
+      "col": "REST",
+      "key": "SEAFOOD|AS004",
+      "maxBytes": 48,
+      "en": "The Jolly Roger",
+      "zh": "海盗旗餐厅"
+    },
+    {
+      "row": 53,
+      "col": "REST",
+      "key": "SEAFOOD|AS005",
+      "maxBytes": 48,
+      "en": "Hook, Line & Sinker",
+      "zh": "钩线渔家"
+    },
+    {
+      "row": 54,
+      "col": "REST",
+      "key": "SEAFOOD|AS006",
+      "maxBytes": 48,
+      "en": "Deep Blue Sea",
+      "zh": "深蓝海域"
+    },
+    {
+      "row": 55,
+      "col": "REST",
+      "key": "SEAFOOD|AS007",
+      "maxBytes": 48,
+      "en": "Neptune's Trident",
+      "zh": "海神三叉戟"
+    },
+    {
+      "row": 56,
+      "col": "REST",
+      "key": "SEAFOOD|AS008",
+      "maxBytes": 48,
+      "en": "The Prancing Crab",
+      "zh": "欢舞螃蟹"
+    },
+    {
+      "row": 57,
+      "col": "REST",
+      "key": "SEAFOOD|AS009",
+      "maxBytes": 48,
+      "en": "Captain Ahab's Catch",
+      "zh": "亚哈船长渔获"
+    },
+    {
+      "row": 58,
+      "col": "REST",
+      "key": "SEAFOOD|AS010",
+      "maxBytes": 48,
+      "en": "The Galleon",
+      "zh": "大帆船餐厅"
+    },
+    {
+      "row": 59,
+      "col": "REST",
+      "key": "SEAFOOD|AS011",
+      "maxBytes": 48,
+      "en": "The Boisterous Barracuda",
+      "zh": "闹海梭鱼"
+    },
+    {
+      "row": 60,
+      "col": "REST",
+      "key": "SEAFOOD|AS012",
+      "maxBytes": 48,
+      "en": "Poseidon's",
+      "zh": "波塞冬海鲜馆"
+    },
+    {
+      "row": 61,
+      "col": "REST",
+      "key": "SEAFOOD|AS013",
+      "maxBytes": 48,
+      "en": "The Fisherman's Wharf",
+      "zh": "渔人码头"
+    },
+    {
+      "row": 62,
+      "col": "REST",
+      "key": "SEAFOOD|AS014",
+      "maxBytes": 48,
+      "en": "The Mighty Mollusk",
+      "zh": "威猛海贝"
+    },
+    {
+      "row": 63,
+      "col": "REST",
+      "key": "SEAFOOD|AS015",
+      "maxBytes": 48,
+      "en": "Sunset Coast",
+      "zh": "落日海岸"
+    },
+    {
+      "row": 64,
+      "col": "REST",
+      "key": "SEAFOOD|AS016",
+      "maxBytes": 48,
+      "en": "Pier 54",
+      "zh": "54号码头"
+    },
+    {
+      "row": 65,
+      "col": "REST",
+      "key": "SEAFOOD|AS017",
+      "maxBytes": 48,
+      "en": "The Crusty Crustacean",
+      "zh": "硬壳虾蟹馆"
+    },
+    {
+      "row": 66,
+      "col": "REST",
+      "key": "SEAFOOD|AS018",
+      "maxBytes": 48,
+      "en": "Pirate's Cove",
+      "zh": "海盗湾"
+    },
+    {
+      "row": 67,
+      "col": "REST",
+      "key": "SEAFOOD|AS019",
+      "maxBytes": 48,
+      "en": "Sailfish",
+      "zh": "旗鱼海鲜屋"
+    },
+    {
+      "row": 68,
+      "col": "REST",
+      "key": "SEAFOOD|AS020",
+      "maxBytes": 48,
+      "en": "The Coral Reef",
+      "zh": "珊瑚礁"
+    },
+    {
+      "row": 69,
+      "col": "REST",
+      "key": "SEAFOOD|AS021",
+      "maxBytes": 48,
+      "en": "Sailor Sam's",
+      "zh": "水手山姆餐馆"
+    },
+    {
+      "row": 70,
+      "col": "REST",
+      "key": "SEAFOOD|AS022",
+      "maxBytes": 48,
+      "en": "The Frolic Fisherman",
+      "zh": "欢悦渔夫"
+    },
+    {
+      "row": 71,
+      "col": "REST",
+      "key": "SEAFOOD|AS023",
+      "maxBytes": 48,
+      "en": "The Oversized Oyster",
+      "zh": "巨型生蚝馆"
+    },
+    {
+      "row": 72,
+      "col": "REST",
+      "key": "SEAFOOD|AS024",
+      "maxBytes": 48,
+      "en": "Tsunami",
+      "zh": "海啸海鲜馆"
+    },
+    {
+      "row": 73,
+      "col": "REST",
+      "key": "SEAFOOD|AS025",
+      "maxBytes": 48,
+      "en": "Sailor's Delight",
+      "zh": "水手之乐"
+    },
+    {
+      "row": 74,
+      "col": "REST",
+      "key": "FRENCH|F0001",
+      "maxBytes": 48,
+      "en": "Le champignon penseur",
+      "zh": "沉思蘑菇"
+    },
+    {
+      "row": 75,
+      "col": "REST",
+      "key": "FRENCH|F0002",
+      "maxBytes": 48,
+      "en": "Le palourde chantante",
+      "zh": "歌唱蛤蜊"
+    },
+    {
+      "row": 76,
+      "col": "REST",
+      "key": "FRENCH|F0003",
+      "maxBytes": 48,
+      "en": "Le coq bavard",
+      "zh": "健谈公鸡"
+    },
+    {
+      "row": 77,
+      "col": "REST",
+      "key": "FRENCH|F0004",
+      "maxBytes": 48,
+      "en": "Le gruyére aromatique",
+      "zh": "飘香格吕耶尔"
+    },
+    {
+      "row": 78,
+      "col": "REST",
+      "key": "FRENCH|F0005",
+      "maxBytes": 48,
+      "en": "Le cochon d'or",
+      "zh": "金猪餐馆"
+    },
+    {
+      "row": 79,
+      "col": "REST",
+      "key": "FRENCH|F0006",
+      "maxBytes": 48,
+      "en": "L'huître heureuse",
+      "zh": "快乐生蚝"
+    },
+    {
+      "row": 80,
+      "col": "REST",
+      "key": "FRENCH|F0007",
+      "maxBytes": 48,
+      "en": "La mer",
+      "zh": "碧海法餐厅"
+    },
+    {
+      "row": 81,
+      "col": "REST",
+      "key": "FRENCH|F0008",
+      "maxBytes": 48,
+      "en": "La truffe vaillante",
+      "zh": "无畏松露"
+    },
+    {
+      "row": 82,
+      "col": "REST",
+      "key": "FRENCH|F0009",
+      "maxBytes": 48,
+      "en": "L'escargot amoureux",
+      "zh": "热恋蜗牛"
+    },
+    {
+      "row": 83,
+      "col": "REST",
+      "key": "FRENCH|F0010",
+      "maxBytes": 48,
+      "en": "Le soufflé emotif",
+      "zh": "多情舒芙蕾"
+    },
+    {
+      "row": 84,
+      "col": "REST",
+      "key": "FRENCH|F0011",
+      "maxBytes": 48,
+      "en": "Le grignoteur",
+      "zh": "浅尝小馆"
+    },
+    {
+      "row": 85,
+      "col": "REST",
+      "key": "FRENCH|F0012",
+      "maxBytes": 48,
+      "en": "Le parisien",
+      "zh": "巴黎人餐厅"
+    },
+    {
+      "row": 86,
+      "col": "REST",
+      "key": "FRENCH|F0013",
+      "maxBytes": 48,
+      "en": "Chez Lucien",
+      "zh": "吕西安小馆"
+    },
+    {
+      "row": 87,
+      "col": "REST",
+      "key": "FRENCH|F0014",
+      "maxBytes": 48,
+      "en": "Le séquoia",
+      "zh": "红杉法餐厅"
+    },
+    {
+      "row": 88,
+      "col": "REST",
+      "key": "FRENCH|F0015",
+      "maxBytes": 48,
+      "en": "La cuisine délicieuse",
+      "zh": "美味法式厨房"
+    },
+    {
+      "row": 89,
+      "col": "REST",
+      "key": "FRENCH|F0016",
+      "maxBytes": 48,
+      "en": "Le complexe comestible",
+      "zh": "食味情结"
+    },
+    {
+      "row": 90,
+      "col": "REST",
+      "key": "FRENCH|F0017",
+      "maxBytes": 48,
+      "en": "Candor",
+      "zh": "坦诚小馆"
+    },
+    {
+      "row": 91,
+      "col": "REST",
+      "key": "FRENCH|F0018",
+      "maxBytes": 48,
+      "en": "Les festins savoureux",
+      "zh": "佳肴盛宴"
+    },
+    {
+      "row": 92,
+      "col": "REST",
+      "key": "FRENCH|F0019",
+      "maxBytes": 48,
+      "en": "Le baron impérial",
+      "zh": "帝国男爵"
+    },
+    {
+      "row": 93,
+      "col": "REST",
+      "key": "FRENCH|F0020",
+      "maxBytes": 48,
+      "en": "Rochambeau",
+      "zh": "罗尚博餐厅"
+    },
+    {
+      "row": 94,
+      "col": "REST",
+      "key": "FRENCH|F0021",
+      "maxBytes": 48,
+      "en": "Plaisanterie infinie",
+      "zh": "无尽的玩笑"
+    },
+    {
+      "row": 95,
+      "col": "REST",
+      "key": "FRENCH|F0022",
+      "maxBytes": 48,
+      "en": "Le fendoir",
+      "zh": "大厨斩刀"
+    },
+    {
+      "row": 96,
+      "col": "REST",
+      "key": "FRENCH|F0023",
+      "maxBytes": 48,
+      "en": "A Olivier",
+      "zh": "奥利维耶餐馆"
+    },
+    {
+      "row": 97,
+      "col": "REST",
+      "key": "FRENCH|F0024",
+      "maxBytes": 48,
+      "en": "Le dement",
+      "zh": "狂人小馆"
+    },
+    {
+      "row": 98,
+      "col": "REST",
+      "key": "FRENCH|F0025",
+      "maxBytes": 48,
+      "en": "Le francophone",
+      "zh": "法语人小馆"
+    },
+    {
+      "row": 99,
+      "col": "REST",
+      "key": "ITALIAN|I0001",
+      "maxBytes": 48,
+      "en": "Il Pomodoro",
+      "zh": "红番茄餐馆"
+    },
+    {
+      "row": 100,
+      "col": "REST",
+      "key": "ITALIAN|I0002",
+      "maxBytes": 48,
+      "en": "Grappa Santa",
+      "zh": "圣格拉巴餐馆"
+    },
+    {
+      "row": 101,
+      "col": "REST",
+      "key": "ITALIAN|I0003",
+      "maxBytes": 48,
+      "en": "Paparazzi",
+      "zh": "狗仔队意餐厅"
+    },
+    {
+      "row": 102,
+      "col": "REST",
+      "key": "ITALIAN|I0004",
+      "maxBytes": 48,
+      "en": "Il Padrino",
+      "zh": "教父意餐厅"
+    },
+    {
+      "row": 103,
+      "col": "REST",
+      "key": "ITALIAN|I0005",
+      "maxBytes": 48,
+      "en": "Capelli d'Angelo",
+      "zh": "天使发意面"
+    },
+    {
+      "row": 104,
+      "col": "REST",
+      "key": "ITALIAN|I0006",
+      "maxBytes": 48,
+      "en": "Al Forno",
+      "zh": "窑烤意餐厅"
+    },
+    {
+      "row": 105,
+      "col": "REST",
+      "key": "ITALIAN|I0007",
+      "maxBytes": 48,
+      "en": "Mille Foglie",
+      "zh": "千层意餐厅"
+    },
+    {
+      "row": 106,
+      "col": "REST",
+      "key": "ITALIAN|I0008",
+      "maxBytes": 48,
+      "en": "Trattoria del'Uva",
+      "zh": "葡萄小酒馆"
+    },
+    {
+      "row": 107,
+      "col": "REST",
+      "key": "ITALIAN|I0009",
+      "maxBytes": 48,
+      "en": "Il Pugliese",
+      "zh": "普利亚风味馆"
+    },
+    {
+      "row": 108,
+      "col": "REST",
+      "key": "ITALIAN|I0010",
+      "maxBytes": 48,
+      "en": "La Cosa Nostra",
+      "zh": "我们的事业"
+    },
+    {
+      "row": 109,
+      "col": "REST",
+      "key": "ITALIAN|I0011",
+      "maxBytes": 48,
+      "en": "Da Luigi",
+      "zh": "路易吉餐馆"
+    },
+    {
+      "row": 110,
+      "col": "REST",
+      "key": "ITALIAN|I0012",
+      "maxBytes": 48,
+      "en": "Mare Nostrum",
+      "zh": "我们的海"
+    },
+    {
+      "row": 111,
+      "col": "REST",
+      "key": "ITALIAN|I0013",
+      "maxBytes": 48,
+      "en": "Marcellino Pane e Vino",
+      "zh": "马塞利诺面包与酒"
+    },
+    {
+      "row": 112,
+      "col": "REST",
+      "key": "ITALIAN|I0014",
+      "maxBytes": 48,
+      "en": "La Gondola",
+      "zh": "贡多拉意餐厅"
+    },
+    {
+      "row": 113,
+      "col": "REST",
+      "key": "ITALIAN|I0015",
+      "maxBytes": 48,
+      "en": "L'Angolo Italiano",
+      "zh": "意大利一角"
+    },
+    {
+      "row": 114,
+      "col": "REST",
+      "key": "ITALIAN|I0016",
+      "maxBytes": 48,
+      "en": "Il Mondo Cotto",
+      "zh": "烹味世界"
+    },
+    {
+      "row": 115,
+      "col": "REST",
+      "key": "ITALIAN|I0017",
+      "maxBytes": 48,
+      "en": "Pasteria Romana",
+      "zh": "罗马意面馆"
+    },
+    {
+      "row": 116,
+      "col": "REST",
+      "key": "ITALIAN|I0018",
+      "maxBytes": 48,
+      "en": "Da Mario",
+      "zh": "马里奥餐馆"
+    },
+    {
+      "row": 117,
+      "col": "REST",
+      "key": "ITALIAN|I0019",
+      "maxBytes": 48,
+      "en": "Frutti di Mare di Francesco",
+      "zh": "弗朗切斯科海鲜"
+    },
+    {
+      "row": 118,
+      "col": "REST",
+      "key": "ITALIAN|I0020",
+      "maxBytes": 48,
+      "en": "La Pasta Siciliana",
+      "zh": "西西里意面屋"
+    },
+    {
+      "row": 119,
+      "col": "REST",
+      "key": "ITALIAN|I0021",
+      "maxBytes": 48,
+      "en": "Milano",
+      "zh": "米兰意餐厅"
+    },
+    {
+      "row": 120,
+      "col": "REST",
+      "key": "ITALIAN|I0022",
+      "maxBytes": 48,
+      "en": "Dal Napoletano",
+      "zh": "那不勒斯人小馆"
+    },
+    {
+      "row": 121,
+      "col": "REST",
+      "key": "ITALIAN|I0023",
+      "maxBytes": 48,
+      "en": "Piazza Della Rotonda",
+      "zh": "罗通达广场餐馆"
+    },
+    {
+      "row": 122,
+      "col": "REST",
+      "key": "ITALIAN|I0024",
+      "maxBytes": 48,
+      "en": "I Macceroni di Zeus",
+      "zh": "宙斯通心粉"
+    },
+    {
+      "row": 123,
+      "col": "REST",
+      "key": "ITALIAN|I0025",
+      "maxBytes": 48,
+      "en": "Trattoria da Tomaselli",
+      "zh": "托马塞利小馆"
+    },
+    {
+      "row": 124,
+      "col": "REST",
+      "key": "GERMAN|GE001",
+      "maxBytes": 48,
+      "en": "Reizendes Claudia",
+      "zh": "迷人克劳迪娅"
+    },
+    {
+      "row": 125,
+      "col": "REST",
+      "key": "GERMAN|GE002",
+      "maxBytes": 48,
+      "en": "Die Singenkrabbe",
+      "zh": "歌唱螃蟹馆"
+    },
+    {
+      "row": 126,
+      "col": "REST",
+      "key": "GERMAN|GE003",
+      "maxBytes": 48,
+      "en": "Ich Bin Ein Berliner",
+      "zh": "我是柏林人"
+    },
+    {
+      "row": 127,
+      "col": "REST",
+      "key": "GERMAN|GE004",
+      "maxBytes": 48,
+      "en": "Der Schöne Hahn",
+      "zh": "俊美雄鸡"
+    },
+    {
+      "row": 128,
+      "col": "REST",
+      "key": "GERMAN|GE005",
+      "maxBytes": 48,
+      "en": "Garnele und Freunde",
+      "zh": "大虾与好友"
+    },
+    {
+      "row": 129,
+      "col": "REST",
+      "key": "GERMAN|GE006",
+      "maxBytes": 48,
+      "en": "Steak Ich",
+      "zh": "牛排与我"
+    },
+    {
+      "row": 130,
+      "col": "REST",
+      "key": "GERMAN|GE007",
+      "maxBytes": 48,
+      "en": "Zu Becker",
+      "zh": "贝克尔酒馆"
+    },
+    {
+      "row": 131,
+      "col": "REST",
+      "key": "GERMAN|GE008",
+      "maxBytes": 48,
+      "en": "Eine Steak-Liebe-Angelegenheit",
+      "zh": "牛排情缘"
+    },
+    {
+      "row": 132,
+      "col": "REST",
+      "key": "GERMAN|GE009",
+      "maxBytes": 48,
+      "en": "Geld Kein Gegenstand",
+      "zh": "不差钱酒馆"
+    },
+    {
+      "row": 133,
+      "col": "REST",
+      "key": "GERMAN|GE010",
+      "maxBytes": 48,
+      "en": "König Olivers",
+      "zh": "奥利弗国王"
+    },
+    {
+      "row": 134,
+      "col": "REST",
+      "key": "GERMAN|GE011",
+      "maxBytes": 48,
+      "en": "Mein Makkaroni",
+      "zh": "我的通心粉"
+    },
+    {
+      "row": 135,
+      "col": "REST",
+      "key": "GERMAN|GE012",
+      "maxBytes": 48,
+      "en": "München Neigung",
+      "zh": "醉心慕尼黑"
+    },
+    {
+      "row": 136,
+      "col": "REST",
+      "key": "GERMAN|GE013",
+      "maxBytes": 48,
+      "en": "Frankfurt Vorlage",
+      "zh": "法兰克福典范"
+    },
+    {
+      "row": 137,
+      "col": "REST",
+      "key": "GERMAN|GE014",
+      "maxBytes": 48,
+      "en": "Huhn des Ozeans",
+      "zh": "海洋之鸡"
+    },
+    {
+      "row": 138,
+      "col": "REST",
+      "key": "GERMAN|GE015",
+      "maxBytes": 48,
+      "en": "Suppe Nr. Fünf",
+      "zh": "五号浓汤"
+    },
+    {
+      "row": 139,
+      "col": "REST",
+      "key": "GERMAN|GE016",
+      "maxBytes": 48,
+      "en": "Essen Sie und seien Sie fröhlich",
+      "zh": "吃喝尽欢"
+    },
+    {
+      "row": 140,
+      "col": "REST",
+      "key": "GERMAN|GE017",
+      "maxBytes": 48,
+      "en": "Kaninchen-Jahreszeit",
+      "zh": "猎兔季"
+    },
+    {
+      "row": 141,
+      "col": "REST",
+      "key": "GERMAN|GE018",
+      "maxBytes": 48,
+      "en": "Ente-Jahreszeit",
+      "zh": "猎鸭季"
+    },
+    {
+      "row": 142,
+      "col": "REST",
+      "key": "GERMAN|GE019",
+      "maxBytes": 48,
+      "en": "Champagne und Kaviar",
+      "zh": "香槟与鱼子酱"
+    },
+    {
+      "row": 143,
+      "col": "REST",
+      "key": "GERMAN|GE020",
+      "maxBytes": 48,
+      "en": "Teigwaren Ilkas",
+      "zh": "伊尔卡面馆"
+    },
+    {
+      "row": 144,
+      "col": "REST",
+      "key": "GERMAN|GE021",
+      "maxBytes": 48,
+      "en": "Der Deutsche",
+      "zh": "德意志餐馆"
+    },
+    {
+      "row": 145,
+      "col": "REST",
+      "key": "GERMAN|GE022",
+      "maxBytes": 48,
+      "en": "Der Löwe-Grill",
+      "zh": "雄狮烧烤"
+    },
+    {
+      "row": 146,
+      "col": "REST",
+      "key": "GERMAN|GE023",
+      "maxBytes": 48,
+      "en": "Das Reizvolle Fleisch",
+      "zh": "鲜肉诱惑"
+    },
+    {
+      "row": 147,
+      "col": "REST",
+      "key": "GERMAN|GE024",
+      "maxBytes": 48,
+      "en": "Die Singenkartoffel",
+      "zh": "歌唱土豆馆"
+    },
+    {
+      "row": 148,
+      "col": "REST",
+      "key": "GERMAN|GE025",
+      "maxBytes": 48,
+      "en": "Bewegung des Ozeans",
+      "zh": "海浪律动"
+    },
+    {
+      "row": 149,
+      "col": "REST",
+      "key": "FOREST|RF001",
+      "maxBytes": 48,
+      "en": "Congo Fever",
+      "zh": "刚果热浪"
+    },
+    {
+      "row": 150,
+      "col": "REST",
+      "key": "FOREST|RF002",
+      "maxBytes": 48,
+      "en": "The Jungle Grill",
+      "zh": "丛林烧烤"
+    },
+    {
+      "row": 151,
+      "col": "REST",
+      "key": "FOREST|RF003",
+      "maxBytes": 48,
+      "en": "Jane's",
+      "zh": "简的丛林屋"
+    },
+    {
+      "row": 152,
+      "col": "REST",
+      "key": "FOREST|RF004",
+      "maxBytes": 48,
+      "en": "Kong's Cove",
+      "zh": "金刚湾"
+    },
+    {
+      "row": 153,
+      "col": "REST",
+      "key": "FOREST|RF005",
+      "maxBytes": 48,
+      "en": "The Kumbaya",
+      "zh": "昆巴亚营地"
+    },
+    {
+      "row": 154,
+      "col": "REST",
+      "key": "FOREST|RF006",
+      "maxBytes": 48,
+      "en": "Tiger in the Woods",
+      "zh": "林间猛虎"
+    },
+    {
+      "row": 155,
+      "col": "REST",
+      "key": "FOREST|RF007",
+      "maxBytes": 48,
+      "en": "The Banana Leaf",
+      "zh": "芭蕉叶餐厅"
+    },
+    {
+      "row": 156,
+      "col": "REST",
+      "key": "FOREST|RF008",
+      "maxBytes": 48,
+      "en": "Thousand Branches",
+      "zh": "千枝秘境"
+    },
+    {
+      "row": 157,
+      "col": "REST",
+      "key": "FOREST|RF009",
+      "maxBytes": 48,
+      "en": "The Oasis",
+      "zh": "绿洲餐厅"
+    },
+    {
+      "row": 158,
+      "col": "REST",
+      "key": "FOREST|RF010",
+      "maxBytes": 48,
+      "en": "The Real Mirage",
+      "zh": "真实蜃景"
+    },
+    {
+      "row": 159,
+      "col": "REST",
+      "key": "FOREST|RF011",
+      "maxBytes": 48,
+      "en": "Copse Corner",
+      "zh": "林间转角"
+    },
+    {
+      "row": 160,
+      "col": "REST",
+      "key": "FOREST|RF012",
+      "maxBytes": 48,
+      "en": "Paraiso",
+      "zh": "帕莱索天堂"
+    },
+    {
+      "row": 161,
+      "col": "REST",
+      "key": "FOREST|RF013",
+      "maxBytes": 48,
+      "en": "Monkey Isle",
+      "zh": "猴岛餐厅"
+    },
+    {
+      "row": 162,
+      "col": "REST",
+      "key": "FOREST|RF014",
+      "maxBytes": 48,
+      "en": "The Wilderness House",
+      "zh": "荒野小屋"
+    },
+    {
+      "row": 163,
+      "col": "REST",
+      "key": "FOREST|RF015",
+      "maxBytes": 48,
+      "en": "The Monkey Saloon",
+      "zh": "灵猴酒馆"
+    },
+    {
+      "row": 164,
+      "col": "REST",
+      "key": "FOREST|RF016",
+      "maxBytes": 48,
+      "en": "The Shulin Bistro",
+      "zh": "树林小酒馆"
+    },
+    {
+      "row": 165,
+      "col": "REST",
+      "key": "FOREST|RF017",
+      "maxBytes": 48,
+      "en": "Orangutan",
+      "zh": "红毛猩猩馆"
+    },
+    {
+      "row": 166,
+      "col": "REST",
+      "key": "FOREST|RF018",
+      "maxBytes": 48,
+      "en": "Ents",
+      "zh": "树人餐厅"
+    },
+    {
+      "row": 167,
+      "col": "REST",
+      "key": "FOREST|RF019",
+      "maxBytes": 48,
+      "en": "The Woodsy Promenade",
+      "zh": "林间漫步道"
+    },
+    {
+      "row": 168,
+      "col": "REST",
+      "key": "FOREST|RF020",
+      "maxBytes": 48,
+      "en": "The Forest Breeze",
+      "zh": "林间清风"
+    },
+    {
+      "row": 169,
+      "col": "REST",
+      "key": "FOREST|RF021",
+      "maxBytes": 48,
+      "en": "Greener Pastures",
+      "zh": "青翠牧野"
+    },
+    {
+      "row": 170,
+      "col": "REST",
+      "key": "FOREST|RF022",
+      "maxBytes": 48,
+      "en": "The Amazon Empress",
+      "zh": "亚马逊女皇"
+    },
+    {
+      "row": 171,
+      "col": "REST",
+      "key": "FOREST|RF023",
+      "maxBytes": 48,
+      "en": "The Watering Hole",
+      "zh": "林间水潭"
+    },
+    {
+      "row": 172,
+      "col": "REST",
+      "key": "FOREST|RF024",
+      "maxBytes": 48,
+      "en": "Bosque",
+      "zh": "博斯克森林"
+    },
+    {
+      "row": 173,
+      "col": "REST",
+      "key": "FOREST|RF025",
+      "maxBytes": 48,
+      "en": "The Autumn Forest",
+      "zh": "秋林餐厅"
+    },
+    {
+      "row": 174,
+      "col": "REST",
+      "key": "AQUA|AQ001",
+      "maxBytes": 48,
+      "en": "The Aquatic Playground",
+      "zh": "水世界乐园"
+    },
+    {
+      "row": 175,
+      "col": "REST",
+      "key": "AQUA|AQ002",
+      "maxBytes": 48,
+      "en": "Ocean Palace",
+      "zh": "海洋宫殿"
+    },
+    {
+      "row": 176,
+      "col": "REST",
+      "key": "AQUA|AQ003",
+      "maxBytes": 48,
+      "en": "The Deep",
+      "zh": "蔚蓝深海"
+    },
+    {
+      "row": 177,
+      "col": "REST",
+      "key": "AQUA|AQ004",
+      "maxBytes": 48,
+      "en": "Choral Chamber",
+      "zh": "珊瑚回响厅"
+    },
+    {
+      "row": 178,
+      "col": "REST",
+      "key": "AQUA|AQ005",
+      "maxBytes": 48,
+      "en": "The Floating Grill",
+      "zh": "漂浮烧烤屋"
+    },
+    {
+      "row": 179,
+      "col": "REST",
+      "key": "AQUA|AQ006",
+      "maxBytes": 48,
+      "en": "20,000 Leagues",
+      "zh": "海底两万里"
+    },
+    {
+      "row": 180,
+      "col": "REST",
+      "key": "AQUA|AQ007",
+      "maxBytes": 48,
+      "en": "The Fijian Dive",
+      "zh": "斐济深潜"
+    },
+    {
+      "row": 181,
+      "col": "REST",
+      "key": "AQUA|AQ008",
+      "maxBytes": 48,
+      "en": "Life Aquatic",
+      "zh": "水中生活"
+    },
+    {
+      "row": 182,
+      "col": "REST",
+      "key": "AQUA|AQ009",
+      "maxBytes": 48,
+      "en": "The Clown Fish",
+      "zh": "小丑鱼餐厅"
+    },
+    {
+      "row": 183,
+      "col": "REST",
+      "key": "AQUA|AQ010",
+      "maxBytes": 48,
+      "en": "The Babbling Urchin",
+      "zh": "喃语海胆"
+    },
+    {
+      "row": 184,
+      "col": "REST",
+      "key": "AQUA|AQ011",
+      "maxBytes": 48,
+      "en": "The Ocean's Trident",
+      "zh": "沧海三叉戟"
+    },
+    {
+      "row": 185,
+      "col": "REST",
+      "key": "AQUA|AQ012",
+      "maxBytes": 48,
+      "en": "The Sea Whisper",
+      "zh": "海之低语"
+    },
+    {
+      "row": 186,
+      "col": "REST",
+      "key": "AQUA|AQ013",
+      "maxBytes": 48,
+      "en": "Big Bubble Bistro",
+      "zh": "大泡泡小馆"
+    },
+    {
+      "row": 187,
+      "col": "REST",
+      "key": "AQUA|AQ014",
+      "maxBytes": 48,
+      "en": "Prince Prawn",
+      "zh": "大虾王子"
+    },
+    {
+      "row": 188,
+      "col": "REST",
+      "key": "AQUA|AQ015",
+      "maxBytes": 48,
+      "en": "Marianas",
+      "zh": "马里亚纳海渊"
+    },
+    {
+      "row": 189,
+      "col": "REST",
+      "key": "AQUA|AQ016",
+      "maxBytes": 48,
+      "en": "Reef Restaurant",
+      "zh": "海礁餐厅"
+    },
+    {
+      "row": 190,
+      "col": "REST",
+      "key": "AQUA|AQ017",
+      "maxBytes": 48,
+      "en": "Heaven at Sea",
+      "zh": "海上天堂"
+    },
+    {
+      "row": 191,
+      "col": "REST",
+      "key": "AQUA|AQ018",
+      "maxBytes": 48,
+      "en": "Anchors Away",
+      "zh": "起锚远航"
+    },
+    {
+      "row": 192,
+      "col": "REST",
+      "key": "AQUA|AQ019",
+      "maxBytes": 48,
+      "en": "The Aquarium",
+      "zh": "水族馆餐厅"
+    },
+    {
+      "row": 193,
+      "col": "REST",
+      "key": "AQUA|AQ020",
+      "maxBytes": 48,
+      "en": "Rainbow of the Deep",
+      "zh": "深海彩虹"
+    },
+    {
+      "row": 194,
+      "col": "REST",
+      "key": "AQUA|AQ021",
+      "maxBytes": 48,
+      "en": "The Sizzling Shark",
+      "zh": "热辣鲨鱼"
+    },
+    {
+      "row": 195,
+      "col": "REST",
+      "key": "AQUA|AQ022",
+      "maxBytes": 48,
+      "en": "The Mighty Manta",
+      "zh": "巨翼蝠鲼"
+    },
+    {
+      "row": 196,
+      "col": "REST",
+      "key": "AQUA|AQ023",
+      "maxBytes": 48,
+      "en": "Tiger and the Fish",
+      "zh": "虎与鱼"
+    },
+    {
+      "row": 197,
+      "col": "REST",
+      "key": "AQUA|AQ024",
+      "maxBytes": 48,
+      "en": "Ocean Dragon",
+      "zh": "海龙餐厅"
+    },
+    {
+      "row": 198,
+      "col": "REST",
+      "key": "AQUA|AQ025",
+      "maxBytes": 48,
+      "en": "Deep Anchor",
+      "zh": "深海抛锚"
+    },
+    {
+      "row": 199,
+      "col": "REST",
+      "key": "FORMULA|FML001",
+      "maxBytes": 48,
+      "en": "Checkered Flag",
+      "zh": "方格旗"
+    },
+    {
+      "row": 200,
+      "col": "REST",
+      "key": "FORMULA|FML002",
+      "maxBytes": 48,
+      "en": "Racing Line",
+      "zh": "竞速走线"
+    },
+    {
+      "row": 201,
+      "col": "REST",
+      "key": "FORMULA|FML003",
+      "maxBytes": 48,
+      "en": "Speed Zone",
+      "zh": "极速地带"
+    },
+    {
+      "row": 202,
+      "col": "REST",
+      "key": "FORMULA|FML004",
+      "maxBytes": 48,
+      "en": "The Finish Line Restaurant",
+      "zh": "终点线餐厅"
+    },
+    {
+      "row": 203,
+      "col": "REST",
+      "key": "FORMULA|FML005",
+      "maxBytes": 48,
+      "en": "The Driver's Circuit",
+      "zh": "车手赛道"
+    },
+    {
+      "row": 204,
+      "col": "REST",
+      "key": "FORMULA|FML006",
+      "maxBytes": 48,
+      "en": "High-Speed Corner",
+      "zh": "高速弯道"
+    },
+    {
+      "row": 205,
+      "col": "REST",
+      "key": "FORMULA|FML007",
+      "maxBytes": 48,
+      "en": "First Formula Bistro",
+      "zh": "一级方程式小馆"
+    },
+    {
+      "row": 206,
+      "col": "REST",
+      "key": "FORMULA|FML008",
+      "maxBytes": 48,
+      "en": "Helmet Visor Grill",
+      "zh": "头盔面罩烧烤"
+    },
+    {
+      "row": 207,
+      "col": "REST",
+      "key": "FORMULA|FML009",
+      "maxBytes": 48,
+      "en": "Downforce Diner",
+      "zh": "下压力餐吧"
+    },
+    {
+      "row": 208,
+      "col": "REST",
+      "key": "FORMULA|FML010",
+      "maxBytes": 48,
+      "en": "Over Take Out",
+      "zh": "超车外卖"
+    },
+    {
+      "row": 209,
+      "col": "REST",
+      "key": "FORMULA|FML011",
+      "maxBytes": 48,
+      "en": "Split Second Grill",
+      "zh": "分秒极速烧烤"
+    },
+    {
+      "row": 210,
+      "col": "REST",
+      "key": "FORMULA|FML012",
+      "maxBytes": 48,
+      "en": "Oil Change",
+      "zh": "换机油餐吧"
+    },
+    {
+      "row": 211,
+      "col": "REST",
+      "key": "FORMULA|FML013",
+      "maxBytes": 48,
+      "en": "The Tuned Machine",
+      "zh": "精调战车"
+    },
+    {
+      "row": 212,
+      "col": "REST",
+      "key": "FORMULA|FML014",
+      "maxBytes": 48,
+      "en": "Aerodynamic Club",
+      "zh": "空气动力俱乐部"
+    },
+    {
+      "row": 213,
+      "col": "REST",
+      "key": "FORMULA|FML015",
+      "maxBytes": 48,
+      "en": "The Rear Wing",
+      "zh": "尾翼餐厅"
+    },
+    {
+      "row": 214,
+      "col": "REST",
+      "key": "FORMULA|FML016",
+      "maxBytes": 48,
+      "en": "The Paddock",
+      "zh": "围场俱乐部"
+    },
+    {
+      "row": 215,
+      "col": "REST",
+      "key": "FORMULA|FML017",
+      "maxBytes": 48,
+      "en": "Monaco",
+      "zh": "摩纳哥赛车馆"
+    },
+    {
+      "row": 216,
+      "col": "REST",
+      "key": "FORMULA|FML018",
+      "maxBytes": 48,
+      "en": "The Night Race",
+      "zh": "极速夜赛"
+    },
+    {
+      "row": 217,
+      "col": "REST",
+      "key": "FORMULA|FML019",
+      "maxBytes": 48,
+      "en": "Indy Inspiration",
+      "zh": "印地灵感"
+    },
+    {
+      "row": 218,
+      "col": "REST",
+      "key": "FORMULA|FML020",
+      "maxBytes": 48,
+      "en": "The Circuit",
+      "zh": "环形赛道"
+    },
+    {
+      "row": 219,
+      "col": "REST",
+      "key": "FORMULA|FML021",
+      "maxBytes": 48,
+      "en": "Race Day Restaurant",
+      "zh": "比赛日餐厅"
+    },
+    {
+      "row": 220,
+      "col": "REST",
+      "key": "FORMULA|FML022",
+      "maxBytes": 48,
+      "en": "The F1 Circus",
+      "zh": "F1马戏团"
+    },
+    {
+      "row": 221,
+      "col": "REST",
+      "key": "FORMULA|FML023",
+      "maxBytes": 48,
+      "en": "The Start-Finish Straight Deli",
+      "zh": "发车直道熟食店"
+    },
+    {
+      "row": 222,
+      "col": "REST",
+      "key": "FORMULA|FML024",
+      "maxBytes": 48,
+      "en": "The Pits",
+      "zh": "维修区餐吧"
+    },
+    {
+      "row": 223,
+      "col": "REST",
+      "key": "FORMULA|FML025",
+      "maxBytes": 48,
+      "en": "60 Seconds",
+      "zh": "极速60秒"
+    },
+    {
+      "row": 224,
+      "col": "REST",
+      "key": "MODERNCS|MCF001",
+      "maxBytes": 48,
+      "en": "The Green Leaf",
+      "zh": "绿叶咖啡馆"
+    },
+    {
+      "row": 225,
+      "col": "REST",
+      "key": "MODERNCS|MCF002",
+      "maxBytes": 48,
+      "en": "Blue Mountain",
+      "zh": "蓝山咖啡"
+    },
+    {
+      "row": 226,
+      "col": "REST",
+      "key": "MODERNCS|MCF003",
+      "maxBytes": 48,
+      "en": "Great Taste Café",
+      "zh": "臻味咖啡馆"
+    },
+    {
+      "row": 227,
+      "col": "REST",
+      "key": "MODERNCS|MCF004",
+      "maxBytes": 48,
+      "en": "Starstruck Coffee",
+      "zh": "星迷咖啡"
+    },
+    {
+      "row": 228,
+      "col": "REST",
+      "key": "MODERNCS|MCF005",
+      "maxBytes": 48,
+      "en": "The Coffee Leaf and Tea Bean",
+      "zh": "咖叶与茶豆"
+    },
+    {
+      "row": 229,
+      "col": "REST",
+      "key": "MODERNCS|MCF006",
+      "maxBytes": 48,
+      "en": "Coffee Session",
+      "zh": "咖啡时光"
+    },
+    {
+      "row": 230,
+      "col": "REST",
+      "key": "MODERNCS|MCF007",
+      "maxBytes": 48,
+      "en": "The Teahouse",
+      "zh": "雅韵茶屋"
+    },
+    {
+      "row": 231,
+      "col": "REST",
+      "key": "MODERNCS|MCF008",
+      "maxBytes": 48,
+      "en": "The Heavenly Bean",
+      "zh": "天堂咖啡豆"
+    },
+    {
+      "row": 232,
+      "col": "REST",
+      "key": "MODERNCS|MCF009",
+      "maxBytes": 48,
+      "en": "Union Coffee",
+      "zh": "联盟咖啡"
+    },
+    {
+      "row": 233,
+      "col": "REST",
+      "key": "MODERNCS|MCF010",
+      "maxBytes": 48,
+      "en": "The Coffee Leaf and Tea Bean",
+      "zh": "咖啡叶茶豆坊"
+    },
+    {
+      "row": 234,
+      "col": "REST",
+      "key": "MODERNCS|MCF011",
+      "maxBytes": 48,
+      "en": "The Java Break",
+      "zh": "爪哇小憩"
+    },
+    {
+      "row": 235,
+      "col": "REST",
+      "key": "MODERNCS|MCF012",
+      "maxBytes": 48,
+      "en": "The Cocoa Connection",
+      "zh": "可可之缘"
+    },
+    {
+      "row": 236,
+      "col": "REST",
+      "key": "MODERNCS|MCF013",
+      "maxBytes": 48,
+      "en": "The True Brew",
+      "zh": "纯正醇萃"
+    },
+    {
+      "row": 237,
+      "col": "REST",
+      "key": "MODER2CS|M2CF001",
+      "maxBytes": 48,
+      "en": "Faraday's Point",
+      "zh": "法拉第角"
+    },
+    {
+      "row": 238,
+      "col": "REST",
+      "key": "MODER2CS|M2CF002",
+      "maxBytes": 48,
+      "en": "The Standard",
+      "zh": "标准咖啡馆"
+    },
+    {
+      "row": 239,
+      "col": "REST",
+      "key": "MODER2CS|M2CF003",
+      "maxBytes": 48,
+      "en": "Java's Cousin",
+      "zh": "爪哇表亲"
+    },
+    {
+      "row": 240,
+      "col": "REST",
+      "key": "MODER2CS|M2CF004",
+      "maxBytes": 48,
+      "en": "He-Brewed",
+      "zh": "他冲的咖啡"
+    },
+    {
+      "row": 241,
+      "col": "REST",
+      "key": "MODER2CS|M2CF005",
+      "maxBytes": 48,
+      "en": "The Express Espresso",
+      "zh": "特快浓缩咖啡"
+    },
+    {
+      "row": 242,
+      "col": "REST",
+      "key": "MODER2CS|M2CF006",
+      "maxBytes": 48,
+      "en": "Bean There Done That",
+      "zh": "豆曾到此"
+    },
+    {
+      "row": 243,
+      "col": "REST",
+      "key": "MODER2CS|M2CF007",
+      "maxBytes": 48,
+      "en": "The Daily Grind",
+      "zh": "每日研磨"
+    },
+    {
+      "row": 244,
+      "col": "REST",
+      "key": "MODER2CS|M2CF008",
+      "maxBytes": 48,
+      "en": "Tea and Biscuits",
+      "zh": "茶与饼干"
+    },
+    {
+      "row": 245,
+      "col": "REST",
+      "key": "MODER2CS|M2CF009",
+      "maxBytes": 48,
+      "en": "The Sidewalk",
+      "zh": "人行道咖啡"
+    },
+    {
+      "row": 246,
+      "col": "REST",
+      "key": "MODER2CS|M2CF010",
+      "maxBytes": 48,
+      "en": "Bean to the Moon (And Back)",
+      "zh": "奔月往返豆"
+    },
+    {
+      "row": 247,
+      "col": "REST",
+      "key": "MODER2CS|M2CF011",
+      "maxBytes": 48,
+      "en": "The Kung Fu Teahouse",
+      "zh": "功夫茶馆"
+    },
+    {
+      "row": 248,
+      "col": "REST",
+      "key": "MODER2CS|M2CF012",
+      "maxBytes": 48,
+      "en": "The Landmark Café",
+      "zh": "地标咖啡馆"
+    },
+    {
+      "row": 249,
+      "col": "REST",
+      "key": "EUROPECS|ECF001",
+      "maxBytes": 48,
+      "en": "Kapechino",
+      "zh": "卡佩奇诺咖啡"
+    },
+    {
+      "row": 250,
+      "col": "REST",
+      "key": "EUROPECS|ECF002",
+      "maxBytes": 48,
+      "en": "Colombiano",
+      "zh": "哥伦比亚醇咖"
+    },
+    {
+      "row": 251,
+      "col": "REST",
+      "key": "EUROPECS|ECF003",
+      "maxBytes": 48,
+      "en": "Taza",
+      "zh": "塔萨咖啡"
+    },
+    {
+      "row": 252,
+      "col": "REST",
+      "key": "EUROPECS|ECF004",
+      "maxBytes": 48,
+      "en": "Kape Kumpanya",
+      "zh": "卡佩咖啡商行"
+    },
+    {
+      "row": 253,
+      "col": "REST",
+      "key": "EUROPECS|ECF005",
+      "maxBytes": 48,
+      "en": "Platito",
+      "zh": "小碟咖啡屋"
+    },
+    {
+      "row": 254,
+      "col": "REST",
+      "key": "EUROPECS|ECF006",
+      "maxBytes": 48,
+      "en": "La Tasse Étouffante",
+      "zh": "氤氲咖啡杯"
+    },
+    {
+      "row": 255,
+      "col": "REST",
+      "key": "EUROPECS|ECF007",
+      "maxBytes": 48,
+      "en": "Gusto Grande",
+      "zh": "丰厚醇味"
+    },
+    {
+      "row": 256,
+      "col": "REST",
+      "key": "EUROPECS|ECF008",
+      "maxBytes": 48,
+      "en": "Piraud Brassent",
+      "zh": "皮罗烘焙坊"
+    },
+    {
+      "row": 257,
+      "col": "REST",
+      "key": "EUROPECS|ECF009",
+      "maxBytes": 48,
+      "en": "Tradizione De Vienna",
+      "zh": "维也纳传统"
+    },
+    {
+      "row": 258,
+      "col": "REST",
+      "key": "EUROPECS|ECF010",
+      "maxBytes": 48,
+      "en": "Notre Café",
+      "zh": "我们的咖啡馆"
+    },
+    {
+      "row": 259,
+      "col": "REST",
+      "key": "EUROPECS|ECF011",
+      "maxBytes": 48,
+      "en": "Plaisir Parisien",
+      "zh": "巴黎逸趣"
+    },
+    {
+      "row": 260,
+      "col": "REST",
+      "key": "EUROPECS|ECF012",
+      "maxBytes": 48,
+      "en": "La Baguette",
+      "zh": "法棍咖啡馆"
+    },
+    {
+      "row": 261,
+      "col": "REST",
+      "key": "EUROPECS|ECF013",
+      "maxBytes": 48,
+      "en": "L'Italie Vraie",
+      "zh": "纯正意大利"
+    },
+    {
+      "row": 262,
+      "col": "REST",
+      "key": "EUROPECS|ECF014",
+      "maxBytes": 48,
+      "en": "Gourmet Luwak",
+      "zh": "珍品猫屎咖啡"
+    },
+    {
+      "row": 263,
+      "col": "REST",
+      "key": "EUROPECS|ECF015",
+      "maxBytes": 48,
+      "en": "Le Café De Trottoir",
+      "zh": "街边露天咖啡"
+    },
+    {
+      "row": 264,
+      "col": "REST",
+      "key": "EUROPECS|ECF016",
+      "maxBytes": 48,
+      "en": "Comment Il Est fait",
+      "zh": "制咖之道"
+    },
+    {
+      "row": 265,
+      "col": "REST",
+      "key": "EUROPECS|ECF017",
+      "maxBytes": 48,
+      "en": "Amoureux De Café",
+      "zh": "咖啡恋人"
+    },
+    {
+      "row": 266,
+      "col": "REST",
+      "key": "EUROPECS|ECF018",
+      "maxBytes": 48,
+      "en": "Rôtis Parfumés",
+      "zh": "芬芳烘焙"
+    },
+    {
+      "row": 267,
+      "col": "REST",
+      "key": "EUROPECS|ECF019",
+      "maxBytes": 48,
+      "en": "Malasa",
+      "zh": "玛拉萨咖啡屋"
+    },
+    {
+      "row": 268,
+      "col": "REST",
+      "key": "EUROPECS|ECF020",
+      "maxBytes": 48,
+      "en": "The Beanery",
+      "zh": "咖啡豆工坊"
+    },
+    {
+      "row": 269,
+      "col": "REST",
+      "key": "EUROPECS|ECF021",
+      "maxBytes": 48,
+      "en": "The Java House",
+      "zh": "爪哇咖啡屋"
+    },
+    {
+      "row": 270,
+      "col": "REST",
+      "key": "EUROPECS|ECF022",
+      "maxBytes": 48,
+      "en": "Taille Grande",
+      "zh": "超大杯咖啡"
+    },
+    {
+      "row": 271,
+      "col": "REST",
+      "key": "EUROPECS|ECF023",
+      "maxBytes": 48,
+      "en": "The Worker's Prize",
+      "zh": "职人犒赏"
+    },
+    {
+      "row": 272,
+      "col": "REST",
+      "key": "EUROPECS|ECF024",
+      "maxBytes": 48,
+      "en": "Dimanche Journalier",
+      "zh": "天天星期天"
+    },
+    {
+      "row": 273,
+      "col": "REST",
+      "key": "EUROPECS|ECF025",
+      "maxBytes": 48,
+      "en": "Le Meilleur Café Au Monde",
+      "zh": "世界第一咖啡馆"
+    },
+    {
+      "row": 274,
+      "col": "REST",
+      "key": "DESSERT|DS011",
+      "maxBytes": 48,
+      "en": "The Dessert House",
+      "zh": "甜品之家"
+    },
+    {
+      "row": 275,
+      "col": "REST",
+      "key": "DESSERT|DS012",
+      "maxBytes": 48,
+      "en": "Sundae Afternoon",
+      "zh": "圣代午后"
+    },
+    {
+      "row": 276,
+      "col": "REST",
+      "key": "DESSERT|DS013",
+      "maxBytes": 48,
+      "en": "Quick Snack",
+      "zh": "快意小点"
+    },
+    {
+      "row": 277,
+      "col": "REST",
+      "key": "DESSERT|DS014",
+      "maxBytes": 48,
+      "en": "The Nut Bark",
+      "zh": "坚果脆片屋"
+    },
+    {
+      "row": 278,
+      "col": "REST",
+      "key": "DESSERT|DS015",
+      "maxBytes": 48,
+      "en": "Icing (on Cake)",
+      "zh": "锦上糖霜"
+    },
+    {
+      "row": 279,
+      "col": "REST",
+      "key": "DESSERT|DS016",
+      "maxBytes": 48,
+      "en": "The Cream Parlor",
+      "zh": "奶油冰室"
+    },
+    {
+      "row": 280,
+      "col": "REST",
+      "key": "DESSERT|DS017",
+      "maxBytes": 48,
+      "en": "The Melted Frosty",
+      "zh": "融霜冰品"
+    },
+    {
+      "row": 281,
+      "col": "REST",
+      "key": "DESSERT|DS018",
+      "maxBytes": 48,
+      "en": "The Red Cherry",
+      "zh": "红樱桃甜品"
+    },
+    {
+      "row": 282,
+      "col": "REST",
+      "key": "DESSERT|DS019",
+      "maxBytes": 48,
+      "en": "The Creamy Sundae",
+      "zh": "绵密圣代"
+    },
+    {
+      "row": 283,
+      "col": "REST",
+      "key": "DESSERT|DS020",
+      "maxBytes": 48,
+      "en": "Cookie Moster",
+      "zh": "曲奇怪兽"
+    },
+    {
+      "row": 284,
+      "col": "REST",
+      "key": "MODERNDH|MDH001",
+      "maxBytes": 48,
+      "en": "3 Point 14",
+      "zh": "3.14派店"
+    },
+    {
+      "row": 285,
+      "col": "REST",
+      "key": "MODERNDH|MDH002",
+      "maxBytes": 48,
+      "en": "The Pie Shop",
+      "zh": "烘焙派店"
+    },
+    {
+      "row": 286,
+      "col": "REST",
+      "key": "MODERNDH|MDH003",
+      "maxBytes": 48,
+      "en": "The Pitstop",
+      "zh": "甜点驿站"
+    },
+    {
+      "row": 287,
+      "col": "REST",
+      "key": "MODERNDH|MDH004",
+      "maxBytes": 48,
+      "en": "Heaven on Earth",
+      "zh": "人间天堂"
+    },
+    {
+      "row": 288,
+      "col": "REST",
+      "key": "MODERNDH|MDH005",
+      "maxBytes": 48,
+      "en": "Chewy Delights",
+      "zh": "软糯甜趣"
+    },
+    {
+      "row": 289,
+      "col": "REST",
+      "key": "MODERNDH|MDH006",
+      "maxBytes": 48,
+      "en": "Cake in a Cup",
+      "zh": "杯中蛋糕"
+    },
+    {
+      "row": 290,
+      "col": "REST",
+      "key": "MODERNDH|MDH007",
+      "maxBytes": 48,
+      "en": "The Cookie Exchange",
+      "zh": "曲奇交易所"
+    },
+    {
+      "row": 291,
+      "col": "REST",
+      "key": "MODERNDH|MDH008",
+      "maxBytes": 48,
+      "en": "The Nutcracker",
+      "zh": "胡桃夹子"
+    },
+    {
+      "row": 292,
+      "col": "REST",
+      "key": "MODERNDH|MDH009",
+      "maxBytes": 48,
+      "en": "The Black and White Cookie",
+      "zh": "黑白曲奇"
+    },
+    {
+      "row": 293,
+      "col": "REST",
+      "key": "MODERNDH|MDH010",
+      "maxBytes": 48,
+      "en": "Mama's Recipe",
+      "zh": "妈妈的秘方"
+    },
+    {
+      "row": 294,
+      "col": "REST",
+      "key": "MODERNDH|MDH011",
+      "maxBytes": 48,
+      "en": "The Pie Market",
+      "zh": "甜派市集"
+    },
+    {
+      "row": 295,
+      "col": "REST",
+      "key": "MODERNDH|MDH012",
+      "maxBytes": 48,
+      "en": "After Dinner",
+      "zh": "餐后时光"
+    },
+    {
+      "row": 296,
+      "col": "REST",
+      "key": "MODERNDH|MDH013",
+      "maxBytes": 48,
+      "en": "Sweet Sensation",
+      "zh": "甜蜜悸动"
+    },
+    {
+      "row": 297,
+      "col": "REST",
+      "key": "MODERNDH|MDH014",
+      "maxBytes": 48,
+      "en": "High Pie",
+      "zh": "高叠甜派"
+    },
+    {
+      "row": 298,
+      "col": "REST",
+      "key": "MODERNDH|MDH015",
+      "maxBytes": 48,
+      "en": "Afternoon Delight",
+      "zh": "午后欢愉"
+    },
+    {
+      "row": 299,
+      "col": "REST",
+      "key": "DESSERT|DS001",
+      "maxBytes": 48,
+      "en": "The Gelatin House",
+      "zh": "果冻之家"
+    },
+    {
+      "row": 300,
+      "col": "REST",
+      "key": "DESSERT|DS002",
+      "maxBytes": 48,
+      "en": "Fruits of Our Labor",
+      "zh": "辛勤硕果"
+    },
+    {
+      "row": 301,
+      "col": "REST",
+      "key": "DESSERT|DS003",
+      "maxBytes": 48,
+      "en": "Cheery Cheesecake",
+      "zh": "欢愉芝士蛋糕"
+    },
+    {
+      "row": 302,
+      "col": "REST",
+      "key": "DESSERT|DS004",
+      "maxBytes": 48,
+      "en": "Lovely and Lemony",
+      "zh": "可人柠檬"
+    },
+    {
+      "row": 303,
+      "col": "REST",
+      "key": "DESSERT|DS005",
+      "maxBytes": 48,
+      "en": "Crakin' Cookie",
+      "zh": "嘎嘣脆曲奇"
+    },
+    {
+      "row": 304,
+      "col": "REST",
+      "key": "FANTSYDH|FDS001",
+      "maxBytes": 48,
+      "en": "The Gelatin Fantasy",
+      "zh": "果冻奇境"
+    },
+    {
+      "row": 305,
+      "col": "REST",
+      "key": "FANTSYDH|FDS002",
+      "maxBytes": 48,
+      "en": "Dessert of the World",
+      "zh": "世界甜品汇"
+    },
+    {
+      "row": 306,
+      "col": "REST",
+      "key": "FANTSYDH|FDS003",
+      "maxBytes": 48,
+      "en": "Ruffled Truffle",
+      "zh": "花边松露糖"
+    },
+    {
+      "row": 307,
+      "col": "REST",
+      "key": "FANTSYDH|FDS004",
+      "maxBytes": 48,
+      "en": "Cherry Popper",
+      "zh": "爆珠樱桃"
+    },
+    {
+      "row": 308,
+      "col": "REST",
+      "key": "FANTSYDH|FDS005",
+      "maxBytes": 48,
+      "en": "Jello! Mate",
+      "zh": "果冻伙计"
+    },
+    {
+      "row": 309,
+      "col": "REST",
+      "key": "FANTSYDH|FDS006",
+      "maxBytes": 48,
+      "en": "Candied Candies",
+      "zh": "蜜糖糖果屋"
+    },
+    {
+      "row": 310,
+      "col": "REST",
+      "key": "FANTSYDH|FDS007",
+      "maxBytes": 48,
+      "en": "The Candy Splurge",
+      "zh": "糖果狂欢"
+    },
+    {
+      "row": 311,
+      "col": "REST",
+      "key": "FANTSYDH|FDS008",
+      "maxBytes": 48,
+      "en": "The Bountiful Harvest",
+      "zh": "丰收甜品屋"
+    },
+    {
+      "row": 312,
+      "col": "REST",
+      "key": "FANTSYDH|FDS009",
+      "maxBytes": 48,
+      "en": "Fudgy Taste",
+      "zh": "醇厚软糖味"
+    },
+    {
+      "row": 313,
+      "col": "REST",
+      "key": "FANTSYDH|FDS010",
+      "maxBytes": 48,
+      "en": "Sundae to Saturday",
+      "zh": "圣代到周六"
+    },
+    {
+      "row": 314,
+      "col": "REST",
+      "key": "FANTSYDH|FDS011",
+      "maxBytes": 48,
+      "en": "Going Bananas",
+      "zh": "疯狂香蕉"
+    },
+    {
+      "row": 315,
+      "col": "REST",
+      "key": "FANTSYDH|FDS012",
+      "maxBytes": 48,
+      "en": "The Dessert Circus",
+      "zh": "甜品马戏团"
+    },
+    {
+      "row": 316,
+      "col": "REST",
+      "key": "FANTSYDH|FDS013",
+      "maxBytes": 48,
+      "en": "Hansel and Gretel's",
+      "zh": "汉塞尔与格蕾特"
+    },
+    {
+      "row": 317,
+      "col": "REST",
+      "key": "FANTSYDH|FDS014",
+      "maxBytes": 48,
+      "en": "The Gingerbread House",
+      "zh": "姜饼小屋"
+    },
+    {
+      "row": 318,
+      "col": "REST",
+      "key": "FANTSYDH|FDS015",
+      "maxBytes": 48,
+      "en": "Sorbet It Up",
+      "zh": "畅享雪葩"
+    },
+    {
+      "row": 319,
+      "col": "REST",
+      "key": "FANTSYDH|FDS016",
+      "maxBytes": 48,
+      "en": "Berry Tasty",
+      "zh": "莓味十足"
+    },
+    {
+      "row": 320,
+      "col": "REST",
+      "key": "FANTSYDH|FDS017",
+      "maxBytes": 48,
+      "en": "Custard's Last Stand",
+      "zh": "卡仕达的最后一战"
+    },
+    {
+      "row": 321,
+      "col": "REST",
+      "key": "FANTSYDH|FDS018",
+      "maxBytes": 48,
+      "en": "Leche Flan",
+      "zh": "焦糖奶冻屋"
+    },
+    {
+      "row": 322,
+      "col": "REST",
+      "key": "FANTSYDH|FDS019",
+      "maxBytes": 48,
+      "en": "Pudding in Perspective",
+      "zh": "布丁新视界"
+    },
+    {
+      "row": 323,
+      "col": "REST",
+      "key": "FANTSYDH|FDS020",
+      "maxBytes": 48,
+      "en": "Getting Creamed",
+      "zh": "奶油暴击"
+    },
+    {
+      "row": 324,
+      "col": "REST",
+      "key": "CHOCODH|CDS001",
+      "maxBytes": 48,
+      "en": "The Rocky Road",
+      "zh": "石板路巧克力"
+    },
+    {
+      "row": 325,
+      "col": "REST",
+      "key": "CHOCODH|CDS002",
+      "maxBytes": 48,
+      "en": "The Real Wonka",
+      "zh": "正牌旺卡"
+    },
+    {
+      "row": 326,
+      "col": "REST",
+      "key": "CHOCODH|CDS003",
+      "maxBytes": 48,
+      "en": "Choo Choo Choco",
+      "zh": "呜呜巧克力号"
+    },
+    {
+      "row": 327,
+      "col": "REST",
+      "key": "CHOCODH|CDS004",
+      "maxBytes": 48,
+      "en": "Choco Paradise",
+      "zh": "巧克力天堂"
+    },
+    {
+      "row": 328,
+      "col": "REST",
+      "key": "CHOCODH|CDS005",
+      "maxBytes": 48,
+      "en": "The Coco Corner",
+      "zh": "可可转角"
+    },
+    {
+      "row": 329,
+      "col": "REST",
+      "key": "CHOCODH|CDS006",
+      "maxBytes": 48,
+      "en": "The Tempered Chocolate",
+      "zh": "调温巧克力"
+    },
+    {
+      "row": 330,
+      "col": "REST",
+      "key": "CHOCODH|CDS007",
+      "maxBytes": 48,
+      "en": "The Brown Express",
+      "zh": "棕巧快车"
+    },
+    {
+      "row": 331,
+      "col": "REST",
+      "key": "CHOCODH|CDS008",
+      "maxBytes": 48,
+      "en": "Coco Lover",
+      "zh": "可可爱恋"
+    },
+    {
+      "row": 332,
+      "col": "REST",
+      "key": "DESSERT|DS006",
+      "maxBytes": 48,
+      "en": "The Swiss Specialty",
+      "zh": "瑞士臻品"
+    },
+    {
+      "row": 333,
+      "col": "REST",
+      "key": "CHOCODH|CDS009",
+      "maxBytes": 48,
+      "en": "The Chocolatier",
+      "zh": "巧克力匠人"
+    },
+    {
+      "row": 334,
+      "col": "REST",
+      "key": "DESSERT|DS007",
+      "maxBytes": 48,
+      "en": "The Kit and the Kat",
+      "zh": "奇与巧"
+    },
+    {
+      "row": 335,
+      "col": "REST",
+      "key": "CHOCODH|CDS010",
+      "maxBytes": 48,
+      "en": "All Chocolate Diet",
+      "zh": "全巧克力食谱"
+    },
+    {
+      "row": 336,
+      "col": "REST",
+      "key": "CHOCODH|CDS011",
+      "maxBytes": 48,
+      "en": "The Coco Religion",
+      "zh": "可可信条"
+    },
+    {
+      "row": 337,
+      "col": "REST",
+      "key": "CHOCODH|CDS012",
+      "maxBytes": 48,
+      "en": "The Chocolate Kiss",
+      "zh": "巧克力之吻"
+    },
+    {
+      "row": 338,
+      "col": "REST",
+      "key": "DESSERT|DS008",
+      "maxBytes": 48,
+      "en": "Girl's Best Friend",
+      "zh": "女孩的挚友"
+    },
+    {
+      "row": 339,
+      "col": "REST",
+      "key": "DESSERT|DS009",
+      "maxBytes": 48,
+      "en": "Charlie's Factory",
+      "zh": "查理的工厂"
+    },
+    {
+      "row": 340,
+      "col": "REST",
+      "key": "DESSERT|DS010",
+      "maxBytes": 48,
+      "en": "Her Shey Is",
+      "zh": "好时在此"
+    },
+    {
+      "row": 341,
+      "col": "REST",
+      "key": "CHOCODH|CDS013",
+      "maxBytes": 48,
+      "en": "From Mars to Back",
+      "zh": "往返玛氏"
+    },
+    {
+      "row": 342,
+      "col": "REST",
+      "key": "CHOCODH|CDS014",
+      "maxBytes": 48,
+      "en": "The Milk Chocolate",
+      "zh": "牛奶巧克力"
+    },
+    {
+      "row": 343,
+      "col": "REST",
+      "key": "CHOCODH|CDS015",
+      "maxBytes": 48,
+      "en": "Die Beruhigende Schokolade",
+      "zh": "舒心巧克力"
+    },
+    {
+      "row": 344,
+      "col": "REST",
+      "key": "CHOCODH|CDS016",
+      "maxBytes": 48,
+      "en": "The Loka Mocha",
+      "zh": "疯狂摩卡"
+    },
+    {
+      "row": 345,
+      "col": "REST",
+      "key": "CHOCODH|CDS017",
+      "maxBytes": 48,
+      "en": "J'aime Le Chocolat",
+      "zh": "我爱法式巧克力"
+    },
+    {
+      "row": 346,
+      "col": "REST",
+      "key": "CHOCODH|CDS018",
+      "maxBytes": 48,
+      "en": "Amo El Chocolate",
+      "zh": "我爱西式巧克力"
+    },
+    {
+      "row": 347,
+      "col": "REST",
+      "key": "CHOCODH|CDS019",
+      "maxBytes": 48,
+      "en": "Eu Amo O Chocolate",
+      "zh": "我爱葡式巧克力"
+    },
+    {
+      "row": 348,
+      "col": "REST",
+      "key": "CHOCODH|CDS020",
+      "maxBytes": 48,
+      "en": "Amo Il Cioccolato",
+      "zh": "我爱意式巧克力"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "file": "resource/t_rg.txr",
+  "entries": [
+    {
+      "id": 9,
+      "section": "GROUP_P",
+      "subId": 1,
+      "en": "LeBoeuf's Foods",
+      "zh": "勒布夫食品"
+    },
+    {
+      "id": 10,
+      "section": "GROUP_AI",
+      "subId": 1,
+      "en": "OmniFood Inc.",
+      "zh": "欧米食品集团"
+    },
+    {
+      "id": 11,
+      "section": "GROUP_P",
+      "subId": 2,
+      "en": "LF",
+      "zh": "LF"
+    },
+    {
+      "id": 12,
+      "section": "GROUP_AI",
+      "subId": 2,
+      "en": "OI",
+      "zh": "OI"
+    },
+    {
+      "id": 13,
+      "section": "",
+      "subId": 1,
+      "en": "QUICK SAVE",
+      "zh": "快速保存"
+    },
+    {
+      "id": 14,
+      "section": "",
+      "subId": 2,
+      "en": "The current screen has been captured to file ",
+      "zh": "当前画面已截图保存至文件："
+    }
+  ]
+}

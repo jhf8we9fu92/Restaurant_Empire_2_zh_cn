@@ -1,0 +1,208 @@
+{
+  "file": "resource/t_mess.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "MESS",
+      "subId": 1,
+      "en": "%1s has built a new %2s restaurant in %3s!",
+      "zh": "%1s在%3s开设了一家新的%2s餐厅！"
+    },
+    {
+      "id": 2,
+      "section": "MESS",
+      "subId": 2,
+      "en": "%1s has closed down its %2s in %3s!",
+      "zh": "%1s关闭了其位于%3s的%2s！"
+    },
+    {
+      "id": 3,
+      "section": "MESS",
+      "subId": 3,
+      "en": "Congratulations! Your restaurant group revenue has reached a record high of %1,2d! Keep up the good work!",
+      "zh": "恭喜！您的餐饮集团营收创下了%1,2d的历史新高！请再接再厉！"
+    },
+    {
+      "id": 4,
+      "section": "MESS",
+      "subId": 4,
+      "en": "Congratulations! Your restaurant group profit earning has reached a record high of %1,2d! Now's the time to improve your restaurant!",
+      "zh": "恭喜！您的餐饮集团利润创下了%1,2d的历史新高！现在正是提升餐厅品质的好时机！"
+    },
+    {
+      "id": 5,
+      "section": "MESS",
+      "subId": 5,
+      "en": "There have been a number of complaints about your %1s.  Maybe you should look into these complaints and address them before the situation escalates out of control...",
+      "zh": "您的%1s收到了不少顾客投诉。也许您应该尽快查看并妥善处理，免得事态失控……"
+    },
+    {
+      "id": 6,
+      "section": "MESS",
+      "subId": 6,
+      "en": "%1s %2s has resigned from your restaurant, the %3s! Make sure that you have all your staff positions covered!",
+      "zh": "您的餐厅“%3s”中的%1s %2s已辞职！请确保所有员工岗位都有人值守！"
+    },
+    {
+      "id": 7,
+      "section": "MESS",
+      "subId": 7,
+      "en": "Your restaurant %1s is losing %2,2d every month. You must do something about it if you do not want to see your capital dwindle!",
+      "zh": "您的餐厅“%1s”每月亏损%2,2d。如果不想眼睁睁看着资金枯竭，您必须尽快采取措施！"
+    },
+    {
+      "id": 8,
+      "section": "MESS",
+      "subId": 8,
+      "en": "Congratulations! You have achieved a %1?{main|side} goal: %2s!",
+      "zh": "恭喜！您达成了一项%1?{主要|次要}目标：%2s！"
+    },
+    {
+      "id": 9,
+      "section": "MESS",
+      "subId": 9,
+      "en": "You had better hurry up - you only have %1d %1p{month|months} left if you want to obtain the %2p{goal|goals}!",
+      "zh": "您最好抓紧时间——距离达成%2p{目标|目标}只剩%1d个%1p{月|月}了！"
+    },
+    {
+      "id": 10,
+      "section": "MESS",
+      "subId": 10,
+      "en": "Mr. Employer, I can't make %1s unless %2s is installed! How about providing us with some tools here in the kitchen to prepare all those fancy recipes?",
+      "zh": "老板，如果不安装%2s，我就没法做%1s啊！不如给厨房添置些设备，好让我们烹制这些精致菜谱吧？"
+    },
+    {
+      "id": 11,
+      "section": "MESS",
+      "subId": 11,
+      "en": "Your %1s is just dreadful. It shouldn't be listed in the food menu at all! Maybe you should look into the popularity rating of your recipes and make adjustments as necessary.",
+      "zh": "您的“%1s”实在太糟糕了，根本不该出现在菜单上！或许您应该查看一下菜谱的人气评分，并进行必要调整。"
+    },
+    {
+      "id": 12,
+      "section": "MESS",
+      "subId": 12,
+      "en": "Your staff picks up dishes at the Waiting Station to deliver food. Without one, they cannot deliver food! Waiting Stations are found under Kitchen Items in the Interior Panel Interface.",
+      "zh": "您的员工需要从出餐台取菜并端给顾客。如果没有出餐台，他们就无法上菜！您可以在室内装潢界面的“厨房物品”中找到出餐台。"
+    },
+    {
+      "id": 13,
+      "section": "MESS",
+      "subId": 13,
+      "en": "Receptionist desk is where the customers be greeted and show to their table. Without one properly placed in your restaurant, customers may not even consider entering your restaurant at all!",
+      "zh": "迎宾台是迎接顾客并引导其入座的地方。如果餐厅内没有妥善放置迎宾台，顾客甚至可能根本不会踏入您的餐厅！"
+    },
+    {
+      "id": 14,
+      "section": "MESS",
+      "subId": 14,
+      "en": "Receptionist desk is where the customers be greeted and show to their table. Without a receptionist in your restaurant, customers may not even consider entering your restaurant at all!",
+      "zh": "迎宾台是迎接顾客并引导其入座的地方。如果餐厅里没有迎宾员，顾客甚至可能根本不会踏入您的餐厅！"
+    },
+    {
+      "id": 15,
+      "section": "MESS",
+      "subId": 15,
+      "en": "Due to poor morale, %1s wants to resign. If you want to keep this person on your payroll, perhaps a raise is in order?",
+      "zh": "由于士气低落，%1s打算辞职。如果您想留住这位员工，或许该考虑为其加薪了？"
+    },
+    {
+      "id": 16,
+      "section": "MESS",
+      "subId": 16,
+      "en": "Due to poor morale, %1s has resigned! You now have %2d %3s%2p{|s} working in %4s. Maybe you should address any problems with your staff's morale, as well as hire any necessary replacements...",
+      "zh": "由于士气低落，%1s已辞职！目前在“%4s”工作的%3s还有%2d%2p{名|名}。您或许应该解决员工士气问题，并及时雇佣替补人手……"
+    },
+    {
+      "id": 17,
+      "section": "MESS",
+      "subId": 17,
+      "en": "Due to poor morale, %1s has resigned! You are left without any %2s working in %3s. Better hire a replacement if you want your restaurant in full functioning order!",
+      "zh": "由于士气低落，%1s已辞职！目前“%3s”已经没有任何%2s了。如果想让餐厅正常运转，最好尽快雇佣替补人员！"
+    },
+    {
+      "id": 18,
+      "section": "MESS",
+      "subId": 18,
+      "en": "Your customers had a dreadful dining experience - and who blames them? Their food arrived late, and cold! Maybe you should improve your delivery times to offset these complaints...",
+      "zh": "顾客们的用餐体验糟糕透了——这能怪谁呢？菜上得又慢又凉！您或许应该缩短上菜时间，以消除这些投诉……"
+    },
+    {
+      "id": 19,
+      "section": "MESS",
+      "subId": 19,
+      "en": "Customers left your restaurant without eating - none of the food offered in the menu appealed to their demanding palate. Perhaps a menu change is in order?",
+      "zh": "顾客没吃就离开了您的餐厅——菜单上的菜品全都不合他们挑剔的口味。或许该调整一下菜单了？"
+    },
+    {
+      "id": 20,
+      "section": "MESS",
+      "subId": 20,
+      "en": "Customers left your restaurant without eating! The quality of food offered is not up to the customers' expectations. Either raise your food quality or lower your prices.",
+      "zh": "顾客没吃就离开了您的餐厅！菜品品质未能达到顾客的期望。请提高菜品品质，或者降低售价。"
+    },
+    {
+      "id": 21,
+      "section": "MESS",
+      "subId": 21,
+      "en": "Due to the growing clientele, some customers are not served because your available seating has exceeded capacity. If possible, add more tables to accomodate the surplus customers.",
+      "zh": "随着客流不断增长，由于餐厅座位已满，部分顾客未能获得服务。如果条件允许，请添置更多餐桌以接待更多顾客。"
+    },
+    {
+      "id": 22,
+      "section": "MESS",
+      "subId": 22,
+      "en": "Your celebrity rating has increased by %1d points!",
+      "zh": "您的名人评分提升了%1d点！"
+    },
+    {
+      "id": 23,
+      "section": "MESS",
+      "subId": 23,
+      "en": "Your celebrity rating has increased by %1d points!",
+      "zh": "您的名人评分提升了%1d点！"
+    },
+    {
+      "id": 24,
+      "section": "MESS",
+      "subId": 24,
+      "en": "Your celebrity rating has only increased by %1d points!",
+      "zh": "您的名人评分仅提升了%1d点！"
+    },
+    {
+      "id": 25,
+      "section": "MESS",
+      "subId": 25,
+      "en": "Your celebrity rating has increased by %1d points!",
+      "zh": "您的名人评分提升了%1d点！"
+    },
+    {
+      "id": 26,
+      "section": "MESS",
+      "subId": 26,
+      "en": "Your celebrity rating has decreased by %1d points!",
+      "zh": "您的名人评分下降了%1d点！"
+    },
+    {
+      "id": 27,
+      "section": "MESS",
+      "subId": 27,
+      "en": "Your celebrity rating has plunged by %1d points!",
+      "zh": "您的名人评分暴跌了%1d点！"
+    },
+    {
+      "id": 28,
+      "section": "MESS",
+      "subId": 28,
+      "en": "Congratulations, your research has yielded result. You now have a new recipe \"%1s\"!",
+      "zh": "恭喜，您的研发取得了成果！您获得了新菜谱“%1s”！"
+    },
+    {
+      "id": 29,
+      "section": "MESS",
+      "subId": 29,
+      "en": "Congratulations, your research has yielded result. You are rewarded with an ultimate recipe \"%1s\"!",
+      "zh": "恭喜，您的研发取得了成果！您获得了终极菜谱“%1s”！"
+    }
+  ]
+}

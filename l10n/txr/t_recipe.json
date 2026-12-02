@@ -1,0 +1,376 @@
+{
+  "file": "resource/t_recipe.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "FDMENUIN",
+      "subId": 1,
+      "en": "Are you sure you want to delete the selected food course?",
+      "zh": "确定要删除所选菜品吗？"
+    },
+    {
+      "id": 2,
+      "section": "FDMENUIN",
+      "subId": 2,
+      "en": "The food menu of the selected restaurant will be imported to the current restaurant's food menu. Are you sure?",
+      "zh": "所选餐厅的菜单将导入至当前餐厅的菜单中。确定要导入吗？"
+    },
+    {
+      "id": 3,
+      "section": "FDMENUIN",
+      "subId": 3,
+      "en": "Now with a %1d%% discount.",
+      "zh": "现享%1d%%优惠。"
+    },
+    {
+      "id": 4,
+      "section": "RECIPEIN",
+      "subId": 1,
+      "en": "Are you sure you want to delete the current recipe?",
+      "zh": "确定要删除当前菜谱吗？"
+    },
+    {
+      "id": 5,
+      "section": "RECIPEIN",
+      "subId": 2,
+      "en": "A duplicate of the recipe has been created. It is called %1s.",
+      "zh": "已创建该菜谱的副本，命名为“%1s”。"
+    },
+    {
+      "id": 6,
+      "section": "RECIPEIN",
+      "subId": 3,
+      "en": "COST:",
+      "zh": "成本："
+    },
+    {
+      "id": 7,
+      "section": "RECIPEIN",
+      "subId": 4,
+      "en": "RATING:",
+      "zh": "评分："
+    },
+    {
+      "id": 8,
+      "section": "RECIPEIN",
+      "subId": 5,
+      "en": "POPULARITY:",
+      "zh": "人气："
+    },
+    {
+      "id": 9,
+      "section": "RECIPEIN",
+      "subId": 6,
+      "en": "RANK:",
+      "zh": "排名："
+    },
+    {
+      "id": 10,
+      "section": "RECIPEIN",
+      "subId": 7,
+      "en": "DEFAULT PRICE",
+      "zh": "默认售价"
+    },
+    {
+      "id": 11,
+      "section": "RECIPEIN",
+      "subId": 8,
+      "en": "N/A",
+      "zh": "暂无"
+    },
+    {
+      "id": 12,
+      "section": "RECIPEIN",
+      "subId": 9,
+      "en": "NIL",
+      "zh": "无"
+    },
+    {
+      "id": 13,
+      "section": "RECIPEIN",
+      "subId": 10,
+      "en": "Your kitchen is not properly equipped for this recipe. Please add the required kitchen facility before including the recipe in your menu.",
+      "zh": "您的厨房缺少烹制这道菜谱所需的设备。请先添置相应的厨房设备，再将该菜谱加入菜单。"
+    },
+    {
+      "id": 14,
+      "section": "RECIPEIN",
+      "subId": 11,
+      "en": "The number of %1s in the food menu has reached its limit. The recipe will not be added. Remove a recipe or two before you try again.",
+      "zh": "菜单中的%1s数量已达上限，无法添加该菜谱。请先移除一两道菜谱后再试。"
+    },
+    {
+      "id": 15,
+      "section": "RECIPEIN",
+      "subId": 12,
+      "en": "Total Ingredient Cost: $%1f",
+      "zh": "食材总成本：$%1f"
+    },
+    {
+      "id": 16,
+      "section": "RECIPEIN",
+      "subId": 13,
+      "en": "Total List Price: $%1f",
+      "zh": "总标价：$%1f"
+    },
+    {
+      "id": 19,
+      "section": "BEVERIN",
+      "subId": 1,
+      "en": "The number of beverages you selected is more than the maximum number of beverages allowed in a food menu. Please select again, but this time with fewer beverages!",
+      "zh": "您选择的饮品数量超过了菜单允许的最大饮品数。请减少所选饮品数量后重试！"
+    },
+    {
+      "id": 20,
+      "section": "BEVERIN",
+      "subId": 2,
+      "en": "Selling alcoholic beverages require you to pay to obtain a liquor license, which cost $%1f. Do you want your alcohol license now?",
+      "zh": "销售含酒精饮品需要付费申请酒类经营许可证，费用为$%1f。您现在要购买酒类许可证吗？"
+    },
+    {
+      "id": 22,
+      "section": "FDMENUIN",
+      "subId": 4,
+      "en": "Set Lunch",
+      "zh": "午间套餐"
+    },
+    {
+      "id": 23,
+      "section": "FDMENUIN",
+      "subId": 5,
+      "en": "Set Dinner",
+      "zh": "晚间套餐"
+    },
+    {
+      "id": 24,
+      "section": "RECIPEIN",
+      "subId": 14,
+      "en": "The number of %1s in %2j{set lunch|set dinner} has reached its limit. The recipe will not be added. Remove a recipe or two before you try again.",
+      "zh": "%2j{午间套餐|晚间套餐}中的%1s数量已达上限，无法添加该菜谱。请先移除一两道菜谱后再试。"
+    },
+    {
+      "id": 25,
+      "section": "RECIPEIN",
+      "subId": 15,
+      "en": "The food course is already in %1j{set lunch|set dinner}.",
+      "zh": "该菜品已在%1j{午间套餐|晚间套餐}中。"
+    },
+    {
+      "id": 26,
+      "section": "FDMENUIN",
+      "subId": 6,
+      "en": "P. %1d/%2d",
+      "zh": "第%1d/%2d页"
+    },
+    {
+      "id": 27,
+      "section": "RECIPEIN",
+      "subId": 16,
+      "en": "Breakfasts cannot be included in your set meal plan.",
+      "zh": "早餐不能加入套餐计划中。"
+    },
+    {
+      "id": 28,
+      "section": "RECIPEIN",
+      "subId": 17,
+      "en": "Cuisine Type",
+      "zh": "菜系"
+    },
+    {
+      "id": 29,
+      "section": "FDMENUIN",
+      "subId": 7,
+      "en": "FOODMENU",
+      "zh": "菜单"
+    },
+    {
+      "id": 30,
+      "section": "RECIPEIN",
+      "subId": 18,
+      "en": "%1s is added to your food menu.",
+      "zh": "已将“%1s”加入您的菜单。"
+    },
+    {
+      "id": 31,
+      "section": "RECIPEIN",
+      "subId": 19,
+      "en": "%1s is already added to your food menu.",
+      "zh": "“%1s”已在您的菜单中。"
+    },
+    {
+      "id": 32,
+      "section": "RECIPEIN",
+      "subId": 20,
+      "en": "COOKING TIME:",
+      "zh": "烹饪时间："
+    },
+    {
+      "id": 33,
+      "section": "RECIPEIN",
+      "subId": 21,
+      "en": "REQUIRES:",
+      "zh": "需要："
+    },
+    {
+      "id": 34,
+      "section": "RECIPEIN",
+      "subId": 22,
+      "en": "RECIPES",
+      "zh": "菜谱"
+    },
+    {
+      "id": 35,
+      "section": "RECIPEIN",
+      "subId": 23,
+      "en": "ESSENTIAL INGREDIENTS",
+      "zh": "必备食材"
+    },
+    {
+      "id": 36,
+      "section": "RECIPEIN",
+      "subId": 24,
+      "en": "OPTIONAL INGREDIENTS",
+      "zh": "可选食材"
+    },
+    {
+      "id": 37,
+      "section": "RECIPEIN",
+      "subId": 25,
+      "en": "Quantity",
+      "zh": "数量"
+    },
+    {
+      "id": 38,
+      "section": "RECIPEIN",
+      "subId": 26,
+      "en": "Cost",
+      "zh": "成本"
+    },
+    {
+      "id": 39,
+      "section": "RECIPEIN",
+      "subId": 27,
+      "en": "Quality",
+      "zh": "品质"
+    },
+    {
+      "id": 40,
+      "section": "SUPPLIN",
+      "subId": 1,
+      "en": "SPECIAL SUPPLIER LIST",
+      "zh": "特约供应商列表"
+    },
+    {
+      "id": 41,
+      "section": "SUPPLIN",
+      "subId": 2,
+      "en": "SUPPLIER",
+      "zh": "供应商"
+    },
+    {
+      "id": 42,
+      "section": "SUPPLIN",
+      "subId": 3,
+      "en": "INGREDIENT",
+      "zh": "食材"
+    },
+    {
+      "id": 43,
+      "section": "SUPPLIN",
+      "subId": 4,
+      "en": "QUALITY",
+      "zh": "品质"
+    },
+    {
+      "id": 44,
+      "section": "SUPPLIN",
+      "subId": 5,
+      "en": "PRICE",
+      "zh": "价格"
+    },
+    {
+      "id": 45,
+      "section": "SUPPLIN",
+      "subId": 6,
+      "en": "PURCHASE",
+      "zh": "采购"
+    },
+    {
+      "id": 46,
+      "section": "BEVERIN",
+      "subId": 3,
+      "en": "BEVERAGE LIST",
+      "zh": "饮品列表"
+    },
+    {
+      "id": 47,
+      "section": "BEVERIN",
+      "subId": 4,
+      "en": "COLD BEVERAGE",
+      "zh": "冷饮"
+    },
+    {
+      "id": 48,
+      "section": "BEVERIN",
+      "subId": 5,
+      "en": "HOT BEVERAGE",
+      "zh": "热饮"
+    },
+    {
+      "id": 49,
+      "section": "RECIPEIN",
+      "subId": 28,
+      "en": "%1s is added to %2j{set lunch|set dinner}.",
+      "zh": "已将“%1s”加入%2j{午间套餐|晚间套餐}。"
+    },
+    {
+      "id": 51,
+      "section": "RECIPEIN",
+      "subId": 29,
+      "en": "Are you sure you want to create a duplicate of this recipe?",
+      "zh": "确定要复制这道菜谱吗？"
+    },
+    {
+      "id": 52,
+      "section": "RECRSHRP",
+      "subId": 1,
+      "en": "Congratulations, your research has yielded result. You now have a new recipe!",
+      "zh": "恭喜，您的研发取得了成果！您获得了一道新菜谱！"
+    },
+    {
+      "id": 53,
+      "section": "RECRSHRP",
+      "subId": 2,
+      "en": "Congratulations, your research has yielded result. You are rewarded with an ultimate recipe!",
+      "zh": "恭喜，您的研发取得了成果！您获得了一道终极菜谱！"
+    },
+    {
+      "id": 54,
+      "section": "RECIPE",
+      "subId": 1,
+      "en": "Delia Wellington",
+      "zh": "黛莉娅惠灵顿"
+    },
+    {
+      "id": 55,
+      "section": "RECIPEIN",
+      "subId": 30,
+      "en": "Only copied recipes can be deleted. This is the only copy of this recipe, so it cannot be deleted.",
+      "zh": "只有复制的菜谱才能删除。这是该菜谱的唯一版本，因此无法删除。"
+    },
+    {
+      "id": 56,
+      "section": "RECIPEIN",
+      "subId": 31,
+      "en": "This recipe is still on a food menu. Remove it from all food menus and set meals before deleting it.",
+      "zh": "该菜谱仍在菜单上。请先将其从所有菜单和套餐中移除，然后再删除。"
+    },
+    {
+      "id": 57,
+      "section": "RECIPEIN",
+      "subId": 32,
+      "en": "This recipe cannot be deleted right now because it is still being ordered or cooked.",
+      "zh": "该菜谱目前正在被点单或烹制中，暂时无法删除。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "table": "SETCLASS",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "Table Set",
+      "maxBytes": 32,
+      "en": "Table sets",
+      "zh": "餐桌套装"
+    }
+  ]
+}

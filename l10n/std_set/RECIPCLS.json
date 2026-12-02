@@ -1,0 +1,59 @@
+{
+  "table": "RECIPCLS",
+  "category": "core",
+  "columns": {
+    "NAME": {
+      "maxBytes": 20
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "AM",
+      "maxBytes": 20,
+      "en": "American",
+      "zh": "美式料理"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "FR",
+      "maxBytes": 20,
+      "en": "French",
+      "zh": "法式料理"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "IT",
+      "maxBytes": 20,
+      "en": "Italian",
+      "zh": "意式料理"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "GE",
+      "maxBytes": 20,
+      "en": "German",
+      "zh": "德式料理"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "CF",
+      "maxBytes": 20,
+      "en": "Coffee Shop",
+      "zh": "咖啡馆"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "DS",
+      "maxBytes": 20,
+      "en": "Dessert House",
+      "zh": "甜品屋"
+    }
+  ]
+}

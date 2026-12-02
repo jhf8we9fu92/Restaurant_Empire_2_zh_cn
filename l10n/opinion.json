@@ -1,0 +1,671 @@
+{
+  "file": "resource/opinion.res",
+  "maxBytes": 150,
+  "entries": [
+    {
+      "id": "g7_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "They should have tried their own selection first before they opened this joint.",
+      "zh": "开这家店之前，他们真该先尝尝自家做的菜。"
+    },
+    {
+      "id": "g7_e1",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "Is it just me or is the food bad here?",
+      "zh": "是我的错觉，还是这儿的菜确实不好吃？"
+    },
+    {
+      "id": "g7_e2",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The food in this restaurant isn't very good. I expected better.",
+      "zh": "这家餐厅的菜品不太行，本来我还挺期待的。"
+    },
+    {
+      "id": "g7_e3",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "This restaurant should really pay more attention to the quality of their food.",
+      "zh": "这家餐厅真该多花点心思提升菜品品质了。"
+    },
+    {
+      "id": "g7_e4",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "They must have confused the words \"good taste\" with something else.",
+      "zh": "他们八成是对“美味”这两个字有什么误解。"
+    },
+    {
+      "id": "g7_e5",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "The food is horrible! I lost my appetite on the first bite.",
+      "zh": "这菜太难吃了！我刚吃第一口就倒了胃口。"
+    },
+    {
+      "id": "g7_e6",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "How can they offer such awful food and expect me to enjoy my meal?",
+      "zh": "端出这么糟糕的菜，他们怎么指望我吃得开心？"
+    },
+    {
+      "id": "g7_e7",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "Goodness sake! Food and dog food must be the same thing to these people!",
+      "zh": "天哪！在他们眼里，给人吃的和狗粮大概没什么区别吧！"
+    },
+    {
+      "id": "g7_e8",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "Ungh! Stuff taste so bad I'd bet this place will close shop in no time!",
+      "zh": "呸！难吃成这样，我敢打赌这家店用不了多久就得关门！"
+    },
+    {
+      "id": "g8_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "I don't like my %1s.",
+      "zh": "我不喜欢我点的%1s。"
+    },
+    {
+      "id": "g8_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "My %1s tastes bad.",
+      "zh": "我点的%1s味道真差。"
+    },
+    {
+      "id": "g8_e2",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "This %1s is terrible!",
+      "zh": "这份%1s实在太糟糕了！"
+    },
+    {
+      "id": "g9_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The dishes aren't clean. I just found a slight blemish on the side of my dish!",
+      "zh": "餐具没洗干净，我刚发现盘子边上有块污渍！"
+    },
+    {
+      "id": "g9_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "They should invest in some dishwashing liquid if they plan to wash their dishes!",
+      "zh": "要是打算洗盘子，他们真该舍得买点洗洁精！"
+    },
+    {
+      "id": "g9_e2",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "*EGH*. My dish is absolutely filthy! I like invertebrates, but not on my plate!",
+      "zh": "呕！这盘子脏透了！我是不讨厌虫子，但绝不想在餐盘里见到它们！"
+    },
+    {
+      "id": "g10_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "I'm getting bored from all the waiting. What's the holdup?",
+      "zh": "等得我都无聊了，怎么磨蹭这么久？"
+    },
+    {
+      "id": "g10_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "They're certainly taking their sweet time to get my food here.",
+      "zh": "他们上菜可真够慢条斯理的。"
+    },
+    {
+      "id": "g10_e2",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "It takes some time for the food to arrive - I'm hungry!",
+      "zh": "等上菜要好一会儿呢，我都饿了！"
+    },
+    {
+      "id": "g10_e3",
+      "level": 5,
+      "maxBytes": 150,
+      "en": "I'm famished, and I certainly don't have all day to wait for food to arrive...",
+      "zh": "我饿得前胸贴后背了，可没一整天功夫坐这儿等菜……"
+    },
+    {
+      "id": "g10_e4",
+      "level": 5,
+      "maxBytes": 150,
+      "en": "What does it take to get prompt service around here!?",
+      "zh": "在这儿到底要怎样才能快点上菜啊？！"
+    },
+    {
+      "id": "g10_e5",
+      "level": 5,
+      "maxBytes": 150,
+      "en": "How many follow-ups will it take to get my food on the table?",
+      "zh": "到底要催几遍，我的菜才能端上桌？"
+    },
+    {
+      "id": "g10_e6",
+      "level": 9,
+      "maxBytes": 150,
+      "en": "It takes ages for the food to arrive! What, did they go and hunt for my food?",
+      "zh": "上个菜等得天荒地老！怎么着，他们现出门打猎去了？"
+    },
+    {
+      "id": "g10_e7",
+      "level": 9,
+      "maxBytes": 150,
+      "en": "I just grew a year older while waiting for my order...",
+      "zh": "等这顿饭的工夫，我都快老了一岁……"
+    },
+    {
+      "id": "g10_e8",
+      "level": 9,
+      "maxBytes": 150,
+      "en": "They can count on me not being at my table when my order gets here!",
+      "zh": "等菜终于端上来的时候，我肯定早就不在桌边了！"
+    },
+    {
+      "id": "g14_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "This menu's boring. They don't have much in the way variety.",
+      "zh": "这份菜单真乏味，菜品花样太少了。"
+    },
+    {
+      "id": "g14_e1",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "There's not a lot of items to choose from. Some variety would be nice.",
+      "zh": "能点的菜没几样，要是种类丰富点就好了。"
+    },
+    {
+      "id": "g14_e2",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "I like to see more choices in the food menu. It doesn't offer much variety.",
+      "zh": "我希望菜单上多些选择，现在品种太单调了。"
+    },
+    {
+      "id": "g14_e3",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "I've seen fast food restaurants with a wider menu selection!",
+      "zh": "我见过的快餐店，菜单都比这儿丰富！"
+    },
+    {
+      "id": "g14_e4",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "This place is taking the minimalist approach a tad too far - even their menu is singing that tune!",
+      "zh": "这家店走极简风也走得太过了，连菜单都寒酸成这样！"
+    },
+    {
+      "id": "g14_e5",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "Is a menu with a wider selection too much to ask for?",
+      "zh": "想要一份选择多点的菜单，这个要求很过分吗？"
+    },
+    {
+      "id": "g14_e6",
+      "level": 5,
+      "maxBytes": 150,
+      "en": "There's hardly anything to choose from! The food selection here is so limited!",
+      "zh": "简直没什么可点的！这儿的菜品选择实在太少了！"
+    },
+    {
+      "id": "g14_e7",
+      "level": 5,
+      "maxBytes": 150,
+      "en": "Serving a blank menu must be a new trend in the food industry. ",
+      "zh": "递上一张空白菜单，大概是餐饮界的新潮流吧。"
+    },
+    {
+      "id": "g14_e8",
+      "level": 5,
+      "maxBytes": 150,
+      "en": "The menu's so sparse I don't think they even serve water here!",
+      "zh": "菜单寒酸成这样，我看这儿连白开水都未必供应！"
+    },
+    {
+      "id": "g15_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "I like choices in my beverages, and there's not much to choose from.",
+      "zh": "我喜欢多点饮品选择，可这儿能选的没几样。"
+    },
+    {
+      "id": "g15_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "I think my fridge carries a wider variety of beverages!",
+      "zh": "我看我家冰箱里的饮品种类都比这儿多！"
+    },
+    {
+      "id": "g15_e2",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "I can't believe that this restaurant call this a beverage list... Hah!",
+      "zh": "真不敢相信这家餐厅管这叫饮品单……呵！"
+    },
+    {
+      "id": "g16_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "This menu is strange. I'm no expert but I'm sure some these items shouldn't be here.",
+      "zh": "这份菜单好奇怪。我虽不是行家，但有些菜肯定不该出现在这儿。"
+    },
+    {
+      "id": "g16_e1",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The menu's a mess. It looks it came from another place!",
+      "zh": "菜单乱七八糟的，看着像是从别家店拿来的！"
+    },
+    {
+      "id": "g16_e2",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "There are so many strange dishes on the menu I'm not sure WHAT I'm ordering!",
+      "zh": "菜单上古怪的菜太多了，我都不知道自己点的到底是啥！"
+    },
+    {
+      "id": "g17_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "Isn't this supposed to be a coffee shop? Why is %1 on the menu then?",
+      "zh": "这儿不是咖啡馆吗？菜单上怎么会有不搭调的菜？"
+    },
+    {
+      "id": "g17_e1",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "I don't know 'bout you but I don't think 1% should be in a dessert menu!",
+      "zh": "不知道你怎么想，但我觉得甜品菜单里不该出现这种菜！"
+    },
+    {
+      "id": "g17_e2",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "Hmmm. If this is a %1s restaurant, why do they serve other cuisine?",
+      "zh": "嗯……既然这是一家%1s餐厅，怎么还供应其他菜系？"
+    },
+    {
+      "id": "g18_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "Too bad they don't serve the %1s.",
+      "zh": "真可惜，这儿不供应%1s。"
+    },
+    {
+      "id": "g19_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Now that's a first! This restaurant offers set lunches without a main course!",
+      "zh": "头一回听说！这家餐厅的午市套餐竟然没有主菜！"
+    },
+    {
+      "id": "g20_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "I don't know if a one-course set lunch is enough to keep me going until dinner.",
+      "zh": "午市套餐只有一道菜，真不知道能不能撑到晚饭。"
+    },
+    {
+      "id": "g21_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "The set dinner doesn't include a main course! Must I order twice to eat my fill?",
+      "zh": "晚市套餐居然不含主菜！难道我得点两份才能吃饱？"
+    },
+    {
+      "id": "g22_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "Some set dinner - only one course! I might as well have ordered a la carte!",
+      "zh": "什么晚市套餐啊，就只有一道菜！还不如直接单点呢！"
+    },
+    {
+      "id": "g23_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The bill was a bit expensive, given the restaurant's ratings...",
+      "zh": "按这家餐厅的评分来看，这顿账单有点贵了……"
+    },
+    {
+      "id": "g23_e1",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "This place is so expensive! Sorry, but I didn't get my bang for my buck!",
+      "zh": "这地方也太贵了！抱歉，我觉得花这钱一点都不值！"
+    },
+    {
+      "id": "g23_e2",
+      "level": 6,
+      "maxBytes": 150,
+      "en": "Too expensive! I didn't know that eating here would cost me an arm and a leg!",
+      "zh": "太贵了！真没想到在这儿吃顿饭简直像割肉一样！"
+    },
+    {
+      "id": "g23_e3",
+      "level": 9,
+      "maxBytes": 150,
+      "en": "What a rip-off! I'll NEVER eat here again!",
+      "zh": "简直是宰客！我绝不会再来这儿吃饭了！"
+    },
+    {
+      "id": "g24_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "In other restaurants I can get a glass of wine for what you charge your water!",
+      "zh": "你们这儿一杯水的价钱，在别家餐厅都能买杯葡萄酒了！"
+    },
+    {
+      "id": "g25_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Why is the %1s so expensive?",
+      "zh": "为什么%1s卖得这么贵？"
+    },
+    {
+      "id": "g26_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The set lunch is not a good value. I could eat elsewhere and still have change!",
+      "zh": "午市套餐性价比太低了，我去别处吃还能剩钱找零呢！"
+    },
+    {
+      "id": "g26_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "The set lunch is a robbery! I demand a refund! I feel like I've been held up!",
+      "zh": "这午市套餐简直是明抢！我要退钱！感觉自己刚被抢劫了一样！"
+    },
+    {
+      "id": "g27_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The set dinner is not such a great value. If only the price was cheaper...",
+      "zh": "晚市套餐不太划算，要是价格再便宜点就好了……"
+    },
+    {
+      "id": "g27_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Wow! For that amount of money, my set dinner should come with a diamond tiara!",
+      "zh": "哇！收这么多钱，这份晚市套餐怕是该附赠一顶钻石王冠吧！"
+    },
+    {
+      "id": "g28_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "The service here is too slow - I don't have all day to eat, and duties beckon...",
+      "zh": "这儿的服务太慢了，我可没一整天吃饭，还有正事要忙呢……"
+    },
+    {
+      "id": "g29_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Where's the staff? I'm hungry and I want to order some food! Hello? Hello!",
+      "zh": "服务员都去哪儿了？我都饿了，想点菜呢！有人吗？喂！"
+    },
+    {
+      "id": "g30_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "Can't they serve our meals at the same time? We're eating out together!",
+      "zh": "他们就不能把我们的菜一起端上来吗？我们可是一起来吃饭的！"
+    },
+    {
+      "id": "g31_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The waitstaff in here are not very polite. Not even a \"hello\" was uttered...",
+      "zh": "这儿的服务员不太礼貌，连句“您好”都不说……"
+    },
+    {
+      "id": "g31_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Boy, the waitstaff in this restaurant are rude!",
+      "zh": "天哪，这家餐厅的服务员可真粗鲁！"
+    },
+    {
+      "id": "g32_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "%1s %2s is impolite.",
+      "zh": "%1s %2s不太礼貌。"
+    },
+    {
+      "id": "g32_e1",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "%1s %2s is rude!",
+      "zh": "%1s %2s太粗鲁了！"
+    },
+    {
+      "id": "g33_e0",
+      "level": 5,
+      "maxBytes": 150,
+      "en": "I can't get a table in this restaurant, and I've been waiting for some time...",
+      "zh": "这家餐厅一直排不到位子，我都等了好一会儿了……"
+    },
+    {
+      "id": "g34_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "It takes a while to get a table here. I can't take time to enjoy my meal...",
+      "zh": "这儿等位要花好一会儿，都没法悠闲地享受这顿饭了……"
+    },
+    {
+      "id": "g34_e1",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "It takes rather long to get a table here, and I don't have all day to sit idly!",
+      "zh": "这儿等位实在太久了，我可没一整天时间坐这儿干等！"
+    },
+    {
+      "id": "g34_e2",
+      "level": 9,
+      "maxBytes": 150,
+      "en": "Table, please! This restaurant sure knows how to ruin a dining experience!",
+      "zh": "快给我安排位子！这家餐厅可真会毁人兴致！"
+    },
+    {
+      "id": "g35_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "It takes a while to order food. The waitstaff seem awfully busy walking around.",
+      "zh": "点个菜要等好久，服务员光顾着满场乱转，看起来忙得不得了。"
+    },
+    {
+      "id": "g35_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "It takes a long time to order food. Not one waitstaff has approached me yet!",
+      "zh": "点菜等得太久了，到现在连一个服务员都没过来招呼我！"
+    },
+    {
+      "id": "g35_e2",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "It takes forever to order food! The waitstaff here sure live up to their name!",
+      "zh": "点个菜等得天荒地老！这儿的服务员果然专职让人“干等”！"
+    },
+    {
+      "id": "g36_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "It takes some time to get the check here. I finished my meal quite a while ago.",
+      "zh": "这儿买单等得有点久，我都吃完好一会儿了。"
+    },
+    {
+      "id": "g36_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Can I have my check now? Geez - I thought restaurants like to get paid! ",
+      "zh": "现在能结账了吗？真是的，我还以为餐厅都挺乐意收钱呢！"
+    },
+    {
+      "id": "g36_e2",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "Hey! I'm done with my meal, and I'd like to leave now! My check, please!",
+      "zh": "喂！我早吃完了，现在想走了！麻烦快点结账！"
+    },
+    {
+      "id": "g37_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "These chairs remind me of those uncomfortable plastic bucket seats in school.",
+      "zh": "这些椅子坐着真难受，让我想起学校里那些硬邦邦的塑料桶椅。"
+    },
+    {
+      "id": "g38_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "It might just be me, but I find the seat cushions a tad too hard.",
+      "zh": "也许是我太挑剔了，不过我觉得这椅垫实在有点偏硬。"
+    },
+    {
+      "id": "g39_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "The noise here bothers me - I like to eat in relative peace and quiet...",
+      "zh": "这儿太吵了，让人心烦——我喜欢安安静静地吃饭……"
+    },
+    {
+      "id": "g39_e1",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "It's as noisy as a market in here! Must I yell just to be heard?",
+      "zh": "这儿吵得跟菜市场一样！说话还得靠吼才听得见吗？"
+    },
+    {
+      "id": "g39_e2",
+      "level": 6,
+      "maxBytes": 150,
+      "en": "I can't bear this noise any longer! HEY! HEY! I WANT MY CHECK! NOW, PLEASE!",
+      "zh": "这噪音我实在受不了了！喂！喂！我要结账！现在就要！"
+    },
+    {
+      "id": "g40_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "They should place a wider variety of decorations to embellish the restaurant.",
+      "zh": "他们该多摆些各式各样的装饰品来点缀一下餐厅。"
+    },
+    {
+      "id": "g40_e1",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "It might just be me, but I don't like to stare at bleak, blank walls when I eat!",
+      "zh": "也许是我的问题，但我吃饭时可不想一直盯着光秃秃的白墙看！"
+    },
+    {
+      "id": "g41_e0",
+      "level": 4,
+      "maxBytes": 150,
+      "en": "This restaurant needs more lighting. I can hardly read what's on the menu!",
+      "zh": "这家餐厅灯光太暗了，我连菜单上的字都快看不清了！"
+    },
+    {
+      "id": "g42_e0",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "There's no reservation desk! Now how can I get a seat? How am I going to pay?",
+      "zh": "连个迎宾台都没有！这让我怎么找位子，又怎么结账啊？"
+    },
+    {
+      "id": "g43_e0",
+      "level": 10,
+      "maxBytes": 150,
+      "en": "Look at that! A restaurant without tables! So - where do I eat?",
+      "zh": "瞧瞧！开餐厅连张餐桌都没有！那我上哪儿吃饭去？"
+    },
+    {
+      "id": "g44_e0",
+      "level": 10,
+      "maxBytes": 150,
+      "en": "Can you believe it? There's no chairs! Maybe it's a \"stand-in\" restaurant...",
+      "zh": "你敢信吗？居然连把椅子都没有！难道这是一家“站食”餐厅……"
+    },
+    {
+      "id": "g45_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "This is the kind of music I'd expect from a dentist operating in an elevator!",
+      "zh": "这背景音乐，简直像是牙医在电梯里给人拔牙时放的！"
+    },
+    {
+      "id": "g46_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "This restaurant doesn't have any windows! How claustrophobic!",
+      "zh": "这家餐厅居然一扇窗户都没有！真是憋闷得慌！"
+    },
+    {
+      "id": "g47_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "The view in this restaurant is not very nice nor attractive.",
+      "zh": "这家餐厅里的景致既不好看，也没什么吸引力。"
+    },
+    {
+      "id": "g48_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "There are no restrooms in this restaurant! What if I need to go?",
+      "zh": "这家餐厅竟然没有洗手间！我要是内急怎么办？"
+    },
+    {
+      "id": "g49_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "The restroom has no door! Maybe they are expecting me to add one in for them?",
+      "zh": "洗手间竟然没有门！难道他们指望我帮他们装一扇吗？"
+    },
+    {
+      "id": "g50_e0",
+      "level": 1,
+      "maxBytes": 150,
+      "en": "I can wait for a restroom, but my doctor said that's not good for my health...",
+      "zh": "排队等洗手间倒是行，可医生说老憋着对身体不好……"
+    },
+    {
+      "id": "g50_e1",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "It takes so long to use the restroom! They should add in an extra stall.",
+      "zh": "上个洗手间排这么久的队！他们真该多加一个隔间。"
+    },
+    {
+      "id": "g50_e2",
+      "level": 3,
+      "maxBytes": 150,
+      "en": "Hey! More restrooms! Come on, I need to go NOW!",
+      "zh": "喂！多建几个洗手间吧！快点啊，我现在就得去！"
+    },
+    {
+      "id": "g51_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Hey! Where's the sink? Okay now, how do I wash my hands?",
+      "zh": "喂！洗手池哪儿去了？好家伙，这让我怎么洗手啊？"
+    },
+    {
+      "id": "g52_e0",
+      "level": 2,
+      "maxBytes": 150,
+      "en": "Hey! What kind of restroom is this? No stall? Am I expected to \"go\" on the floor?",
+      "zh": "喂！这算什么洗手间啊？连个隔间都没有？难道让我直接“方便”在地上？"
+    }
+  ]
+}

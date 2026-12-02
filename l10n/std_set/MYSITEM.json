@@ -1,0 +1,569 @@
+{
+  "table": "MYSITEM",
+  "category": "catalog",
+  "columns": {
+    "DISPNAME": {
+      "maxBytes": 128
+    },
+    "DESC": {
+      "maxBytes": 200
+    },
+    "EFF_DESC": {
+      "maxBytes": 64
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAME",
+      "key": "MITEM01",
+      "maxBytes": 128,
+      "en": "The Gourmand's Guide: French Cuisine",
+      "zh": "美食家指南：法式料理"
+    },
+    {
+      "row": 0,
+      "col": "DESC",
+      "key": "MITEM01",
+      "maxBytes": 200,
+      "en": "An abbreviated culinary guidebook containing the insights of world famous chefs.",
+      "zh": "一本简明烹饪指南，汇集了世界名厨的独到见解。"
+    },
+    {
+      "row": 0,
+      "col": "EFF_DESC",
+      "key": "MITEM01",
+      "maxBytes": 64,
+      "en": "French Cuisine skill +5",
+      "zh": "法式料理技能 +5"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAME",
+      "key": "MITEM02",
+      "maxBytes": 128,
+      "en": "The Master's Tome: French Cuisine",
+      "zh": "大师典籍：法式料理"
+    },
+    {
+      "row": 1,
+      "col": "DESC",
+      "key": "MITEM02",
+      "maxBytes": 200,
+      "en": "A hard-to-find unpublished compendium of culinary techniques and wisdom from the world's master chefs.",
+      "zh": "一本极为罕见的未公开烹饪全书，凝聚了世界顶级名厨的精湛技艺与智慧结晶。"
+    },
+    {
+      "row": 1,
+      "col": "EFF_DESC",
+      "key": "MITEM02",
+      "maxBytes": 64,
+      "en": "French Cuisine skill +8",
+      "zh": "法式料理技能 +8"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAME",
+      "key": "MITEM03",
+      "maxBytes": 128,
+      "en": "The Gourmand's Guide: Italian Cuisine",
+      "zh": "美食家指南：意式料理"
+    },
+    {
+      "row": 2,
+      "col": "DESC",
+      "key": "MITEM03",
+      "maxBytes": 200,
+      "en": "An abbreviated culinary guidebook containing the insights of world famous chefs.",
+      "zh": "一本简明烹饪指南，汇集了世界名厨的独到见解。"
+    },
+    {
+      "row": 2,
+      "col": "EFF_DESC",
+      "key": "MITEM03",
+      "maxBytes": 64,
+      "en": "Italian Cuisine skill +5",
+      "zh": "意式料理技能 +5"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAME",
+      "key": "MITEM04",
+      "maxBytes": 128,
+      "en": "The Master's Tome: Italian Cuisine",
+      "zh": "大师典籍：意式料理"
+    },
+    {
+      "row": 3,
+      "col": "DESC",
+      "key": "MITEM04",
+      "maxBytes": 200,
+      "en": "A hard-to-find unpublished compendium of culinary techniques and wisdom from the world's master chefs.",
+      "zh": "一本极为罕见的未公开烹饪全书，凝聚了世界顶级名厨的精湛技艺与智慧结晶。"
+    },
+    {
+      "row": 3,
+      "col": "EFF_DESC",
+      "key": "MITEM04",
+      "maxBytes": 64,
+      "en": "Italian Cuisine skill +8",
+      "zh": "意式料理技能 +8"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAME",
+      "key": "MITEM05",
+      "maxBytes": 128,
+      "en": "The Gourmand's Guide: American Cuisine",
+      "zh": "美食家指南：美式料理"
+    },
+    {
+      "row": 4,
+      "col": "DESC",
+      "key": "MITEM05",
+      "maxBytes": 200,
+      "en": "An abbreviated culinary guidebook containing the insights of world famous chefs.",
+      "zh": "一本简明烹饪指南，汇集了世界名厨的独到见解。"
+    },
+    {
+      "row": 4,
+      "col": "EFF_DESC",
+      "key": "MITEM05",
+      "maxBytes": 64,
+      "en": "American Cuisine skill +5",
+      "zh": "美式料理技能 +5"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAME",
+      "key": "MITEM06",
+      "maxBytes": 128,
+      "en": "The Master's Tome: American Cuisine",
+      "zh": "大师典籍：美式料理"
+    },
+    {
+      "row": 5,
+      "col": "DESC",
+      "key": "MITEM06",
+      "maxBytes": 200,
+      "en": "A hard-to-find unpublished compendium of culinary techniques and wisdom from the world's master chefs.",
+      "zh": "一本极为罕见的未公开烹饪全书，凝聚了世界顶级名厨的精湛技艺与智慧结晶。"
+    },
+    {
+      "row": 5,
+      "col": "EFF_DESC",
+      "key": "MITEM06",
+      "maxBytes": 64,
+      "en": "American Cuisine skill +8",
+      "zh": "美式料理技能 +8"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAME",
+      "key": "MITEM07",
+      "maxBytes": 128,
+      "en": "The Gourmand's Guide: German Cuisine",
+      "zh": "美食家指南：德式料理"
+    },
+    {
+      "row": 6,
+      "col": "DESC",
+      "key": "MITEM07",
+      "maxBytes": 200,
+      "en": "An abbreviated culinary guidebook containing the insights of world famous chefs.",
+      "zh": "一本简明烹饪指南，汇集了世界名厨的独到见解。"
+    },
+    {
+      "row": 6,
+      "col": "EFF_DESC",
+      "key": "MITEM07",
+      "maxBytes": 64,
+      "en": "German Cuisine skill +5",
+      "zh": "德式料理技能 +5"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAME",
+      "key": "MITEM08",
+      "maxBytes": 128,
+      "en": "The Master's Tome: German Cuisine",
+      "zh": "大师典籍：德式料理"
+    },
+    {
+      "row": 7,
+      "col": "DESC",
+      "key": "MITEM08",
+      "maxBytes": 200,
+      "en": "A hard-to-find unpublished compendium of culinary techniques and wisdom from the world's master chefs.",
+      "zh": "一本极为罕见的未公开烹饪全书，凝聚了世界顶级名厨的精湛技艺与智慧结晶。"
+    },
+    {
+      "row": 7,
+      "col": "EFF_DESC",
+      "key": "MITEM08",
+      "maxBytes": 64,
+      "en": "German Cuisine skill +8",
+      "zh": "德式料理技能 +8"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAME",
+      "key": "MITEM09",
+      "maxBytes": 128,
+      "en": "The Gourmand's Guide: Coffee and Tea",
+      "zh": "美食家指南：咖啡与茶饮"
+    },
+    {
+      "row": 8,
+      "col": "DESC",
+      "key": "MITEM09",
+      "maxBytes": 200,
+      "en": "An abbreviated culinary guidebook containing the insights of world famous chefs.",
+      "zh": "一本简明烹饪指南，汇集了世界名厨的独到见解。"
+    },
+    {
+      "row": 8,
+      "col": "EFF_DESC",
+      "key": "MITEM09",
+      "maxBytes": 64,
+      "en": "Coffee and Tea skill +5",
+      "zh": "咖啡与茶饮技能 +5"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAME",
+      "key": "MITEM10",
+      "maxBytes": 128,
+      "en": "The Master's Tome: Coffee and Tea",
+      "zh": "大师典籍：咖啡与茶饮"
+    },
+    {
+      "row": 9,
+      "col": "DESC",
+      "key": "MITEM10",
+      "maxBytes": 200,
+      "en": "A hard-to-find unpublished compendium of culinary techniques and wisdom from the world's master chefs.",
+      "zh": "一本极为罕见的未公开烹饪全书，凝聚了世界顶级名厨的精湛技艺与智慧结晶。"
+    },
+    {
+      "row": 9,
+      "col": "EFF_DESC",
+      "key": "MITEM10",
+      "maxBytes": 64,
+      "en": "Coffee and Tea skill +8",
+      "zh": "咖啡与茶饮技能 +8"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAME",
+      "key": "MITEM11",
+      "maxBytes": 128,
+      "en": "The Gourmand's Guide: Desserts and Confections",
+      "zh": "美食家指南：甜点与糖点"
+    },
+    {
+      "row": 10,
+      "col": "DESC",
+      "key": "MITEM11",
+      "maxBytes": 200,
+      "en": "An abbreviated culinary guidebook containing the insights of world famous chefs.",
+      "zh": "一本简明烹饪指南，汇集了世界名厨的独到见解。"
+    },
+    {
+      "row": 10,
+      "col": "EFF_DESC",
+      "key": "MITEM11",
+      "maxBytes": 64,
+      "en": "Dessert skill +5",
+      "zh": "甜点技能 +5"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAME",
+      "key": "MITEM12",
+      "maxBytes": 128,
+      "en": "The Master's Tome: Desserts and Confections",
+      "zh": "大师典籍：甜点与糖点"
+    },
+    {
+      "row": 11,
+      "col": "DESC",
+      "key": "MITEM12",
+      "maxBytes": 200,
+      "en": "A hard-to-find unpublished compendium of culinary techniques and wisdom from the world's master chefs.",
+      "zh": "一本极为罕见的未公开烹饪全书，凝聚了世界顶级名厨的精湛技艺与智慧结晶。"
+    },
+    {
+      "row": 11,
+      "col": "EFF_DESC",
+      "key": "MITEM12",
+      "maxBytes": 64,
+      "en": "Dessert skill +8",
+      "zh": "甜点技能 +8"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAME",
+      "key": "MITEM13",
+      "maxBytes": 128,
+      "en": "Restaurant Empire Goodie Bag",
+      "zh": "Restaurant Empire 豪华大礼包"
+    },
+    {
+      "row": 12,
+      "col": "DESC",
+      "key": "MITEM13",
+      "maxBytes": 200,
+      "en": "Goodie bag contains a copy of the Restaurant Empire computer sim, a restaurant management guidebook, a Restaurant Empire recipe handbook, a Restaurant Empire game poster and a 1:100 scale toy model.",
+      "zh": "礼包内含一份 Restaurant Empire 电脑模拟游戏、一本餐厅经营指南、一本 Restaurant Empire 菜谱手册、一张 Restaurant Empire 游戏海报以及一个 1:100 比例玩具模型。"
+    },
+    {
+      "row": 12,
+      "col": "EFF_DESC",
+      "key": "MITEM13",
+      "maxBytes": 64,
+      "en": "All cuisine skill +10, Morale +100",
+      "zh": "全菜系技能 +10，士气 +100"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAME",
+      "key": "MITEM14",
+      "maxBytes": 128,
+      "en": "Vintage Chardonnay",
+      "zh": "陈年霞多丽"
+    },
+    {
+      "row": 13,
+      "col": "DESC",
+      "key": "MITEM14",
+      "maxBytes": 200,
+      "en": "A rare and expensive full-bodied French champagne that is exquisite in both smell and taste.",
+      "zh": "一款珍稀名贵、酒体丰满的法国香槟，香气馥郁，口感绝佳。"
+    },
+    {
+      "row": 13,
+      "col": "EFF_DESC",
+      "key": "MITEM14",
+      "maxBytes": 64,
+      "en": "Morale +10",
+      "zh": "士气 +10"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAME",
+      "key": "MITEM15",
+      "maxBytes": 128,
+      "en": "Imagine Marine Park Family Holiday Package",
+      "zh": "幻想海洋公园家庭度假套票"
+    },
+    {
+      "row": 14,
+      "col": "DESC",
+      "key": "MITEM15",
+      "maxBytes": 200,
+      "en": "High demand, limited quantity tickets to the Marine Park anniversary celebrations.",
+      "zh": "一票难求的海洋公园周年庆典限量门票。"
+    },
+    {
+      "row": 14,
+      "col": "EFF_DESC",
+      "key": "MITEM15",
+      "maxBytes": 64,
+      "en": "Morale +15",
+      "zh": "士气 +15"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAME",
+      "key": "MITEM16",
+      "maxBytes": 128,
+      "en": "Empire Hotel Leisure Holiday Membership Card",
+      "zh": "帝国酒店休闲度假会员卡"
+    },
+    {
+      "row": 15,
+      "col": "DESC",
+      "key": "MITEM16",
+      "maxBytes": 200,
+      "en": "Exclusive membership to the Empire Hotel's premium holiday promotions. Only available to select guests of the hotel.",
+      "zh": "帝国酒店尊享度假优惠的专属会员资格，仅限酒店特邀贵宾享有。"
+    },
+    {
+      "row": 15,
+      "col": "EFF_DESC",
+      "key": "MITEM16",
+      "maxBytes": 64,
+      "en": "Morale +20",
+      "zh": "士气 +20"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAME",
+      "key": "MITEM17",
+      "maxBytes": 128,
+      "en": "Sunshine Fitness Center Platinum Membership",
+      "zh": "阳光健身中心白金会籍"
+    },
+    {
+      "row": 16,
+      "col": "DESC",
+      "key": "MITEM17",
+      "maxBytes": 200,
+      "en": "Premium membership to the celebrity-frequented and highly exclusive Sunshine Fitness Center",
+      "zh": "名流云集、门槛极高的阳光健身中心尊贵会员资格。"
+    },
+    {
+      "row": 16,
+      "col": "EFF_DESC",
+      "key": "MITEM17",
+      "maxBytes": 64,
+      "en": "Morale +10",
+      "zh": "士气 +10"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAME",
+      "key": "MITEM18",
+      "maxBytes": 128,
+      "en": "The Swordfish Yacht Club VIP Card",
+      "zh": "剑鱼游艇俱乐部贵宾卡"
+    },
+    {
+      "row": 17,
+      "col": "DESC",
+      "key": "MITEM18",
+      "maxBytes": 200,
+      "en": "Free use of the yacht clubs facilities and equipment to hold staff parties and team-building activities.",
+      "zh": "可免费使用游艇俱乐部的各项设施与器材，举办员工派对与团建活动。"
+    },
+    {
+      "row": 17,
+      "col": "EFF_DESC",
+      "key": "MITEM18",
+      "maxBytes": 64,
+      "en": "Morale +15",
+      "zh": "士气 +15"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAME",
+      "key": "MITEM19",
+      "maxBytes": 128,
+      "en": "Dinning Etiquette Handbook",
+      "zh": "餐饮礼仪手册"
+    },
+    {
+      "row": 18,
+      "col": "DESC",
+      "key": "MITEM19",
+      "maxBytes": 200,
+      "en": "A five-star restaurant dining etiquette and waiting service guidebook that includes comprehensive information about upscale restaurant service and emergency management.",
+      "zh": "一本五星级餐厅的餐饮礼仪与侍应服务指南，全面涵盖高端餐厅服务规范与突发状况应对技巧。"
+    },
+    {
+      "row": 18,
+      "col": "EFF_DESC",
+      "key": "MITEM19",
+      "maxBytes": 64,
+      "en": "Non-chef skill +10",
+      "zh": "非厨师员工技能 +10"
+    },
+    {
+      "row": 19,
+      "col": "DISPNAME",
+      "key": "MITEM20",
+      "maxBytes": 128,
+      "en": "Ticket to the Conference: \"Talking Service: An Experts Guide to Restaurant Service\"",
+      "zh": "专题讲座门票：《畅谈服务：餐厅服务专家指南》"
+    },
+    {
+      "row": 19,
+      "col": "DESC",
+      "key": "MITEM20",
+      "maxBytes": 200,
+      "en": "A talk given by a famous restauranteur and dining service expert. Tickets difficult to acquire in the marketplace and are highly sought-after by many restaurants managers.",
+      "zh": "由著名餐饮名家与服务专家主讲的专题讲座，门票在市面上一票难求，深受众多餐厅经理追捧。"
+    },
+    {
+      "row": 19,
+      "col": "EFF_DESC",
+      "key": "MITEM20",
+      "maxBytes": 64,
+      "en": "Non-chef skill +15",
+      "zh": "非厨师员工技能 +15"
+    },
+    {
+      "row": 20,
+      "col": "DISPNAME",
+      "key": "MITEM21",
+      "maxBytes": 128,
+      "en": "Journal of World-Renowned Restauranteur",
+      "zh": "世界知名餐饮家手记"
+    },
+    {
+      "row": 20,
+      "col": "DESC",
+      "key": "MITEM21",
+      "maxBytes": 200,
+      "en": "A legendary restauranteur's unpublished journal that includes a record of his techniques and wisom regarding restaurant management, customer assistance and dining service.",
+      "zh": "一位传奇餐饮家未曾公开的亲笔手记，记录了他在餐厅经营、待客之道与餐饮服务方面的宝贵技巧与智慧。"
+    },
+    {
+      "row": 20,
+      "col": "EFF_DESC",
+      "key": "MITEM21",
+      "maxBytes": 64,
+      "en": "Non-chef skill +20",
+      "zh": "非厨师员工技能 +20"
+    },
+    {
+      "row": 21,
+      "col": "DISPNAME",
+      "key": "MITEM22",
+      "maxBytes": 128,
+      "en": "Dining Service and Decorum Training Software",
+      "zh": "餐饮服务与礼仪培训软件"
+    },
+    {
+      "row": 21,
+      "col": "DESC",
+      "key": "MITEM22",
+      "maxBytes": 200,
+      "en": "Training software designed exclusively for the restaurant management market - a difficult-to-find niche product that boasts an excellent success ratio in its effectiveness in training staff.",
+      "zh": "专为餐饮管理领域打造的员工培训软件，极为稀缺的小众精品，在提升员工素质方面成效卓著。"
+    },
+    {
+      "row": 21,
+      "col": "EFF_DESC",
+      "key": "MITEM22",
+      "maxBytes": 64,
+      "en": "Non-chef skill +10",
+      "zh": "非厨师员工技能 +10"
+    },
+    {
+      "row": 22,
+      "col": "DISPNAME",
+      "key": "MITEM23",
+      "maxBytes": 128,
+      "en": "Interview Record of World-Class Restaurant Managers",
+      "zh": "世界顶级餐厅经理访谈录"
+    },
+    {
+      "row": 22,
+      "col": "DESC",
+      "key": "MITEM23",
+      "maxBytes": 200,
+      "en": "Unpublished accounts of the experiences, techniques and insider knowledge of the world's most famous restauranteurs.",
+      "zh": "未公开发表的珍贵访谈录，收录了全球最知名餐饮经营者的实战经验、管理诀窍与行业内幕。"
+    },
+    {
+      "row": 22,
+      "col": "EFF_DESC",
+      "key": "MITEM23",
+      "maxBytes": 64,
+      "en": "Non-chef skill +15",
+      "zh": "非厨师员工技能 +15"
+    }
+  ]
+}

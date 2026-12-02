@@ -1,0 +1,91 @@
+{
+  "table": "BEVERAGE",
+  "category": "core",
+  "columns": {
+    "NAME": {
+      "maxBytes": 20
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "NAME",
+      "key": "MINERALW",
+      "maxBytes": 20,
+      "en": "Mineral Water",
+      "zh": "矿泉水"
+    },
+    {
+      "row": 1,
+      "col": "NAME",
+      "key": "COLA",
+      "maxBytes": 20,
+      "en": "Soft Drink",
+      "zh": "软饮"
+    },
+    {
+      "row": 2,
+      "col": "NAME",
+      "key": "ORANGEJU",
+      "maxBytes": 20,
+      "en": "Orange Juice",
+      "zh": "橙汁"
+    },
+    {
+      "row": 3,
+      "col": "NAME",
+      "key": "BEER",
+      "maxBytes": 20,
+      "en": "Beer",
+      "zh": "啤酒"
+    },
+    {
+      "row": 4,
+      "col": "NAME",
+      "key": "REDWINE",
+      "maxBytes": 20,
+      "en": "Red Wine",
+      "zh": "红葡萄酒"
+    },
+    {
+      "row": 5,
+      "col": "NAME",
+      "key": "WWINE",
+      "maxBytes": 20,
+      "en": "White Wine",
+      "zh": "白葡萄酒"
+    },
+    {
+      "row": 6,
+      "col": "NAME",
+      "key": "CTEA",
+      "maxBytes": 20,
+      "en": "Ice Tea",
+      "zh": "冰茶"
+    },
+    {
+      "row": 7,
+      "col": "NAME",
+      "key": "CCOFFEE",
+      "maxBytes": 20,
+      "en": "Ice Coffee",
+      "zh": "冰咖啡"
+    },
+    {
+      "row": 8,
+      "col": "NAME",
+      "key": "HTEA",
+      "maxBytes": 20,
+      "en": "Tea",
+      "zh": "茶"
+    },
+    {
+      "row": 9,
+      "col": "NAME",
+      "key": "HCOFFEE",
+      "maxBytes": 20,
+      "en": "Coffee",
+      "zh": "咖啡"
+    }
+  ]
+}

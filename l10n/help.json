@@ -1,0 +1,4128 @@
+{
+  "file": "resource/help.res",
+  "entries": [
+    {
+      "code": "m_fur_dn",
+      "enTitle": "Seating Arrangements",
+      "zhTitle": "座椅布置",
+      "enDesc": "Left-click to add tables and chairs to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加餐桌与座椅。"
+    },
+    {
+      "code": "s_lts_dn",
+      "enTitle": "Large Table Sets",
+      "zhTitle": "大型餐桌套装",
+      "enDesc": "Left-click to add large table sets to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加大型餐桌套装。"
+    },
+    {
+      "code": "s_sts_dn",
+      "enTitle": "Small Table Sets",
+      "zhTitle": "小型餐桌套装",
+      "enDesc": "Left-click to add small table sets to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加小型餐桌套装。"
+    },
+    {
+      "code": "m_dec_dn",
+      "enTitle": "Decoration",
+      "zhTitle": "装潢装饰",
+      "enDesc": "Left-click to add some life to your restaurant with attractive decoration.",
+      "zhDesc": "左键点击用精美装潢为你的餐厅增添活力。"
+    },
+    {
+      "code": "s_wm_dn",
+      "enTitle": "Wall-mounted Decoration",
+      "zhTitle": "壁挂装饰",
+      "enDesc": "Left-click to decorate your restaurant walls with wall-mounted items.",
+      "zhDesc": "左键点击用壁挂饰品装饰你的餐厅墙面。"
+    },
+    {
+      "code": "s_fp_dn",
+      "enTitle": "Floor-mounted Decoration",
+      "zhTitle": "落地装饰",
+      "enDesc": "Left-click to decorate your restaurant floor with floor-mounted items.",
+      "zhDesc": "左键点击用落地摆件装饰你的餐厅地面。"
+    },
+    {
+      "code": "s_tm_dn",
+      "enTitle": "Table-mounted Decoration",
+      "zhTitle": "桌面装饰",
+      "enDesc": "Left-click to decorate your restaurant tables with table-mounted items.",
+      "zhDesc": "左键点击用桌面饰品装饰你的餐厅餐桌。"
+    },
+    {
+      "code": "m_lg_dn",
+      "enTitle": "Lighting",
+      "zhTitle": "照明灯具",
+      "enDesc": "Brighten up your restaurant with lighting fixtures.",
+      "zhDesc": "用各类照明灯具点亮你的餐厅。"
+    },
+    {
+      "code": "s_lw_dn",
+      "enTitle": "Wall-mounted Lighting",
+      "zhTitle": "壁挂灯具",
+      "enDesc": "Left-click to add wall-mounted lighting to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加壁挂灯具。"
+    },
+    {
+      "code": "s_lf_dn",
+      "enTitle": "Floor-mounted Lighting",
+      "zhTitle": "落地灯具",
+      "enDesc": "Left-click to add floor-mounted lighting to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加落地灯具。"
+    },
+    {
+      "code": "s_lt_dn",
+      "enTitle": "Table-mounted Lighting",
+      "zhTitle": "桌面灯具",
+      "enDesc": "Left-click to add table-mounted lighting to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加桌面灯具。"
+    },
+    {
+      "code": "m_oth_dn",
+      "enTitle": "Accessories",
+      "zhTitle": "配套设施",
+      "enDesc": "Left-click to add accessories to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加配套设施。"
+    },
+    {
+      "code": "s_rcp_dn",
+      "enTitle": "Reception Desks",
+      "zhTitle": "迎宾台",
+      "enDesc": "Left-click to add reception desks for your receptionists.",
+      "zhDesc": "左键点击为你的迎宾员添加迎宾台。"
+    },
+    {
+      "code": "s_pf_dn",
+      "enTitle": "Performance Stages",
+      "zhTitle": "演出舞台",
+      "enDesc": "Left-click to add performance stages for your performers.",
+      "zhDesc": "左键点击为你的表演者添加演出舞台。"
+    },
+    {
+      "code": "m_raw_dn",
+      "enTitle": "Rooms and Textures",
+      "zhTitle": "房间与材质",
+      "enDesc": "Left-click to rearrange, redistribute and redesign your restaurant's floor plan.",
+      "zhDesc": "左键点击重新规划、调整并设计你的餐厅平面布局。"
+    },
+    {
+      "code": "s_roo_dn",
+      "enTitle": "Add Rooms",
+      "zhTitle": "添加房间",
+      "enDesc": "Left-click to add a room to your restaurant.",
+      "zhDesc": "左键点击为你的餐厅添加房间。"
+    },
+    {
+      "code": "s_wal_dn",
+      "enTitle": "Change Wall Design",
+      "zhTitle": "更换墙面样式",
+      "enDesc": "Left-click to change your restaurant's wall design.",
+      "zhDesc": "左键点击更换你的餐厅墙面样式。"
+    },
+    {
+      "code": "s_flo_dn",
+      "enTitle": "Change Floor Pattern",
+      "zhTitle": "更换地板样式",
+      "enDesc": "Left-click to change your restaurant's floor pattern.",
+      "zhDesc": "左键点击更换你的餐厅地板样式。"
+    },
+    {
+      "code": "aitem_dn",
+      "enTitle": "Adjust Items",
+      "zhTitle": "调整物品",
+      "enDesc": "Left-click to move and rotate items.",
+      "zhDesc": "左键点击移动并旋转物品。"
+    },
+    {
+      "code": "ditem_dn",
+      "enTitle": "Delete Items",
+      "zhTitle": "删除物品",
+      "enDesc": "Left-click to delete an item from your restaurant.",
+      "zhDesc": "左键点击从你的餐厅中删除物品。"
+    },
+    {
+      "code": "aroom_dn",
+      "enTitle": "Adjust Rooms",
+      "zhTitle": "调整房间",
+      "enDesc": "Left-click to resize and move rooms.",
+      "zhDesc": "左键点击调整房间大小并移动房间位置。"
+    },
+    {
+      "code": "droom_dn",
+      "enTitle": "Delete Rooms",
+      "zhTitle": "删除房间",
+      "enDesc": "Left-click to delete a room from your restaurant.",
+      "zhDesc": "左键点击从你的餐厅中删除房间。"
+    },
+    {
+      "code": "okD",
+      "enTitle": "OK",
+      "zhTitle": "确定",
+      "enDesc": "Apply the setting changes and close the window.",
+      "zhDesc": "应用设置更改并关闭窗口。"
+    },
+    {
+      "code": "cancelD",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancel.",
+      "zhDesc": "取消操作。"
+    },
+    {
+      "code": "de_b_O",
+      "enTitle": "Auto-detect",
+      "zhTitle": "自动检测",
+      "enDesc": "Automaticallly set the video settings based on your system's configuration.",
+      "zhDesc": "根据你的电脑配置自动调整画面设置。"
+    },
+    {
+      "code": "app_b_O",
+      "enTitle": "Apply",
+      "zhTitle": "应用",
+      "enDesc": "Apply the setting changes now.",
+      "zhDesc": "立即应用设置更改。"
+    },
+    {
+      "code": "tabLOADd",
+      "enTitle": "LOAD GAME",
+      "zhTitle": "载入游戏",
+      "enDesc": "Load a previously saved game.",
+      "zhDesc": "载入之前保存的游戏存档。"
+    },
+    {
+      "code": "tabSAVEd",
+      "enTitle": "SAVE GAME",
+      "zhTitle": "保存游戏",
+      "enDesc": "Save the current game.",
+      "zhDesc": "保存当前游戏进度。"
+    },
+    {
+      "code": "tabVIDEd",
+      "enTitle": "IN-GAME OPTIONS",
+      "zhTitle": "游戏内选项",
+      "enDesc": "Change graphic, sound and interface settings.",
+      "zhDesc": "更改画面、音效和界面设置。"
+    },
+    {
+      "code": "deleteDN",
+      "enTitle": "Delete Saved Game",
+      "zhTitle": "删除存档",
+      "enDesc": "Left-click to delete the selected saved game.",
+      "zhDesc": "左键点击删除所选的游戏存档。"
+    },
+    {
+      "code": "GraphicD",
+      "enTitle": "Graphic Detail",
+      "zhTitle": "画面细节",
+      "enDesc": "Drag the slider to make changes to the graphic detail. There are three settings: low, medium, and high.",
+      "zhDesc": "拖动滑块调整画面细节，共有低、中、高三档设置。"
+    },
+    {
+      "code": "DrawDist",
+      "enTitle": "Draw Distance",
+      "zhTitle": "可视距离",
+      "enDesc": "Drag the slider to make changes to the draw distance. Lower settings will not draw far-away objects and improve game speed. Higher settings will draw far-away objects, but may slow down your computer.",
+      "zhDesc": "拖动滑块调整可视距离。较低设置不渲染远处物体，可提升运行速度；较高设置会显示远处物体，但可能会降低电脑运行流畅度。"
+    },
+    {
+      "code": "Brightne",
+      "enTitle": "Brightness",
+      "zhTitle": "亮度",
+      "enDesc": "Drag the slider to make changes to the brightness. Lower settings will produce a darker display, while higher settings will brighten the display.",
+      "zhDesc": "拖动滑块调整画面亮度。调低使画面变暗，调高使画面变亮。"
+    },
+    {
+      "code": "Filter",
+      "enTitle": "Filtering",
+      "zhTitle": "纹理过滤",
+      "enDesc": "You can choose from two settings: bilinear and trilinear filtering.",
+      "zhDesc": "可在双线性过滤与三线性过滤两种设置中选择。"
+    },
+    {
+      "code": "DynamicL",
+      "enTitle": "DYNAMIC LIGHTING",
+      "zhTitle": "动态光照",
+      "enDesc": "Turn dynamic lighting on or off.",
+      "zhDesc": "开启或关闭动态光照效果。"
+    },
+    {
+      "code": "Shadow",
+      "enTitle": "SHADOW",
+      "zhTitle": "阴影",
+      "enDesc": "Turn shadows on or off.",
+      "zhDesc": "开启或关闭阴影效果。"
+    },
+    {
+      "code": "SoundVol",
+      "enTitle": "Sound Effects Volume",
+      "zhTitle": "音效音量",
+      "enDesc": "Drag the slider to raise or lower the sound effects volume.",
+      "zhDesc": "拖动滑块调高或调低音效音量。"
+    },
+    {
+      "code": "MusicVol",
+      "enTitle": "Music Volume",
+      "zhTitle": "音乐音量",
+      "enDesc": "Drag the slider to raise or lower the music volume.",
+      "zhDesc": "拖动滑块调高或调低音乐音量。"
+    },
+    {
+      "code": "Eax",
+      "enTitle": "EAX",
+      "zhTitle": "EAX 音效",
+      "enDesc": "Turn EAX on or off.",
+      "zhDesc": "开启或关闭 EAX 环境音效。"
+    },
+    {
+      "code": "ScrollSp",
+      "enTitle": "Mouse Sensitivity",
+      "zhTitle": "鼠标灵敏度",
+      "enDesc": " Drag the slider to make changes to your mouse's sensitivity. Higher settings will make your mouse more responsive. Lower the settings if your mouse moves too fast for your liking.",
+      "zhDesc": "拖动滑块调整鼠标灵敏度。调高可让鼠标响应更迅速；若觉得鼠标移动过快，请调低此设置。"
+    },
+    {
+      "code": "ContextH",
+      "enTitle": "Context-Sensitive Help",
+      "zhTitle": "即时帮助提示",
+      "enDesc": "Determine the degree of in-game interface help messages you need. Brief help will only display the name of interface elements, while detailed help will provide a short description of its use. Leave it on off if you do not want any help.",
+      "zhDesc": "设置游戏内界面帮助提示的详细程度。“简略”仅显示界面元素名称，“详细”还会提供简短的功能说明；如不需要任何提示，请设为“关闭”。"
+    },
+    {
+      "code": "flycam",
+      "enTitle": "Camera Fly-Bys",
+      "zhTitle": "镜头平滑飞越",
+      "enDesc": "Turn on camera fly-bys if you want the camera to zoom between locations and restaurants. Turn camera fly-bys off if you want the camera to appear at locations and restaurants.",
+      "zhDesc": "开启后，镜头会在各地点与餐厅之间平滑飞行切换；关闭后，镜头将直接跳转至目标地点与餐厅。"
+    },
+    {
+      "code": "CompCol",
+      "enTitle": "Save Game",
+      "zhTitle": "公司颜色",
+      "enDesc": "Indicates your company color. This is the color used to identify your restaurants in the mini map.",
+      "zhDesc": "显示你的公司代表色，该颜色用于在小地图中标识你的餐厅。"
+    },
+    {
+      "code": "CampChap",
+      "enTitle": "Scenario Chapter",
+      "zhTitle": "关卡章节",
+      "enDesc": "Indicates the selected saved game's scenario chapter.",
+      "zhDesc": "显示所选存档对应的关卡章节。"
+    },
+    {
+      "code": "GameDate",
+      "enTitle": "Game Date",
+      "zhTitle": "游戏日期",
+      "enDesc": "Indicates the current game date of the selected saved game.",
+      "zhDesc": "显示所选存档中的当前游戏日期。"
+    },
+    {
+      "code": "SaveDate",
+      "enTitle": "Save Date",
+      "zhTitle": "保存日期",
+      "enDesc": "Indicates the date when the selected saved game was saved on.",
+      "zhDesc": "显示所选存档的实际保存日期。"
+    },
+    {
+      "code": "LoadFile",
+      "enTitle": "Load Game",
+      "zhTitle": "载入游戏",
+      "enDesc": "Left-click to select the saved game. Double-click to load the selected game.",
+      "zhDesc": "左键单击选中存档，双击载入所选游戏。"
+    },
+    {
+      "code": "SaveFile",
+      "enTitle": "Save Game",
+      "zhTitle": "保存游戏",
+      "enDesc": "Left-click to select the save game bar. Double-click to save the current game in the selected slot. Any previously saved game in the same slot will be deleted.",
+      "zhDesc": "左键单击选中存档栏位，双击即可将当前游戏保存至该栏位。同一栏位中原有的旧存档将被覆盖删除。"
+    },
+    {
+      "code": "ChefPane",
+      "enTitle": "CHEF PANEL",
+      "zhTitle": "厨师面板",
+      "enDesc": "Left-click to switch to the chef panel.",
+      "zhDesc": "左键点击切换至厨师面板。"
+    },
+    {
+      "code": "ChefPDis",
+      "enTitle": "CHEF PANEL",
+      "zhTitle": "厨师面板",
+      "enDesc": "This feature is disabled when there are no chefs in your restaurant.",
+      "zhDesc": "当你的餐厅没有厨师时，此功能不可用。"
+    },
+    {
+      "code": "WSPane",
+      "enTitle": "WAITSTAFF PANEL",
+      "zhTitle": "服务人员面板",
+      "enDesc": "Left-click to switch to the chef panel.",
+      "zhDesc": "左键点击切换至服务人员面板。"
+    },
+    {
+      "code": "WSPDis",
+      "enTitle": "WAITSTAFF PANEL",
+      "zhTitle": "服务人员面板",
+      "enDesc": "This feature is disabled when there are no waitstaffs in your restaurant.",
+      "zhDesc": "当你的餐厅没有服务人员时，此功能不可用。"
+    },
+    {
+      "code": "HireBut",
+      "enTitle": "HIRE STAFF",
+      "zhTitle": "雇佣员工",
+      "enDesc": "Left-click to hire staff.",
+      "zhDesc": "左键点击雇佣员工。"
+    },
+    {
+      "code": "HireDis",
+      "enTitle": "HIRE STAFF",
+      "zhTitle": "雇佣员工",
+      "enDesc": "Select a restaurant to enable staff-hiring.",
+      "zhDesc": "请先选择一家餐厅以启用员工雇佣功能。"
+    },
+    {
+      "code": "FireBut",
+      "enTitle": "FIRE STAFF",
+      "zhTitle": "解雇员工",
+      "enDesc": "Fire the selected staff.",
+      "zhDesc": "解雇所选员工。"
+    },
+    {
+      "code": "TranBut",
+      "enTitle": "TRANSFER STAFF",
+      "zhTitle": "调派员工",
+      "enDesc": "Transfer the selected staff to another restaurant.",
+      "zhDesc": "将所选员工调派至另一家餐厅。"
+    },
+    {
+      "code": "OAppBut",
+      "enTitle": "OFFER APPRENTICESHIP",
+      "zhTitle": "收为学徒",
+      "enDesc": "Offer apprenticeship to the selected chef. Apprentice chefs receive increases to all their skills each month that is otherwise unavailable when working as a standard chef.",
+      "zhDesc": "将所选厨师收为学徒。学徒厨师每个月的所有技能都会获得额外提升，这是普通厨师所无法享有的待遇。"
+    },
+    {
+      "code": "TAppBut",
+      "enTitle": "TERMINATE APPRENTICESHIP",
+      "zhTitle": "解除师徒关系",
+      "enDesc": "Terminate apprenticeship of the selected chef.",
+      "zhDesc": "解除与所选厨师的师徒关系。"
+    },
+    {
+      "code": "NextChef",
+      "enTitle": "NEXT STAFF",
+      "zhTitle": "下一位员工",
+      "enDesc": "Left-click to view the next staff on the list.",
+      "zhDesc": "左键点击查看列表中的下一位员工。"
+    },
+    {
+      "code": "BackChef",
+      "enTitle": "PREVIOUS STAFF",
+      "zhTitle": "上一位员工",
+      "enDesc": "Left-click to view the previous staff on the list.",
+      "zhDesc": "左键点击查看列表中的上一位员工。"
+    },
+    {
+      "code": "NextRest",
+      "enTitle": "NEXT RESTAURANT (Key: Space)",
+      "zhTitle": "下一家餐厅（快捷键：Space）",
+      "enDesc": "Left-click to view the next restaurant.",
+      "zhDesc": "左键点击查看下一家餐厅。"
+    },
+    {
+      "code": "BackRest",
+      "enTitle": "PREVIOUS RESTAURANT (Key: Shift + Space)",
+      "zhTitle": "上一家餐厅（快捷键：Shift + Space）",
+      "enDesc": "Left-click to view the previous restaurant.",
+      "zhDesc": "左键点击查看上一家餐厅。"
+    },
+    {
+      "code": "RaiseSal",
+      "enTitle": "RAISE SALARY",
+      "zhTitle": "提高薪资",
+      "enDesc": "Raise the selected staff member's salary.",
+      "zhDesc": "提高所选员工的薪资。"
+    },
+    {
+      "code": "LowerSal",
+      "enTitle": "LOWER SALARY",
+      "zhTitle": "降低薪资",
+      "enDesc": "Lower the selected staff member's salary.",
+      "zhDesc": "降低所选员工的薪资。"
+    },
+    {
+      "code": "AppShow",
+      "enTitle": "APPETIZER LIST",
+      "zhTitle": "开胃菜列表",
+      "enDesc": "Expand the appetizer list.",
+      "zhDesc": "展开开胃菜列表。"
+    },
+    {
+      "code": "SoupShow",
+      "enTitle": "SOUP LIST",
+      "zhTitle": "汤品列表",
+      "enDesc": "Expand the soup list.",
+      "zhDesc": "展开汤品列表。"
+    },
+    {
+      "code": "MainShow",
+      "enTitle": "MAIN COURSE LIST",
+      "zhTitle": "主菜列表",
+      "enDesc": "Expand the main course list.",
+      "zhDesc": "展开主菜列表。"
+    },
+    {
+      "code": "DessShow",
+      "enTitle": "DESSERT LIST",
+      "zhTitle": "甜点列表",
+      "enDesc": "Expand the dessert list.",
+      "zhDesc": "展开甜点列表。"
+    },
+    {
+      "code": "BreShow",
+      "enTitle": "BREAKFAST LIST",
+      "zhTitle": "早餐列表",
+      "enDesc": "Expand the breakfast list.",
+      "zhDesc": "展开早餐列表。"
+    },
+    {
+      "code": "Switch",
+      "enTitle": "SWITCH TO LIST MODE",
+      "zhTitle": "切换至列表模式",
+      "enDesc": "Left-click to view a list of staff members under your employment.",
+      "zhDesc": "左键点击以列表形式查看你雇佣的所有员工。"
+    },
+    {
+      "code": "SwiDis",
+      "enTitle": "SWITCH TO LIST MODE",
+      "zhTitle": "切换至列表模式",
+      "enDesc": "This function is not available when in list mode. ",
+      "zhDesc": "当前已处于列表模式，此功能不可用。"
+    },
+    {
+      "code": "Invent",
+      "enTitle": "INVENTORY LIST",
+      "zhTitle": "物品栏",
+      "enDesc": "Displays the selected chef's inventory. Left-click to view the chef's status.",
+      "zhDesc": "显示所选厨师的物品栏。左键点击查看厨师状态。"
+    },
+    {
+      "code": "Status",
+      "enTitle": "STATUS LIST",
+      "zhTitle": "状态列表",
+      "enDesc": "Displays the selected chef's status. Left-click to view the chef's skills.",
+      "zhDesc": "显示所选厨师的状态。左键点击查看厨师技能。"
+    },
+    {
+      "code": "Skill",
+      "enTitle": "SKILL",
+      "zhTitle": "技能",
+      "enDesc": "Displays the selected chef's recipe and cuisine skills. Left-click to view the chef's inventory list.",
+      "zhDesc": "显示所选厨师的菜谱与菜系技能。左键点击查看厨师物品栏。"
+    },
+    {
+      "code": "Repu",
+      "enTitle": "REPUTATION",
+      "zhTitle": "声誉",
+      "enDesc": "Indicates the staff member's reputation.",
+      "zhDesc": "显示该员工的声誉。"
+    },
+    {
+      "code": "Morale",
+      "enTitle": "MORALE",
+      "zhTitle": "士气",
+      "enDesc": "Indicates the staff member's morale.",
+      "zhDesc": "显示该员工的士气。"
+    },
+    {
+      "code": "Skills",
+      "enTitle": "SKILL",
+      "zhTitle": "技能",
+      "enDesc": "Indicates the staff member's skills.",
+      "zhDesc": "显示该员工的技能水平。"
+    },
+    {
+      "code": "CloseCh",
+      "enTitle": "EXIT",
+      "zhTitle": "退出",
+      "enDesc": "Close the staff panel.",
+      "zhDesc": "关闭员工面板。"
+    },
+    {
+      "code": "assignD",
+      "enTitle": "Assign Chef",
+      "zhTitle": "指派厨师",
+      "enDesc": "Assign a chef to prepare this food course.",
+      "zhDesc": "指派一名厨师负责烹制这道菜品。"
+    },
+    {
+      "code": "chefasds",
+      "enTitle": "Assign Chef",
+      "zhTitle": "指派厨师",
+      "enDesc": "You must first select a food course in the menu!",
+      "zhDesc": "你必须先在菜单中选择一道菜品！"
+    },
+    {
+      "code": "TitleON",
+      "enTitle": "Title Font",
+      "zhTitle": "标题字体",
+      "enDesc": "Change your menu's title font.",
+      "zhDesc": "更改菜单的标题字体。"
+    },
+    {
+      "code": "TextON",
+      "enTitle": "Text Font",
+      "zhTitle": "正文字体",
+      "enDesc": "Change your menu's text font.",
+      "zhDesc": "更改菜单的正文字体。"
+    },
+    {
+      "code": "BackON",
+      "enTitle": "Background",
+      "zhTitle": "菜单背景",
+      "enDesc": "Change your menu's background image.",
+      "zhDesc": "更改菜单的背景图案。"
+    },
+    {
+      "code": "FdViewDe",
+      "enTitle": "View Details",
+      "zhTitle": "查看详情",
+      "enDesc": "View the details of the selected recipe.",
+      "zhDesc": "查看所选菜谱的详细信息。"
+    },
+    {
+      "code": "FdViDeDS",
+      "enTitle": "View Details",
+      "zhTitle": "查看详情",
+      "enDesc": "You must first select a food course in the menu!",
+      "zhDesc": "你必须先在菜单中选择一道菜品！"
+    },
+    {
+      "code": "berbton",
+      "enTitle": "Add Beverage",
+      "zhTitle": "添加饮品",
+      "enDesc": "Add beverages to the food menu.",
+      "zhDesc": "将饮品添加到菜单中。"
+    },
+    {
+      "code": "FdAddRec",
+      "enTitle": "Add Recipe",
+      "zhTitle": "添加菜谱",
+      "enDesc": "Add a recipe to the food menu.",
+      "zhDesc": "将菜谱添加到菜单中。"
+    },
+    {
+      "code": "FdDelRec",
+      "enTitle": "Delete Recipe",
+      "zhTitle": "删除菜谱",
+      "enDesc": "Delete a recipe from the food menu.",
+      "zhDesc": "从菜单中删除菜谱。"
+    },
+    {
+      "code": "FdDelRDS",
+      "enTitle": "Delete Recipe",
+      "zhTitle": "删除菜谱",
+      "enDesc": "You must first select a food course in the menu!",
+      "zhDesc": "你必须先在菜单中选择一道菜品！"
+    },
+    {
+      "code": "CopyFdMe",
+      "enTitle": "Copy Food Menu",
+      "zhTitle": "复制菜单",
+      "enDesc": "Copy this food menu to another restaurant.",
+      "zhDesc": "将此菜单复制到另一家餐厅。"
+    },
+    {
+      "code": "FdNextPg",
+      "enTitle": "Next Page",
+      "zhTitle": "下一页",
+      "enDesc": "Turn to the next page of the food menu.",
+      "zhDesc": "翻到菜单的下一页。"
+    },
+    {
+      "code": "FdPrevPg",
+      "enTitle": "Previous Page",
+      "zhTitle": "上一页",
+      "enDesc": "Turn to the previous page of the food menu.",
+      "zhDesc": "翻到菜单的上一页。"
+    },
+    {
+      "code": "FdSelVie",
+      "enTitle": "View Details",
+      "zhTitle": "查看详情",
+      "enDesc": "Preview the food menu of the selected restaurant.",
+      "zhDesc": "预览所选餐厅的菜单。"
+    },
+    {
+      "code": "FdSelVDS",
+      "enTitle": "View Details",
+      "zhTitle": "查看详情",
+      "enDesc": "You must first select a restaurant!",
+      "zhDesc": "你必须先选择一家餐厅！"
+    },
+    {
+      "code": "FdSelCop",
+      "enTitle": "Import Food Menu",
+      "zhTitle": "导入菜单",
+      "enDesc": "Import the selected restaurant's food menu.",
+      "zhDesc": "导入所选餐厅的菜单。"
+    },
+    {
+      "code": "FdSelCDS",
+      "enTitle": "Import Food Menu",
+      "zhTitle": "导入菜单",
+      "enDesc": "You must first select a restaurant!",
+      "zhDesc": "你必须先选择一家餐厅！"
+    },
+    {
+      "code": "FdSelNav",
+      "enTitle": "Navigate",
+      "zhTitle": "界面导航",
+      "enDesc": "Navigate through this interface.",
+      "zhDesc": "在此界面中导航浏览。"
+    },
+    {
+      "code": "FdExit",
+      "enTitle": "Exit",
+      "zhTitle": "退出",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "DupliON",
+      "enTitle": "Duplicate Recipe",
+      "zhTitle": "复制菜谱",
+      "enDesc": "Create a copy of the selected recipe.",
+      "zhDesc": "为所选菜谱创建一个副本。"
+    },
+    {
+      "code": "DeleteON",
+      "enTitle": "Delete Recipe",
+      "zhTitle": "删除菜谱",
+      "enDesc": "Delete the selected recipe.",
+      "zhDesc": "删除所选菜谱。"
+    },
+    {
+      "code": "TofoodON",
+      "enTitle": "Add to Food Menu",
+      "zhTitle": "加入菜单",
+      "enDesc": "Import the selected recipe into the Food Menu.",
+      "zhDesc": "将所选菜谱导入菜单中。"
+    },
+    {
+      "code": "TofoodDS",
+      "enTitle": "Add to Food Menu",
+      "zhTitle": "加入菜单",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或身处餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "FoodMeDn",
+      "enTitle": "View Food Menu",
+      "zhTitle": "查看菜单",
+      "enDesc": "View the current restaurant's food menu.",
+      "zhDesc": "查看当前餐厅的菜单。"
+    },
+    {
+      "code": "FoodMeDS",
+      "enTitle": "View Food Menu",
+      "zhTitle": "查看菜单",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或身处餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "ExitON",
+      "enTitle": "Exit",
+      "zhTitle": "退出",
+      "enDesc": "Exit the recipe interface.",
+      "zhDesc": "退出菜谱界面。"
+    },
+    {
+      "code": "NextReci",
+      "enTitle": "Next Recipe",
+      "zhTitle": "下一道菜谱",
+      "enDesc": "View the details of the next recipe.",
+      "zhDesc": "查看下一道菜谱的详细信息。"
+    },
+    {
+      "code": "PrevReci",
+      "enTitle": "Previous Recipe",
+      "zhTitle": "上一道菜谱",
+      "enDesc": "View the details of the previous recipe.",
+      "zhDesc": "查看上一道菜谱的详细信息。"
+    },
+    {
+      "code": "NextCate",
+      "enTitle": "Next Category",
+      "zhTitle": "下一个分类",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "PrevCate",
+      "enTitle": "Last Category",
+      "zhTitle": "上一个分类",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "ReciInPr",
+      "enTitle": "Increase Price",
+      "zhTitle": "提高售价",
+      "enDesc": "Increase the selling price of the selected recipe.",
+      "zhDesc": "提高所选菜谱的售价。"
+    },
+    {
+      "code": "ReciDePr",
+      "enTitle": "Decrease Price",
+      "zhTitle": "降低售价",
+      "enDesc": "Decrease the selling price of the selected recipe.",
+      "zhDesc": "降低所选菜谱的售价。"
+    },
+    {
+      "code": "ReciCate",
+      "enTitle": "Category",
+      "zhTitle": "分类",
+      "enDesc": "Select another category.",
+      "zhDesc": "选择其他分类。"
+    },
+    {
+      "code": "breakfDN",
+      "enTitle": "Breakfast",
+      "zhTitle": "早餐",
+      "enDesc": "View the breakfast recipes currently available.",
+      "zhDesc": "查看当前可用的早餐菜谱。"
+    },
+    {
+      "code": "AppetiON",
+      "enTitle": "Appetizer",
+      "zhTitle": "开胃菜",
+      "enDesc": "View the appetizer recipes currently available.",
+      "zhDesc": "查看当前可用的开胃菜菜谱。"
+    },
+    {
+      "code": "DesserON",
+      "enTitle": "Dessert",
+      "zhTitle": "甜点",
+      "enDesc": "View the dessert recipes currently available.",
+      "zhDesc": "查看当前可用的甜点菜谱。"
+    },
+    {
+      "code": "MainCoON",
+      "enTitle": "Main Course",
+      "zhTitle": "主菜",
+      "enDesc": "View the main course recipes currently available.",
+      "zhDesc": "查看当前可用的主菜菜谱。"
+    },
+    {
+      "code": "SoupON",
+      "enTitle": "Soup",
+      "zhTitle": "汤品",
+      "enDesc": "View the soup recipes currently available.",
+      "zhDesc": "查看当前可用的汤品菜谱。"
+    },
+    {
+      "code": "HotCofDN",
+      "enTitle": "Hot Coffee",
+      "zhTitle": "热咖啡",
+      "enDesc": "View the hot coffee currently available.",
+      "zhDesc": "查看当前可用的热咖啡。"
+    },
+    {
+      "code": "IceCofDN",
+      "enTitle": "Iced Coffee",
+      "zhTitle": "冰咖啡",
+      "enDesc": "View the iced coffee currently available.",
+      "zhDesc": "查看当前可用的冰咖啡。"
+    },
+    {
+      "code": "TeaDN",
+      "enTitle": "Tea",
+      "zhTitle": "茶饮",
+      "enDesc": "View the tea currently available.",
+      "zhDesc": "查看当前可用的茶饮。"
+    },
+    {
+      "code": "OthDkDN",
+      "enTitle": "Other Drinks",
+      "zhTitle": "其他饮品",
+      "enDesc": "View other drinks currently available.",
+      "zhDesc": "查看当前可用的其他饮品。"
+    },
+    {
+      "code": "FoodDN",
+      "enTitle": "Food",
+      "zhTitle": "餐点",
+      "enDesc": "View the food recipes currently available.",
+      "zhDesc": "查看当前可用的餐点菜谱。"
+    },
+    {
+      "code": "CakeDN",
+      "enTitle": "Cakes, Pies & Tarts",
+      "zhTitle": "蛋糕派塔",
+      "enDesc": "View the cakes, pies and tarts recipes currently available.",
+      "zhDesc": "查看当前可用的蛋糕、派与塔类菜谱。"
+    },
+    {
+      "code": "PastryDN",
+      "enTitle": "Cookies & Pastries",
+      "zhTitle": "曲奇糕点",
+      "enDesc": "View the cookies and pastries recipes currently available.",
+      "zhDesc": "查看当前可用的曲奇与糕点菜谱。"
+    },
+    {
+      "code": "SorbetDN",
+      "enTitle": "Ice Cream & Sorbets",
+      "zhTitle": "冰淇淋与雪葩",
+      "enDesc": "View the ice cream and sorbets recipes currently available.",
+      "zhDesc": "查看当前可用的冰淇淋与雪葩菜谱。"
+    },
+    {
+      "code": "PubGelDN",
+      "enTitle": "Puddings & Gelatin Dessert",
+      "zhTitle": "布丁与果冻",
+      "enDesc": "View the puddings and gelatin dessert currently available.",
+      "zhDesc": "查看当前可用的布丁与果冻甜品。"
+    },
+    {
+      "code": "BeverDN",
+      "enTitle": "Beverages",
+      "zhTitle": "饮品",
+      "enDesc": "View the beverages currently available.",
+      "zhDesc": "查看当前可用的饮品。"
+    },
+    {
+      "code": "BChef",
+      "enTitle": "STAFF PANEL (Key: F6)",
+      "zhTitle": "员工面板（快捷键：F6）",
+      "enDesc": "Left-click to open the staff panel interface.",
+      "zhDesc": "左键点击打开员工面板界面。"
+    },
+    {
+      "code": "BChefD",
+      "enTitle": "STAFF PANEL",
+      "zhTitle": "员工面板",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或身处餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "BReport",
+      "enTitle": "INFORMATION CENTER (Key: F2)",
+      "zhTitle": "信息中心（快捷键：F2）",
+      "enDesc": "Left-click to open the information center interface.",
+      "zhDesc": "左键点击打开信息中心界面。"
+    },
+    {
+      "code": "BMenu",
+      "enTitle": "FOOD MENU (Key: F4)",
+      "zhTitle": "菜单（快捷键：F4）",
+      "enDesc": "Left-click to open the food menu interface.",
+      "zhDesc": "左键点击打开菜单界面。"
+    },
+    {
+      "code": "BMenuD",
+      "enTitle": "FOOD MENU",
+      "zhTitle": "菜单",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或身处餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "BRecipe",
+      "enTitle": "RECIPE MENU (Key: F3)",
+      "zhTitle": "菜谱（快捷键：F3）",
+      "enDesc": "Open the recipe menu.",
+      "zhDesc": "打开菜谱界面。"
+    },
+    {
+      "code": "BRecipeD",
+      "enTitle": "RECIPE MENU",
+      "zhTitle": "菜谱",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或身处餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "BRest",
+      "enTitle": "RESTAURANT LIST (Key: F5)",
+      "zhTitle": "餐厅列表（快捷键：F5）",
+      "enDesc": "Open the restaurant panel.",
+      "zhDesc": "打开餐厅面板。"
+    },
+    {
+      "code": "BCust",
+      "enTitle": "CUSTOMER PANEL (Key: F7)",
+      "zhTitle": "顾客面板（快捷键：F7）",
+      "enDesc": "Left-click to open the customer panel interface.",
+      "zhDesc": "左键点击打开顾客面板界面。"
+    },
+    {
+      "code": "BCustD",
+      "enTitle": "CUSTOMER PANEL",
+      "zhTitle": "顾客面板",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或身处餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "BPlay",
+      "enTitle": "PAUSE GAME (Key: 0 or P)",
+      "zhTitle": "暂停游戏（快捷键：0 或 P）",
+      "enDesc": "Left-click to pause the game.",
+      "zhDesc": "左键点击暂停游戏。"
+    },
+    {
+      "code": "BStop",
+      "enTitle": "RESUME GAME (Key: 0 or P)",
+      "zhTitle": "继续游戏（快捷键：0 或 P）",
+      "enDesc": "Left-click to continue the game.",
+      "zhDesc": "左键点击继续游戏。"
+    },
+    {
+      "code": "BSp1",
+      "enTitle": "SPEED 1 (Key: 1)",
+      "zhTitle": "速度 1（快捷键：1）",
+      "enDesc": "Left-click to set the game speed to 1.",
+      "zhDesc": "左键点击将游戏速度设为 1。"
+    },
+    {
+      "code": "BSp2",
+      "enTitle": "SPEED 2 (Key: 2)",
+      "zhTitle": "速度 2（快捷键：2）",
+      "enDesc": "Left-click to set the game speed to 2.",
+      "zhDesc": "左键点击将游戏速度设为 2。"
+    },
+    {
+      "code": "BSp3",
+      "enTitle": "SPEED 3 (Key: 3)",
+      "zhTitle": "速度 3（快捷键：3）",
+      "enDesc": "Left-click to set the game speed to 3.",
+      "zhDesc": "左键点击将游戏速度设为 3。"
+    },
+    {
+      "code": "BSp4",
+      "enTitle": "SPEED 4 (Key: 4)",
+      "zhTitle": "速度 4（快捷键：4）",
+      "enDesc": "Left-click to set the game speed to 4.",
+      "zhDesc": "左键点击将游戏速度设为 4。"
+    },
+    {
+      "code": "BInter",
+      "enTitle": "INTERIOR PANEL",
+      "zhTitle": "室内面板",
+      "enDesc": "Left-click to open the interior panel interface.",
+      "zhDesc": "左键点击打开室内面板界面。"
+    },
+    {
+      "code": "BFup",
+      "enTitle": "GO UPSTAIRS (Key: PAGE UP)",
+      "zhTitle": "前往楼上（快捷键：Page Up）",
+      "enDesc": "Left-click to go upstairs.",
+      "zhDesc": "左键点击前往楼上。"
+    },
+    {
+      "code": "BFdown",
+      "enTitle": "GO DOWNSTAIRS (Key: PAGE DOWN)",
+      "zhTitle": "前往楼下（快捷键：Page Down）",
+      "enDesc": "Left-click to go downstairs",
+      "zhDesc": "左键点击前往楼下。"
+    },
+    {
+      "code": "BMap",
+      "enTitle": "MINI MAP (Key: M)",
+      "zhTitle": "小地图（快捷键：M）",
+      "enDesc": "Left-click to view the mini map.",
+      "zhDesc": "左键点击查看小地图。"
+    },
+    {
+      "code": "BOption",
+      "enTitle": "GAME OPTIONS (Key: ESC)",
+      "zhTitle": "游戏选项（快捷键：Esc）",
+      "enDesc": "Open the game options menu.",
+      "zhDesc": "打开游戏选项菜单。"
+    },
+    {
+      "code": "BAdvent",
+      "enTitle": "ADVENTURE MODE (Key: B)",
+      "zhTitle": "冒险模式（快捷键：B）",
+      "enDesc": "Left-click to open the adventure mode interface.",
+      "zhDesc": "左键点击打开冒险模式界面。"
+    },
+    {
+      "code": "BAdvD",
+      "enTitle": "ADVENTURE MODE",
+      "zhTitle": "冒险模式",
+      "enDesc": "This function is only available in the RPG game.",
+      "zhDesc": "此功能仅在 RPG 剧情模式下可用。"
+    },
+    {
+      "code": "BPanic",
+      "enTitle": "PANIC",
+      "zhTitle": "紧急按钮",
+      "enDesc": "This function is not available.",
+      "zhDesc": "此功能暂不可用。"
+    },
+    {
+      "code": "BMessage",
+      "enTitle": "MESSAGE (Key: ENTER)",
+      "zhTitle": "消息（快捷键：Enter）",
+      "enDesc": "Left-click to read through your messages.",
+      "zhDesc": "左键点击阅读你的消息。"
+    },
+    {
+      "code": "BNoMess",
+      "enTitle": "MESSAGE",
+      "zhTitle": "消息",
+      "enDesc": "There are no new messages.",
+      "zhDesc": "目前没有新消息。"
+    },
+    {
+      "code": "BDisMess",
+      "enTitle": "MESSAGE",
+      "zhTitle": "消息",
+      "enDesc": "This feature is only available when a restaurant is selected.",
+      "zhDesc": "仅在选中餐厅时，此功能才可用。"
+    },
+    {
+      "code": "BOpen",
+      "enTitle": "Open Restaurant",
+      "zhTitle": "餐厅开业",
+      "enDesc": "Left-click to open this restaurant to the public!",
+      "zhDesc": "左键点击让这家餐厅正式对外开业！"
+    },
+    {
+      "code": "BClose",
+      "enTitle": "Close Restaurant",
+      "zhTitle": "关闭餐厅",
+      "enDesc": "Left-click to close down this restaurant.",
+      "zhDesc": "左键点击关闭这家餐厅。"
+    },
+    {
+      "code": "BReo",
+      "enTitle": "Reopen Restaurant",
+      "zhTitle": "重新开业",
+      "enDesc": "Left-click to reopen this restaurant.",
+      "zhDesc": "左键点击让这家餐厅重新开业。"
+    },
+    {
+      "code": "BOpenD",
+      "enTitle": "Open Restaurant",
+      "zhTitle": "餐厅开业",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或身处餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "PopUpOk",
+      "enTitle": "OK",
+      "zhTitle": "确定",
+      "enDesc": "Confirm changes or selections made.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "PopUpCan",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancel changes or selections made.",
+      "zhDesc": "取消所做的更改或选择。"
+    },
+    {
+      "code": "VCust",
+      "enTitle": "View Customer Details",
+      "zhTitle": "查看顾客详情",
+      "enDesc": "Left-click to view this customer's details.",
+      "zhDesc": "左键点击查看该顾客的详细信息。"
+    },
+    {
+      "code": "Profile",
+      "enTitle": "Customer Profile",
+      "zhTitle": "顾客档案",
+      "enDesc": "Left-click to view this customer's profile. ",
+      "zhDesc": "左键点击查看该顾客的个人档案。"
+    },
+    {
+      "code": "Order",
+      "enTitle": "Ordered Food",
+      "zhTitle": "已点菜品",
+      "enDesc": "Left-click to view what this customer has ordered in your restaurant. ",
+      "zhDesc": "左键点击查看该顾客在你餐厅中点的菜品。"
+    },
+    {
+      "code": "Complain",
+      "enTitle": "Customer Complaints",
+      "zhTitle": "顾客投诉",
+      "enDesc": "Left-click to view a list of complaints that this customer has about your restaurant. ",
+      "zhDesc": "左键点击查看该顾客对你餐厅的投诉列表。"
+    },
+    {
+      "code": "CloseCu",
+      "enTitle": "EXIT",
+      "zhTitle": "退出",
+      "enDesc": "Close the customer panel.",
+      "zhDesc": "关闭顾客面板。"
+    },
+    {
+      "code": "SwitList",
+      "enTitle": "Customer List",
+      "zhTitle": "顾客列表",
+      "enDesc": "Left-click to view a list of customers currently in your restaurant.",
+      "zhDesc": "左键点击查看当前在店内的顾客列表。"
+    },
+    {
+      "code": "SwitLisD",
+      "enTitle": "Customer List",
+      "zhTitle": "顾客列表",
+      "enDesc": "This function is not available when in list mode. ",
+      "zhDesc": "当前已处于列表模式，此功能不可用。"
+    },
+    {
+      "code": "SatIcon",
+      "enTitle": "Customer Satisfaction",
+      "zhTitle": "顾客满意度",
+      "enDesc": "Indicates the customer's degree of satisfaction.",
+      "zhDesc": "显示顾客的满意程度。"
+    },
+    {
+      "code": "TimeIcon",
+      "enTitle": "Waiting Time",
+      "zhTitle": "等餐时间",
+      "enDesc": "Indicates the amount of time customers have been waiting for their meals to arrive.",
+      "zhDesc": "显示顾客等待上菜的时间。"
+    },
+    {
+      "code": "BillIcon",
+      "enTitle": "Bill Amount ",
+      "zhTitle": "账单金额",
+      "enDesc": "Indicates the customer's total bill.",
+      "zhDesc": "显示该顾客的消费总额。"
+    },
+    {
+      "code": "ComIcon",
+      "enTitle": "Complaints",
+      "zhTitle": "投诉",
+      "enDesc": "Indicates the number of complaints a customer has with your restaurant.",
+      "zhDesc": "显示顾客对你餐厅的投诉次数。"
+    },
+    {
+      "code": "Profit",
+      "enTitle": "LAST MONTH PROFIT",
+      "zhTitle": "上月利润",
+      "enDesc": "It shows your company's total profit in the last month. Left-click to view the Income Statement report.",
+      "zhDesc": "显示你公司上个月的总利润。左键点击查看损益表报表。"
+    },
+    {
+      "code": "Revenue",
+      "enTitle": "YOUR CASH",
+      "zhTitle": "当前现金",
+      "enDesc": "It shows how much cash you have.",
+      "zhDesc": "显示你目前拥有的现金数额。"
+    },
+    {
+      "code": "Leave",
+      "enTitle": "LEAVE RESTAURANT",
+      "zhTitle": "离开餐厅",
+      "enDesc": "Left-click to leave the restaurant and go back to the exterior view.",
+      "zhDesc": "左键点击离开餐厅，返回室外视角。"
+    },
+    {
+      "code": "LeaveDis",
+      "enTitle": "LEAVE RESTAURANT",
+      "zhTitle": "离开餐厅",
+      "enDesc": "This feature is disabled in exterior view.",
+      "zhDesc": "在室外视角下此功能不可用。"
+    },
+    {
+      "code": "CitySel",
+      "enTitle": "CITY SELECTOR",
+      "zhTitle": "切换城市",
+      "enDesc": "Click on the arrows to switch between cities.",
+      "zhDesc": "点击箭头在不同城市之间切换。"
+    },
+    {
+      "code": "NextCity",
+      "enTitle": "NEXT CITY",
+      "zhTitle": "下一个城市",
+      "enDesc": "Left-click to go to the next city.",
+      "zhDesc": "左键点击前往下一个城市。"
+    },
+    {
+      "code": "LastCity",
+      "enTitle": "PREVIOUS CITY",
+      "zhTitle": "上一个城市",
+      "enDesc": "Left-click to go to the previous city.",
+      "zhDesc": "左键点击前往上一个城市。"
+    },
+    {
+      "code": "StarRate",
+      "enTitle": "OVERALL RATING",
+      "zhTitle": "综合评分",
+      "enDesc": "Indicates this restaurant's overall rating. A five-star rating is the highest. Left-click on the stars to view this restaurant's ratings.",
+      "zhDesc": "显示这家餐厅的综合评分，最高为五星。左键点击星级可查看餐厅的详细评分报告。"
+    },
+    {
+      "code": "StarRatN",
+      "enTitle": "OVERALL RATING",
+      "zhTitle": "综合评分",
+      "enDesc": "Indicates this restaurant's overall rating. A five-star rating is the highest.",
+      "zhDesc": "显示这家餐厅的综合评分，最高为五星。"
+    },
+    {
+      "code": "BeveCost",
+      "enTitle": "Beverage Cost",
+      "zhTitle": "饮品成本",
+      "enDesc": "This column shows the beverage acquisition cost.",
+      "zhDesc": "此列显示饮品的采购成本。"
+    },
+    {
+      "code": "BevePric",
+      "enTitle": "Beverage Price",
+      "zhTitle": "饮品售价",
+      "enDesc": "This column shows the beverage's default selling price.",
+      "zhDesc": "此列显示饮品的默认售价。"
+    },
+    {
+      "code": "BeveConf",
+      "enTitle": "Add Beverage",
+      "zhTitle": "添加饮品",
+      "enDesc": "Add the selected beverages to your restaurant's food menu.",
+      "zhDesc": "将所选饮品添加到你餐厅的菜单中。"
+    },
+    {
+      "code": "CloseBev",
+      "enTitle": "Exit",
+      "zhTitle": "退出",
+      "enDesc": "Close the beverage panel.",
+      "zhDesc": "关闭饮品面板。"
+    },
+    {
+      "code": "OwnShow",
+      "enTitle": "Ownership",
+      "zhTitle": "餐厅归属",
+      "enDesc": "Left-click to view the restaurant ownership in this city.",
+      "zhDesc": "左键点击查看本市各餐厅的归属情况。"
+    },
+    {
+      "code": "ProShow",
+      "enTitle": "Profit",
+      "zhTitle": "利润",
+      "enDesc": "Left-click to view restaurant profits in this city.",
+      "zhDesc": "左键点击查看本市各餐厅的利润情况。"
+    },
+    {
+      "code": "ValShow",
+      "enTitle": "Land value",
+      "zhTitle": "地价",
+      "enDesc": "Left-click to view the land value rates in this city.",
+      "zhDesc": "左键点击查看本市各地段的地价水平。"
+    },
+    {
+      "code": "AllShow",
+      "enTitle": "Show All Restaurants",
+      "zhTitle": "显示所有餐厅",
+      "enDesc": "Left-click to view all the restaurants operating in this city.",
+      "zhDesc": "左键点击查看本市正在营业的所有餐厅。"
+    },
+    {
+      "code": "MyShow",
+      "enTitle": "Show My Restaurants",
+      "zhTitle": "显示我的餐厅",
+      "enDesc": "Left-click to view all the restaurants you own that are operating in this city.",
+      "zhDesc": "左键点击查看你名下在本市营业的所有餐厅。"
+    },
+    {
+      "code": "ComShow",
+      "enTitle": "Show Competitors' Restaurants",
+      "zhTitle": "显示竞争对手餐厅",
+      "enDesc": "Left-click to view all the restaurants your competitors own that are operating in this city.",
+      "zhDesc": "左键点击查看竞争对手在本市营业的所有餐厅。"
+    },
+    {
+      "code": "CloseMap",
+      "enTitle": "Exit",
+      "zhTitle": "退出",
+      "enDesc": "Close the mini map.",
+      "zhDesc": "关闭小地图。"
+    },
+    {
+      "code": "ChefAsOK",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Confirm changes or selections made.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "ChefAsCL",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancels changes or selections made.",
+      "zhDesc": "取消所做的更改或选择。"
+    },
+    {
+      "code": "ChefAsCN",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Close the chef assignment interface.",
+      "zhDesc": "关闭厨师指派界面。"
+    },
+    {
+      "code": "ChefAsPR",
+      "enTitle": "Previous Chef",
+      "zhTitle": "上一位厨师",
+      "enDesc": "Left-click to view the previous chef on the list.",
+      "zhDesc": "左键点击查看列表中的上一位厨师。"
+    },
+    {
+      "code": "ChefAsNE",
+      "enTitle": "Next Chef",
+      "zhTitle": "下一位厨师",
+      "enDesc": "Left-click to view the next chef on the list.",
+      "zhDesc": "左键点击查看列表中的下一位厨师。"
+    },
+    {
+      "code": "ChefAsCR",
+      "enTitle": "Assign Chef",
+      "zhTitle": "指派厨师",
+      "enDesc": "Left-click to assign this chef to prepare the selected recipe.",
+      "zhDesc": "左键点击指派这位厨师烹制所选菜谱。"
+    },
+    {
+      "code": "ChefAsIR",
+      "enTitle": "Uncheck All Ingredients",
+      "zhTitle": "取消全选食材",
+      "enDesc": "Left-click to uncheck all ingredients for the preparation of this recipe.",
+      "zhDesc": "左键点击取消勾选烹制此菜谱所用的全部食材。"
+    },
+    {
+      "code": "SUPPREST",
+      "enTitle": "Reset Purchases",
+      "zhTitle": "重置采购",
+      "enDesc": "Left-click to reset all special supplier purchases.",
+      "zhDesc": "左键点击重置所有特约供应商的采购设置。"
+    },
+    {
+      "code": "SUPPCLOS",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Close the supplier panel.",
+      "zhDesc": "关闭供应商面板。"
+    },
+    {
+      "code": "SUPPREMO",
+      "enTitle": "Remove",
+      "zhTitle": "移除",
+      "enDesc": "Remove the selected supplier from the list.",
+      "zhDesc": "将所选供应商从列表中移除。"
+    },
+    {
+      "code": "CloseRes",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Close the restaurant panel.",
+      "zhDesc": "关闭餐厅面板。"
+    },
+    {
+      "code": "ResProOn",
+      "enTitle": "Profit Display Toggle",
+      "zhTitle": "利润显示开关",
+      "enDesc": "Left-click to toggle between displaying and hiding your restaurant's profits. The button is currently on.",
+      "zhDesc": "左键点击切换显示或隐藏餐厅利润。当前为开启状态。"
+    },
+    {
+      "code": "ResProOf",
+      "enTitle": "Profit Display Toggle",
+      "zhTitle": "利润显示开关",
+      "enDesc": "Left-click to toggle between displaying and hiding your restaurant's profits. The button is currently off.",
+      "zhDesc": "左键点击切换显示或隐藏餐厅利润。当前为关闭状态。"
+    },
+    {
+      "code": "ResRevOn",
+      "enTitle": "Revenue Display Toggle",
+      "zhTitle": "营收显示开关",
+      "enDesc": "Left-click to toggle between displaying and hiding your restaurant's revenues. The button is currently on.",
+      "zhDesc": "左键点击切换显示或隐藏餐厅营收。当前为开启状态。"
+    },
+    {
+      "code": "ResRevOf",
+      "enTitle": "Revenue Display Toggle",
+      "zhTitle": "营收显示开关",
+      "enDesc": "Left-click to toggle between displaying and hiding your restaurant's revenues. The button is currently off.",
+      "zhDesc": "左键点击切换显示或隐藏餐厅营收。当前为关闭状态。"
+    },
+    {
+      "code": "ResSwit",
+      "enTitle": "Restaurant List",
+      "zhTitle": "餐厅列表",
+      "enDesc": "Left-click to view a list of your restaurants.",
+      "zhDesc": "左键点击查看你旗下的餐厅列表。"
+    },
+    {
+      "code": "ResMy",
+      "enTitle": "My Restaurants",
+      "zhTitle": "我的餐厅",
+      "enDesc": "Left-click to display only your restaurants.",
+      "zhDesc": "左键点击仅显示你的餐厅。"
+    },
+    {
+      "code": "ResOpp",
+      "enTitle": "Competitor Restaurants",
+      "zhTitle": "竞争对手餐厅",
+      "enDesc": "Left-click to display only your competitors?restaurants.",
+      "zhDesc": "左键点击仅显示竞争对手的餐厅。"
+    },
+    {
+      "code": "ResAll",
+      "enTitle": "All Restaurants",
+      "zhTitle": "全部餐厅",
+      "enDesc": "Left-click to display all restaurants.",
+      "zhDesc": "左键点击显示所有餐厅。"
+    },
+    {
+      "code": "ResRepo",
+      "enTitle": "Restaurant Rating",
+      "zhTitle": "餐厅评分",
+      "enDesc": "Left-click to view your restaurant's rating report.",
+      "zhDesc": "左键点击查看餐厅评分报表。"
+    },
+    {
+      "code": "CloseAdv",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Click to close the adventure panel.",
+      "zhDesc": "点击关闭冒险模式面板。"
+    },
+    {
+      "code": "BBuild",
+      "enTitle": "Build Menu",
+      "zhTitle": "建造菜单",
+      "enDesc": "Left-click to setup a new restaurant.",
+      "zhDesc": "左键点击开设一家新餐厅。"
+    },
+    {
+      "code": "DBBuild",
+      "enTitle": "Build Menu ",
+      "zhTitle": "建造菜单",
+      "enDesc": "This menu is disabled when there are no buildings or land for sale.",
+      "zhDesc": "当前没有可供购买的建筑或地块时，此菜单不可用。"
+    },
+    {
+      "code": "BUPGRAD",
+      "enTitle": "Restaurant Upgrade",
+      "zhTitle": "餐厅升级",
+      "enDesc": "Left-click to open the restaurant upgrade interface.",
+      "zhDesc": "左键点击打开餐厅升级界面。"
+    },
+    {
+      "code": "DBUPGRA",
+      "enTitle": "Restaurant Upgrade",
+      "zhTitle": "餐厅升级",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或进入餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "BSelLoc",
+      "enTitle": "Confirm select location",
+      "zhTitle": "确认选址",
+      "enDesc": "Please select a location and click here to build a new restaurant.",
+      "zhDesc": "请选择一处地段，然后点击此处建造新餐厅。"
+    },
+    {
+      "code": "LAddress",
+      "enTitle": "Address",
+      "zhTitle": "地址",
+      "enDesc": "This is the address of the existing building for sale.",
+      "zhDesc": "此处显示待售现成建筑的地址。"
+    },
+    {
+      "code": "LCost",
+      "enTitle": "Cost",
+      "zhTitle": "费用",
+      "enDesc": "This indicates the selling price.",
+      "zhDesc": "此处显示出售价格。"
+    },
+    {
+      "code": "BdClose",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Left-click to cancel all changes and close the interface.",
+      "zhDesc": "左键点击取消所有更改并关闭界面。"
+    },
+    {
+      "code": "BdCancel",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Left-click to cancel all changes and close the interface.",
+      "zhDesc": "左键点击取消所有更改并关闭界面。"
+    },
+    {
+      "code": "BdAddres",
+      "enTitle": "Address",
+      "zhTitle": "地址",
+      "enDesc": "This is the address of the plot of land for sale.",
+      "zhDesc": "此处显示待售地块的地址。"
+    },
+    {
+      "code": "BdPrice",
+      "enTitle": "Price",
+      "zhTitle": "价格",
+      "enDesc": "This indicates the location price level. The more \"$\" signs, the costlier the land value, but this also means more affluent customers are in the area.",
+      "zhDesc": "此处显示地段价格等级。“$”符号越多，地价越昂贵，但也意味着周边高消费顾客越多。"
+    },
+    {
+      "code": "IpButton",
+      "enTitle": "Independent restaurant menu",
+      "zhTitle": "独立餐厅菜单",
+      "enDesc": "Click here to establish the new restaurant as an independent restaurant.",
+      "zhDesc": "点击此处将新餐厅设立为独立餐厅。"
+    },
+    {
+      "code": "FcButton",
+      "enTitle": "franchise restaurant menu",
+      "zhTitle": "连锁餐厅菜单",
+      "enDesc": "Click here to establish the new restaurant as a franchise.",
+      "zhDesc": "点击此处将新餐厅设立为连锁餐厅。"
+    },
+    {
+      "code": "FCuisine",
+      "enTitle": "French cuisine",
+      "zhTitle": "法式料理",
+      "enDesc": "Left-click to select French cuisine as your restaurant theme.",
+      "zhDesc": "左键点击选择法式料理作为餐厅主题。"
+    },
+    {
+      "code": "ICuisine",
+      "enTitle": "Italian cuisine",
+      "zhTitle": "意式料理",
+      "enDesc": "Left-click to select Italian cuisine as your restaurant theme.",
+      "zhDesc": "左键点击选择意式料理作为餐厅主题。"
+    },
+    {
+      "code": "ACuisine",
+      "enTitle": "American cuisine",
+      "zhTitle": "美式料理",
+      "enDesc": "Left-click to select American cuisine as your restaurant theme.",
+      "zhDesc": "左键点击选择美式料理作为餐厅主题。"
+    },
+    {
+      "code": "GCuisine",
+      "enTitle": "German cuisine",
+      "zhTitle": "德式料理",
+      "enDesc": "Left-click to select German cuisine as your restaurant theme.",
+      "zhDesc": "左键点击选择德式料理作为餐厅主题。"
+    },
+    {
+      "code": "CCuisine",
+      "enTitle": "Coffee shop",
+      "zhTitle": "咖啡馆",
+      "enDesc": "Left-click to select Coffee shop as your restaurant theme.",
+      "zhDesc": "左键点击选择咖啡馆作为餐厅主题。"
+    },
+    {
+      "code": "DCuisine",
+      "enTitle": "Dessert house",
+      "zhTitle": "甜品屋",
+      "enDesc": "Left-click to select Dessert house as your restaurant theme.",
+      "zhDesc": "左键点击选择甜品屋作为餐厅主题。"
+    },
+    {
+      "code": "OneFloor",
+      "enTitle": "One Floor",
+      "zhTitle": "单层建筑",
+      "enDesc": "Left-click to limit your new restaurant to one floor only.",
+      "zhDesc": "左键点击将新餐厅设为单层结构。"
+    },
+    {
+      "code": "TwoFloor",
+      "enTitle": "Two Floors",
+      "zhTitle": "双层建筑",
+      "enDesc": "Left-click to add a second floor to your new restaurant.",
+      "zhDesc": "左键点击为新餐厅增建二楼。"
+    },
+    {
+      "code": "SSize",
+      "enTitle": "3X2 building size",
+      "zhTitle": "3x2 建筑规模",
+      "enDesc": "Left-click to set the new restaurant's size to 3X2.",
+      "zhDesc": "左键点击将新餐厅的占地规模设为 3x2。"
+    },
+    {
+      "code": "MSize",
+      "enTitle": "3X3 building size",
+      "zhTitle": "3x3 建筑规模",
+      "enDesc": "Left-click to set the new restaurant's size to 3X3.",
+      "zhDesc": "左键点击将新餐厅的占地规模设为 3x3。"
+    },
+    {
+      "code": "LSize",
+      "enTitle": "4X3 building size",
+      "zhTitle": "4x3 建筑规模",
+      "enDesc": "Left-click to set the new restaurant's size to 4x3.",
+      "zhDesc": "左键点击将新餐厅的占地规模设为 4x3。"
+    },
+    {
+      "code": "IpConfir",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Confirm changes or selection made.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "IpCancel",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancel all changes or selections made.",
+      "zhDesc": "取消所有更改或选择。"
+    },
+    {
+      "code": "IpClose",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Close the Independent restaurant panel.",
+      "zhDesc": "关闭独立餐厅面板。"
+    },
+    {
+      "code": "FcConfir",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Confirm changes or selection.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "FcCancel",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancels changes or selections made.",
+      "zhDesc": "取消所做的更改或选择。"
+    },
+    {
+      "code": "FcClose",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Click here to close the Franchise restaurant panel.",
+      "zhDesc": "点击此处关闭连锁餐厅面板。"
+    },
+    {
+      "code": "LSuggest",
+      "enTitle": "Suggest Name List",
+      "zhTitle": "推荐名称列表",
+      "enDesc": "View suggested names for your new restaurant.",
+      "zhDesc": "查看新餐厅的推荐名称。"
+    },
+    {
+      "code": "RrConfir",
+      "enTitle": "Build now!",
+      "zhTitle": "立即建造！",
+      "enDesc": "Confirm changes or selections made.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "RrCancel",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancels changes or selections made.",
+      "zhDesc": "取消所做的更改或选择。"
+    },
+    {
+      "code": "RrClose",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Click here to close the Name restaurant panel.",
+      "zhDesc": "点击此处关闭餐厅命名面板。"
+    },
+    {
+      "code": "RrLArrow",
+      "enTitle": "Previous Suggested Name",
+      "zhTitle": "上一个推荐名称",
+      "enDesc": "Click here to view the previous name suggestion in the list.",
+      "zhDesc": "点击此处查看列表中的上一个推荐名称。"
+    },
+    {
+      "code": "RrRArrow",
+      "enTitle": "Next Suggested Name",
+      "zhTitle": "下一个推荐名称",
+      "enDesc": "Click here to view the next name suggestion in the list.",
+      "zhDesc": "点击此处查看列表中的下一个推荐名称。"
+    },
+    {
+      "code": "BiClose",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Click here to close the Ingredient purchase panel.",
+      "zhDesc": "点击此处关闭食材采购面板。"
+    },
+    {
+      "code": "BiBuy",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Click here to purchase ingredients.",
+      "zhDesc": "点击此处采购食材。"
+    },
+    {
+      "code": "BiCancel",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancel all changes or selections made.",
+      "zhDesc": "取消所有更改或选择。"
+    },
+    {
+      "code": "BiInc",
+      "enTitle": "Increase ",
+      "zhTitle": "提高",
+      "enDesc": "Click here to increase the ingredient quality for this recipe.",
+      "zhDesc": "点击此处提高该菜谱所用食材的品质。"
+    },
+    {
+      "code": "BiDec",
+      "enTitle": "Decrease ",
+      "zhTitle": "降低",
+      "enDesc": "Click here to decrease the ingredient quality for this recipe.",
+      "zhDesc": "点击此处降低该菜谱所用食材的品质。"
+    },
+    {
+      "code": "BiZoom",
+      "enTitle": "Zoom In",
+      "zhTitle": "放大查看",
+      "enDesc": "Click here to view a close up of the ingredient. ",
+      "zhDesc": "点击此处查看该食材的特写图像。"
+    },
+    {
+      "code": "businD",
+      "enTitle": "Business Mode ",
+      "zhTitle": "经营模式",
+      "enDesc": "Click here to play in the Business Simulation Mode.",
+      "zhDesc": "点击此处切换至商业经营模式。"
+    },
+    {
+      "code": "RepoMana",
+      "enTitle": "Management",
+      "zhTitle": "管理",
+      "enDesc": "Left-click to view the management panel.",
+      "zhDesc": "左键点击查看管理面板。"
+    },
+    {
+      "code": "RepoList",
+      "enTitle": "Lists",
+      "zhTitle": "列表",
+      "enDesc": "Left-click to view the lists panel.",
+      "zhDesc": "左键点击查看列表面板。"
+    },
+    {
+      "code": "RepoRepo",
+      "enTitle": "Reports",
+      "zhTitle": "报表",
+      "enDesc": "Left-click to view the reports panel.",
+      "zhDesc": "左键点击查看报表面板。"
+    },
+    {
+      "code": "RepoGoal",
+      "enTitle": "Goals",
+      "zhTitle": "目标",
+      "enDesc": "Left-click to view the goals panel.",
+      "zhDesc": "左键点击查看目标面板。"
+    },
+    {
+      "code": "RePolicy",
+      "enTitle": "Restaurant Policies",
+      "zhTitle": "餐厅经营策略",
+      "enDesc": "Left-click to set your restaurant policies.",
+      "zhDesc": "左键点击设置餐厅经营策略。"
+    },
+    {
+      "code": "ReTrain",
+      "enTitle": "Staff Training",
+      "zhTitle": "员工培训",
+      "enDesc": "Left-click to train your staff.",
+      "zhDesc": "左键点击培训你的员工。"
+    },
+    {
+      "code": "ReUnif",
+      "enTitle": "Uniform",
+      "zhTitle": "员工制服",
+      "enDesc": "Left-click to change the uniform of your staff.",
+      "zhDesc": "左键点击更换员工制服。"
+    },
+    {
+      "code": "ReAdvert",
+      "enTitle": "Advertising",
+      "zhTitle": "广告宣传",
+      "enDesc": "Left-click to advertise your restaurants.",
+      "zhDesc": "左键点击为你的餐厅投放广告。"
+    },
+    {
+      "code": "ReRcrsh",
+      "enTitle": "Recipe Research",
+      "zhTitle": "菜谱研发",
+      "enDesc": "Left-click to research for new recipe.",
+      "zhDesc": "左键点击研发新菜谱。"
+    },
+    {
+      "code": "ReLoan",
+      "enTitle": "Loan",
+      "zhTitle": "贷款",
+      "enDesc": "Left-click to take out or repay loans.",
+      "zhDesc": "左键点击申请或偿还贷款。"
+    },
+    {
+      "code": "ReReLst",
+      "enTitle": "Restaurant List",
+      "zhTitle": "餐厅列表",
+      "enDesc": "Left-click to view a list of all restaurants.",
+      "zhDesc": "左键点击查看所有餐厅的列表。"
+    },
+    {
+      "code": "ReSupLst",
+      "enTitle": "Ingredient Supplier List",
+      "zhTitle": "食材供应商列表",
+      "enDesc": "Left-click to view your special ingredient suppliers.",
+      "zhDesc": "左键点击查看你的特色食材供应商。"
+    },
+    {
+      "code": "ReStar",
+      "enTitle": "Star Chef List",
+      "zhTitle": "星级名厨列表",
+      "enDesc": "Left-click to view a list of star chefs.",
+      "zhDesc": "左键点击查看星级名厨列表。"
+    },
+    {
+      "code": "RePpFd",
+      "enTitle": "Popular Food List",
+      "zhTitle": "热门菜品列表",
+      "enDesc": "Left-click to view the popular food ranking list.",
+      "zhDesc": "左键点击查看热门菜品排行榜。"
+    },
+    {
+      "code": "RePfGLst",
+      "enTitle": "Performance List",
+      "zhTitle": "演出列表",
+      "enDesc": "Left-click to view a list of performance.",
+      "zhDesc": "左键点击查看演出列表。"
+    },
+    {
+      "code": "ReFSpLst",
+      "enTitle": "Furniture Supplier List",
+      "zhTitle": "家具供应商列表",
+      "enDesc": "Left-click to view a list of special furniture suppliers.",
+      "zhDesc": "左键点击查看特色家具供应商列表。"
+    },
+    {
+      "code": "ReCusLst",
+      "enTitle": "Customize List Display",
+      "zhTitle": "自定义列表显示",
+      "enDesc": "Left-click to choose between different information indicators to display.",
+      "zhDesc": "左键点击选择需要显示的不同信息指标。"
+    },
+    {
+      "code": "ReResRt",
+      "enTitle": "Restaurant Ratings (Key: F8)",
+      "zhTitle": "餐厅评分（快捷键：F8）",
+      "enDesc": "Left-click to view your restaurant ratings.",
+      "zhDesc": "左键点击查看餐厅评分。"
+    },
+    {
+      "code": "ReSales",
+      "enTitle": "Sales Report (Key: F9)",
+      "zhTitle": "销售报表（快捷键：F9）",
+      "enDesc": "Left-click to view your sales reports.",
+      "zhDesc": "左键点击查看销售报表。"
+    },
+    {
+      "code": "ReStat",
+      "enTitle": "Statistics (Key: F10)",
+      "zhTitle": "统计数据（快捷键：F10）",
+      "enDesc": "Left-click to view restaurant statistics and other data.",
+      "zhDesc": "左键点击查看餐厅统计数据及其他资料。"
+    },
+    {
+      "code": "ReIncome",
+      "enTitle": "Income Statements (Key: F11)",
+      "zhTitle": "损益表（快捷键：F11）",
+      "enDesc": "Left-click to view your income statements.",
+      "zhDesc": "左键点击查看损益表。"
+    },
+    {
+      "code": "ReGraph",
+      "enTitle": "Financial Graphs (Key: G)",
+      "zhTitle": "财务图表（快捷键：G）",
+      "enDesc": "Left-click to view and plot your progress through financial graphs.",
+      "zhDesc": "左键点击通过财务图表查看并分析经营走势。"
+    },
+    {
+      "code": "ReComp",
+      "enTitle": "Complaints (Key: F12)",
+      "zhTitle": "顾客投诉（快捷键：F12）",
+      "enDesc": "Left-click to view a list of filed complaints.",
+      "zhDesc": "左键点击查看顾客投诉列表。"
+    },
+    {
+      "code": "ReScore",
+      "enTitle": "Score",
+      "zhTitle": "得分",
+      "enDesc": "Left-click to view your game score.",
+      "zhDesc": "左键点击查看你的游戏得分。"
+    },
+    {
+      "code": "ReGoal",
+      "enTitle": "Goal (Key: F1)",
+      "zhTitle": "任务目标（快捷键：F1）",
+      "enDesc": "Left-click to view your game goals.",
+      "zhDesc": "左键点击查看你的游戏目标。"
+    },
+    {
+      "code": "RSRName",
+      "enTitle": "Food Course Name",
+      "zhTitle": "菜品名称",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "RSRQual",
+      "enTitle": "Food Quality",
+      "zhTitle": "菜品品质",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "RSRQuan",
+      "enTitle": "Quantity Sold",
+      "zhTitle": "销量",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "RSRPrice",
+      "enTitle": "Price",
+      "zhTitle": "售价",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "RSRPro",
+      "enTitle": "Gross Profit",
+      "zhTitle": "毛利润",
+      "enDesc": "View your grossed profits.",
+      "zhDesc": "查看你的毛利润。"
+    },
+    {
+      "code": "RSRTPro",
+      "enTitle": "Total Gross Profit",
+      "zhTitle": "总毛利润",
+      "enDesc": "View your total grossed profits.",
+      "zhDesc": "查看你的总毛利润。"
+    },
+    {
+      "code": "UgClose",
+      "enTitle": "Close ",
+      "zhTitle": "关闭",
+      "enDesc": "Click here to close the exterior upgrade panel.",
+      "zhDesc": "点击此处关闭外观升级面板。"
+    },
+    {
+      "code": "UgConfir",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Confirm changes or selections made.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "UgList",
+      "enTitle": "Restaurant List",
+      "zhTitle": "餐厅列表",
+      "enDesc": "Left-click to view a list of your restaurants.",
+      "zhDesc": "左键点击查看你旗下的餐厅列表。"
+    },
+    {
+      "code": "UgBack",
+      "enTitle": "Back",
+      "zhTitle": "返回",
+      "enDesc": "Click here to go back to the upgrade exterior panel.",
+      "zhDesc": "点击此处返回外观升级面板。"
+    },
+    {
+      "code": "UgCancel",
+      "enTitle": "Cancel",
+      "zhTitle": "取消",
+      "enDesc": "Cancels changes or selections made.",
+      "zhDesc": "取消所做的更改或选择。"
+    },
+    {
+      "code": "UgFc",
+      "enTitle": "Apply to Franchise",
+      "zhTitle": "应用于连锁餐厅",
+      "enDesc": "Click here to apply the selected upgrades to your franchise restaurants.",
+      "zhDesc": "点击此处将所选升级应用于旗下连锁餐厅。"
+    },
+    {
+      "code": "MessClos",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Click here to close the message panel.",
+      "zhDesc": "点击此处关闭消息面板。"
+    },
+    {
+      "code": "MessList",
+      "enTitle": "Message List",
+      "zhTitle": "消息列表",
+      "enDesc": "Left-click to read the message headlines.",
+      "zhDesc": "左键点击查看消息标题列表。"
+    },
+    {
+      "code": "MessMess",
+      "enTitle": "Read Messages",
+      "zhTitle": "阅读消息",
+      "enDesc": "Left-click to read the messages.",
+      "zhDesc": "左键点击阅读消息内容。"
+    },
+    {
+      "code": "MessGo",
+      "enTitle": "Go",
+      "zhTitle": "前往",
+      "enDesc": "Take me there!",
+      "zhDesc": "带我去那里！"
+    },
+    {
+      "code": "MessCan",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Close the message panel.",
+      "zhDesc": "关闭消息面板。"
+    },
+    {
+      "code": "MessNext",
+      "enTitle": "Next Message",
+      "zhTitle": "下一条消息",
+      "enDesc": "Left-click to read your next message.",
+      "zhDesc": "左键点击阅读下一条消息。"
+    },
+    {
+      "code": "MessPrev",
+      "enTitle": "Previous Message",
+      "zhTitle": "上一条消息",
+      "enDesc": "Left-click to read your previous message.",
+      "zhDesc": "左键点击阅读上一条消息。"
+    },
+    {
+      "code": "IDClose",
+      "enTitle": "Close",
+      "zhTitle": "关闭",
+      "enDesc": "Click here to close the item detail panel.",
+      "zhDesc": "点击此处关闭物品详情面板。"
+    },
+    {
+      "code": "IDConfir",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Confirm changes or selections made.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "IDDelete",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Confirm your changes or selections made.",
+      "zhDesc": "确认你所做的更改或选择。"
+    },
+    {
+      "code": "IDNAMENT",
+      "enTitle": "Next Amenity",
+      "zhTitle": "下一件桌面摆设",
+      "enDesc": "Left-click to view the next item on the list.",
+      "zhDesc": "左键点击查看列表中的下一件物品。"
+    },
+    {
+      "code": "IDPAMENT",
+      "enTitle": "Previous Amenity",
+      "zhTitle": "上一件桌面摆设",
+      "enDesc": "Left-click to view the previous item on the list.",
+      "zhDesc": "左键点击查看列表中的上一件物品。"
+    },
+    {
+      "code": "IDNAPPLY",
+      "enTitle": "Next Option",
+      "zhTitle": "下一个选项",
+      "enDesc": "Left-click to view the next option on the list.",
+      "zhDesc": "左键点击查看列表中的下一个选项。"
+    },
+    {
+      "code": "IDPAPPLY",
+      "enTitle": "Previous Option",
+      "zhTitle": "上一个选项",
+      "enDesc": "Left-click to view the previous option on the list.",
+      "zhDesc": "左键点击查看列表中的上一个选项。"
+    },
+    {
+      "code": "IDLIGHT",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "Confirm changes or selections made.",
+      "zhDesc": "确认所做的更改或选择。"
+    },
+    {
+      "code": "SECRETIN",
+      "enTitle": "Secret Ingredient",
+      "zhTitle": "秘制食材",
+      "enDesc": "Your chef must carry the required secret ingredients and you must assign these ingredients through the \"Chef Assignment & Stocked Ingredients?interface from the food menu if you want to prepare the ï¿½secret?version of this recipe. ",
+      "zhDesc": "若想烹制这道菜谱的“秘制”版本，厨师必须随身携带所需的秘制食材，且你需要在菜单中的“厨师分配与库存食材”界面里指定使用这些食材。"
+    },
+    {
+      "code": "enableD",
+      "enTitle": "Enable Ingredient",
+      "zhTitle": "启用食材",
+      "enDesc": "Enable these ingredients in the selected recipe.",
+      "zhDesc": "在所选菜谱中启用这些食材。"
+    },
+    {
+      "code": "disableD",
+      "enTitle": "Disable Ingredient",
+      "zhTitle": "禁用食材",
+      "enDesc": "Disable these ingredients from the selected recipe.",
+      "zhDesc": "在所选菜谱中禁用这些食材。"
+    },
+    {
+      "code": "trecipDN",
+      "enTitle": "Filtering Toggle",
+      "zhTitle": "筛选开关",
+      "enDesc": "Toggle between displaying all recipes and only those your restaurant currently offer.",
+      "zhDesc": "切换显示全部菜谱或仅显示当前餐厅供应的菜谱。"
+    },
+    {
+      "code": "trecipDS",
+      "enTitle": "Filter Toggle",
+      "zhTitle": "筛选开关",
+      "enDesc": "This function is only available when a restaurant has been selected or when inside one.",
+      "zhDesc": "仅在选中餐厅或进入餐厅内部时，此功能才可用。"
+    },
+    {
+      "code": "tfoodDN",
+      "enTitle": "Filtering Toggle",
+      "zhTitle": "筛选开关",
+      "enDesc": "Toggle showing the current restaurant's Food Menu recipes.",
+      "zhDesc": "切换显示当前餐厅菜单上的菜谱。"
+    },
+    {
+      "code": "ss_D",
+      "enTitle": "Special Supplier Panel",
+      "zhTitle": "特约供应商面板",
+      "enDesc": "Left-click to open the special supplier panel.",
+      "zhDesc": "左键点击打开特约供应商面板。"
+    },
+    {
+      "code": "GAMEFNAM",
+      "enTitle": "Game File Name",
+      "zhTitle": "存档名称",
+      "enDesc": "Indicates the selected saved game's file name.",
+      "zhDesc": "显示所选游戏存档的文件名。"
+    },
+    {
+      "code": "CCCHEFSR",
+      "enTitle": "View the chef's preparation skills for this recipe.",
+      "zhTitle": "查看厨师烹制该菜谱的技艺。",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "CCINGREQ",
+      "enTitle": "View the recipe and ingredient ratings.",
+      "zhTitle": "查看菜谱与食材评分。",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "CCFOODRA",
+      "enTitle": "View the overall food rating.",
+      "zhTitle": "查看菜品综合评分。",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "ccD",
+      "enTitle": "Prepare the selected recipe.",
+      "zhTitle": "烹制所选菜谱。",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "ccView",
+      "enTitle": "Closes window",
+      "zhTitle": "关闭窗口",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "ccOffer",
+      "enTitle": "Offer the selected recipe to the customer.",
+      "zhTitle": "将所选菜谱提供给顾客。",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "discA_D",
+      "enTitle": "Discount",
+      "zhTitle": "折扣",
+      "enDesc": "Click here to set a flat-rate discount on all recipes offered on your menu.",
+      "zhDesc": "点击此处为菜单上供应的所有菜品设置统一折扣。"
+    },
+    {
+      "code": "berbtDn",
+      "enTitle": "Add Beverage",
+      "zhTitle": "添加饮品",
+      "enDesc": "Offer a choice of beverages for your customers to wash down their tasty meals with.",
+      "zhDesc": "为顾客提供丰富的饮品选择，佐以美味佳肴。"
+    },
+    {
+      "code": "ChInPoFo",
+      "enTitle": "Follow Staff",
+      "zhTitle": "跟随员工",
+      "enDesc": "Double-click on the staff portrait to have the camera follow this staff.",
+      "zhDesc": "双击员工头像，让镜头跟随该员工移动。"
+    },
+    {
+      "code": "ChInPoFN",
+      "enTitle": "Stop Following Staff",
+      "zhTitle": "取消跟随员工",
+      "enDesc": "Double-click on the staff portrait to stop the camera from following this staff.",
+      "zhDesc": "双击员工头像，停止镜头跟随该员工。"
+    },
+    {
+      "code": "CuFood",
+      "enTitle": "Recipes",
+      "zhTitle": "菜谱",
+      "enDesc": "Double-click on the food icon to view available recipes.",
+      "zhDesc": "双击菜品图标查看可用菜谱。"
+    },
+    {
+      "code": "ReProf",
+      "enTitle": "Profit Bar",
+      "zhTitle": "利润条",
+      "enDesc": "This bar indicates restaurant profits.",
+      "zhDesc": "该指示条显示餐厅利润。"
+    },
+    {
+      "code": "ReReve",
+      "enTitle": "Revenue Bar",
+      "zhTitle": "营收条",
+      "enDesc": "This bar indicates restaurant revenues.",
+      "zhDesc": "该指示条显示餐厅营收。"
+    },
+    {
+      "code": "ChStSk",
+      "enTitle": "Food Skill",
+      "zhTitle": "烹饪熟练度",
+      "enDesc": "View the selected chef's proficiency in preparing this recipe.",
+      "zhDesc": "查看所选厨师烹制该菜谱的熟练度。"
+    },
+    {
+      "code": "ChStRr",
+      "enTitle": "Recipe rating",
+      "zhTitle": "菜谱评分",
+      "enDesc": "View the recipe and ingredient ratings.",
+      "zhDesc": "查看菜谱与食材评分。"
+    },
+    {
+      "code": "ChStOrr",
+      "enTitle": "Overall rating",
+      "zhTitle": "综合评分",
+      "enDesc": "View the overall food rating.",
+      "zhDesc": "查看菜品综合评分。"
+    },
+    {
+      "code": "ChStCt",
+      "enTitle": "Cooking time",
+      "zhTitle": "烹饪时间",
+      "enDesc": "Indicates the relative cooking time needed to prepare this recipe.",
+      "zhDesc": "显示烹制该菜谱所需的相对烹饪时间。"
+    },
+    {
+      "code": "CustFlw",
+      "enTitle": "Follow Customer",
+      "zhTitle": "跟随顾客",
+      "enDesc": "Double-click on the customer portrait to have the camera follow this customer.",
+      "zhDesc": "双击顾客头像，让镜头跟随该顾客移动。"
+    },
+    {
+      "code": "CustFlwN",
+      "enTitle": "Stop Following Customer",
+      "zhTitle": "取消跟随顾客",
+      "enDesc": "Double-click on the customer portrait to stop the camera from following this customer.",
+      "zhDesc": "双击顾客头像，停止镜头跟随该顾客。"
+    },
+    {
+      "code": "FlyPlace",
+      "enTitle": "Go To Location",
+      "zhTitle": "前往地点",
+      "enDesc": "Left-click to go to the highlighted location on the list.",
+      "zhDesc": "左键点击前往列表中高亮显示的地点。"
+    },
+    {
+      "code": "RepoManD",
+      "enTitle": "Report-Management",
+      "zhTitle": "报表 - 管理",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "RepoLisD",
+      "enTitle": "Report-List",
+      "zhTitle": "报表 - 列表",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTAdvD",
+      "enTitle": "ADVENTURE MODE",
+      "zhTitle": "冒险模式",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTRecipe",
+      "enTitle": "RECIPE MENU",
+      "zhTitle": "菜谱菜单",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTReport",
+      "enTitle": "INFORMATION CENTER",
+      "zhTitle": "信息中心",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTMenu",
+      "enTitle": "FOOD MENU",
+      "zhTitle": "餐厅菜单",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTRest",
+      "enTitle": "RESTAURANT LIST",
+      "zhTitle": "餐厅列表",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTChef",
+      "enTitle": "STAFF PANEL",
+      "zhTitle": "员工面板",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTCust",
+      "enTitle": "CUSTOMER PANEL",
+      "zhTitle": "顾客面板",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTBuild",
+      "enTitle": "Build Menu",
+      "zhTitle": "建造菜单",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTOpen",
+      "enTitle": "Open Restaurant",
+      "zhTitle": "餐厅开业",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTUPGRAD",
+      "enTitle": "Restaurant Upgrade",
+      "zhTitle": "餐厅升级",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "m_fur_d",
+      "enTitle": "Seating Arrangements",
+      "zhTitle": "座椅布置",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "m_raw_d",
+      "enTitle": "Rooms & Textures",
+      "zhTitle": "房间与材质",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "m_lg_d",
+      "enTitle": "Lighting",
+      "zhTitle": "照明灯具",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "m_oth_d",
+      "enTitle": "Accessories",
+      "zhTitle": "装饰配件",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTClose",
+      "enTitle": "Close Restaurant",
+      "zhTitle": "关闭餐厅",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "BTReo",
+      "enTitle": "Reopen Restaurant",
+      "zhTitle": "重新开业",
+      "enDesc": "This function is disabled for the current scenario.",
+      "zhDesc": "此功能在当前关卡中不可用。"
+    },
+    {
+      "code": "OfferFd",
+      "enTitle": "Offer Favorite Food",
+      "zhTitle": "提供最爱菜品",
+      "enDesc": "Left-click to offer customers their favorite food.",
+      "zhDesc": "左键点击为顾客提供其最喜爱的菜品。"
+    },
+    {
+      "code": "OfferFds",
+      "enTitle": "Offer Favorite Food",
+      "zhTitle": "提供最爱菜品",
+      "enDesc": "You cannot offer favorite food to this customer.",
+      "zhDesc": "你无法向这位顾客提供最爱菜品。"
+    },
+    {
+      "code": "OfRecipe",
+      "enTitle": "Select Recipe",
+      "zhTitle": "选择菜谱",
+      "enDesc": "Left-click to select a recipe to offer the customer.",
+      "zhDesc": "左键点击选择要提供给顾客的菜谱。"
+    },
+    {
+      "code": "OfChef",
+      "enTitle": "Select Chef",
+      "zhTitle": "选择厨师",
+      "enDesc": "Left-click to select a chef to prepare this customer's favorite food.",
+      "zhDesc": "左键点击选择厨师来烹制这位顾客最喜爱的菜品。"
+    },
+    {
+      "code": "OfInPric",
+      "enTitle": "Increase Offering Price",
+      "zhTitle": "提高报价",
+      "enDesc": "Left-click to increase the offering price of this recipe.",
+      "zhDesc": "左键点击提高这道菜谱的供应价格。"
+    },
+    {
+      "code": "OfDePric",
+      "enTitle": "Decrease Offering Price",
+      "zhTitle": "降低报价",
+      "enDesc": "Left-click to decrease the offering price of this recipe.",
+      "zhDesc": "左键点击降低这道菜谱的供应价格。"
+    },
+    {
+      "code": "CustSat",
+      "enTitle": "100% Customer Satisfaction Target",
+      "zhTitle": "100% 顾客满意度目标",
+      "enDesc": "Indicates the number of times / the target number of times the 100% customer satisfaction target has been achieved.",
+      "zhDesc": "显示已达成 100% 顾客满意度的次数 / 目标次数。"
+    },
+    {
+      "code": "RECIPRIC",
+      "enTitle": "Default Price",
+      "zhTitle": "默认售价",
+      "enDesc": "This is the default price of the selected recipe.",
+      "zhDesc": "此处显示所选菜谱的默认售价。"
+    },
+    {
+      "code": "EasyGoal",
+      "enTitle": "Easier Goal",
+      "zhTitle": "降低目标难度",
+      "enDesc": "Restart the current scenario with easier goal.",
+      "zhDesc": "以更简单的目标重新开始当前关卡。"
+    },
+    {
+      "code": "TryAgain",
+      "enTitle": "Normal Goal",
+      "zhTitle": "标准目标",
+      "enDesc": "Restart the current scenario with same settings.",
+      "zhDesc": "以相同设置重新开始当前关卡。"
+    },
+    {
+      "code": "Restart",
+      "enTitle": "Restart Scenario",
+      "zhTitle": "重新开始关卡",
+      "enDesc": "Restart the current scenario",
+      "zhDesc": "重新开始当前关卡。"
+    },
+    {
+      "code": "QuitMain",
+      "enTitle": "Quit to the main menu.",
+      "zhTitle": "返回主菜单",
+      "enDesc": "Quit the current scenario and return to the main menu.",
+      "zhDesc": "退出当前关卡并返回主菜单。"
+    },
+    {
+      "code": "WallTogg",
+      "enTitle": "Wall Visibility Toggle (Key: T)",
+      "zhTitle": "墙体显示开关（快捷键：T）",
+      "enDesc": "Left-click to enable/disable viewing walls. The mode is currently disabled.",
+      "zhDesc": "左键点击开启或关闭墙体显示。当前模式为关闭状态。"
+    },
+    {
+      "code": "WallOff",
+      "enTitle": "Wall Visibility Toggle (Key: T)",
+      "zhTitle": "墙体显示开关（快捷键：T）",
+      "enDesc": "Left-click to enable/disable viewing walls. The mode is currently enabled.",
+      "zhDesc": "左键点击开启或关闭墙体显示。当前模式为开启状态。"
+    },
+    {
+      "code": "NewEvent",
+      "enTitle": "New Event",
+      "zhTitle": "新事件",
+      "enDesc": "Left-click to go to the next event.",
+      "zhDesc": "左键点击前往下一个事件。"
+    },
+    {
+      "code": "NewEvenD",
+      "enTitle": "New Event",
+      "zhTitle": "新事件",
+      "enDesc": "There are no new events.",
+      "zhDesc": "当前没有新事件。"
+    },
+    {
+      "code": "minig_dn",
+      "enTitle": "Mini-Games",
+      "zhTitle": "小游戏",
+      "enDesc": "Left-click to play a random mini-game. For each mini-game you successfully pass, your chef will gain experience.",
+      "zhDesc": "左键点击游玩随机小游戏。每成功通过一次小游戏，你的厨师都将获得经验值。"
+    },
+    {
+      "code": "CCRecipe",
+      "enTitle": "Recipes",
+      "zhTitle": "菜谱",
+      "enDesc": "Left-click to select a recipe to prepare for this cooking contest round.",
+      "zhDesc": "左键点击选择本回合烹饪大赛要烹制的菜谱。"
+    },
+    {
+      "code": "CCIngred",
+      "enTitle": "Assign Chef",
+      "zhTitle": "指派厨师",
+      "enDesc": "Left-click to select a chef to prepare the selected recipe for this round.",
+      "zhDesc": "左键点击选择一位厨师在本回合烹制所选菜谱。"
+    },
+    {
+      "code": "BFupDi",
+      "enTitle": "FLOOR UP",
+      "zhTitle": "上楼",
+      "enDesc": "Cannot change floor",
+      "zhDesc": "无法切换楼层。"
+    },
+    {
+      "code": "BFdoDi",
+      "enTitle": "FLOOR DOWN",
+      "zhTitle": "下楼",
+      "enDesc": "Cannot change floor",
+      "zhDesc": "无法切换楼层。"
+    },
+    {
+      "code": "UgExBu",
+      "enTitle": "Restaurant Name, Cuisine Type, Firm Rating",
+      "zhTitle": "餐厅名称、菜系类型、餐厅评分",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "InvName",
+      "enTitle": "Inventory Name",
+      "zhTitle": "库存名称",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "InvQual",
+      "enTitle": "Quality",
+      "zhTitle": "品质",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "InvQuan",
+      "enTitle": "Quantity",
+      "zhTitle": "数量",
+      "enDesc": "",
+      "zhDesc": ""
+    },
+    {
+      "code": "TvAd",
+      "enTitle": "TV Advertising",
+      "zhTitle": "电视广告",
+      "enDesc": "The premier way of advertising. Very broad reach, but not very targeted. Up to 25% effectiveness, but very expensive. However, the combination of audio and video on your advertising cannot be underestimated.",
+      "zhDesc": "顶级的广告宣传方式。覆盖范围极广，但针对性较弱。宣传效果最高可达 25%，不过费用非常高昂。然而，声画结合带来的广告影响力绝对不容小觑。"
+    },
+    {
+      "code": "RaAd",
+      "enTitle": "Radio Advertising",
+      "zhTitle": "电台广告",
+      "enDesc": "The impactful way to reach people on the road. Up to 20% effectiveness, it is slightly more targeted than TV, and cheaper to promote. Goes great as a subtle reminder to the more aggressive TV campaigns.",
+      "zhDesc": "触达出行人群的高效宣传方式。宣传效果最高可达 20%，针对性略高于电视广告，且推广成本更低。非常适合作为强势电视广告攻势的巧妙补充提醒。"
+    },
+    {
+      "code": "NeAd",
+      "enTitle": "Newspaper Advertising",
+      "zhTitle": "报纸广告",
+      "enDesc": "Everyone reads the papers! Moderately targeted advertising can account for up to 15% effectiveness. Costs are very affordable. Due to the disposable nature of newspapers, however, constant upkeeping is needed for it to be effective.",
+      "zhDesc": "人人都看报纸！针对性适中，宣传效果最高可达 15%，且费用十分亲民。但由于报纸属于一次性读物，需要持续投放才能维持宣传效果。"
+    },
+    {
+      "code": "MaAd",
+      "enTitle": "Magazine Advertising",
+      "zhTitle": "杂志广告",
+      "enDesc": "The most targeted of all ads. Can account for up to 10% effectiveness, and more expensive than newspapers. However, magazines are read several times, so your exposure is higher than that of newspapers.",
+      "zhDesc": "所有广告中针对性最强的一种。宣传效果最高可达 10%，费用比报纸广告高。不过杂志会被反复翻阅，因此曝光度高于报纸广告。"
+    },
+    {
+      "code": "MaxCSat",
+      "enTitle": "100% Customer Satisfaction Target",
+      "zhTitle": "100% 顾客满意度目标",
+      "enDesc": "You had reached the maximum customer satisfaction target.",
+      "zhDesc": "你已达成最高顾客满意度目标。"
+    },
+    {
+      "code": "SandPNam",
+      "enTitle": "Set Your Name",
+      "zhTitle": "设置你的姓名",
+      "enDesc": "Left-click on the name display to change your name.",
+      "zhDesc": "左键点击姓名栏以修改你的姓名。"
+    },
+    {
+      "code": "fr_d",
+      "enTitle": "French Cuisine",
+      "zhTitle": "法式料理",
+      "enDesc": "Left-click to set your chef specialization to French cuisine.",
+      "zhDesc": "左键点击将你的厨师专长设为法式料理。"
+    },
+    {
+      "code": "it_d",
+      "enTitle": "Italian Cuisine",
+      "zhTitle": "意式料理",
+      "enDesc": "Left-click to set your chef specialization to Italian cuisine.",
+      "zhDesc": "左键点击将你的厨师专长设为意式料理。"
+    },
+    {
+      "code": "am_d",
+      "enTitle": "American Cuisine",
+      "zhTitle": "美式料理",
+      "enDesc": "Left-click to set your chef specialization to American cuisine.",
+      "zhDesc": "左键点击将你的厨师专长设为美式料理。"
+    },
+    {
+      "code": "SandPChe",
+      "enTitle": "Previous Chef",
+      "zhTitle": "上一位厨师",
+      "enDesc": "Left-click to view the previous chef.",
+      "zhDesc": "左键点击查看上一位厨师。"
+    },
+    {
+      "code": "SandNChe",
+      "enTitle": "Next Chef",
+      "zhTitle": "下一位厨师",
+      "enDesc": "Left-click to view the next chef.",
+      "zhDesc": "左键点击查看下一位厨师。"
+    },
+    {
+      "code": "SandNext",
+      "enTitle": "Go To Next Step",
+      "zhTitle": "进入下一步",
+      "enDesc": "Left-click to confirm your choices and start setting up your company.",
+      "zhDesc": "左键点击确认你的选择，并开始创建你的公司。"
+    },
+    {
+      "code": "SandMain",
+      "enTitle": "Main Menu",
+      "zhTitle": "主菜单",
+      "enDesc": "Left-click to go back to the main menu.",
+      "zhDesc": "左键点击返回主菜单。"
+    },
+    {
+      "code": "SandCNam",
+      "enTitle": "Set Your Company Name",
+      "zhTitle": "设置公司名称",
+      "enDesc": "Left-click on the company name display to change your company name.",
+      "zhDesc": "左键点击公司名称栏以修改你的公司名称。"
+    },
+    {
+      "code": "SandSCNa",
+      "enTitle": "Suggested Company Names",
+      "zhTitle": "推荐公司名称",
+      "enDesc": "Left-click on the company name display to view suggestions for your company name.",
+      "zhDesc": "左键点击公司名称栏以查看推荐的公司名称。"
+    },
+    {
+      "code": "SandNCNa",
+      "enTitle": "Next Suggested Company Name",
+      "zhTitle": "下一个推荐公司名称",
+      "enDesc": "Left-click to view the next company name suggestion.",
+      "zhDesc": "左键点击查看下一个推荐的公司名称。"
+    },
+    {
+      "code": "SandPCNa",
+      "enTitle": "Previous Suggested Company Name",
+      "zhTitle": "上一个推荐公司名称",
+      "enDesc": "Left-click to view the previous company name suggestion.",
+      "zhDesc": "左键点击查看上一个推荐的公司名称。"
+    },
+    {
+      "code": "blue_h",
+      "enTitle": "Blue",
+      "zhTitle": "蓝色",
+      "enDesc": "Left-click to set your company color to blue. All your restaurants will appear as blue on the mini map.",
+      "zhDesc": "左键点击将你的公司代表色设为蓝色。你旗下的所有餐厅在小地图上都将显示为蓝色。"
+    },
+    {
+      "code": "brown_h",
+      "enTitle": "Brown",
+      "zhTitle": "棕色",
+      "enDesc": "Left-click to set your company color to brown. All your restaurants will appear as brown on the mini map.",
+      "zhDesc": "左键点击将你的公司代表色设为棕色。你旗下的所有餐厅在小地图上都将显示为棕色。"
+    },
+    {
+      "code": "red_h",
+      "enTitle": "Red",
+      "zhTitle": "红色",
+      "enDesc": "Left-click to set your company color to red. All your restaurants will appear as red on the mini map.",
+      "zhDesc": "左键点击将你的公司代表色设为红色。你旗下的所有餐厅在小地图上都将显示为红色。"
+    },
+    {
+      "code": "green_h",
+      "enTitle": "Green",
+      "zhTitle": "绿色",
+      "enDesc": "Left-click here to set your company color to green. All your restaurants will appear as green on the mini map.",
+      "zhDesc": "左键点击此处将你的公司代表色设为绿色。你旗下的所有餐厅在小地图上都将显示为绿色。"
+    },
+    {
+      "code": "yellow_h",
+      "enTitle": "Yellow",
+      "zhTitle": "黄色",
+      "enDesc": "Left-click to set your company color to yellow. All your restaurants will appear as yellow on the mini map.",
+      "zhDesc": "左键点击将你的公司代表色设为黄色。你旗下的所有餐厅在小地图上都将显示为黄色。"
+    },
+    {
+      "code": "SandPlay",
+      "enTitle": "Play Game!",
+      "zhTitle": "开始游戏！",
+      "enDesc": "Left-click on the checkbox to confirm all choices and start your new game.",
+      "zhDesc": "左键点击确认框以确认所有设置并开始新游戏。"
+    },
+    {
+      "code": "RecipNam",
+      "enTitle": "Recipe Name Display Bar",
+      "zhTitle": "菜谱名称显示栏",
+      "enDesc": "Left-click to view a list of available recipes.",
+      "zhDesc": "左键点击查看可用菜谱列表。"
+    },
+    {
+      "code": "RecipZoo",
+      "enTitle": "Close-Up",
+      "zhTitle": "特写预览",
+      "enDesc": "Left-click to view a close-up of the selected recipe.",
+      "zhDesc": "左键点击查看所选菜谱的特写画面。"
+    },
+    {
+      "code": "InIngrQu",
+      "enTitle": "Increase Ingredient Quality",
+      "zhTitle": "提高食材品质",
+      "enDesc": "Left-click to increase the selected ingredient's quality. ",
+      "zhDesc": "左键点击提高所选食材的品质。"
+    },
+    {
+      "code": "DeIngrQu",
+      "enTitle": "Decrease Ingredient Quality",
+      "zhTitle": "降低食材品质",
+      "enDesc": "Left-click to decrease the selected ingredient's quality. ",
+      "zhDesc": "左键点击降低所选食材的品质。"
+    },
+    {
+      "code": "IngrEnab",
+      "enTitle": "Add Ingredient",
+      "zhTitle": "添加食材",
+      "enDesc": "Left-click to add the selected ingredient to the recipe.",
+      "zhDesc": "左键点击将所选食材添加到菜谱中。"
+    },
+    {
+      "code": "IngrDisa",
+      "enTitle": "Remove Ingredient",
+      "zhTitle": "移除食材",
+      "enDesc": "Left-click to remove the selected ingredient from the recipe.",
+      "zhDesc": "左键点击将所选食材从菜谱中移除。"
+    },
+    {
+      "code": "CloseInt",
+      "enTitle": "Close Interface",
+      "zhTitle": "关闭界面",
+      "enDesc": "Close the current interface.",
+      "zhDesc": "关闭当前界面。"
+    },
+    {
+      "code": "MessHead",
+      "enTitle": "Message Headlines",
+      "zhTitle": "消息标题",
+      "enDesc": "Left-click on a headline to read the detailed message.",
+      "zhDesc": "左键点击消息标题以阅读详细内容。"
+    },
+    {
+      "code": "MinExtRe",
+      "enTitle": "Exterior Rendering While Viewing Interior",
+      "zhTitle": "室内视角时渲染室外场景",
+      "enDesc": "Enable exterior rendering if you want the restaurant's exterior rendered while inside restaurants; this may cause your computer to slow down. Disable exterior rendering if frame rates becomes too slow and choppy.",
+      "zhDesc": "如果你希望在餐厅室内视角下同时渲染室外场景，请启用此项；这可能会导致电脑运行变慢。若帧率过低或出现卡顿，请禁用室外渲染。"
+    },
+    {
+      "code": "chefDn",
+      "enTitle": "Change Chef",
+      "zhTitle": "更换厨师",
+      "enDesc": "Left-click to select another chef to interact with the customer.",
+      "zhDesc": "左键点击选择另一位厨师与顾客交流。"
+    },
+    {
+      "code": "ChefAsCE",
+      "enTitle": "Assign Chef",
+      "zhTitle": "指派厨师",
+      "enDesc": "Left-click to reset all chef assignments. There will not be any chefs dedicated to preparing this recipe.",
+      "zhDesc": "左键点击重置所有厨师指派，不再安排专职厨师负责烹饪此菜谱。"
+    },
+    {
+      "code": "ChefAIUp",
+      "enTitle": "Add Ingredient Checkbox",
+      "zhTitle": "添加食材复选框",
+      "enDesc": "Left-click to add this ingredient to the selected recipe.",
+      "zhDesc": "左键点击将此食材添加到所选菜谱中。"
+    },
+    {
+      "code": "ChefAIDn",
+      "enTitle": "Add Ingredient Checkbox",
+      "zhTitle": "添加食材复选框",
+      "enDesc": "Left-click to exclude this ingredient from the selected recipe.",
+      "zhDesc": "左键点击将此食材从所选菜谱中排除。"
+    },
+    {
+      "code": "ReMaRena",
+      "enTitle": "Restaurant Name",
+      "zhTitle": "餐厅名称",
+      "enDesc": "Left-click to change the selected restaurant's name.",
+      "zhDesc": "左键点击更改所选餐厅的名称。"
+    },
+    {
+      "code": "OpenHouP",
+      "enTitle": "Set Later Opening Hours",
+      "zhTitle": "推迟开始营业时间",
+      "enDesc": "Left-click to set a later opening hour.",
+      "zhDesc": "左键点击将开始营业时间调晚。"
+    },
+    {
+      "code": "OpenHouM",
+      "enTitle": "Set Earlier Opening Hours",
+      "zhTitle": "提前开始营业时间",
+      "enDesc": "Left-click to set an earlier opening hour.",
+      "zhDesc": "左键点击将开始营业时间调早。"
+    },
+    {
+      "code": "ClosHouP",
+      "enTitle": "Set Later Closing Hours",
+      "zhTitle": "推迟打烊时间",
+      "enDesc": "Left-click to set a later closing hour.",
+      "zhDesc": "左键点击将打烊时间调晚。"
+    },
+    {
+      "code": "ClosHouM",
+      "enTitle": "Set Earlier Closing Hours",
+      "zhTitle": "提前打烊时间",
+      "enDesc": "Left-click to set an earlier closing hour.",
+      "zhDesc": "左键点击将打烊时间调早。"
+    },
+    {
+      "code": "LastHouP",
+      "enTitle": "Set Later Last Order Times",
+      "zhTitle": "推迟最后点单时间",
+      "enDesc": "Left-click to set a later time for last orders.",
+      "zhDesc": "左键点击将最后点单时间调晚。"
+    },
+    {
+      "code": "LastHouM",
+      "enTitle": "Set Earlier Last Order Times",
+      "zhTitle": "提前最后点单时间",
+      "enDesc": "Left-click to set an earlier time for last orders.",
+      "zhDesc": "左键点击将最后点单时间调早。"
+    },
+    {
+      "code": "CustShar",
+      "enTitle": "Table-sharing",
+      "zhTitle": "顾客拼桌",
+      "enDesc": "Sharing tables can accommodate more customers, but at the expense of privacy, and more so, customer satisfaction. Left-clicking yes allows table-sharing; Left-clicking no will turn off table-sharing.",
+      "zhDesc": "允许拼桌可以接待更多顾客，但会降低用餐私密性，进而影响顾客满意度。左键点击“是”开启拼桌，点击“否”关闭拼桌。"
+    },
+    {
+      "code": "SpenBarT",
+      "enTitle": "Staff Monthly Training Bar",
+      "zhTitle": "员工月度培训支出条",
+      "enDesc": "Click or drag on the monthly spending percentage bar to set bar to set the selected restaurant's monthly staff training costs.",
+      "zhDesc": "点击或拖动月度支出百分比条，以设定所选餐厅每月的员工培训费用。"
+    },
+    {
+      "code": "SpenBarA",
+      "enTitle": "Advertising Monthly Spending Bar",
+      "zhTitle": "广告月度支出条",
+      "enDesc": "Click or drag on the monthly spending percentage bar to set the selected restaurant's monthly advertising costs.",
+      "zhDesc": "点击或拖动月度支出百分比条，以设定所选餐厅每月的广告费用。"
+    },
+    {
+      "code": "ReciGrdR",
+      "enTitle": "Recipe Grade",
+      "zhTitle": "菜谱等级",
+      "enDesc": "Your recipe research's current grade. A higher grade means a better quality recipe.",
+      "zhDesc": "当前菜谱研发的等级。等级越高，研发出的菜谱品质越佳。"
+    },
+    {
+      "code": "SpenBarR",
+      "enTitle": "Research Monthly Spending Bar",
+      "zhTitle": "研发月度支出条",
+      "enDesc": "Click or drag on the monthly spending percentage bar to set the budget to be spent on researching new recipes for a specific food category. Increasing your budget will increase the rate of research in its respective category. Take note, however, that taking on many research projects at once will lower your research efficiency, and will have a negative effect on your overall research rate.",
+      "zhDesc": "点击或拖动月度支出百分比条，以设定针对特定菜品分类研发新菜谱的预算。增加预算可加快对应分类的研发速度。但请注意，同时进行过多研发项目会降低研发效率，并对整体研发进度产生负面影响。"
+    },
+    {
+      "code": "ProgBarR",
+      "enTitle": "Research Monthly Progress Bar",
+      "zhTitle": "研发月度进度条",
+      "enDesc": "Your recipe researchï¿½ï¿½s current progress. New recipe is researched once bar is full.",
+      "zhDesc": "当前菜谱研发的进度。进度条蓄满后即可研发出新菜谱。"
+    },
+    {
+      "code": "BorrowP",
+      "enTitle": "Increase Loan  Amount",
+      "zhTitle": "增加贷款金额",
+      "enDesc": "Left-click to increase your loan amount.",
+      "zhDesc": "左键点击增加贷款金额。"
+    },
+    {
+      "code": "BorowM",
+      "enTitle": "Lower Loan Amount",
+      "zhTitle": "减少贷款金额",
+      "enDesc": "Left-click to lower your loan amount.",
+      "zhDesc": "左键点击减少贷款金额。"
+    },
+    {
+      "code": "RepayP",
+      "enTitle": "Repay More",
+      "zhTitle": "增加还款金额",
+      "enDesc": "Left-click to pay off more of your loan.",
+      "zhDesc": "左键点击偿还更多贷款。"
+    },
+    {
+      "code": "RepayM",
+      "enTitle": "Repay Less",
+      "zhTitle": "减少还款金额",
+      "enDesc": "Left-click to pay off less of your loan.",
+      "zhDesc": "左键点击减少贷款偿还额。"
+    },
+    {
+      "code": "NComp",
+      "enTitle": "Toggle Between Companies",
+      "zhTitle": "切换公司视图",
+      "enDesc": "Left-click to toggle between your company and all companies.",
+      "zhDesc": "左键点击在仅显示本公司与显示所有公司之间切换。"
+    },
+    {
+      "code": "LComp",
+      "enTitle": "Toggle Between Companies",
+      "zhTitle": "切换公司视图",
+      "enDesc": "Left-click to toggle between your company and all companies.",
+      "zhDesc": "左键点击在仅显示本公司与显示所有公司之间切换。"
+    },
+    {
+      "code": "NCity",
+      "enTitle": "Next City",
+      "zhTitle": "下一座城市",
+      "enDesc": "Left-click to go to the next city.",
+      "zhDesc": "左键点击切换到下一座城市。"
+    },
+    {
+      "code": "LCity",
+      "enTitle": "Previous City",
+      "zhTitle": "上一座城市",
+      "enDesc": "Left-click to go to the previous city.",
+      "zhDesc": "左键点击切换到上一座城市。"
+    },
+    {
+      "code": "LstPeri",
+      "enTitle": "Timeframe Toggle",
+      "zhTitle": "时间范围切换",
+      "enDesc": "Left-click to toggle between displaying information transpired today, last month, last year, and through a lifetime.",
+      "zhDesc": "左键点击在今日、上月、去年及历史总计数据之间切换显示。"
+    },
+    {
+      "code": "NxtPeri",
+      "enTitle": "Timeframe Toggle",
+      "zhTitle": "时间范围切换",
+      "enDesc": "Left-click to toggle between displaying information transpired today, last month, last year, and through a lifetime.",
+      "zhDesc": "左键点击在今日、上月、去年及历史总计数据之间切换显示。"
+    },
+    {
+      "code": "RaiseBut",
+      "enTitle": "RAISE/LOWER SALARY",
+      "zhTitle": "调整薪资",
+      "enDesc": "Raise or lower the salary of the selected staff member.",
+      "zhDesc": "提高或降低所选员工的薪资。"
+    },
+    {
+      "code": "RaisDisH",
+      "enTitle": "RAISE/LOWER SALARY",
+      "zhTitle": "调整薪资",
+      "enDesc": "This function is not available when hiring staff.",
+      "zhDesc": "雇佣员工时无法使用此功能。"
+    },
+    {
+      "code": "RaisDisL",
+      "enTitle": "RAISE/LOWER SALARY",
+      "zhTitle": "调整薪资",
+      "enDesc": "This function is not available when viewing the staff list.",
+      "zhDesc": "查看员工列表时无法使用此功能。"
+    },
+    {
+      "code": "RaisDisN",
+      "enTitle": "RAISE/LOWER SALARY",
+      "zhTitle": "调整薪资",
+      "enDesc": "This function is not available if you do not have any employees to adjust their salaries.",
+      "zhDesc": "当前没有可调整薪资的员工，无法使用此功能。"
+    },
+    {
+      "code": "TranDisH",
+      "enTitle": "TRANSFER STAFF",
+      "zhTitle": "调派员工",
+      "enDesc": "[This function is not available when hiring staff.",
+      "zhDesc": "雇佣员工时无法使用此功能。"
+    },
+    {
+      "code": "TranDisL",
+      "enTitle": "TRANSFER STAFF",
+      "zhTitle": "调派员工",
+      "enDesc": "This function is not available when viewing the staff list.",
+      "zhDesc": "查看员工列表时无法使用此功能。"
+    },
+    {
+      "code": "TranDisN",
+      "enTitle": "TRANSFER STAFF",
+      "zhTitle": "调派员工",
+      "enDesc": "This function is not available if you do not have any employees to transfer.",
+      "zhDesc": "当前没有可调派的员工，无法使用此功能。"
+    },
+    {
+      "code": "FireDisH",
+      "enTitle": "FIRE STAFF",
+      "zhTitle": "解雇员工",
+      "enDesc": "This function is not available when hiring staff.",
+      "zhDesc": "雇佣员工时无法使用此功能。"
+    },
+    {
+      "code": "FireDisL",
+      "enTitle": "FIRE STAFF",
+      "zhTitle": "解雇员工",
+      "enDesc": "This function is not available when viewing the staff list.",
+      "zhDesc": "查看员工列表时无法使用此功能。"
+    },
+    {
+      "code": "FireDisN",
+      "enTitle": "FIRE STAFF",
+      "zhTitle": "解雇员工",
+      "enDesc": "This function is not available if you do not have any employees to fire.",
+      "zhDesc": "当前没有可解雇的员工，无法使用此功能。"
+    },
+    {
+      "code": "OAppDisH",
+      "enTitle": "OFFER APPRENTICESHIP",
+      "zhTitle": "收为学徒",
+      "enDesc": "This function is not available when hiring staff.",
+      "zhDesc": "雇佣员工时无法使用此功能。"
+    },
+    {
+      "code": "OAppDisL",
+      "enTitle": "OFFER APPRENTICESHIP",
+      "zhTitle": "收为学徒",
+      "enDesc": "This function is not available when viewing the staff list.",
+      "zhDesc": "查看员工列表时无法使用此功能。"
+    },
+    {
+      "code": "OAppDisN",
+      "enTitle": "OFFER APPRENTICESHIP",
+      "zhTitle": "收为学徒",
+      "enDesc": "This function is not available if you do not have any employees to offer apprenticeship.",
+      "zhDesc": "当前没有可收为学徒的员工，无法使用此功能。"
+    },
+    {
+      "code": "OAppDisC",
+      "enTitle": "OFFER APPRENTICESHIP",
+      "zhTitle": "收为学徒",
+      "enDesc": "This function is only available to a chef.",
+      "zhDesc": "此功能仅适用于厨师。"
+    },
+    {
+      "code": "OAppDisU",
+      "enTitle": "OFFER APPRENTICESHIP",
+      "zhTitle": "收为学徒",
+      "enDesc": "This function is not available to this person.",
+      "zhDesc": "此功能不适用于该员工。"
+    },
+    {
+      "code": "OAppDisF",
+      "enTitle": "OFFER APPRENTICESHIP",
+      "zhTitle": "收为学徒",
+      "enDesc": "This chef is already your apprentice.",
+      "zhDesc": "这位厨师已经是你的学徒了。"
+    },
+    {
+      "code": "TAppDisH",
+      "enTitle": "TERMINATE APPRENTICESHIP",
+      "zhTitle": "解除师徒关系",
+      "enDesc": "This function is not available when hiring staff.",
+      "zhDesc": "雇佣员工时无法使用此功能。"
+    },
+    {
+      "code": "TAppDisL",
+      "enTitle": "TERMINATE APPRENTICESHIP",
+      "zhTitle": "解除师徒关系",
+      "enDesc": "This function is not available when viewing the staff list.",
+      "zhDesc": "查看员工列表时无法使用此功能。"
+    },
+    {
+      "code": "TAppDisN",
+      "enTitle": "TERMINATE APPRENTICESHIP",
+      "zhTitle": "解除师徒关系",
+      "enDesc": "This function is not available if you do not have any employees to terminate apprenticeship.",
+      "zhDesc": "当前没有可解除师徒关系的员工，无法使用此功能。"
+    },
+    {
+      "code": "TAppDisC",
+      "enTitle": "TERMINATE APPRENTICESHIP",
+      "zhTitle": "解除师徒关系",
+      "enDesc": "This function is only available to a chef.",
+      "zhDesc": "此功能仅适用于厨师。"
+    },
+    {
+      "code": "TAppDisF",
+      "enTitle": "TERMINATE APPRENTICESHIP",
+      "zhTitle": "解除师徒关系",
+      "enDesc": "This chef is not your apprentice.",
+      "zhDesc": "这位厨师不是你的学徒。"
+    },
+    {
+      "code": "TAppDisU",
+      "enTitle": "TERMINATE APPRENTICESHIP",
+      "zhTitle": "解除师徒关系",
+      "enDesc": "This function is not available to this person.",
+      "zhDesc": "此功能不适用于该员工。"
+    },
+    {
+      "code": "NextCust",
+      "enTitle": "Next Customer",
+      "zhTitle": "下一位顾客",
+      "enDesc": "Left-click to view the next customer on the list.",
+      "zhDesc": "左键点击查看列表中的下一位顾客。"
+    },
+    {
+      "code": "LastCust",
+      "enTitle": "Previous Customer",
+      "zhTitle": "上一位顾客",
+      "enDesc": "Left-click to view the previous customer on the list.",
+      "zhDesc": "左键点击查看列表中的上一位顾客。"
+    },
+    {
+      "code": "ReadMess",
+      "enTitle": "Message Headlines",
+      "zhTitle": "消息标题",
+      "enDesc": "Left-click on a headline to read the detailed message.",
+      "zhDesc": "左键点击消息标题以阅读详细内容。"
+    },
+    {
+      "code": "IngrName",
+      "enTitle": "Ingredient Name",
+      "zhTitle": "食材名称",
+      "enDesc": "Indicates the ingredient for sale.",
+      "zhDesc": "显示正在出售的食材名称。"
+    },
+    {
+      "code": "IngrStar",
+      "enTitle": "Ingredient Quality",
+      "zhTitle": "食材品质",
+      "enDesc": "Indicates the ingredient's quality.",
+      "zhDesc": "显示该食材的品质。"
+    },
+    {
+      "code": "IngrPric",
+      "enTitle": "Ingredient Price",
+      "zhTitle": "食材单价",
+      "enDesc": "Indicates the ingredient price per unit of measurement.",
+      "zhDesc": "显示该食材每计量单位的价格。"
+    },
+    {
+      "code": "IngrAmou",
+      "enTitle": "Ingredient Amount",
+      "zhTitle": "食材数量",
+      "enDesc": "Indicates the ingredient amount for purchasing.",
+      "zhDesc": "显示准备采购的食材数量。"
+    },
+    {
+      "code": "IngrTota",
+      "enTitle": "Total Price",
+      "zhTitle": "总价",
+      "enDesc": "This is your total ingredient purchasing price.",
+      "zhDesc": "显示本次采购食材的总金额。"
+    },
+    {
+      "code": "AdvLocBa",
+      "enTitle": "Location Display",
+      "zhTitle": "地点显示栏",
+      "enDesc": "Left-click to highlight a location. Double-click to go to the selected location.",
+      "zhDesc": "左键点击高亮选中地点，双击前往所选地点。"
+    },
+    {
+      "code": "SandINPr",
+      "enTitle": "Increase Startup Capital",
+      "zhTitle": "增加启动资金",
+      "enDesc": "Left-click to increase your initial startup capital.",
+      "zhDesc": "左键点击增加你的初始启动资金。"
+    },
+    {
+      "code": "SandDEPr",
+      "enTitle": "Decrease Startup Capital",
+      "zhTitle": "减少启动资金",
+      "enDesc": "Left-click to decrease your initial startup capital.",
+      "zhDesc": "左键点击减少你的初始启动资金。"
+    },
+    {
+      "code": "SandBack",
+      "enTitle": "Back",
+      "zhTitle": "返回",
+      "enDesc": "Left-click to go back to the player character setup menu.",
+      "zhDesc": "左键点击返回玩家角色设置菜单。"
+    },
+    {
+      "code": "SandMusi",
+      "enTitle": "Music Theme",
+      "zhTitle": "音乐主题",
+      "enDesc": "Left-click to set your first restaurant to a music theme.",
+      "zhDesc": "左键点击将你的第一家餐厅设为音乐主题。"
+    },
+    {
+      "code": "SandStea",
+      "enTitle": "Steakhouse Theme",
+      "zhTitle": "牛排馆主题",
+      "enDesc": "Left-click to set your first restaurant to a steakhouse theme.",
+      "zhDesc": "左键点击将你的第一家餐厅设为牛排馆主题。"
+    },
+    {
+      "code": "SandSeaf",
+      "enTitle": "Seafood Theme",
+      "zhTitle": "海鲜主题",
+      "enDesc": "Left-click to set your first restaurant to a seafood theme.",
+      "zhDesc": "左键点击将你的第一家餐厅设为海鲜主题。"
+    },
+    {
+      "code": "SuppBar",
+      "enTitle": "Special Supplier Bar",
+      "zhTitle": "特约供应商栏",
+      "enDesc": "Left-click on a special supplier bar to select the ingredient for purchase. To purchase, left-click on the confirm button.",
+      "zhDesc": "左键点击特约供应商栏以选择要采购的食材，再左键点击确认按钮完成购买。"
+    },
+    {
+      "code": "SuppSupp",
+      "enTitle": "Supplier",
+      "zhTitle": "供应商",
+      "enDesc": "Indicates the special supplier's name.",
+      "zhDesc": "显示特约供应商的名称。"
+    },
+    {
+      "code": "SuppInve",
+      "enTitle": "Inventory",
+      "zhTitle": "库存",
+      "enDesc": "Indicates the inventory of ingredients that the special supplier carries.",
+      "zhDesc": "显示该特约供应商拥有的食材库存量。"
+    },
+    {
+      "code": "SuppPric",
+      "enTitle": "Price",
+      "zhTitle": "价格",
+      "enDesc": "Indicates the ingredient price per unit.",
+      "zhDesc": "显示该食材的单位价格。"
+    },
+    {
+      "code": "SuppQual",
+      "enTitle": "Quality",
+      "zhTitle": "品质",
+      "enDesc": "Indicates the ingredient quality.",
+      "zhDesc": "显示食材品质。"
+    },
+    {
+      "code": "SuppPurc",
+      "enTitle": "Purchase",
+      "zhTitle": "采购量",
+      "enDesc": "Indicates the selected ingredient's purchase amount, if any.",
+      "zhDesc": "显示所选食材当前的采购数量（如有）。"
+    },
+    {
+      "code": "FdMeDcUp",
+      "enTitle": "Increase Discount Amount",
+      "zhTitle": "提高折扣幅度",
+      "enDesc": "Left-click to increase the discount rate for all the recipes on the menu. ",
+      "zhDesc": "左键点击提高菜单上所有菜品的折扣比例。"
+    },
+    {
+      "code": "FdMeDcDn",
+      "enTitle": "Decrease Discount Amount",
+      "zhTitle": "降低折扣幅度",
+      "enDesc": "Left-click to decrease the discount rate for all the recipes on the menu. ",
+      "zhDesc": "左键点击降低菜单上所有菜品的折扣比例。"
+    },
+    {
+      "code": "FdMuBkRi",
+      "enTitle": "Next Background",
+      "zhTitle": "下一个背景",
+      "enDesc": "Left-click to change your menu's background design to the next one on the list. ",
+      "zhDesc": "左键点击将菜单背景样式切换为列表中的下一项。"
+    },
+    {
+      "code": "FdMuBkLe",
+      "enTitle": "Previous Background",
+      "zhTitle": "上一个背景",
+      "enDesc": "Left-click to change your menu's background design to a previous one on the list. ",
+      "zhDesc": "左键点击将菜单背景样式切换为列表中的上一项。"
+    },
+    {
+      "code": "FdMuTeRi",
+      "enTitle": "Next Text Font",
+      "zhTitle": "下一个正文字体",
+      "enDesc": "Left-click to change your menu's text font to the next one on the font list. ",
+      "zhDesc": "左键点击将菜单正文字体切换为字体列表中的下一项。"
+    },
+    {
+      "code": "FdMuTeLe",
+      "enTitle": "Previous Text Font",
+      "zhTitle": "上一个正文字体",
+      "enDesc": "Left-click to change your menu's text font to a previous one on the font list. ",
+      "zhDesc": "左键点击将菜单正文字体切换为字体列表中的上一项。"
+    },
+    {
+      "code": "FdMuTiRi",
+      "enTitle": "Next Title Font",
+      "zhTitle": "下一个标题字体",
+      "enDesc": "Left-click to change your menu's title font to the next one on the font list. ",
+      "zhDesc": "左键点击将菜单标题字体切换为字体列表中的下一项。"
+    },
+    {
+      "code": "FdMuTiLe",
+      "enTitle": "Previous Title Font",
+      "zhTitle": "上一个标题字体",
+      "enDesc": "Left-click to change your menu's title font to a previous one on the font list. ",
+      "zhDesc": "左键点击将菜单标题字体切换为字体列表中的上一项。"
+    },
+    {
+      "code": "FdMuRPrI",
+      "enTitle": "Increase Recipe Price",
+      "zhTitle": "提高菜品售价",
+      "enDesc": "Left-click to increase the selling price for the selected recipe. ",
+      "zhDesc": "左键点击提高所选菜品的售价。"
+    },
+    {
+      "code": "FdMuRPrD",
+      "enTitle": "Decrease Recipe Price",
+      "zhTitle": "降低菜品售价",
+      "enDesc": "Left-click to decrease the selling price for the selected recipe. ",
+      "zhDesc": "左键点击降低所选菜品的售价。"
+    },
+    {
+      "code": "FdMuBPrI",
+      "enTitle": "Increase Beverage Price",
+      "zhTitle": "提高饮品售价",
+      "enDesc": "Left-click to increase the selling price for the selected beverage. ",
+      "zhDesc": "左键点击提高所选饮品的售价。"
+    },
+    {
+      "code": "FdMuBPrD",
+      "enTitle": "Decrease Beverage Price",
+      "zhTitle": "降低饮品售价",
+      "enDesc": "Left-click to decrease the selling price for the selected beverage. ",
+      "zhDesc": "左键点击降低所选饮品的售价。"
+    },
+    {
+      "code": "FdMuSPrI",
+      "enTitle": "Increase Set Price",
+      "zhTitle": "提高套餐售价",
+      "enDesc": "Left-click to increase the selling price for the selected set meal. ",
+      "zhDesc": "左键点击提高所选套餐的售价。"
+    },
+    {
+      "code": "FdMuSPrD",
+      "enTitle": "Decrease Set Price",
+      "zhTitle": "降低套餐售价",
+      "enDesc": "Left-click to decrease the selling price for the selected set meal. ",
+      "zhDesc": "左键点击降低所选套餐的售价。"
+    },
+    {
+      "code": "FdMuAsCh",
+      "enTitle": "Assign Chef",
+      "zhTitle": "指派厨师",
+      "enDesc": "Left-click to assign a chef to prepare the selected recipe. ",
+      "zhDesc": "左键点击指派一名厨师负责烹饪所选菜谱。"
+    },
+    {
+      "code": "OfConDis",
+      "enTitle": "Confirm",
+      "zhTitle": "确认",
+      "enDesc": "You must first assign a chef to prepare the recipe to offer the customer at a certain price before you can confirm changes.",
+      "zhDesc": "你必须先指派一名厨师以设定售价为顾客烹制此菜谱，才能确认更改。"
+    },
+    {
+      "code": "SaveNew",
+      "enTitle": "Save New Game",
+      "zhTitle": "新建存档",
+      "enDesc": "Left-click to select the save new bar. Double-click to save the current game in a new slot.",
+      "zhDesc": "左键点击选中新建存档栏，双击即可将当前游戏保存到新栏位中。"
+    },
+    {
+      "code": "HELPNEXT",
+      "enTitle": "Next",
+      "zhTitle": "下一步",
+      "enDesc": "Left-click for the next step in the tutorial.",
+      "zhDesc": "左键点击进入教学的下一步。"
+    },
+    {
+      "code": "HELPMIN",
+      "enTitle": "Minimize",
+      "zhTitle": "最小化",
+      "enDesc": "Left-click to minimize the tutorial panel.",
+      "zhDesc": "左键点击最小化教学面板。"
+    },
+    {
+      "code": "HELPMAX",
+      "enTitle": "Maximize",
+      "zhTitle": "最大化",
+      "enDesc": "Left-click to maximize the tutorial panel.",
+      "zhDesc": "左键点击最大化教学面板。"
+    },
+    {
+      "code": "HELPCOMP",
+      "enTitle": "Complete",
+      "zhTitle": "完成",
+      "enDesc": "Left-click to finish the tutorial.",
+      "zhDesc": "左键点击完成当前教学。"
+    },
+    {
+      "code": "CCS1Forg",
+      "enTitle": "Forget it",
+      "zhTitle": "算了",
+      "enDesc": "Left-click if you do not want the enter the cooking contest.",
+      "zhDesc": "如果不想参加烹饪大赛，请左键点击此按钮。"
+    },
+    {
+      "code": "CCS1Join",
+      "enTitle": "Join Now!",
+      "zhTitle": "立即报名！",
+      "enDesc": "Left-click to join this cooking contest.",
+      "zhDesc": "左键点击报名参加这场烹饪大赛。"
+    },
+    {
+      "code": "CCS2ViCh",
+      "enTitle": "View Chef Details",
+      "zhTitle": "查看厨师详情",
+      "enDesc": "Left-click to view detailed information on the selected chef.",
+      "zhDesc": "左键点击查看所选厨师的详细信息。"
+    },
+    {
+      "code": "CCS2JOIN",
+      "enTitle": "Select this chef",
+      "zhTitle": "选择该厨师",
+      "enDesc": "Left-click to select this chef to enter the cooking contest.",
+      "zhDesc": "左键点击选择这位厨师参加烹饪大赛。"
+    },
+    {
+      "code": "CCS2DRO1",
+      "enTitle": "Drop Chef",
+      "zhTitle": "移出厨师",
+      "enDesc": "Left-click to drop this chef.",
+      "zhDesc": "左键点击取消选择这位厨师。"
+    },
+    {
+      "code": "CCS2ENT1",
+      "enTitle": "Enter Contest",
+      "zhTitle": "参加比赛",
+      "enDesc": "Left-click to select this chef to enter the cooking contest.",
+      "zhDesc": "左键点击派出这位厨师参加烹饪大赛。"
+    },
+    {
+      "code": "CCS2DRO2",
+      "enTitle": "Drop Chef",
+      "zhTitle": "移出厨师",
+      "enDesc": "Left-click to drop this chef from the team.",
+      "zhDesc": "左键点击将这位厨师移出参赛队伍。"
+    },
+    {
+      "code": "CCS2ENT2",
+      "enTitle": "Enter Contest",
+      "zhTitle": "参加比赛",
+      "enDesc": "Left-click to confirm your chef team selection and enter the cooking contest.",
+      "zhDesc": "左键点击确认你的参赛厨师阵容并进入烹饪大赛。"
+    },
+    {
+      "code": "CCQuit",
+      "enTitle": "Quit",
+      "zhTitle": "退出",
+      "enDesc": "Left-click to forfeit the entire cooking contest and go back to the exterior view.",
+      "zhDesc": "左键点击放弃整场烹饪大赛并返回室外视角。"
+    },
+    {
+      "code": "CCReput",
+      "enTitle": "Reputation",
+      "zhTitle": "声誉",
+      "enDesc": "Indicates the selected chef's reputation rating.",
+      "zhDesc": "显示所选厨师的声誉评分。"
+    },
+    {
+      "code": "AwRecipe",
+      "enTitle": "Award-Winning Recipe",
+      "zhTitle": "获奖菜谱",
+      "enDesc": "This icon indicates whether this recipe has won any prestigious awards or cooking contest.",
+      "zhDesc": "此图标表示该菜谱是否曾获得重要奖项或在烹饪大赛中胜出。"
+    },
+    {
+      "code": "NewRecip",
+      "enTitle": "New Recipe",
+      "zhTitle": "新菜谱",
+      "enDesc": "This is a new recipe. You do not offer this dish in your restaurant.",
+      "zhDesc": "这是一道新菜谱，你的餐厅目前尚未供应此菜品。"
+    },
+    {
+      "code": "AARecipe",
+      "enTitle": "Currently Offered",
+      "zhTitle": "当前供应",
+      "enDesc": "This recipe is currently being offered in this restaurant.",
+      "zhDesc": "该菜谱目前正在这家餐厅供应。"
+    },
+    {
+      "code": "BdLocBar",
+      "enTitle": "Location Display Bar",
+      "zhTitle": "地点显示栏",
+      "enDesc": "Left-click on the display bar to view details on the selected building or plot of land. Double-click on the display bar to confirm your selection and start setting up your new restaurant.",
+      "zhDesc": "左键点击显示栏查看所选建筑或地块的详细信息；双击显示栏确认选择并开始筹建你的新餐厅。"
+    },
+    {
+      "code": "BdLgtInt",
+      "enTitle": "Light Intensity Slider",
+      "zhTitle": "光照强度滑块",
+      "enDesc": "Left-click and drag the slider to adjust the light intensity.",
+      "zhDesc": "按住左键拖动滑块以调节光照强度。"
+    },
+    {
+      "code": "BdLgtRad",
+      "enTitle": "Light Radius Slider",
+      "zhTitle": "光照半径滑块",
+      "enDesc": "Left-click and drag the slider to adjust the illumination radius.",
+      "zhDesc": "按住左键拖动滑块以调节照明范围。"
+    },
+    {
+      "code": "BdAppBar",
+      "enTitle": "Item Application Bar",
+      "zhTitle": "物品应用栏",
+      "enDesc": "Left-click on the display bar to view a list of available options.",
+      "zhDesc": "左键点击显示栏查看可用选项列表。"
+    },
+    {
+      "code": "RpSpSp",
+      "enTitle": "Supplier",
+      "zhTitle": "供应商",
+      "enDesc": "Indicates the special supplier's name.",
+      "zhDesc": "显示特约供应商的名称。"
+    },
+    {
+      "code": "RpSpCy",
+      "enTitle": "City",
+      "zhTitle": "城市",
+      "enDesc": "Indicates the city where the special supplier is located.",
+      "zhDesc": "显示该特约供应商所在的城市。"
+    },
+    {
+      "code": "RpSpIn",
+      "enTitle": "Inventory",
+      "zhTitle": "库存",
+      "enDesc": "Indicates the inventory of ingredients that the special supplier carries.",
+      "zhDesc": "显示该特约供应商拥有的食材库存量。"
+    },
+    {
+      "code": "RpSpPr",
+      "enTitle": "Price",
+      "zhTitle": "价格",
+      "enDesc": "Indicates the ingredient price per unit.",
+      "zhDesc": "显示该食材的单位价格。"
+    },
+    {
+      "code": "RpSpQu",
+      "enTitle": "Quality",
+      "zhTitle": "品质",
+      "enDesc": "Indicates the ingredient quality.",
+      "zhDesc": "显示食材品质。"
+    },
+    {
+      "code": "RpPgPt",
+      "enTitle": "Performance Type",
+      "zhTitle": "演出类型",
+      "enDesc": "Indicates the performance type.",
+      "zhDesc": "显示演出的类型。"
+    },
+    {
+      "code": "RpPgPn",
+      "enTitle": "Performance Name",
+      "zhTitle": "演出名称",
+      "enDesc": "Indicates the performance name.",
+      "zhDesc": "显示演出的名称。"
+    },
+    {
+      "code": "RpPgHr",
+      "enTitle": "Hourly Rate",
+      "zhTitle": "每小时费用",
+      "enDesc": "Indicates the performance price per hour.",
+      "zhDesc": "显示该演出的每小时收费标准。"
+    },
+    {
+      "code": "RpPgQt",
+      "enTitle": "Rating",
+      "zhTitle": "评分",
+      "enDesc": "Indicates the performance rating.",
+      "zhDesc": "显示该演出的评分。"
+    },
+    {
+      "code": "RpPgAv",
+      "enTitle": "Availability",
+      "zhTitle": "可用状态",
+      "enDesc": "Indicates the performance availability.",
+      "zhDesc": "显示该演出当前是否可预约。"
+    },
+    {
+      "code": "RpFsDr",
+      "enTitle": "Designer",
+      "zhTitle": "设计师",
+      "enDesc": "This shows the name of the designer firm.",
+      "zhDesc": "此处显示设计公司的名称。"
+    },
+    {
+      "code": "RpFsFt",
+      "enTitle": "Furniture Type",
+      "zhTitle": "家具类型",
+      "enDesc": "This shows the furniture type that the supplier specializes in.",
+      "zhDesc": "此处显示该供应商专长的家具类型。"
+    },
+    {
+      "code": "SeatOccu",
+      "enTitle": "SEAT OCCUPANCY",
+      "zhTitle": "上座率",
+      "enDesc": "It shows the seat occupancy of this restaurant.",
+      "zhDesc": "显示这家餐厅的上座率。"
+    },
+    {
+      "code": "BIRecipe",
+      "enTitle": "View Recipe Menu",
+      "zhTitle": "查看菜谱列表",
+      "enDesc": "Left-click to view your recipes and their required ingredients.",
+      "zhDesc": "左键点击查看你的菜谱及其所需食材。"
+    },
+    {
+      "code": "icInMenu",
+      "enTitle": "Currently Offered",
+      "zhTitle": "当前供应",
+      "enDesc": "This recipe is currently being offered in this restaurant.",
+      "zhDesc": "该菜谱目前正在这家餐厅供应。"
+    },
+    {
+      "code": "icNew",
+      "enTitle": "New Recipe",
+      "zhTitle": "新菜谱",
+      "enDesc": "This is a new recipe. You do not offer this dish in your restaurant.",
+      "zhDesc": "这是一道新菜谱，你的餐厅目前尚未供应此菜品。"
+    },
+    {
+      "code": "icWinCC",
+      "enTitle": "Award-Winning Recipe",
+      "zhTitle": "获奖菜谱",
+      "enDesc": "This icon indicates whether this recipe has won any prestigious awards or cooking contests.",
+      "zhDesc": "此图标表示该菜谱是否曾获得重要奖项或在烹饪大赛中胜出。"
+    },
+    {
+      "code": "FdReSale",
+      "enTitle": "Sales Indicator ",
+      "zhTitle": "销量指示",
+      "enDesc": "Indicates the highlighted food dish's selling volume for the past month.",
+      "zhDesc": "显示所选菜品过去一个月的销售量。"
+    },
+    {
+      "code": "FdFoodRa",
+      "enTitle": "Quality Indicator",
+      "zhTitle": "品质指示",
+      "enDesc": "Indicates the highlighted food dish's quality.",
+      "zhDesc": "显示所选菜品的品质。"
+    },
+    {
+      "code": "FdWinCC",
+      "enTitle": "Award-Winning Dish",
+      "zhTitle": "获奖菜品",
+      "enDesc": "This is an awarding winning dish.",
+      "zhDesc": "这是一道获奖菜品。"
+    },
+    {
+      "code": "Eiffel",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "La Tour Eiffel",
+      "zhDesc": "埃菲尔铁塔"
+    },
+    {
+      "code": "Louvre",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "musï¿½e du Louvre",
+      "zhDesc": "卢浮宫"
+    },
+    {
+      "code": "Trium",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "Arc de Triomphe",
+      "zhDesc": "凯旋门"
+    },
+    {
+      "code": "Basil",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "Basilica di San Pietro in Vaticano",
+      "zhDesc": "圣彼得大教堂"
+    },
+    {
+      "code": "ColoSseu",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "Colosseo",
+      "zhDesc": "罗马斗兽场"
+    },
+    {
+      "code": "HollWood",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "The Sign on the Hollywood Hills",
+      "zhDesc": "好莱坞标志"
+    },
+    {
+      "code": "Frauenk",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "Dom zu unserer lieben Frau",
+      "zhDesc": "慕尼黑圣母教堂"
+    },
+    {
+      "code": "Hofbrau",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "Staatliches Hofbrï¿½uhaus",
+      "zhDesc": "慕尼黑皇家啤酒屋"
+    },
+    {
+      "code": "Townhall",
+      "enTitle": "Landmark",
+      "zhTitle": "地标建筑",
+      "enDesc": "Deutsch Neues Rathaus Glockenspiel",
+      "zhDesc": "新市政厅钟琴"
+    },
+    {
+      "code": "ccScRigh",
+      "enTitle": "Next Recipe",
+      "zhTitle": "下一道菜谱",
+      "enDesc": "Left-click to view the next recipe that complies with the cooking contest rules.",
+      "zhDesc": "左键点击查看下一道符合烹饪大赛规则的菜谱。"
+    },
+    {
+      "code": "ccScLeft",
+      "enTitle": "Previous Recipe",
+      "zhTitle": "上一道菜谱",
+      "enDesc": "Left-click to view the previous recipe that complies with the cooking contest rules.",
+      "zhDesc": "左键点击查看上一道符合烹饪大赛规则的菜谱。"
+    },
+    {
+      "code": "aroom_ds",
+      "enTitle": "Adjust Rooms",
+      "zhTitle": "调整房间",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "当前关卡已禁用此功能。"
+    },
+    {
+      "code": "droom_ds",
+      "enTitle": "Delete Rooms",
+      "zhTitle": "删除房间",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "当前关卡已禁用此功能。"
+    },
+    {
+      "code": "s_roo_ds",
+      "enTitle": "Add Rooms",
+      "zhTitle": "添加房间",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "当前关卡已禁用此功能。"
+    },
+    {
+      "code": "ResSwitD",
+      "enTitle": "Restaurant List",
+      "zhTitle": "餐厅列表",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "当前关卡已禁用此功能。"
+    },
+    {
+      "code": "CHlName",
+      "enTitle": "Unit Name",
+      "zhTitle": "员工姓名",
+      "enDesc": "It shows the name of the units.",
+      "zhDesc": "显示员工的姓名。"
+    },
+    {
+      "code": "CHlSkill",
+      "enTitle": "Skills",
+      "zhTitle": "技能",
+      "enDesc": "It shows the skills of the units.",
+      "zhDesc": "显示员工的技能水平。"
+    },
+    {
+      "code": "CHlWage",
+      "enTitle": "Expected Salary",
+      "zhTitle": "期望薪资",
+      "enDesc": "It shows the expected salary of the units.",
+      "zhDesc": "显示员工的期望薪资。"
+    },
+    {
+      "code": "MGHELP",
+      "enTitle": "Instructions",
+      "zhTitle": "玩法说明",
+      "enDesc": "Left-click to read the instructions for playing this mini game.",
+      "zhDesc": "左键点击阅读此小游戏的玩法说明。"
+    },
+    {
+      "code": "MGQUIT",
+      "enTitle": "Quit Mini Game",
+      "zhTitle": "退出小游戏",
+      "enDesc": "Left-click to quit the current mini game.",
+      "zhDesc": "左键点击退出当前小游戏。"
+    },
+    {
+      "code": "NewEveTD",
+      "enTitle": "New Event",
+      "zhTitle": "新事件",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "当前关卡已禁用此功能。"
+    },
+    {
+      "code": "TBNoMess",
+      "enTitle": "MESSAGE",
+      "zhTitle": "消息",
+      "enDesc": "The function is disabled for the current scenario.",
+      "zhDesc": "当前关卡已禁用此功能。"
+    },
+    {
+      "code": "TrashInv",
+      "enTitle": "Remove Ingredient",
+      "zhTitle": "移除食材",
+      "enDesc": "Left-click to remove this ingredient from the chef's inventory.",
+      "zhDesc": "左键点击将此食材从厨师的库存中移除。"
+    },
+    {
+      "code": "TimeBar",
+      "enTitle": "Timeframe Display Bar",
+      "zhTitle": "时间范围显示栏",
+      "enDesc": "Left-click on the timeframe display to change the display timeframe.",
+      "zhDesc": "左键点击时间范围显示栏以更改数据统计的时间范围。"
+    },
+    {
+      "code": "Proceed",
+      "enTitle": "Proceed to next month",
+      "zhTitle": "进入下个月",
+      "enDesc": "Left-click to proceed to next month.",
+      "zhDesc": "左键点击进入下个月。"
+    },
+    {
+      "code": "Tips",
+      "enTitle": "Tips",
+      "zhTitle": "游戏提示",
+      "enDesc": "Left-click to view some helpful tips for playing Restaurant Empire.",
+      "zhDesc": "左键点击查看游玩 Restaurant Empire 的实用提示。"
+    },
+    {
+      "code": "TipsDi",
+      "enTitle": "Tips",
+      "zhTitle": "游戏提示",
+      "enDesc": "Help tips are currently unavailable.",
+      "zhDesc": "帮助提示当前不可用。"
+    },
+    {
+      "code": "NTip",
+      "enTitle": "Next Tip",
+      "zhTitle": "下一条提示",
+      "enDesc": "Left-click to view the next tip.",
+      "zhDesc": "左键点击查看下一条提示。"
+    },
+    {
+      "code": "PTip",
+      "enTitle": "Previous Tip",
+      "zhTitle": "上一条提示",
+      "enDesc": "Left-click to view the previous  tip.",
+      "zhDesc": "左键点击查看上一条提示。"
+    },
+    {
+      "code": "NTCat",
+      "enTitle": "Next Tip Category",
+      "zhTitle": "下一个提示分类",
+      "enDesc": "Left-click to go to the next tip category.",
+      "zhDesc": "左键点击切换到下一个提示分类。"
+    },
+    {
+      "code": "PTCat",
+      "enTitle": "Previous Tip Category",
+      "zhTitle": "上一个提示分类",
+      "enDesc": "Left-click to go to the previous tip category.",
+      "zhDesc": "左键点击切换到上一个提示分类。"
+    },
+    {
+      "code": "TipBar",
+      "enTitle": "Tip Category Display Bar",
+      "zhTitle": "提示分类显示栏",
+      "enDesc": "Left-click anywhere in the tip category display to view a drop-down list of tip categories.",
+      "zhDesc": "左键点击提示分类显示栏任意位置，即可展开提示分类下拉列表。"
+    },
+    {
+      "code": "AllSkill",
+      "enTitle": "All Skills",
+      "zhTitle": "全部菜谱技能",
+      "enDesc": "Indicates the recipe skills of the all the recipes this chef knows. Left-click to view this chef's skills for only the recipes that are offered on the restaurant menu.",
+      "zhDesc": "显示该厨师所掌握全部菜谱的技能水平。左键点击可仅查看该厨师在餐厅当前菜单菜谱上的技能水平。"
+    },
+    {
+      "code": "MenuSkil",
+      "enTitle": "Menu Skills",
+      "zhTitle": "菜单菜谱技能",
+      "enDesc": "Indicates the recipe skills of the recipes this chef knows and are featured on the restaurant menu. Left-click to view this chef's skills for all recipes.",
+      "zhDesc": "显示该厨师所掌握且列入餐厅菜单菜谱的技能水平。左键点击可查看该厨师全部菜谱的技能水平。"
+    },
+    {
+      "code": "AssnAuto",
+      "enTitle": "Auto Assignment",
+      "zhTitle": "自动分配楼层",
+      "enDesc": "Left-click the radio button to automatically assign the selected employee to different floors.",
+      "zhDesc": "左键点击此单选按钮，自动将所选员工分配到不同楼层工作。"
+    },
+    {
+      "code": "AssnFirs",
+      "enTitle": "Assign to first floor",
+      "zhTitle": "分配至一楼",
+      "enDesc": "Left-click the radio button to assign the selected employee to the first floor.",
+      "zhDesc": "左键点击此单选按钮，将所选员工分配到一楼工作。"
+    },
+    {
+      "code": "AssnSeco",
+      "enTitle": "Assign to second floor",
+      "zhTitle": "分配至二楼",
+      "enDesc": "Left-click the radio button to assign the selected employee to the second floor.",
+      "zhDesc": "左键点击此单选按钮，将所选员工分配到二楼工作。"
+    },
+    {
+      "code": "TAssAuto",
+      "enTitle": "Auto Task Assignment",
+      "zhTitle": "自动分配任务",
+      "enDesc": "Left-click the radio button to allow the game to automatically assign tasks to your kitchen porter.",
+      "zhDesc": "左键点击此单选按钮，让游戏自动为你的厨房帮工分配任务。"
+    },
+    {
+      "code": "TAssWash",
+      "enTitle": "Wash Dishes",
+      "zhTitle": "清洗餐具",
+      "enDesc": "Left-click the radio button to assign your kitchen porter to wash dishes.",
+      "zhDesc": "左键点击此单选按钮，指派厨房帮工负责清洗餐具。"
+    },
+    {
+      "code": "TAssDumb",
+      "enTitle": "Operate Dumb Waiter",
+      "zhTitle": "操作传菜电梯",
+      "enDesc": "Left-click the radio button to assign your kitchen porter to operate the dumb waiter.",
+      "zhDesc": "左键点击此单选按钮，指派厨房帮工负责操作传菜电梯。"
+    },
+    {
+      "code": "MysBut",
+      "enTitle": "MYSTERIOUS ITEM",
+      "zhTitle": "神秘道具",
+      "enDesc": "Left-click to use items you have",
+      "zhDesc": "左键点击使用你拥有的神秘道具。"
+    },
+    {
+      "code": "MysDisF",
+      "enTitle": "MYSTERIOUS ITEM",
+      "zhTitle": "神秘道具",
+      "enDesc": "You do not have any mysterious item.",
+      "zhDesc": "你当前没有任何神秘道具。"
+    },
+    {
+      "code": "MysDisH",
+      "enTitle": "MYSTERIOUS ITEM",
+      "zhTitle": "神秘道具",
+      "enDesc": "This function is not available when hiring staff.",
+      "zhDesc": "雇佣员工时无法使用此功能。"
+    },
+    {
+      "code": "MysDisN",
+      "enTitle": "MYSTERIOUS ITEM",
+      "zhTitle": "神秘道具",
+      "enDesc": "This function is not available if you do not have any target.",
+      "zhDesc": "当前未选中任何目标，无法使用此功能。"
+    },
+    {
+      "code": "MysDisL",
+      "enTitle": "MYSTERIOUS ITEM",
+      "zhTitle": "神秘道具",
+      "enDesc": "This function is not available when viewing the staff list.",
+      "zhDesc": "查看员工列表时无法使用此功能。"
+    },
+    {
+      "code": "OpSrnRes",
+      "enTitle": "Screen Resolution",
+      "zhTitle": "屏幕分辨率",
+      "enDesc": "This function is only available in main menu.",
+      "zhDesc": "此功能仅在主菜单中可用。"
+    },
+    {
+      "code": "OpSrnNat",
+      "enTitle": "Screen Resolution",
+      "zhTitle": "屏幕分辨率",
+      "enDesc": "This resolution matches your desktop, so the picture is shown exactly as it is drawn, with no scaling at all. It is the sharpest setting and shows the most of the map, but the panels and text appear smallest.",
+      "zhDesc": "此分辨率与你的桌面一致，画面按原始尺寸直接显示，完全不进行缩放。这是最清晰的设置，能看到最大范围的地图，但界面面板和文字也会显得最小。"
+    },
+    {
+      "code": "OpSrnScl",
+      "enTitle": "Screen Resolution",
+      "zhTitle": "屏幕分辨率",
+      "enDesc": "The game is drawn at this size and then scaled up to fill your whole screen. A smaller resolution makes the panels and text larger and easier to read, at the cost of a slightly softer picture and less of the map on screen.",
+      "zhDesc": "游戏将按此尺寸渲染后放大铺满整个屏幕。较低的分辨率会让界面面板和文字更大、更易阅读，但代价是画面略显柔和，且同屏显示的地图范围变小。"
+    },
+    {
+      "code": "OpSrnWnd",
+      "enTitle": "Screen Resolution",
+      "zhTitle": "屏幕分辨率",
+      "enDesc": "The game window will be exactly this size on your desktop. Only sizes that fit on your screen are listed.",
+      "zhDesc": "游戏窗口将在桌面上严格按此尺寸显示。列表中仅显示适合你当前屏幕的尺寸。"
+    },
+    {
+      "code": "OpFrmLim",
+      "enTitle": "Frame Limit",
+      "zhTitle": "帧率上限",
+      "enDesc": "VSync matches the game's frame rate to your monitor for the smoothest, tear-free picture and is the recommended setting. The 30, 60 and 120 FPS settings cap the frame rate without VSync, which can lower input lag but may show tearing. Off removes the limit completely and renders as many frames as your PC can produce, which only adds heat and noise without looking any better. Fast Forward always runs at full speed regardless of this setting.",
+      "zhDesc": "垂直同步（VSync）会将游戏帧率与显示器刷新率同步，呈现最流畅、无撕裂的画面，是推荐设置。30、60 和 120 FPS 选项会在不开启垂直同步的情况下限制帧率，可降低输入延迟，但可能出现画面撕裂。“关闭”则会完全解除帧率限制，按电脑性能极限全力渲染，只会增加发热与噪音，并不会让画面更佳。无论此项如何设置，快进模式始终以全速运行。"
+    },
+    {
+      "code": "OpEdgePn",
+      "enTitle": "Edge Panning",
+      "zhTitle": "边缘滚屏",
+      "enDesc": "When this is on, moving the mouse pointer against the edge of the screen scrolls the map in that direction. Turn it off if the view drifts away while you are reaching for panels and buttons near the border. Dragging with both mouse buttons held down, and the arrow keys, always scroll the map whichever way this is set.",
+      "zhDesc": "开启后，将鼠标指针移至屏幕边缘即可朝对应方向滚动地图。如果你在点击边缘附近的面板或按钮时觉得画面容易意外移动，可以关闭此项。无论此项如何设置，按住鼠标左右键拖动或使用方向键都可以随时滚动地图。"
+    }
+  ]
+}

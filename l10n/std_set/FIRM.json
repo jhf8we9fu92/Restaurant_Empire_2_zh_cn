@@ -1,0 +1,163 @@
+{
+  "table": "FIRM",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "STEAK",
+      "maxBytes": 32,
+      "en": "Steak House",
+      "zh": "牛排馆"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "FRENCH",
+      "maxBytes": 32,
+      "en": "French Restaurant",
+      "zh": "法式餐厅"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "MUSIC",
+      "maxBytes": 32,
+      "en": "Music Restaurant",
+      "zh": "音乐餐厅"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "SEAFOOD",
+      "maxBytes": 32,
+      "en": "Seafood Restaurant",
+      "zh": "海鲜餐厅"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "ITALIAN",
+      "maxBytes": 32,
+      "en": "Italian Restaurant",
+      "zh": "意式餐厅"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "GERMAN",
+      "maxBytes": 32,
+      "en": "German Restaurant",
+      "zh": "德式餐厅"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "FOREST",
+      "maxBytes": 32,
+      "en": "Rainforest Restaurant",
+      "zh": "雨林餐厅"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "AQUA",
+      "maxBytes": 32,
+      "en": "Aqua Restaurant",
+      "zh": "水族餐厅"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "FORMULA",
+      "maxBytes": 32,
+      "en": "Racing-themed Restaurant",
+      "zh": "赛车主题餐厅"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "MODERNCS",
+      "maxBytes": 32,
+      "en": "Contemporary Coffee Shop",
+      "zh": "现代咖啡馆"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "MODER2CS",
+      "maxBytes": 32,
+      "en": "Urban Coffee Shop",
+      "zh": "都市咖啡馆"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "EUROPECS",
+      "maxBytes": 32,
+      "en": "European Coffee Shop",
+      "zh": "欧式咖啡馆"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "DESSERT",
+      "maxBytes": 32,
+      "en": "Traditional Dessert House",
+      "zh": "传统甜品屋"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "MODERNDH",
+      "maxBytes": 32,
+      "en": "Contemporary Dessert House",
+      "zh": "现代甜品屋"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "FANTSYDH",
+      "maxBytes": 32,
+      "en": "Candy-themed Dessert House",
+      "zh": "糖果主题甜品屋"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "CHOCODH",
+      "maxBytes": 32,
+      "en": "Chocolate-themed Dessert House",
+      "zh": "巧克力主题甜品屋"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "FORSALE",
+      "maxBytes": 32,
+      "en": "For Sale",
+      "zh": "待售"
+    },
+    {
+      "row": 17,
+      "col": "DISPNAM",
+      "key": "AI1",
+      "maxBytes": 32,
+      "en": "AI1",
+      "zh": "AI1"
+    },
+    {
+      "row": 18,
+      "col": "DISPNAM",
+      "key": "AI2",
+      "maxBytes": 32,
+      "en": "AI2",
+      "zh": "AI2"
+    }
+  ]
+}

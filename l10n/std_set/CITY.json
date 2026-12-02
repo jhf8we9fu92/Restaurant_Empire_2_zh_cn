@@ -1,0 +1,75 @@
+{
+  "table": "CITY",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 24
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "Paris",
+      "maxBytes": 24,
+      "en": "Paris",
+      "zh": "巴黎"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "Rome",
+      "maxBytes": 24,
+      "en": "Rome",
+      "zh": "罗马"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "Los Angeles",
+      "maxBytes": 24,
+      "en": "Los Angeles",
+      "zh": "洛杉矶"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "Munich",
+      "maxBytes": 24,
+      "en": "Munich",
+      "zh": "慕尼黑"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "MainMenu1",
+      "maxBytes": 24,
+      "en": "Main Menu",
+      "zh": "主菜单"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "MainMenu2",
+      "maxBytes": 24,
+      "en": "Main Menu",
+      "zh": "主菜单"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "MainMenu3",
+      "maxBytes": 24,
+      "en": "Main Menu",
+      "zh": "主菜单"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "MainMenu",
+      "maxBytes": 24,
+      "en": "Main Menu",
+      "zh": "主菜单"
+    }
+  ]
+}

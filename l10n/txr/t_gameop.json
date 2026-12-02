@@ -1,0 +1,642 @@
+{
+  "file": "resource/t_gameop.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "GMOPTIIN",
+      "subId": 1,
+      "en": "Video Settings",
+      "zh": "画面设置"
+    },
+    {
+      "id": 2,
+      "section": "GMOPTIIN",
+      "subId": 2,
+      "en": "GRAPHIC DETAIL",
+      "zh": "画面细节"
+    },
+    {
+      "id": 3,
+      "section": "GMOPTIIN",
+      "subId": 3,
+      "en": "Draw Distance",
+      "zh": "可视距离"
+    },
+    {
+      "id": 4,
+      "section": "GMOPTIIN",
+      "subId": 4,
+      "en": "BRIGHTNESS",
+      "zh": "亮度"
+    },
+    {
+      "id": 5,
+      "section": "GMOPTIIN",
+      "subId": 5,
+      "en": "Filtering",
+      "zh": "纹理过滤"
+    },
+    {
+      "id": 6,
+      "section": "GMOPTIIN",
+      "subId": 6,
+      "en": "Bilinear",
+      "zh": "双线性"
+    },
+    {
+      "id": 7,
+      "section": "GMOPTIIN",
+      "subId": 7,
+      "en": "Trilinear",
+      "zh": "三线性"
+    },
+    {
+      "id": 8,
+      "section": "GMOPTIIN",
+      "subId": 8,
+      "en": "DYNAMIC LIGHTING",
+      "zh": "动态光照"
+    },
+    {
+      "id": 9,
+      "section": "GMOPTIIN",
+      "subId": 9,
+      "en": "ON",
+      "zh": "开启"
+    },
+    {
+      "id": 10,
+      "section": "GMOPTIIN",
+      "subId": 10,
+      "en": "OFF",
+      "zh": "关闭"
+    },
+    {
+      "id": 11,
+      "section": "GMOPTIIN",
+      "subId": 11,
+      "en": "Shadow Quality",
+      "zh": "阴影品质"
+    },
+    {
+      "id": 12,
+      "section": "GMOPTIIN",
+      "subId": 12,
+      "en": "ON",
+      "zh": "开启"
+    },
+    {
+      "id": 13,
+      "section": "GMOPTIIN",
+      "subId": 13,
+      "en": "OFF",
+      "zh": "关闭"
+    },
+    {
+      "id": 14,
+      "section": "GMOPTIIN",
+      "subId": 14,
+      "en": "Audio Settings",
+      "zh": "音频设置"
+    },
+    {
+      "id": 15,
+      "section": "GMOPTIIN",
+      "subId": 15,
+      "en": "SOUND EFFECTS VOLUME",
+      "zh": "音效音量"
+    },
+    {
+      "id": 16,
+      "section": "GMOPTIIN",
+      "subId": 16,
+      "en": "MUSIC VOLUME",
+      "zh": "音乐音量"
+    },
+    {
+      "id": 17,
+      "section": "GMOPTIIN",
+      "subId": 17,
+      "en": "EAX",
+      "zh": "EAX 音效"
+    },
+    {
+      "id": 18,
+      "section": "GMOPTIIN",
+      "subId": 18,
+      "en": "ON",
+      "zh": "开启"
+    },
+    {
+      "id": 19,
+      "section": "GMOPTIIN",
+      "subId": 19,
+      "en": "OFF",
+      "zh": "关闭"
+    },
+    {
+      "id": 20,
+      "section": "GMOPTIIN",
+      "subId": 20,
+      "en": "Interface/Input Settings",
+      "zh": "界面与操作设置"
+    },
+    {
+      "id": 21,
+      "section": "GMOPTIIN",
+      "subId": 21,
+      "en": "MOUSE SENSITIVITY",
+      "zh": "鼠标灵敏度"
+    },
+    {
+      "id": 22,
+      "section": "GMOPTIIN",
+      "subId": 22,
+      "en": "CONTEXT SENSITIVE HELP",
+      "zh": "即时帮助提示"
+    },
+    {
+      "id": 23,
+      "section": "GMOPTIIN",
+      "subId": 23,
+      "en": "NONE",
+      "zh": "无"
+    },
+    {
+      "id": 24,
+      "section": "GMOPTIIN",
+      "subId": 24,
+      "en": "BRIEF",
+      "zh": "简略"
+    },
+    {
+      "id": 25,
+      "section": "GMOPTIIN",
+      "subId": 25,
+      "en": "DETAILED",
+      "zh": "详细"
+    },
+    {
+      "id": 27,
+      "section": "GMOPTIIN",
+      "subId": 27,
+      "en": "Camera On The Fly",
+      "zh": "镜头平滑飞越"
+    },
+    {
+      "id": 28,
+      "section": "GMOPTIIN",
+      "subId": 28,
+      "en": "ON",
+      "zh": "开启"
+    },
+    {
+      "id": 29,
+      "section": "GMOPTIIN",
+      "subId": 29,
+      "en": "OFF",
+      "zh": "关闭"
+    },
+    {
+      "id": 30,
+      "section": "GMOPTIIN",
+      "subId": 30,
+      "en": "Save Game Name:",
+      "zh": "存档名称："
+    },
+    {
+      "id": 31,
+      "section": "GMOPTIIN",
+      "subId": 31,
+      "en": "Are you sure you want to delete the selected save game?",
+      "zh": "您确定要删除所选存档吗？"
+    },
+    {
+      "id": 32,
+      "section": "GMOPTIIN",
+      "subId": 32,
+      "en": "SAVE NEW",
+      "zh": "新建存档"
+    },
+    {
+      "id": 33,
+      "section": "GMOPTIIN",
+      "subId": 33,
+      "en": "Do you want to load this game?",
+      "zh": "您确定要载入此存档吗？"
+    },
+    {
+      "id": 34,
+      "section": "GMOPTIIN",
+      "subId": 34,
+      "en": "MINIMIZE EXTERIOR RENDERING WHILE IN INTERIOR VIEW",
+      "zh": "室内视角时简化外部渲染"
+    },
+    {
+      "id": 35,
+      "section": "GMOPTIIN",
+      "subId": 35,
+      "en": "ENABLE",
+      "zh": "启用"
+    },
+    {
+      "id": 36,
+      "section": "GMOPTIIN",
+      "subId": 36,
+      "en": "DISABLE",
+      "zh": "禁用"
+    },
+    {
+      "id": 37,
+      "section": "GMOPTIIN",
+      "subId": 37,
+      "en": "FREEZE GAME TIME IN ADVENTURE MODE",
+      "zh": "冒险模式下暂停游戏时间"
+    },
+    {
+      "id": 38,
+      "section": "GMOPTIIN",
+      "subId": 38,
+      "en": "ON",
+      "zh": "开启"
+    },
+    {
+      "id": 39,
+      "section": "GMOPTIIN",
+      "subId": 39,
+      "en": "OFF",
+      "zh": "关闭"
+    },
+    {
+      "id": 40,
+      "section": "GMOPTIIN",
+      "subId": 40,
+      "en": "Campaign %1d Scenario %2d",
+      "zh": "战役 %1d 关卡 %2d"
+    },
+    {
+      "id": 41,
+      "section": "GMOPTIIN",
+      "subId": 41,
+      "en": "Sandbox Game",
+      "zh": "沙盒模式"
+    },
+    {
+      "id": 43,
+      "section": "OPMENU",
+      "subId": 1,
+      "en": "Game Options (O)",
+      "zh": "游戏选项 (O)"
+    },
+    {
+      "id": 44,
+      "section": "OPMENU",
+      "subId": 2,
+      "en": "Save Game (ALT-S)",
+      "zh": "保存游戏 (ALT-S)"
+    },
+    {
+      "id": 45,
+      "section": "OPMENU",
+      "subId": 3,
+      "en": "Load Game (L)",
+      "zh": "载入游戏 (L)"
+    },
+    {
+      "id": 46,
+      "section": "OPMENU",
+      "subId": 4,
+      "en": "Restart Scenario",
+      "zh": "重新开始关卡"
+    },
+    {
+      "id": 47,
+      "section": "OPMENU",
+      "subId": 5,
+      "en": "Quit to Main Menu",
+      "zh": "返回主菜单"
+    },
+    {
+      "id": 48,
+      "section": "OPMENU",
+      "subId": 6,
+      "en": "Quit to Windows",
+      "zh": "退出到 Windows"
+    },
+    {
+      "id": 49,
+      "section": "OPMENU",
+      "subId": 7,
+      "en": "Continue Game",
+      "zh": "继续游戏"
+    },
+    {
+      "id": 50,
+      "section": "OPMENU",
+      "subId": 8,
+      "en": "Are you sure you want to restart the scenario?",
+      "zh": "您确定要重新开始当前关卡吗？"
+    },
+    {
+      "id": 51,
+      "section": "GMOPTIIN",
+      "subId": 42,
+      "en": "SAVE GAME",
+      "zh": "保存游戏"
+    },
+    {
+      "id": 52,
+      "section": "GMOPTIIN",
+      "subId": 43,
+      "en": "LOAD GAME",
+      "zh": "载入游戏"
+    },
+    {
+      "id": 53,
+      "section": "GMOPTIIN",
+      "subId": 44,
+      "en": "GAME OPTIONS",
+      "zh": "游戏选项"
+    },
+    {
+      "id": 54,
+      "section": "GMOPTIIN",
+      "subId": 45,
+      "en": "FOOD MENU ANIMATION",
+      "zh": "菜单翻页动画"
+    },
+    {
+      "id": 55,
+      "section": "GMOPTIIN",
+      "subId": 46,
+      "en": "ON",
+      "zh": "开启"
+    },
+    {
+      "id": 56,
+      "section": "GMOPTIIN",
+      "subId": 47,
+      "en": "OFF",
+      "zh": "关闭"
+    },
+    {
+      "id": 57,
+      "section": "GMOPTIIN",
+      "subId": 48,
+      "en": "Anisotropic",
+      "zh": "各向异性"
+    },
+    {
+      "id": 58,
+      "section": "GMOPTIIN",
+      "subId": 49,
+      "en": "Anti-aliasing",
+      "zh": "抗锯齿"
+    },
+    {
+      "id": 59,
+      "section": "GMOPTIIN",
+      "subId": 50,
+      "en": "Shadow Quality",
+      "zh": "阴影品质"
+    },
+    {
+      "id": 60,
+      "section": "GMOPTIIN",
+      "subId": 51,
+      "en": "Water Quality",
+      "zh": "水面品质"
+    },
+    {
+      "id": 61,
+      "section": "GMOPTIIN",
+      "subId": 52,
+      "en": "Shader Quality",
+      "zh": "着色器品质"
+    },
+    {
+      "id": 62,
+      "section": "GMOPTIIN",
+      "subId": 53,
+      "en": "General Graphics Options",
+      "zh": "常规画面选项"
+    },
+    {
+      "id": 63,
+      "section": "GMOPTIIN",
+      "subId": 54,
+      "en": "Interior Graphics Options",
+      "zh": "室内画面选项"
+    },
+    {
+      "id": 64,
+      "section": "GMOPTIIN",
+      "subId": 55,
+      "en": "Exterior Graphics Options",
+      "zh": "室外画面选项"
+    },
+    {
+      "id": 65,
+      "section": "GMOPTIIN",
+      "subId": 56,
+      "en": "Anisotropic(2x)",
+      "zh": "各向异性(2x)"
+    },
+    {
+      "id": 66,
+      "section": "GMOPTIIN",
+      "subId": 57,
+      "en": "Window Mode",
+      "zh": "窗口模式"
+    },
+    {
+      "id": 67,
+      "section": "GMOPTIIN",
+      "subId": 58,
+      "en": "User Gamma",
+      "zh": "伽马值"
+    },
+    {
+      "id": 68,
+      "section": "GMOPTIIN",
+      "subId": 59,
+      "en": "User HDR intensity",
+      "zh": "HDR 强度"
+    },
+    {
+      "id": 69,
+      "section": "GMOPTIIN",
+      "subId": 60,
+      "en": "Full Scene Glow",
+      "zh": "全场景泛光"
+    },
+    {
+      "id": 70,
+      "section": "GMOPTIIN",
+      "subId": 61,
+      "en": "HDR",
+      "zh": "HDR"
+    },
+    {
+      "id": 71,
+      "section": "GMOPTIIN",
+      "subId": 62,
+      "en": "Floor Reflection",
+      "zh": "地板反射"
+    },
+    {
+      "id": 72,
+      "section": "GMOPTIIN",
+      "subId": 63,
+      "en": "Show Exterior",
+      "zh": "显示室外"
+    },
+    {
+      "id": 73,
+      "section": "GMOPTIIN",
+      "subId": 64,
+      "en": "Object Glow",
+      "zh": "物体泛光"
+    },
+    {
+      "id": 74,
+      "section": "GMOPTIIN",
+      "subId": 65,
+      "en": "Low",
+      "zh": "低"
+    },
+    {
+      "id": 75,
+      "section": "GMOPTIIN",
+      "subId": 66,
+      "en": "Medium",
+      "zh": "中"
+    },
+    {
+      "id": 76,
+      "section": "GMOPTIIN",
+      "subId": 67,
+      "en": "High",
+      "zh": "高"
+    },
+    {
+      "id": 77,
+      "section": "GMOPTIIN",
+      "subId": 68,
+      "en": "Very High",
+      "zh": "极高"
+    },
+    {
+      "id": 78,
+      "section": "GMOPTIIN",
+      "subId": 69,
+      "en": "Anisotropic(4x)",
+      "zh": "各向异性(4x)"
+    },
+    {
+      "id": 79,
+      "section": "GMOPTIIN",
+      "subId": 70,
+      "en": "Anisotropic(8x)",
+      "zh": "各向异性(8x)"
+    },
+    {
+      "id": 80,
+      "section": "GMOPTIIN",
+      "subId": 71,
+      "en": "Anisotropic(16x)",
+      "zh": "各向异性(16x)"
+    },
+    {
+      "id": 81,
+      "section": "GMOPTIIN",
+      "subId": 72,
+      "en": "On",
+      "zh": "开启"
+    },
+    {
+      "id": 82,
+      "section": "GMOPTIIN",
+      "subId": 73,
+      "en": "Off",
+      "zh": "关闭"
+    },
+    {
+      "id": 83,
+      "section": "GMOPTIIN",
+      "subId": 74,
+      "en": "2x",
+      "zh": "2x"
+    },
+    {
+      "id": 84,
+      "section": "GMOPTIIN",
+      "subId": 75,
+      "en": "4x",
+      "zh": "4x"
+    },
+    {
+      "id": 85,
+      "section": "GMOPTIIN",
+      "subId": 76,
+      "en": "8x",
+      "zh": "8x"
+    },
+    {
+      "id": 86,
+      "section": "GMOPTIIN",
+      "subId": 77,
+      "en": "Custom",
+      "zh": "自定义"
+    },
+    {
+      "id": 87,
+      "section": "GMOPTIIN",
+      "subId": 78,
+      "en": "Overall Graphics Quality",
+      "zh": "整体画面品质"
+    },
+    {
+      "id": 88,
+      "section": "GMOPTIIN",
+      "subId": 79,
+      "en": "Interior Graphics Quality",
+      "zh": "室内画面品质"
+    },
+    {
+      "id": 89,
+      "section": "GMOPTIIN",
+      "subId": 80,
+      "en": "Exterior Graphics Quality",
+      "zh": "室外画面品质"
+    },
+    {
+      "id": 90,
+      "section": "GMOPTIIN",
+      "subId": 81,
+      "en": "Screen Resolution",
+      "zh": "屏幕分辨率"
+    },
+    {
+      "id": 91,
+      "section": "GMOPTIIN",
+      "subId": 82,
+      "en": "1024 X 768",
+      "zh": "1024 X 768"
+    },
+    {
+      "id": 92,
+      "section": "GMOPTIIN",
+      "subId": 83,
+      "en": "1280 X 960",
+      "zh": "1280 X 960"
+    },
+    {
+      "id": 93,
+      "section": "GMOPTIIN",
+      "subId": 84,
+      "en": "1280 X 1024",
+      "zh": "1280 X 1024"
+    }
+  ]
+}

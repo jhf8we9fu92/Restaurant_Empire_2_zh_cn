@@ -1,0 +1,147 @@
+{
+  "table": "FURNITYP",
+  "category": "core",
+  "columns": {
+    "DISPNAM": {
+      "maxBytes": 32
+    }
+  },
+  "entries": [
+    {
+      "row": 0,
+      "col": "DISPNAM",
+      "key": "SmlTable",
+      "maxBytes": 32,
+      "en": "Small Table Set",
+      "zh": "小型餐桌套装"
+    },
+    {
+      "row": 1,
+      "col": "DISPNAM",
+      "key": "LrgTable",
+      "maxBytes": 32,
+      "en": "Large Table Set",
+      "zh": "大型餐桌套装"
+    },
+    {
+      "row": 2,
+      "col": "DISPNAM",
+      "key": "WalMount",
+      "maxBytes": 32,
+      "en": "Wall Mounted",
+      "zh": "壁挂装饰"
+    },
+    {
+      "row": 3,
+      "col": "DISPNAM",
+      "key": "FlrPlace",
+      "maxBytes": 32,
+      "en": "Floor Placed",
+      "zh": "落地装饰"
+    },
+    {
+      "row": 4,
+      "col": "DISPNAM",
+      "key": "TblPlace",
+      "maxBytes": 32,
+      "en": "Table Placed",
+      "zh": "桌面装饰"
+    },
+    {
+      "row": 5,
+      "col": "DISPNAM",
+      "key": "WalTxt",
+      "maxBytes": 32,
+      "en": "Wallpaper",
+      "zh": "墙纸"
+    },
+    {
+      "row": 6,
+      "col": "DISPNAM",
+      "key": "FlrTxt",
+      "maxBytes": 32,
+      "en": "Floor Texture",
+      "zh": "地板材质"
+    },
+    {
+      "row": 7,
+      "col": "DISPNAM",
+      "key": "Room",
+      "maxBytes": 32,
+      "en": "Room",
+      "zh": "房间"
+    },
+    {
+      "row": 8,
+      "col": "DISPNAM",
+      "key": "LightWM",
+      "maxBytes": 32,
+      "en": "Lighting Wall Mounter",
+      "zh": "壁挂灯具"
+    },
+    {
+      "row": 9,
+      "col": "DISPNAM",
+      "key": "LighFP",
+      "maxBytes": 32,
+      "en": "Lighting Floor Placed",
+      "zh": "落地灯具"
+    },
+    {
+      "row": 10,
+      "col": "DISPNAM",
+      "key": "LightTP",
+      "maxBytes": 32,
+      "en": "Lighting Table Placed",
+      "zh": "桌面灯具"
+    },
+    {
+      "row": 11,
+      "col": "DISPNAM",
+      "key": "Accesory",
+      "maxBytes": 32,
+      "en": "Accessories",
+      "zh": "配饰"
+    },
+    {
+      "row": 12,
+      "col": "DISPNAM",
+      "key": "Perform",
+      "maxBytes": 32,
+      "en": "Performance Stage",
+      "zh": "演出舞台"
+    },
+    {
+      "row": 13,
+      "col": "DISPNAM",
+      "key": "Kitchen",
+      "maxBytes": 32,
+      "en": "Kitchen Item",
+      "zh": "厨房设备"
+    },
+    {
+      "row": 14,
+      "col": "DISPNAM",
+      "key": "MRest",
+      "maxBytes": 32,
+      "en": "Male Restroom Item",
+      "zh": "男洗手间设施"
+    },
+    {
+      "row": 15,
+      "col": "DISPNAM",
+      "key": "FRest",
+      "maxBytes": 32,
+      "en": "Female Restroom Item",
+      "zh": "女洗手间设施"
+    },
+    {
+      "row": 16,
+      "col": "DISPNAM",
+      "key": "Counter",
+      "maxBytes": 32,
+      "en": "Counter Item",
+      "zh": "吧台设备"
+    }
+  ]
+}

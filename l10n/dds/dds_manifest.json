@@ -1,0 +1,313 @@
+{
+  "atlases": [
+    {
+      "dds": "mainmenu.dds",
+      "description": "主菜单按钮文字",
+      "sprites": [
+        {
+          "name": "newF",
+          "mode": "render",
+          "text": "开始新游戏",
+          "font": "SimHei",
+          "fontSize": 12,
+          "bold": true,
+          "color": "#FFFFFF",
+          "shadowColor": "#CC000000",
+          "shadowDx": 1,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "sandboxF",
+          "mode": "render",
+          "text": "沙盒模式",
+          "font": "SimHei",
+          "fontSize": 12,
+          "bold": true,
+          "color": "#FFFFFF",
+          "shadowColor": "#CC000000",
+          "shadowDx": 1,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "loadF",
+          "mode": "render",
+          "text": "载入存档",
+          "font": "SimHei",
+          "fontSize": 12,
+          "bold": true,
+          "color": "#FFFFFF",
+          "shadowColor": "#CC000000",
+          "shadowDx": 1,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "optF",
+          "mode": "render",
+          "text": "游戏选项",
+          "font": "SimHei",
+          "fontSize": 12,
+          "bold": true,
+          "color": "#FFFFFF",
+          "shadowColor": "#CC000000",
+          "shadowDx": 1,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "credF",
+          "mode": "render",
+          "text": "制作人员",
+          "font": "SimHei",
+          "fontSize": 12,
+          "bold": true,
+          "color": "#FFFFFF",
+          "shadowColor": "#CC000000",
+          "shadowDx": 1,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "exitF",
+          "mode": "render",
+          "text": "退出游戏",
+          "font": "SimHei",
+          "fontSize": 12,
+          "bold": true,
+          "color": "#FFFFFF",
+          "shadowColor": "#CC000000",
+          "shadowDx": 1,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        }
+      ]
+    },
+    {
+      "dds": "SelCmp.dds",
+      "description": "战役选择标题、返回键与战役按钮的三种状态",
+      "sprites": [
+        { "name": "Title",   "mode": "manual", "text": "请选择战役" },
+        { "name": "Back_u",  "mode": "manual", "text": "返回" },
+        { "name": "Back_h",  "mode": "manual", "text": "返回" },
+        { "name": "Back_d",  "mode": "manual", "text": "返回" },
+        { "name": "Camp1_u", "mode": "manual", "text": "战役一\nRestaurant Empire" },
+        { "name": "Camp1_h", "mode": "manual", "text": "战役一\nRestaurant Empire" },
+        { "name": "Camp1_d", "mode": "manual", "text": "战役一\nRestaurant Empire" },
+        { "name": "Camp2_u", "mode": "manual", "text": "战役二\n咖啡、甜点\n与甜蜜的成功" },
+        { "name": "Camp2_h", "mode": "manual", "text": "战役二\n咖啡、甜点\n与甜蜜的成功" },
+        { "name": "Camp2_d", "mode": "manual", "text": "战役二\n咖啡、甜点\n与甜蜜的成功" }
+      ]
+    },
+    {
+      "dds": "Progress.dds",
+      "description": "载入与退出进度条标题",
+      "sprites": [
+        {
+          "name": "LdGame",
+          "mode": "render",
+          "text": "正在载入游戏",
+          "font": "SimHei",
+          "fontSize": 18,
+          "bold": true,
+          "color": "#CCCCFF",
+          "outlineColor": "#FF000000",
+          "outlinePx": 1,
+          "shadowColor": "#B0000000",
+          "shadowDx": 2,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "LdRE",
+          "mode": "render",
+          "text": "Restaurant Empire 2 正在载入",
+          "font": "SimHei",
+          "fontSize": 18,
+          "bold": true,
+          "color": "#CCCCFF",
+          "outlineColor": "#FF000000",
+          "outlinePx": 1,
+          "shadowColor": "#B0000000",
+          "shadowDx": 2,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "LvGame",
+          "mode": "render",
+          "text": "正在离开游戏",
+          "font": "SimHei",
+          "fontSize": 18,
+          "bold": true,
+          "color": "#CCCCFF",
+          "outlineColor": "#FF000000",
+          "outlinePx": 1,
+          "shadowColor": "#B0000000",
+          "shadowDx": 2,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "LvRE",
+          "mode": "render",
+          "text": "正在退出 Restaurant Empire 2",
+          "font": "SimHei",
+          "fontSize": 18,
+          "bold": true,
+          "color": "#CCCCFF",
+          "outlineColor": "#FF000000",
+          "outlinePx": 1,
+          "shadowColor": "#B0000000",
+          "shadowDx": 2,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "NwGame",
+          "mode": "render",
+          "text": "正在开启新游戏",
+          "font": "SimHei",
+          "fontSize": 18,
+          "bold": true,
+          "color": "#CCCCFF",
+          "outlineColor": "#FF000000",
+          "outlinePx": 1,
+          "shadowColor": "#B0000000",
+          "shadowDx": 2,
+          "shadowDy": 1,
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        }
+      ]
+    },
+    {
+      "dds": "CCScore.dds",
+      "description": "烹饪大赛计分板标题、表头与按钮",
+      "sprites": [
+        { "name": "title",  "mode": "manual", "text": "计分板" },
+        { "name": "round",  "mode": "manual", "text": "回合" },
+        { "name": "rank",   "mode": "manual", "text": "排名" },
+        { "name": "total",  "mode": "manual", "text": "总分" },
+        { "name": "ok",     "mode": "manual", "text": "确定" },
+        { "name": "nextrd", "mode": "manual", "text": "下一回合" }
+      ]
+    },
+    {
+      "dds": "CCWinLos.dds",
+      "description": "烹饪大赛结算、奖品及星级厨师名次",
+      "sprites": [
+        { "name": "T-CONGRA", "mode": "manual", "text": "恭喜你！" },
+        { "name": "T-CAMEIN", "mode": "manual", "text": "你获得了" },
+        { "name": "T-1ST",    "mode": "manual", "text": "第1" },
+        { "name": "T-2ND",    "mode": "manual", "text": "第2" },
+        { "name": "T-3RD",    "mode": "manual", "text": "第3" },
+        { "name": "T-PLACE",  "mode": "manual", "text": "名" },
+        { "name": "T-FAILED", "mode": "manual", "text": "挑战\n失败！" },
+        { "name": "T-GIVEUP", "mode": "manual", "text": "别灰心，再试一次吧！" },
+        { "name": "T-SWEET",  "mode": "manual", "text": "成功的芬芳\n此刻已完全\n属于你！" },
+        { "name": "T-VICTOR", "mode": "manual", "text": "属于胜者的丰厚奖励……" },
+        { "name": "youhave",  "mode": "manual", "text": "你已在厨界\n史册上留下了\n自己的大名！" },
+        { "name": "youare",   "mode": "manual", "text": "你已跻身\n本次大赛的\n前三甲！" },
+        { "name": "dobetter", "mode": "manual", "text": "……但你还能做得更好，下次向第一名发起冲击吧！" },
+        { "name": "TI-AWARD", "mode": "manual", "text": "奖项" },
+        { "name": "T-WINTRO","mode": "manual", "text": "你赢得了一座奖杯！" },
+        { "name": "T-WINPLA","mode": "manual", "text": "你赢得了一块牌匾！" },
+        { "name": "T-WINMED","mode": "manual", "text": "你赢得了一枚奖牌！" },
+        { "name": "TI-PMONE","mode": "manual", "text": "奖金" },
+        { "name": "T-HARDWK","mode": "manual", "text": "你的辛勤付出\n得到了回报！" },
+        { "name": "TI-RECIP","mode": "manual", "text": "新菜谱" },
+        { "name": "Ti-Ingre","mode": "manual", "text": "新食材" },
+        { "name": "TI-SKILL","mode": "manual", "text": "技能加成" },
+        { "name": "skillimp","mode": "manual", "text": "你的厨艺正在不断精进！" },
+        { "name": "ti_chefR","mode": "manual", "text": "星级厨师排名" },
+        { "name": "t_starch","mode": "manual", "text": "你的星级厨师排名\n已获得提升！" },
+        { "name": "st",      "mode": "manual", "text": "名" },
+        { "name": "nd",      "mode": "manual", "text": "名" },
+        { "name": "rd",      "mode": "manual", "text": "名" },
+        { "name": "th",      "mode": "manual", "text": "名" }
+      ]
+    },
+    {
+      "dds": "winlosin.dds",
+      "description": "关卡结算界面标题文字",
+      "sprites": [
+        {
+          "name": "congrats",
+          "mode": "render",
+          "text": "恭喜过关！",
+          "font": "SimHei",
+          "fontSize": 24,
+          "bold": true,
+          "color": "#CCCCFF",
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "failed",
+          "mode": "render",
+          "text": "挑战失败！",
+          "font": "SimHei",
+          "fontSize": 24,
+          "bold": true,
+          "color": "#CCCCFF",
+          "align": "center",
+          "vAlign": "center",
+          "background": "transparent"
+        },
+        {
+          "name": "sc",
+          "mode": "render",
+          "text": "关卡",
+          "font": "SimHei",
+          "fontSize": 32,
+          "bold": true,
+          "color": "#666699",
+          "align": "right",
+          "vAlign": "center",
+          "padX": 8,
+          "background": "transparent"
+        }
+      ]
+    },
+    {
+      "dds": "SelCmp.dds",
+      "description": "战役选择界面标题与按钮",
+      "sprites": [
+        { "name": "Title",   "mode": "manual" },
+        { "name": "Back_u",  "mode": "manual" },
+        { "name": "Back_h",  "mode": "manual" },
+        { "name": "Back_d",  "mode": "manual" },
+        { "name": "Camp1_u", "mode": "manual" },
+        { "name": "Camp1_h", "mode": "manual" },
+        { "name": "Camp1_d", "mode": "manual" },
+        { "name": "Camp2_u", "mode": "manual" },
+        { "name": "Camp2_h", "mode": "manual" },
+        { "name": "Camp2_d", "mode": "manual" }
+      ]
+    }
+  ]
+}

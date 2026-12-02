@@ -1,0 +1,26 @@
+{
+  "file": "resource/t_new2.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "OPMENU",
+      "subId": 1,
+      "en": "Skip Tutorial",
+      "zh": "跳过教学"
+    },
+    {
+      "id": 2,
+      "section": "REPORT",
+      "subId": 1,
+      "en": "FAILED",
+      "zh": "失败"
+    },
+    {
+      "id": 3,
+      "section": "REPORT",
+      "subId": 2,
+      "en": "RECENT ACHIEVEMENTS",
+      "zh": "近期成就"
+    }
+  ]
+}

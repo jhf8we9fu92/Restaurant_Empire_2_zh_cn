@@ -1,0 +1,215 @@
+{
+  "file": "tutorial/tut02.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "Well done, Armand! Now that you know how to decorate your restaurant, let's see what you'll serve your customers - this is a food establishment, after all! \n\n_Left-click_ on the _Food Menu_ button. You will see your restaurant's menu cover. You do not have any dishes set up in the menu yet, so this is the first thing that we will remedy.",
+      "zh": "干得好，阿曼德！既然你已经学会如何装潢餐厅了，接下来就该看看要端什么菜给顾客品尝了——毕竟这里可是正经吃饭的地方！\n\n_左键点击_“_菜单_”按钮，你会看到餐厅的菜单封面。你的菜单里目前还一道菜都没有，这就是我们首先要解决的问题。"
+    },
+    {
+      "id": "hint_1",
+      "tag": "HINT",
+      "en": "155,565,190,595",
+      "zh": "155,565,190,595"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "Below the menu is the _food menu interface_. There are several buttons, but for now, we will focus on adding recipes to your menu - I will explain to you the other buttons in further detail later on. Let's add a recipe to your menu now. To do this, _left-click_ on the _Add Recipe_ button. ",
+      "zh": "菜单下方就是“_菜单界面_”。这里有好几个按钮，但现在我们先专注于往菜单里添加菜谱——其他按钮的功能我稍后再详细向你讲解。现在就来给你的菜单添加一道菜谱吧。请_左键点击_“_添加菜谱_”按钮。"
+    },
+    {
+      "id": "hint_2",
+      "tag": "HINT",
+      "en": "334,457,647,494",
+      "zh": "334,457,647,494"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "You will notice that the _food menu_ interface has been swapped with the _recipes interface_, the repository of all your available recipes. As you are just starting out you only have a handful of recipes available. The five square buttons on the top of the _recipe interface_ represent food course categories. _Left-click_ on the _Next_ button to continue.",
+      "zh": "你会发现“_菜单_”界面已经切换成了“_菜谱界面_”，这里存放着你目前掌握的所有可用菜谱。由于你才刚起步，手头的菜谱还不多。“_菜谱界面_”顶部的五个方形按钮代表不同的菜品分类。_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_3",
+      "tag": "HINT",
+      "en": "193,106,356,134",
+      "zh": "193,106,356,134"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "Below the food course buttons is a recipe pane of the recipe currently viewed, as well as its name. The recipe pane also has two round arrow buttons that can be used to go forward and back through your list of recipes - in this case, the _Main Courses_. Go ahead - try it now. _Left-click_ on the arrow buttons to cycle through your available recipes. When you're done, _left-click_ on the _Next_ button.",
+      "zh": "菜品分类按钮下方是当前所选菜谱的展示栏以及菜谱名称。菜谱栏上还有两个圆形箭头按钮，可以用来前后翻阅菜谱列表——当前显示的是“_主菜_”。快试一下吧，_左键点击_箭头按钮依次浏览你手头可用的菜谱。浏览完毕后，_左键点击_“_下一步_”按钮。"
+    },
+    {
+      "id": "hint_4",
+      "tag": "HINT",
+      "en": "116,137,331,183",
+      "zh": "116,137,331,183"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "Notice the flag icons at the end of each recipe? The flag icons indicate a recipe's suitability for a certain cuisine - French recipes with French cuisine, Italian recipes with Italian cuisine, and so on. Sometimes there is more than one flag icon for a given recipe. That means the recipe is aptly suited for more than one cuisine.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "注意到每道菜谱末尾的小国旗图标了吗？国旗图标表示这道菜谱适配的菜系——法式菜谱搭配法式料理，意式菜谱搭配意式料理，以此类推。有时一道菜谱后面会出现不止一面国旗，说明它非常适合多种菜系。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_5",
+      "tag": "HINT",
+      "en": "116,137,331,183",
+      "zh": "116,137,331,183"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "Now instead of flipping through the list one-by-one using the arrow buttons, let's bring up the drop-down list. Simply  _left-click_ anywhere in the _Recipe Name Display_. Give it a try. You will be able to view several recipes at the same time. You can also use the scroll bar to go up and down your list. \n\nWhy don't you choose a recipe now? Simply _left-click_ on a recipe.",
+      "zh": "现在我们不用箭头按钮一道一道慢慢翻了，直接打开下拉列表吧。只需在“_菜谱名称显示栏_”的任意位置_左键点击_一下。试试看，这样就能同时查看多道菜谱，还可以用滚动条上下浏览整个列表。\n\n现在就挑一道菜谱吧，只需_左键点击_选中它即可。"
+    },
+    {
+      "id": "msg_7",
+      "tag": "MESSAGE",
+      "en": "You will notice on the bottom of the _Recipe Interface_ four large, round buttons. These are, from left to right, the _Duplicate Recipe_, the _Add to Food Menu_, the _View Food Menu_ and the _Filtering Toggle_ buttons. To add this recipe to your menu, _left-click_ on the _Add to Food Menu_ button. A popup window will appear confirming the new recipe entry in your menu.",
+      "zh": "你会看到“_菜谱界面_”底部有四个较大的圆形按钮，从左到右依次是“_复制菜谱_”、“_加入菜单_”、“_查看菜单_”和“_筛选开关_”。要将这道菜谱添加到菜单中，请_左键点击_“_加入菜单_”按钮。随后会弹出确认窗口，提示新菜谱已加入你的菜单。"
+    },
+    {
+      "id": "hint_6",
+      "tag": "HINT",
+      "en": "206,458,350,494",
+      "zh": "206,458,350,494"
+    },
+    {
+      "id": "msg_8",
+      "tag": "MESSAGE",
+      "en": "To see your new recipe on the menu, _left-click_ on the _View Food Menu_ button.",
+      "zh": "想在菜单上查看你刚添加的菜谱，请_左键点击_“_查看菜单_”按钮。"
+    },
+    {
+      "id": "hint_7",
+      "tag": "HINT",
+      "en": "206,458,350,494",
+      "zh": "206,458,350,494"
+    },
+    {
+      "id": "msg_9",
+      "tag": "MESSAGE",
+      "en": "Now you're back in the _Food Menu_ interface, the difference being we have added a recipe. Now at least customers can order something!\n\nThis is a rather spartan selection that you offer. Let's try to add some variety to the menu by repeating the procedure to add more recipes. When you are done establishing your menu, _left-click_ on the _Next button_ to continue.",
+      "zh": "现在你又回到了“_菜单_”界面，只不过这次我们已经添上了一道菜谱。至少顾客进门后有东西可点了！\n\n不过只有这么一点选择未免太寒酸了。按照刚才的步骤再多添加几道菜谱，让菜单丰富起来吧。等你初步配好菜单后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_10",
+      "tag": "MESSAGE",
+      "en": "Make sure you are viewing the Food menu interface for this next step. Notice on the food menu how arrow buttons appear on the bottom corners of the menu pages? Use these buttons to flip through the pages of your menu. Why don't you see what you have decided to offer your future clientele by _left-clicking_ on the _previous page_ and _next page_ arrow buttons?\n\nWhen you are done viewing the recipes in your menu, _left-click_ on the _Next_ button to continue.",
+      "zh": "进行下一步之前，请确保你当前正处于菜单界面。注意到菜单页底角出现的箭头按钮了吗？你可以用它们来翻阅菜单。不妨_左键点击_“_上一页_”和“_下一页_”箭头按钮，看看你打算给未来的客人们呈上哪些美味佳肴吧。\n\n看完菜单里的菜谱后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_8",
+      "tag": "HINT",
+      "en": "104,423,696,443",
+      "zh": "104,423,696,443"
+    },
+    {
+      "id": "msg_11",
+      "tag": "MESSAGE",
+      "en": "So far, so good! Now that you understand the basics of adding recipes to your menu, let's look at what other things you can do to make your customers' stay all the more enjoyable. Now that customers can savor your recipes, they will want something to wash down their meals with.\n\nLet's add beverage services to your restaurant by _left-clicking_ on the _Add Beverage_ button.",
+      "zh": "目前为止都很顺利！既然你已经掌握了往菜单添加菜谱的基本操作，我们再看看还能做些什么，让顾客的用餐体验更加惬意。大快朵颐之余，客人们总得来点饮品佐餐解渴。\n\n请_左键点击_“_添加饮品_”按钮，为你的餐厅提供饮品服务吧。"
+    },
+    {
+      "id": "hint_9",
+      "tag": "HINT",
+      "en": "530,461,565,492",
+      "zh": "530,461,565,492"
+    },
+    {
+      "id": "msg_12",
+      "tag": "MESSAGE",
+      "en": "A pop-up with a list of hot and cold beverages will appear. The cold beverages are further divided into alcoholic and non-alcoholic. All the beverages come with a fixed buying price, so all you have to do is _left-click_ on the check boxes to the left of each beverage to include it as part of your restaurant service. When you're done choosing the beverages, _left-click_ on the _OK_ button at the bottom of the beverage list.",
+      "zh": "此时会弹出一个包含热饮和冷饮的列表，其中冷饮又分为含酒精饮品与无酒精饮品。所有饮品的进货价都是固定的，你只需_左键点击_每种饮品左侧的勾选框，就能将其纳入餐厅供应。挑选完饮品后，_左键点击_饮品列表底部的“_确定_”按钮。"
+    },
+    {
+      "id": "msg_13",
+      "tag": "MESSAGE",
+      "en": "In case you haven't noticed, I'd like to give you a word on alcoholic beverages: If you plan to serve liquor, you will need to pay a liquor license fee of $20,000 up front before you can serve alcoholic beverages. Despite the licensing costs, this is a bargain, as alcoholic beverages net the greatest profit margins.\n\n_Left-click_ on the _Next button_ to continue.",
+      "zh": "怕你没注意到，关于酒类饮品我得提一句：如果你打算供应酒水，需要先一次性缴纳$20,000的售酒执照费，之后才能在店里售酒。别看执照费不便宜，但这笔买卖其实非常划算，因为酒类饮品的利润率最高。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_14",
+      "tag": "MESSAGE",
+      "en": "Let's tart up the menu design. There are three things you can do to alter your menu's appearance: you can change the title font, the text font, and the background design of your menu. Let's start by changing the title font. _Left-click_ on the _Title Font_ button. Two arrow buttons will appear to the sides. Use these arrow buttons to cycle through the available fonts until you see a font that you like. Then deactivate the _Title Font_ button by _left-clicking_ on it again.",
+      "zh": "接下来我们把菜单好好美化一下。你可以通过三项设置来改变菜单的外观：标题字体、正文字体以及菜单背景样式。先从更换标题字体开始吧。_左键点击_“_标题字体_”按钮，两侧会出现两个箭头按钮。用它们逐一浏览可选字体，直到挑中你喜欢的款式，然后再_左键点击_一次“_标题字体_”按钮即可关闭选择。"
+    },
+    {
+      "id": "hint_10",
+      "tag": "HINT",
+      "en": "337,460,369,493",
+      "zh": "337,460,369,493"
+    },
+    {
+      "id": "msg_15",
+      "tag": "MESSAGE",
+      "en": "You can also _left-click_ on the _Text Font_ and the _Background_ buttons to change your restaurant menu's appearance. Design your menu until you have customized its appearance to your liking - and to your restaurant's suiting.\n\nWhen you are done, _left-click_ on the _Next_ button to continue.",
+      "zh": "你也可以_左键点击_“_正文字体_”和“_菜单背景_”按钮来调整餐厅菜单的外观。尽情设计，直到把菜单定制得既合你心意、又契合餐厅的格调为止。\n\n设计完成后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_11",
+      "tag": "HINT",
+      "en": "374,456,452,494",
+      "zh": "374,456,452,494"
+    },
+    {
+      "id": "msg_16",
+      "tag": "MESSAGE",
+      "en": "There's only a bit more to go. If you ever want to view specifics regarding any recipe in your menu, simply _double-click_ on the recipe name, and you will be brought back to the _Recipe Menu_ interface, where you can view detailed information regarding that recipe. Go ahead - give it a try. Check any recipe's details by _double-clicking_ on a recipe entry in your menu.",
+      "zh": "就快大功告成了。如果你随时想查看菜单中某道菜谱的具体信息，只需_双击_该菜谱的名称，系统就会把你带回“_菜谱界面_”，在那里可以浏览这道菜谱的详细资料。来试一下吧，_双击_菜单里的任意一道菜谱查看详情。"
+    },
+    {
+      "id": "hint_12",
+      "tag": "HINT",
+      "en": "159,184,382,220",
+      "zh": "159,184,382,220"
+    },
+    {
+      "id": "msg_17",
+      "tag": "MESSAGE",
+      "en": "Notice the _Default Price_ on the _Recipe Menu_, which is your restaurant's selling price for that recipe.\n\nWhen you are ready, _left-click_ on the _Next_ button to continue.",
+      "zh": "留意“_菜谱界面_”上的“_默认售价_”，这就是你的餐厅出售这道菜品的价格。\n\n准备好后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_13",
+      "tag": "HINT",
+      "en": "85,448,202,494",
+      "zh": "85,448,202,494"
+    },
+    {
+      "id": "msg_18",
+      "tag": "MESSAGE",
+      "en": "The last thing I want to go over with you is on the _Food Menu_ interface, so bring up the _Food Menu_ interface if you haven't done so already by _left-clicking_ on the _View Food Menu_ button.",
+      "zh": "最后我要给你讲的一项功能在“_菜单_”界面里。如果你还没切回去，请_左键点击_“_查看菜单_”按钮打开“_菜单_”界面。"
+    },
+    {
+      "id": "hint_14",
+      "tag": "HINT",
+      "en": "279,460,312,494",
+      "zh": "279,460,312,494"
+    },
+    {
+      "id": "msg_19",
+      "tag": "MESSAGE",
+      "en": "If you ever want to get rid of a recipe from the menu, say, due to poor sales, then _highlight the recipe_ in mind by _left-clicking_ on the recipe name, then _left-click_ on the _Delete Recipe_ button located on the bottom of the _Food Menu_ interface. The highlighted recipe will then be removed from your menu. Try this now - remove any existing recipe from your menu. A popup window will ask you to confirm deletion. _Left-click_ on the _OK_ button to continue.\n\nShould you change your mind, you still can go back to the recipe interface to add the recipe back into the food menu.",
+      "zh": "如果你哪天想把某道菜谱从菜单里撤掉——比方说销量不佳——只需_左键点击_菜谱名称以_高亮选中该菜谱_，再_左键点击_“_菜单_”界面底部的“_删除菜谱_”按钮，选中的菜谱就会从菜单中移除。现在试试看吧，删掉菜单里现有的任意一道菜谱。随后会弹出窗口请你确认删除，_左键点击_“_确定_”按钮继续。\n\n要是事后改了主意，你随时还能回到菜谱界面，把这道菜谱重新加回菜单。"
+    },
+    {
+      "id": "hint_15",
+      "tag": "HINT",
+      "en": "611,462,645,492",
+      "zh": "611,462,645,492"
+    },
+    {
+      "id": "msg_20",
+      "tag": "MESSAGE",
+      "en": "Excellent! You are becoming quite skilled at juggling recipes and menus! Now all you have to do is to properly set up your food menu for your new restaurant using the skills you have just learnt in this tutorial.\n\nWhen setting up your menu, remember that variety is the spice of life! Try to add as many breakfast, appetizer, soup, main course and dessert recipes as you can. This will give your customers a wide selection of offerings from which to use. And don't forget the beverages!\n\nAfter you're done setting up your restaurant's menu, there's one last thing I want to show you before I feel confident to unleash you into the world of high cuisine. _Meet me back at my house for your next crash course in becoming a restaurateur!_",
+      "zh": "太棒了！你摆弄菜谱和菜单的手艺已经相当娴熟了！现在你只需运用刚刚在教学中学到的技巧，为你的新餐厅好好配齐一份菜单。\n\n设计菜单时切记，丰富多样才是待客之道！尽量多添加一些早餐、开胃菜、汤品、主菜和甜点菜谱，这样顾客才能有琳琅满目的选择。可别忘了饮品！\n\n等你把餐厅的菜单安排妥当，在我放手让你闯荡高级餐饮界之前，还有最后一堂课要教你。_回到我家来找我，继续你的餐饮经营速成课吧！_"
+    }
+  ]
+}

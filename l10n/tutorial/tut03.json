@@ -1,0 +1,245 @@
+{
+  "file": "tutorial/tut03.res",
+  "entries": [
+    {
+      "id": "msg_1",
+      "tag": "MESSAGE",
+      "en": "You have added decoration and placed recipes on the menu, but who's going to take the orders? Who's going to prepare the recipes? Who's going to make sure that customers pay up?\n\nNo man is an island. If you ever think about expanding and opening more restaurants, you'll need more manpower! So let's see how we can hire staff to assist you in your epicurean exploits. Let's look into this now. The first thing is to locate the _Staff panel_ button. _Left-click_ on it now.",
+      "zh": "装潢添置好了，菜单也配齐了，可谁来帮客人点单？谁来掌勺做菜？又由谁来确保客人乖乖买单呢？\n\n独木难成林，日后你要是想扩张版图、多开几家分店，就必须招兵买马！现在我们就来看看怎样雇佣员工，助你成就美食大业。首先找到“_员工面板_”按钮，现在_左键点击_它吧。"
+    },
+    {
+      "id": "hint_1",
+      "tag": "HINT",
+      "en": "250,560,287,596",
+      "zh": "250,560,287,596"
+    },
+    {
+      "id": "msg_2",
+      "tag": "MESSAGE",
+      "en": "Apart from your name, the staff list is almost completely bare. That's understandable - you haven't hired anyone to work for you yet!\n\nThere is a column of buttons near the middle-right of the staff list interface. They are, from top to bottom, the _Switch to List Mode_, _Hire Staff_, _Raise/Lower Salary_, _Transfer Staff_ and _Fire Staff_ buttons. For now, let's concentrate on the Hire Staff button. _Left-click_ on it now.",
+      "zh": "除了你自己的名字以外，员工列表里几乎空空如也。这也难怪——你还没雇任何人来帮你干活呢！\n\n员工列表界面中偏右的位置有一列按钮，从上到下依次是“_切换至列表模式_”、“_雇佣员工_”、“_加薪/降薪_”、“_调派员工_”和“_解雇员工_”。眼下我们先把注意力放在“雇佣员工”按钮上，现在_左键点击_它吧。"
+    },
+    {
+      "id": "hint_2",
+      "tag": "HINT",
+      "en": "170,202,204,330",
+      "zh": "170,202,204,330"
+    },
+    {
+      "id": "msg_3",
+      "tag": "MESSAGE",
+      "en": "Notice how the interface now displays quite a bit of information! Let's break this information down into digestible chunks, shall we?\n\nLet's start from the top of the interface and work our way down. Notice the two round buttons on the top of the interface? One depicts a chef and another depicts a waiter. These are to switch between the _Chef Panel_ and _Waitstaff Panel_.\n\nIf you _left-click_ on the _Waitstaff Panel_ button you will see that the displayed information changes to show relevant staff information.",
+      "zh": "你看，现在界面上显示出了不少信息！我们不妨把它拆成几小块，一步步慢慢消化吧。\n\n我们从界面顶部往下看。看到顶部的两个圆形按钮了吗？一个画着厨师，另一个画着服务员，它们用来在“_厨师面板_”和“_服务人员面板_”之间切换。\n\n如果你_左键点击_“_服务人员面板_”按钮，就会看到界面切换为显示相应的服务人员信息。"
+    },
+    {
+      "id": "hint_3",
+      "tag": "HINT",
+      "en": "130,49,190,78",
+      "zh": "130,49,190,78"
+    },
+    {
+      "id": "msg_4",
+      "tag": "MESSAGE",
+      "en": "Any restaurant needs at least a _Chef_ to prepare the recipes, a _Captain_ for taking orders, a _Server_ to, well, serve the food, and a _Receptionist_ to show the customers to their seats. Oh, and I almost forgot: You need to hire a _Kitchen Porter_ to wash the dishes!\n\nGo ahead and hire all these posts. No need to hire a chef when you've got your trusting self to work the kitchen!\n\nOnce you are done hiring, _left-click_ on the _Next_ button to continue.",
+      "zh": "每家餐厅至少都需要一名_厨师_负责烹制菜肴，一名_领班_负责点单，一名_服务员_负责上菜传菜，以及一名_迎宾员_引领顾客入座。哦，差点忘了：你还得雇一名_厨房帮工_来洗刷碗盘！\n\n快把这些岗位的人手都招齐吧。至于厨师，有你这位靠得住的大厨亲自坐镇后厨，眼下就不用另外雇了！\n\n雇佣完毕后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_4",
+      "tag": "HINT",
+      "en": "130,49,160,78",
+      "zh": "130,49,160,78"
+    },
+    {
+      "id": "msg_5",
+      "tag": "MESSAGE",
+      "en": "A word on Receptionists: they can only carry out their duties effectively if they have a _Reception Desk_ handy. You can find a _Reception Desk_ in the _Interior Panel_. You remember how to place items to equip and decorate your restaurant, right?\n\nNow place a _Reception Desk_ near the entrance of your restaurant.  We will continue with training afterwards.",
+      "zh": "关于迎宾员还有一点要提醒你：他们身边必须有一张_迎宾台_，才能顺利履行职责。你可以在“_室内装潢面板_”里找到_迎宾台_。你还记得怎么摆放物品来布置和装潢餐厅吧？\n\n现在就在餐厅入口附近放一张_迎宾台_，摆好后我们再继续培训。"
+    },
+    {
+      "id": "msg_6",
+      "tag": "MESSAGE",
+      "en": "This is also the ideal time to explain to you how to rotate, move and delete items. Notice the two round buttons near the end of the _interior interface_? They are the _Adjust Items_ and _Delete Items_ buttons. If you want to _Adjust_ an item, simply _left-click_ on the _Adjust Items_ button. You will notice that the cursor changes to reflect this. Then, _left-click_ on the item you want to adjust, and move it to where you want it to reside. If you want to _rotate_ an item, _left-click_ and _hold down_ the mouse button while you rotate the mouse. You will see the item rotate as well.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "正好趁这个机会，我来教你怎么旋转、移动和删除物品。看到“_室内装潢界面_”末端附近的两个圆形按钮了吗？它们分别是“_调整物品_”和“_删除物品_”按钮。如果想_调整_某件物品，只需_左键点击_“_调整物品_”按钮，你会发现鼠标指针随之改变。接着_左键点击_想要调整的物品，就能将它移动到新位置。如果想_旋转_物品，只需_左键点击_并_按住_鼠标按键不放，同时移动鼠标转圈，物品就会跟着旋转。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_7",
+      "tag": "MESSAGE",
+      "en": "To _Delete_ an item, _left-click_ on the _Delete Item_ button, then _double-click_ on the item you want to remove from your restaurant's premises.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "要_删除_物品，请先_左键点击_“_删除物品_”按钮，再_双击_你想从餐厅里撤掉的物品即可。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_8",
+      "tag": "MESSAGE",
+      "en": "Good! Now let's go back to the _Staff Panel_, and see what some of the other buttons do.",
+      "zh": "很好！现在我们回到“_员工面板_”，看看其他几个按钮都有什么用处。"
+    },
+    {
+      "id": "msg_9",
+      "tag": "MESSAGE",
+      "en": "Let's start with the _List Mode_ button. The list mode shows a list of all your employees. Here you can quickly glance at your roster of hired personnel, and can also rapidly pick out any missing staff positions so as to make your hiring process easier.",
+      "zh": "先来看看“_列表模式_”按钮。列表模式会列出你名下的所有员工，在这里你可以对已雇人员的名单一目了然，也能迅速找出还空缺哪些岗位，让招人变得更轻松。"
+    },
+    {
+      "id": "hint_5",
+      "tag": "HINT",
+      "en": "173,203,200,229",
+      "zh": "173,203,200,229"
+    },
+    {
+      "id": "msg_10",
+      "tag": "MESSAGE",
+      "en": "Notice the two small icons to the right of each employee position, complete with rating bars right next each employee's name. The medal icon represents a chef's reputation or staff's skill level, and the flag icon represents employee morale. Here you can quickly see who is low on morale or reputation. If you _left-click_ on any one of these names, you will go back to the detailed view. Come on - let's try that now. _Left-click_ on the person you hired as kitchen porter.",
+      "zh": "注意到每个员工岗位右侧的两个小图标，以及紧挨着每位员工姓名的评分条了吗？奖章图标代表厨师的声誉或其他员工的技能等级，旗帜图标代表员工的士气。在这里你可以一眼看出谁的士气或声誉偏低。_左键点击_其中任意一个名字，就会切换回详细信息视图。来试试看吧——_左键点击_你刚刚雇佣的那位厨房帮工。"
+    },
+    {
+      "id": "hint_6",
+      "tag": "HINT",
+      "en": "118,110,154,129",
+      "zh": "118,110,154,129"
+    },
+    {
+      "id": "msg_11",
+      "tag": "MESSAGE",
+      "en": "Now you're back in the detailed view. Most of the buttons are now available. You should already be familiar with the first two buttons.\n\nThe other buttons are _Raise/Lower Salary_, _Transfer Staff_, and _Fire Staff_.\n\nThese buttons are relatively easy to understand; I'll let you play with these at your leisure.\n\nWhen you are done familiarizing yourself with these buttons, _left-click_ on the _Next_ button to continue.",
+      "zh": "现在你又回到了详细信息视图，大部分按钮都已经可用了。前两个按钮你应该已经很熟悉了。\n\n其余几个按钮分别是“_加薪/降薪_”、“_调派员工_”和“_解雇员工_”。\n\n这几个按钮的功能都挺直观的，你待会儿可以自己慢慢摸索。\n\n熟悉完这些按钮后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_7",
+      "tag": "HINT",
+      "en": "170,202,204,330",
+      "zh": "170,202,204,330"
+    },
+    {
+      "id": "msg_12",
+      "tag": "MESSAGE",
+      "en": "Good going! You are just about ready to start taking orders in your first restaurant!\n\nTo open your newly-equipped restaurant, _left-click_ on the _Open/Close Restaurant_ button to begin your fledgling career as a restaurateur!",
+      "zh": "太棒了！你的第一家餐厅马上就能正式开门迎客了！\n\n要让这家刚刚筹备妥当的餐厅开张营业，只需_左键点击_“_开业/歇业_”按钮，就此迈出你餐饮老板生涯的第一步吧！"
+    },
+    {
+      "id": "hint_8",
+      "tag": "HINT",
+      "en": "170,202,204,330",
+      "zh": "170,202,204,330"
+    },
+    {
+      "id": "msg_13",
+      "tag": "MESSAGE",
+      "en": "Now just be patient and customers are bound to come in...\n\nIf you are impatient, you can always accelerate the game's speed by _left-clicking_ on one of the four _Speed_ bars to increase or decrease the game speed. Go ahead - try it now.\n\nWhen you are done experimenting with the speed settings, _left-click_ on the _Next_ button to continue.",
+      "zh": "现在只需稍安勿躁，客人们很快就会登门造访……\n\n如果你等不及了，随时都可以_左键点击_四个“_速度_”档位条中的任意一格，加快或减慢游戏速度。去试一下吧。\n\n体验完速度调节后，_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "hint_9",
+      "tag": "HINT",
+      "en": "418,569,483,592",
+      "zh": "418,569,483,592"
+    },
+    {
+      "id": "msg_14",
+      "tag": "MESSAGE",
+      "en": "The round button to the left of the _Speed_ buttons is the _Pause/Resume Game_ toggle. _Left-click_ the button to first _Pause_,  then _left-click_ again to _Resume_ the game.",
+      "zh": "“_速度_”按钮左侧的圆形按钮是“_暂停/继续游戏_”开关。先_左键点击_一下即可_暂停_游戏，再_左键点击_一次即可_继续_游戏。"
+    },
+    {
+      "id": "hint_10",
+      "tag": "HINT",
+      "en": "418,569,483,592",
+      "zh": "418,569,483,592"
+    },
+    {
+      "id": "msg_15",
+      "tag": "MESSAGE",
+      "en": "There's something you should know about the speed settings and how time passes in the restaurant universe. In order to progress faster, a month's time is simulated based on your restaurant's performance at the end of the first day of each month.\n\n_Left-click_ on the _Next_ button to continue.",
+      "zh": "关于游戏速度和餐饮世界里的时间流逝方式，有一件事你需要了解：为了让游戏节奏更加紧凑，系统会根据每个月第一天结束时你餐厅的经营表现，来模拟推演整整一个月的营收状况。\n\n_左键点击_“_下一步_”按钮继续。"
+    },
+    {
+      "id": "msg_16",
+      "tag": "MESSAGE",
+      "en": "Now I'd like to explain to you about the _Information Center_ interface. This interface can help you better manage this, and all your forthcoming restaurants.\n\nLet's bring up the interface now, shall we? _Left-click_ on the _Information Center_ button.",
+      "zh": "接下来我想向你介绍一下“_信息中心_”界面。它能帮你更高效地管理眼前这家餐厅，以及你未来开设的所有分店。\n\n现在就把它打开看看吧！请_左键点击_“_信息中心_”按钮。"
+    },
+    {
+      "id": "hint_11",
+      "tag": "HINT",
+      "en": "58,561,96,597",
+      "zh": "58,561,96,597"
+    },
+    {
+      "id": "msg_17",
+      "tag": "MESSAGE",
+      "en": "Looking at the column of buttons, we can see, from top to bottom: the _Report Management_, _Report List_, the _Report_ and the _Goal_ buttons. Most of the functions of the _Information Center_ are self-explanatory. The most important ones to know for now are the _Report_ and _Goal_ buttons, so let's take a closer look at their functions.\n\nTo continue, _left-click_ on the _Report_ button.",
+      "zh": "看这一列按钮，从上到下依次是“_经营管理_”、“_信息列表_”、“_报表_”和“_目标_”按钮。“_信息中心_”里的大多数功能都很直观，眼下最重要的是了解“_报表_”和“_目标_”这两个按钮，我们就来仔细看看它们的作用吧。\n\n请_左键点击_“_报表_”按钮继续。"
+    },
+    {
+      "id": "hint_12",
+      "tag": "HINT",
+      "en": "105,133,144,364",
+      "zh": "105,133,144,364"
+    },
+    {
+      "id": "msg_18",
+      "tag": "MESSAGE",
+      "en": "Now take a look at the top row of buttons. There are, from left to right, the _Restaurant Ratings_, _Sales Report_, _Statistics_, _Income Statements_, _Financial Graphs_ and _Complaints_ buttons. Click on each one and familiarize yourself with the different types of information displayed.\n\n_Left-click_ on the _Next_ button when you are ready to continue.",
+      "zh": "再看看顶部这一排按钮，从左到右依次是“_餐厅评分_”、“_销售报表_”、“_统计数据_”、“_损益表_”、“_财务图表_”和“_顾客投诉_”。逐个点开看一看，熟悉一下它们各自展示的信息吧。\n\n准备好继续时，_左键点击_“_下一步_”按钮。"
+    },
+    {
+      "id": "hint_13",
+      "tag": "HINT",
+      "en": "265,118,502,153",
+      "zh": "265,118,502,153"
+    },
+    {
+      "id": "msg_19",
+      "tag": "MESSAGE",
+      "en": "Now go back to the _Restaurant Ratings_ button. This indicates how well your restaurant is faring in each rating category. The categories with pluses add points, while the minuses subtract points from your overall restaurant rating.\n\n_Left-click_ on the _Next_ button when you are ready to continue.",
+      "zh": "现在切回“_餐厅评分_”按钮。这里显示了你的餐厅在各项评分维度上的表现：带加号的类别会为你的餐厅综合评分加分，而带减号的类别则会扣分。\n\n准备好继续时，_左键点击_“_下一步_”按钮。"
+    },
+    {
+      "id": "hint_14",
+      "tag": "HINT",
+      "en": "265,118,502,153",
+      "zh": "265,118,502,153"
+    },
+    {
+      "id": "msg_20",
+      "tag": "MESSAGE",
+      "en": "Pay special attention to the _Environment_ and _Food_ category ratings. The higher your restaurant's value in these categories, the more likely customers will choose your restaurant. Provided, that is, you keep the _Price_ and _Complaints_ down! Do that, and you have a hit restaurant in your hands!",
+      "zh": "请格外留意“_环境_”和“_菜品_”这两项评分。你在这两项上的分数越高，顾客就越有可能选择你的餐厅——当然，前提是把“_价格_”和“_投诉_”压低！只要做到这点，你手里就握着一家人气爆棚的餐厅了！"
+    },
+    {
+      "id": "hint_15",
+      "tag": "HINT",
+      "en": "265,118,502,153",
+      "zh": "265,118,502,153"
+    },
+    {
+      "id": "msg_21",
+      "tag": "MESSAGE",
+      "en": "When you're ready to move on, _left-click_ on the _Goal_ button to continue.",
+      "zh": "准备好进行下一步时，_左键点击_“_目标_”按钮继续。"
+    },
+    {
+      "id": "hint_16",
+      "tag": "HINT",
+      "en": "210,246,644,279",
+      "zh": "210,246,644,279"
+    },
+    {
+      "id": "msg_22",
+      "tag": "MESSAGE",
+      "en": "As you can see, the top row of buttons now displays the _Game Score_ as well as your scenario _Goal_ buttons. Click on the _Goal_ button. Remember your goals? If you ever forget them, have a look here. You can see what they are and how close you are to meeting them.\n\n_Left-click_ on the _Goal_ button when you are ready to continue.",
+      "zh": "正如你所见，顶部这一排按钮现在显示的是“_游戏得分_”和当前关卡的“_目标_”按钮。点击“_目标_”按钮吧。还记得你的任务目标吗？如果哪天忘了，来这里看一眼就行，你可以随时了解具体目标以及当前的达成进度。\n\n准备好继续时，_左键点击_“_目标_”按钮。"
+    },
+    {
+      "id": "hint_17",
+      "tag": "HINT",
+      "en": "265,118,342,153",
+      "zh": "265,118,342,153"
+    },
+    {
+      "id": "msg_23",
+      "tag": "MESSAGE",
+      "en": "Wow - all this restaurant managing has got me really hungry, Armand. But the good news is you now have all the requisite pieces to start operating your fully-functional restaurant! Maybe someday your restaurant will not only be packed with efficient staff, but happy customers as well!\n\nNow off you go - _remember, your goal is to reach 35 customers with a monthly revenue of $30,000 within three months._ Think you can manage it? I sure think you can! Good luck!",
+      "zh": "哇，聊了这么多餐厅经营的事儿，我都饿坏了，阿曼德。不过好消息是，你现在已经备齐了一家正规餐厅开业所需的全部条件！说不定用不了多久，你的餐厅里不仅满是得力干将，还会挤满心满意足的食客呢！\n\n现在放手去干吧——_记住，你的目标是在三个月内达到35位顾客，并实现$30,000的月营收。_ 觉得自己能搞定吗？我可是一百个相信你！祝你好运！"
+    }
+  ]
+}

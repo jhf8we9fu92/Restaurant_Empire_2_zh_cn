@@ -1,0 +1,355 @@
+{
+  "file": "resource/t_help3.txr",
+  "entries": [
+    {
+      "id": 1,
+      "section": "EXHELP",
+      "subId": 1,
+      "en": "Required Rating",
+      "zh": "所需评分"
+    },
+    {
+      "id": 2,
+      "section": "EXHELP",
+      "subId": 2,
+      "en": "You can only add this upgrade when the restaurant's overall rating reaches the minimum required rating.",
+      "zh": "只有当餐厅的综合评分达到最低要求时，才能添加此项升级。"
+    },
+    {
+      "id": 3,
+      "section": "EXHELP",
+      "subId": 3,
+      "en": "Exterior Upgrade Rating",
+      "zh": "外观升级评分"
+    },
+    {
+      "id": 4,
+      "section": "EXHELP",
+      "subId": 4,
+      "en": "Shows the selected item's rating.",
+      "zh": "显示所选项目的评分。"
+    },
+    {
+      "id": 5,
+      "section": "EXHELP",
+      "subId": 5,
+      "en": "Exterior Upgrade Price",
+      "zh": "外观升级价格"
+    },
+    {
+      "id": 6,
+      "section": "EXHELP",
+      "subId": 6,
+      "en": "Shows the selected item's cost.",
+      "zh": "显示所选项目的费用。"
+    },
+    {
+      "id": 7,
+      "section": "EXHELP",
+      "subId": 7,
+      "en": "Exterior Upgrade Monthly Maintenance Cost",
+      "zh": "外观升级月维护费"
+    },
+    {
+      "id": 8,
+      "section": "EXHELP",
+      "subId": 8,
+      "en": "Shows the selected item's monthly maintenance cost.",
+      "zh": "显示所选项目的每月维护费用。"
+    },
+    {
+      "id": 9,
+      "section": "EXHELP",
+      "subId": 9,
+      "en": "Exterior Upgrade Name",
+      "zh": "外观升级名称"
+    },
+    {
+      "id": 10,
+      "section": "EXHELP",
+      "subId": 10,
+      "en": "This is the selected item's name.",
+      "zh": "显示所选项目的名称。"
+    },
+    {
+      "id": 11,
+      "section": "BDHELP",
+      "subId": 1,
+      "en": "Location",
+      "zh": "位置"
+    },
+    {
+      "id": 12,
+      "section": "BDHELP",
+      "subId": 2,
+      "en": "Indicates the location of the selected building or plot of land.",
+      "zh": "显示所选建筑或地块的位置。"
+    },
+    {
+      "id": 13,
+      "section": "BDHELP",
+      "subId": 3,
+      "en": "Size",
+      "zh": "面积"
+    },
+    {
+      "id": 14,
+      "section": "BDHELP",
+      "subId": 4,
+      "en": "Indicates the dimensions of the selected building or plot of land.",
+      "zh": "显示所选建筑或地块的尺寸大小。"
+    },
+    {
+      "id": 15,
+      "section": "BDHELP",
+      "subId": 5,
+      "en": "Price",
+      "zh": "价格"
+    },
+    {
+      "id": 16,
+      "section": "BDHELP",
+      "subId": 6,
+      "en": "Indicates the relative initial cost of purchase of the selected building or plot of land.",
+      "zh": "显示购买所选建筑或地块的相对初始费用。"
+    },
+    {
+      "id": 17,
+      "section": "INTHELP",
+      "subId": 1,
+      "en": "Kitchen Appliances & Facilities",
+      "zh": "厨房电器与设施"
+    },
+    {
+      "id": 18,
+      "section": "INTHELP",
+      "subId": 2,
+      "en": "Left-click to add appliances and facilities to your kitchen.",
+      "zh": "单击左键向厨房添加电器与设施。"
+    },
+    {
+      "id": 19,
+      "section": "INTHELP",
+      "subId": 3,
+      "en": "Change Kitchen Wall Design",
+      "zh": "更换厨房墙面样式"
+    },
+    {
+      "id": 20,
+      "section": "INTHELP",
+      "subId": 4,
+      "en": "Left-click to change your kitchen's wall design.",
+      "zh": "单击左键更换厨房墙面样式。"
+    },
+    {
+      "id": 21,
+      "section": "INTHELP",
+      "subId": 5,
+      "en": "Change Kitchen Floor Pattern",
+      "zh": "更换厨房地板样式"
+    },
+    {
+      "id": 22,
+      "section": "INTHELP",
+      "subId": 6,
+      "en": "Left-click to change your kitchen's floor pattern.",
+      "zh": "单击左键更换厨房地板样式。"
+    },
+    {
+      "id": 23,
+      "section": "INTHELP",
+      "subId": 7,
+      "en": "Men's Restroom Facilities",
+      "zh": "男洗手间设施"
+    },
+    {
+      "id": 24,
+      "section": "INTHELP",
+      "subId": 8,
+      "en": "Left-click to add facilities to the men's restroom.",
+      "zh": "单击左键向男洗手间添加设施。"
+    },
+    {
+      "id": 25,
+      "section": "INTHELP",
+      "subId": 9,
+      "en": "Change Men's Restroom's Wall Design",
+      "zh": "更换男洗手间墙面样式"
+    },
+    {
+      "id": 26,
+      "section": "INTHELP",
+      "subId": 10,
+      "en": "Left-click to change the men's restroom's wall design.",
+      "zh": "单击左键更换男洗手间墙面样式。"
+    },
+    {
+      "id": 27,
+      "section": "INTHELP",
+      "subId": 11,
+      "en": "Change Men's Restroom's Floor Pattern",
+      "zh": "更换男洗手间地板样式"
+    },
+    {
+      "id": 28,
+      "section": "INTHELP",
+      "subId": 12,
+      "en": "Left-click to change the men's restroom's floor pattern.",
+      "zh": "单击左键更换男洗手间地板样式。"
+    },
+    {
+      "id": 29,
+      "section": "INTHELP",
+      "subId": 13,
+      "en": "Women's Restroom Facilities",
+      "zh": "女洗手间设施"
+    },
+    {
+      "id": 30,
+      "section": "INTHELP",
+      "subId": 14,
+      "en": "Left-click to change the women's restroom's wall design and floor pattern.",
+      "zh": "单击左键更换女洗手间的墙面与地板样式。"
+    },
+    {
+      "id": 31,
+      "section": "INTHELP",
+      "subId": 15,
+      "en": "Change Women's Restroom's Wall Design",
+      "zh": "更换女洗手间墙面样式"
+    },
+    {
+      "id": 32,
+      "section": "INTHELP",
+      "subId": 16,
+      "en": "Left-click to change the women's restroom's wall design.",
+      "zh": "单击左键更换女洗手间墙面样式。"
+    },
+    {
+      "id": 33,
+      "section": "INTHELP",
+      "subId": 17,
+      "en": "Change Women's Restroom's Floor Pattern",
+      "zh": "更换女洗手间地板样式"
+    },
+    {
+      "id": 34,
+      "section": "INTHELP",
+      "subId": 18,
+      "en": "Left-click to change the women's restroom's floor pattern.",
+      "zh": "单击左键更换女洗手间地板样式。"
+    },
+    {
+      "id": 35,
+      "section": "INTHELP",
+      "subId": 19,
+      "en": "Left-click to add item.",
+      "zh": "单击左键添加物品。"
+    },
+    {
+      "id": 36,
+      "section": "INTHELP",
+      "subId": 20,
+      "en": "Left-click here to add this room to your restaurant.",
+      "zh": "单击左键将此房间添加到您的餐厅。"
+    },
+    {
+      "id": 37,
+      "section": "INTHELP",
+      "subId": 21,
+      "en": "Left-click to apply this texture to the wall of the current room.",
+      "zh": "单击左键将此材质应用于当前房间的墙面。"
+    },
+    {
+      "id": 38,
+      "section": "INTHELP",
+      "subId": 22,
+      "en": "Left-click to apply this texture to the floor of the current room.",
+      "zh": "单击左键将此材质应用于当前房间的地板。"
+    },
+    {
+      "id": 39,
+      "section": "INTHELP",
+      "subId": 23,
+      "en": "Men's Restroom Textures",
+      "zh": "男洗手间材质"
+    },
+    {
+      "id": 40,
+      "section": "INTHELP",
+      "subId": 24,
+      "en": "Left-click to change the men's restroom's wall design and floor pattern.",
+      "zh": "单击左键更换男洗手间的墙面与地板样式。"
+    },
+    {
+      "id": 41,
+      "section": "INTHELP",
+      "subId": 25,
+      "en": "Women's Restroom Textures",
+      "zh": "女洗手间材质"
+    },
+    {
+      "id": 42,
+      "section": "INTHELP",
+      "subId": 26,
+      "en": "Left-click to change the women's restroom's wall design and floor pattern.",
+      "zh": "单击左键更换女洗手间的墙面与地板样式。"
+    },
+    {
+      "id": 43,
+      "section": "INTHELP",
+      "subId": 27,
+      "en": "Kitchen Textures",
+      "zh": "厨房材质"
+    },
+    {
+      "id": 44,
+      "section": "INTHELP",
+      "subId": 28,
+      "en": "Left-click to change your kitchen's wall design and floor pattern.",
+      "zh": "单击左键更换厨房的墙面与地板样式。"
+    },
+    {
+      "id": 45,
+      "section": "EXHELP",
+      "subId": 11,
+      "en": "%1s Checkbox",
+      "zh": "%1s 复选框"
+    },
+    {
+      "id": 46,
+      "section": "EXHELP",
+      "subId": 12,
+      "en": "Left-click on the checkbox to add the %1s upgrade to the selected restaurant.",
+      "zh": "左键单击此复选框，为所选餐厅添加%1s升级。"
+    },
+    {
+      "id": 47,
+      "section": "EXHELP",
+      "subId": 13,
+      "en": "You already have this upgrade.",
+      "zh": "您已拥有此项升级。"
+    },
+    {
+      "id": 48,
+      "section": "EXHELP",
+      "subId": 14,
+      "en": "Your restaurant needs to improve its ratings in order to add this upgrade.",
+      "zh": "您的餐厅需要提升评分才能添加此项升级。"
+    },
+    {
+      "id": 49,
+      "section": "INTHELP",
+      "subId": 29,
+      "en": "Counter Appliances & Facilities",
+      "zh": "柜台电器与设施"
+    },
+    {
+      "id": 50,
+      "section": "INTHELP",
+      "subId": 30,
+      "en": "Left-click to add appliances and facilities to your counter.",
+      "zh": "单击左键向柜台添加电器与设施。"
+    }
+  ]
+}
