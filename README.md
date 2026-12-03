@@ -1,6 +1,6 @@
-# Restaurant Empire 2 简体中文汉化工程
+# Restaurant Empire 2 简体中文汉化
 
-面向 Steam 平台 《Restaurant Empire 2》 的简体中文汉化项目。
+面向 Steam 版本《Restaurant Empire 2》的简体中文汉化项目。
 
 本项目通过 `dinput8.dll` 代理补丁实现 DBCS（GBK 936）解析、动态中文字库光栅化与中文排版，并配套工具链完成游戏文本和 UI 贴图的提取、校验、打包与部署。
 
@@ -23,13 +23,12 @@
 
 ## 环境要求
 
-- **操作系统**：Windows 10 / 11
-- **工具链**：[.NET 10 SDK](https://dotnet.microsoft.com/)（用于编译和运行 `tools/` 下的 CLI 与 GUI）
-- **补丁编译**：Visual Studio 或 Build Tools，需安装 **“使用 C++ 的桌面开发”** 工作负载（包含 MSVC x86/x64 工具集与 Windows 10 SDK）
+- **操作系统**：Windows
+- **SDK**：[.NET 10 SDK](https://dotnet.microsoft.com/) 与 Visual Studio “使用 C++ 的桌面开发”(推荐)
 
 ## 编译说明
 
-### 1. 编译 C++ 代理补丁（`dinput8.dll`）
+### 1. 编译 C++ 代理补丁
 
 可通过以下任一方式编译 Win32 发布版补丁，产物默认输出至 `patch/build/dinput8.dll`：
 
@@ -42,7 +41,7 @@
 
 > 执行 `deploy` 时，若尚未编译 `patch/build/dinput8.dll`，工具也会自动触发编译。
 
-### 2. 编译汉化工具链（CLI / GUI）
+### 2. 编译汉化工具
 
 在仓库根目录执行：
 
