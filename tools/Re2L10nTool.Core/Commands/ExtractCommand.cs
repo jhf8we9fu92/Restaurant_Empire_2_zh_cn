@@ -28,7 +28,7 @@ public static class ExtractCommand
 
         foreach (string name in txrNames!)
         {
-            byte[] buf = RepoPaths.ReadStockFile(gameDir, $"resource/{name}");
+            byte[] buf = File.ReadAllBytes(Path.Combine(gameDir, "resource", name));
             var doc = TxrCodec.Parse(buf);
             string outPath = Path.Combine(paths.L10nDir, "txr", Path.ChangeExtension(name, ".json"));
             var prev = L10nJson.Read<TxrFileJson>(outPath);
@@ -51,7 +51,7 @@ public static class ExtractCommand
 
         // 2. resource/help.res
         {
-            byte[] buf = RepoPaths.ReadStockFile(gameDir, "resource/help.res");
+            byte[] buf = File.ReadAllBytes(Path.Combine(gameDir, "resource", "help.res"));
             var doc = ResTextCodec.ParseHelp(buf);
             string outPath = Path.Combine(paths.L10nDir, "help.json");
             var prev = L10nJson.Read<HelpFileJson>(outPath);
@@ -89,7 +89,7 @@ public static class ExtractCommand
         int tutTotal = 0;
         foreach (string name in tutNames!)
         {
-            byte[] buf = RepoPaths.ReadStockFile(gameDir, $"tutorial/{name}");
+            byte[] buf = File.ReadAllBytes(Path.Combine(gameDir, "tutorial", name));
             var doc = ResTextCodec.ParseTutorial(buf);
             string outPath = Path.Combine(paths.L10nDir, "tutorial", Path.ChangeExtension(name, ".json"));
             var prev = L10nJson.Read<TutorialFileJson>(outPath);
@@ -112,7 +112,7 @@ public static class ExtractCommand
 
         // 4. resource/opinion.res
         {
-            byte[] buf = RepoPaths.ReadStockFile(gameDir, "resource/opinion.res");
+            byte[] buf = File.ReadAllBytes(Path.Combine(gameDir, "resource", "opinion.res"));
             var parsed = OpinionCodec.Parse(buf);
             string outPath = Path.Combine(paths.L10nDir, "opinion.json");
             var prev = L10nJson.Read<OpinionFileJson>(outPath);
@@ -146,7 +146,7 @@ public static class ExtractCommand
 
         // 5. resource/credits.res
         {
-            byte[] buf = RepoPaths.ReadStockFile(gameDir, "resource/credits.res");
+            byte[] buf = File.ReadAllBytes(Path.Combine(gameDir, "resource", "credits.res"));
             var doc = ResTextCodec.ParseCredits(buf);
             string outPath = Path.Combine(paths.L10nDir, "credits.json");
             var prev = L10nJson.Read<CreditsFileJson>(outPath);
@@ -168,8 +168,8 @@ public static class ExtractCommand
 
         // 6. script/extracted/extracted_script.res + missing dialogs from sscript.res
         {
-            byte[] extBuf = RepoPaths.ReadStockFile(gameDir, "script/extracted/extracted_script.res");
-            byte[] ssBuf = RepoPaths.ReadStockFile(gameDir, "resource/sscript.res");
+            byte[] extBuf = File.ReadAllBytes(Path.Combine(gameDir, "script", "extracted", "extracted_script.res"));
+            byte[] ssBuf = File.ReadAllBytes(Path.Combine(gameDir, "resource", "sscript.res"));
             var baseDoc = ResTextCodec.ParseExtractedScript(extBuf);
             var extras = ResTextCodec.FindMissingSscriptDialogs(ssBuf, baseDoc);
 
@@ -217,7 +217,7 @@ public static class ExtractCommand
 
         // 7. resource/STD.SET
         {
-            byte[] stdBuf = RepoPaths.ReadStockFile(gameDir, "resource/STD.SET");
+            byte[] stdBuf = File.ReadAllBytes(Path.Combine(gameDir, "resource", "STD.SET"));
             var tables = StdSetCodec.Parse(stdBuf);
             int stdTotal = 0;
 
