@@ -75,8 +75,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="src\dinput8_proxy.cpp" />
+    <ClCompile Include="src\engine_signatures.cpp" />
     <ClCompile Include="src\font_hook.cpp" />
     <ClInclude Include="src\cjk_layout.h" />
+    <ClInclude Include="src\engine_signatures.h" />
     <ClInclude Include="src\font_hook.h" />
     <None Include="src\dinput8.def" />
     <None Include="assets\CODEPAGE.RES" />

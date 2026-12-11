@@ -9,11 +9,13 @@
 #include <cstdint>
 #include <cstdio>
 #include <cstring>
+#include <iterator>
 #include <string>
 #include <unordered_map>
 #include <vector>
 
 #include "cjk_layout.h"
+#include "engine_signatures.h"
 #include "font_hook.h"
 
 namespace re2zh {
@@ -27,68 +29,6 @@ namespace {
 #define FASTCALL_CC __attribute__((fastcall))
 #define CDECL_CC __attribute__((cdecl))
 #endif
-
-// ============================================================================
-// Verified RVAs for re2.exe (PE TimeDateStamp = 1796107587)
-// All addresses are computed at runtime as (g_exeBase + RVA) for ASLR safety.
-// ============================================================================
-constexpr uint32_t kExpectedTimeDateStamp = 1796107587u;
-
-// Incremental Link Table (ILT) 5-byte JMP thunks (clean atomic 5-byte hook points)
-constexpr uintptr_t kRvaIltGetCharInfo  = 0x00003E36; // -> 0x005844A0
-constexpr uintptr_t kRvaIltPutChar      = 0x00012B66; // -> 0x00581D80
-constexpr uintptr_t kRvaIltToUpperC3    = 0x000053F8; // -> 0x0049EB20
-constexpr uintptr_t kRvaIltToLowerC3    = 0x0000236A; // -> 0x0049EB10
-constexpr uintptr_t kRvaIltTextWidth    = 0x00017F9E; // -> 0x00582050
-constexpr uintptr_t kRvaIltPutParagraph = 0x0000814D; // -> 0x00582D00
-constexpr uintptr_t kRvaIltPutParaAlign = 0x0000B690; // -> 0x00583550
-
-// Direct original function RVAs
-constexpr uintptr_t kRvaOrigGetCharInfo  = 0x005844A0;
-constexpr uintptr_t kRvaOrigPutChar      = 0x00581D80;
-constexpr uintptr_t kRvaOrigTextWidth    = 0x00582050;
-constexpr uintptr_t kRvaOrigPut          = 0x00582570;
-constexpr uintptr_t kRvaOrigPutRight     = 0x00582AC0;
-constexpr uintptr_t kRvaOrigPutParagraph = 0x00582D00;
-constexpr uintptr_t kRvaOrigPutParaAlign = 0x00583550;
-
-// Font2D static layout state & globals
-constexpr uintptr_t kRvaHighlightColor   = 0x009B3100; // VA 0x00DB3100 (0xFF00CCFF)
-constexpr uintptr_t kRvaScreenWidth      = 0x00BFE8B4; // VA 0x00FFE8B4
-constexpr uintptr_t kRvaScreenHeight     = 0x00BFE8B8; // VA 0x00FFE8B8
-constexpr uintptr_t kRvaTextWidthLines   = 0x00DE90D8; // VA 0x011E90D8
-constexpr uintptr_t kRvaParaNextTextPtr  = 0x00DE90DC; // VA 0x011E90DC
-constexpr uintptr_t kRvaParaNextTextY    = 0x00DE90E0; // VA 0x011E90E0
-constexpr uintptr_t kRvaParaLineCount    = 0x00DE90E4; // VA 0x011E90E4
-constexpr uintptr_t kRvaParaFieldE8      = 0x00DE90E8; // VA 0x011E90E8
-
-// Engine global objects & helper functions
-constexpr uintptr_t kRvaTexMgrObj       = 0x00D5F20C;
-constexpr uintptr_t kRvaTexMgrAlloc     = 0x0055CF80;
-constexpr uintptr_t kRvaTexMgrFree      = 0x0055D510;
-constexpr uintptr_t kRvaTex2DCreate     = 0x005577C0;
-
-constexpr uintptr_t kRvaRender2DObj     = 0x00D6D7C0;
-constexpr uintptr_t kRvaRender2DDrawSpr = 0x00592FD0;
-
-constexpr uintptr_t kRvaVpStackObj      = 0x00DE92F0;
-constexpr uintptr_t kRvaVpStackCount    = 0x00DE9461;
-constexpr uintptr_t kRvaVpStackBaseVp   = 0x00DE92F9; // default viewport (when count <= 0)
-constexpr uintptr_t kRvaVpStackRawVp    = 0x00DE931D; // 1:1 physical pixel viewport
-constexpr uintptr_t kRvaVpStackArr      = 0x00DE9341; // pushed viewports array, stride 0x24
-constexpr uintptr_t kRvaVpScaleX        = 0x005869A0;
-constexpr uintptr_t kRvaVpScaleY        = 0x00586A40;
-constexpr uintptr_t kRvaVpPush          = 0x005866D0;
-constexpr uintptr_t kRvaVpPop           = 0x00586730;
-
-constexpr uintptr_t kRvaD3DDevicePtr    = 0x00D54BB0;
-
-// CP850 -> Windows-1252 lookup table in .data used by DBF loader (0x8B7AF0, base 0x00EA00C0, hi bytes +0x80)
-constexpr uintptr_t kRvaOemToAnsiHiTbl  = 0x00AA0140;
-
-// Hardcoded option labels in .rdata (GameOptionVideo.cpp / GameOptionInput.cpp)
-constexpr uintptr_t kRvaStrEdgePanning  = 0x009BFFF8; // "EDGE PANNING" (12 + NUL)
-constexpr uintptr_t kRvaStrFrameLimit   = 0x009C01B4; // "Frame Limit"  (11 + NUL)
 
 // ============================================================================
 // Minimal D3D9 COM vtable definitions (avoids external DirectX SDK dependency)
@@ -301,7 +241,8 @@ struct Config {
     bool    cjkWordWrap  = true;
 };
 
-uintptr_t g_exeBase = 0;
+GlyphAddresses g_glyphs;
+ParagraphAddresses g_paragraphs;
 Config    g_cfg;
 FILE*     g_logFile = nullptr;
 CRITICAL_SECTION g_lock;
@@ -375,13 +316,15 @@ void LoadConfig() {
 }
 
 // ============================================================================
-// Viewport Scale Helper (mirrors Font2D::ensure_raster at 0x981A88)
+// Viewport scale, matching the engine's Font2D raster path.
 // ============================================================================
 float GetCurrentViewportScale() {
-    int count = *reinterpret_cast<int*>(g_exeBase + kRvaVpStackCount);
-    uintptr_t vpAddr = (count > 0)
-        ? (g_exeBase + kRvaVpStackArr + static_cast<uintptr_t>(count - 1) * 0x24)
-        : (g_exeBase + kRvaVpStackBaseVp);
+    constexpr size_t viewportStride = 0x24; // Verified by the viewport stack signatures.
+    int count;
+    std::memcpy(&count, reinterpret_cast<const void*>(g_glyphs.viewportCount), sizeof(count));
+    const Address vpAddr = count > 0 && count <= 8
+        ? g_glyphs.viewportArray + static_cast<size_t>(count - 1) * viewportStride
+        : g_glyphs.baseViewport;
     float s = *reinterpret_cast<float*>(vpAddr);
     if (s <= 0.1f || s > 8.0f) {
         return 1.0f;
@@ -538,7 +481,7 @@ public:
     }
 
     const CachedGlyph* GetOrRasterize(Font2D* font, uint16_t gbkCode) {
-        void* curDev = *reinterpret_cast<void**>(g_exeBase + kRvaD3DDevicePtr);
+        void* curDev = *reinterpret_cast<void**>(g_glyphs.d3dDevice);
         if (!curDev) {
             return nullptr;
         }
@@ -579,7 +522,7 @@ private:
     }
 
     bool CreateAtlasTexture() {
-        void* texMgr = reinterpret_cast<void*>(g_exeBase + kRvaTexMgrObj);
+        void* texMgr = reinterpret_cast<void*>(g_glyphs.textureManager);
         void* tex = g_texMgrAlloc(texMgr, nullptr);
         if (!tex) {
             Log("[Atlas] TextureManager::alloc failed");
@@ -741,7 +684,7 @@ private:
             }
         }
 
-        // Composite ARGB pixels using Enlight's exact FontRaster formula (0x9888f0..0x988975)
+        // Composite ARGB pixels using the engine's FontRaster formula.
         std::vector<uint32_t> argb(static_cast<size_t>(cellW) * cellH, 0);
         int minX = cellW, minY = cellH, maxX = -1, maxY = -1;
 
@@ -891,7 +834,7 @@ size_t   g_tempInfoIdx = 0;
 // Hook Implementations
 // ============================================================================
 
-// Fix Case-3 DBCS toupper bug (original 0x89EB20 unconditionally did `ch - 0x20`!)
+// Limit the engine's Case-3 ASCII conversion to the corresponding letter range.
 int CDECL_CC Hook_ToUpperCase3(int ch) {
     if (ch >= 'a' && ch <= 'z') {
         return ch - 0x20;
@@ -960,10 +903,10 @@ void FASTCALL_CC Hook_PutChar(
     CachedGlyph glyphCopy = *g;
     LeaveCriticalSection(&g_lock);
 
-    // Draw at crisp 1:1 physical resolution (mirrors Font2D::put_char raster path at 0x981E20..0x981F38)
-    void* vpStack  = reinterpret_cast<void*>(g_exeBase + kRvaVpStackObj);
-    void* rawVp    = reinterpret_cast<void*>(g_exeBase + kRvaVpStackRawVp);
-    void* render2d = reinterpret_cast<void*>(g_exeBase + kRvaRender2DObj);
+    // Draw at 1:1 physical resolution, matching the native raster path.
+    void* vpStack  = reinterpret_cast<void*>(g_glyphs.viewport);
+    void* rawVp    = reinterpret_cast<void*>(g_glyphs.rawViewport);
+    void* render2d = reinterpret_cast<void*>(g_glyphs.render2d);
 
     int physX1 = g_vpScaleX(vpStack, nullptr, static_cast<int>(x));
     int physX2 = g_vpScaleX(vpStack, nullptr, static_cast<int>(x) + static_cast<int>(w));
@@ -1046,7 +989,7 @@ int16_t FASTCALL_CC Hook_TextWidth(
     }
 
     const int16_t lineCount = static_cast<int16_t>(std::max<size_t>(1, lines.size()));
-    *reinterpret_cast<int16_t*>(g_exeBase + kRvaTextWidthLines) = lineCount;
+    *reinterpret_cast<int16_t*>(g_paragraphs.textWidthLines) = lineCount;
     return static_cast<int16_t>(maxW);
 }
 
@@ -1077,16 +1020,16 @@ int FASTCALL_CC Hook_PutParagraph(
         return 0;
     }
 
-    auto* pNextTextPtr = reinterpret_cast<const char**>(g_exeBase + kRvaParaNextTextPtr);
-    auto* pNextTextY   = reinterpret_cast<int16_t*>(g_exeBase + kRvaParaNextTextY);
-    auto* pLineCount   = reinterpret_cast<int16_t*>(g_exeBase + kRvaParaLineCount);
-    auto* pFieldE8     = reinterpret_cast<int16_t*>(g_exeBase + kRvaParaFieldE8);
+    auto* pNextTextPtr = reinterpret_cast<const char**>(g_paragraphs.nextText);
+    auto* pNextTextY   = reinterpret_cast<int16_t*>(g_paragraphs.nextY);
+    auto* pLineCount   = reinterpret_cast<int16_t*>(g_paragraphs.lineCount);
+    auto* pParagraphField = reinterpret_cast<int16_t*>(g_paragraphs.paragraphField);
     *pLineCount = 0;
-    *pFieldE8   = 0;
+    *pParagraphField = 0;
 
     if (dispFlag != 0) {
-        const int screenW = *reinterpret_cast<int32_t*>(g_exeBase + kRvaScreenWidth);
-        const int screenH = *reinterpret_cast<int32_t*>(g_exeBase + kRvaScreenHeight);
+        const int screenW = *reinterpret_cast<int32_t*>(g_paragraphs.screenWidth);
+        const int screenH = *reinterpret_cast<int32_t*>(g_paragraphs.screenHeight);
         if (x1 > x2 || y1 > y2 || x1 < 0 || y1 < 0 || x2 >= screenW || y2 >= screenH) {
             return 0;
         }
@@ -1096,7 +1039,7 @@ int FASTCALL_CC Hook_PutParagraph(
     const int16_t interSp = EngineRound(static_cast<double>(self->inter_char_sp) * static_cast<double>(scaleX));
     const int16_t spaceW  = EngineRound(static_cast<double>(self->space_width) * static_cast<double>(scaleX));
     const int lineStep    = EngineRound(static_cast<double>(static_cast<int>(self->font_height) + static_cast<int>(lineSpace)) * static_cast<double>(scaleY));
-    const uint32_t hlColor = *reinterpret_cast<uint32_t*>(g_exeBase + kRvaHighlightColor);
+    const uint32_t hlColor = *reinterpret_cast<const uint32_t*>(g_paragraphs.highlightColor);
 
     std::vector<LayoutAtom> atoms;
     std::vector<LayoutLine> lines;
@@ -1329,52 +1272,90 @@ void FASTCALL_CC Hook_PutParagraphAlign(
 }
 
 // ============================================================================
-// Safe 5-byte ILT Thunk Patcher
+// Commit a feature's operand edits only after validating and preparing the whole group.
 // ============================================================================
-bool PatchIltThunk(uintptr_t iltRva, uintptr_t expectedTargetRva, void* hookFn, const char* name) {
-    uint8_t* thunk = reinterpret_cast<uint8_t*>(g_exeBase + iltRva);
-    if (thunk[0] != 0xE9) {
-        Log("[Hook] SKIP %s: byte at ILT RVA 0x%X is 0x%02X (expected 0xE9)",
-            name, static_cast<unsigned>(iltRva), thunk[0]);
-        return false;
+struct CodeEdit {
+    Address operand;
+    Address expected;
+    Address replacement;
+    const char* name;
+    DWORD protection{};
+};
+
+CodeEdit Redirect(const EngineBranch& branch, void* hook, const char* name) {
+    if (!branch.site || *reinterpret_cast<const uint8_t*>(branch.site) != 0xE9) {
+        return {0, 0, 0, name};
     }
-
-    int32_t oldRel = *reinterpret_cast<int32_t*>(thunk + 1);
-    uintptr_t actualTarget = reinterpret_cast<uintptr_t>(thunk) + 5 + static_cast<intptr_t>(oldRel);
-    uintptr_t expectedTarget = g_exeBase + expectedTargetRva;
-    if (actualTarget != expectedTarget) {
-        Log("[Hook] SKIP %s: ILT target mismatch (actual=0x%p expected=0x%p)",
-            name, reinterpret_cast<void*>(actualTarget), reinterpret_cast<void*>(expectedTarget));
-        return false;
-    }
-
-    DWORD oldProt = 0;
-    if (!VirtualProtect(thunk, 5, PAGE_EXECUTE_READWRITE, &oldProt)) {
-        Log("[Hook] FAIL %s: VirtualProtect error %lu", name, GetLastError());
-        return false;
-    }
-
-    intptr_t newRel = reinterpret_cast<intptr_t>(hookFn) - (reinterpret_cast<intptr_t>(thunk) + 5);
-    *reinterpret_cast<int32_t*>(thunk + 1) = static_cast<int32_t>(newRel);
-
-    DWORD dummy = 0;
-    VirtualProtect(thunk, 5, oldProt, &dummy);
-    FlushInstructionCache(GetCurrentProcess(), thunk, 5);
-    Log("[Hook] Installed %s at ILT 0x%p -> %p (orig 0x%p)",
-        name, thunk, hookFn, reinterpret_cast<void*>(expectedTarget));
-    return true;
+    const Address nextInstruction = branch.site + 5;
+    return {branch.site + 1, branch.target - nextInstruction,
+            reinterpret_cast<Address>(hook) - nextInstruction, name};
 }
 
-bool PatchRdataString(uintptr_t rva, const char* expectedAscii, const char* gbkReplacement, const char* label) {
+bool ApplyCodeEdits(CodeEdit* edits, size_t count) {
+    for (size_t i = 0; i < count; ++i) {
+        const auto& edit = edits[i];
+        if (!edit.operand || std::memcmp(reinterpret_cast<const void*>(edit.operand),
+                                         &edit.expected, sizeof(edit.expected)) != 0) {
+            Log("[Hook] SKIP %s: operand mismatch", edit.name);
+            return false;
+        }
+        for (size_t j = 0; j < i; ++j) {
+            if (edit.operand < edits[j].operand + sizeof(Address) &&
+                edits[j].operand < edit.operand + sizeof(Address)) {
+                Log("[Hook] SKIP %s: overlapping edits", edit.name);
+                return false;
+            }
+        }
+    }
+
+    size_t prepared = 0;
+    while (prepared < count) {
+        auto& edit = edits[prepared];
+        if (!VirtualProtect(reinterpret_cast<void*>(edit.operand), sizeof(Address),
+                            PAGE_EXECUTE_READWRITE, &edit.protection)) {
+            Log("[Hook] FAIL %s: VirtualProtect error %lu", edit.name, GetLastError());
+            break;
+        }
+        ++prepared;
+    }
+    const bool ready = prepared == count;
+    if (ready) {
+        for (size_t i = 0; i < count; ++i) {
+            const auto& edit = edits[i];
+            auto* operand = reinterpret_cast<void*>(edit.operand);
+            std::memcpy(operand, &edit.replacement, sizeof(edit.replacement));
+            FlushInstructionCache(GetCurrentProcess(), operand, sizeof(Address));
+        }
+    }
+    // Several operands can share the same code page.
+    while (prepared > 0) {
+        const auto& edit = edits[--prepared];
+        DWORD unused;
+        if (!VirtualProtect(reinterpret_cast<void*>(edit.operand), sizeof(Address),
+                            edit.protection, &unused)) {
+            Log("[Hook] FAIL %s: restoring page protection failed (%lu)", edit.name, GetLastError());
+        }
+    }
+    if (ready) {
+        for (size_t i = 0; i < count; ++i) {
+            Log("[Hook] Installed %s at %p", edits[i].name, reinterpret_cast<void*>(edits[i].operand));
+        }
+    }
+    return ready;
+}
+
+bool PatchRdataString(Address address, const char* expectedAscii, const char* gbkReplacement) {
+    if (!address) return false;
+    const char* label = expectedAscii;
     const size_t expLen = std::strlen(expectedAscii);
     const size_t repLen = std::strlen(gbkReplacement);
     if (repLen > expLen) {
         Log("[Patch] SKIP %s: replacement (%zu) exceeds slot (%zu)", label, repLen, expLen);
         return false;
     }
-    char* dst = reinterpret_cast<char*>(g_exeBase + rva);
+    char* dst = reinterpret_cast<char*>(address);
     if (std::memcmp(dst, expectedAscii, expLen + 1) != 0) {
-        Log("[Patch] SKIP %s: signature mismatch at RVA 0x%X", label, static_cast<unsigned>(rva));
+        Log("[Patch] SKIP %s: signature mismatch at %p", label, dst);
         return false;
     }
     DWORD oldProt = 0;
@@ -1392,20 +1373,6 @@ bool PatchRdataString(uintptr_t rva, const char* expectedAscii, const char* gbkR
     return true;
 }
 
-bool VerifyExeVersion() {
-    auto* dos = reinterpret_cast<IMAGE_DOS_HEADER*>(g_exeBase);
-    if (dos->e_magic != IMAGE_DOS_SIGNATURE) return false;
-    auto* nt = reinterpret_cast<IMAGE_NT_HEADERS*>(g_exeBase + dos->e_lfanew);
-    if (nt->Signature != IMAGE_NT_SIGNATURE) return false;
-    uint32_t ts = nt->FileHeader.TimeDateStamp;
-    Log("[Init] re2.exe base=0x%p TimeDateStamp=%u (expected=%u)",
-        reinterpret_cast<void*>(g_exeBase), ts, kExpectedTimeDateStamp);
-    if (ts != kExpectedTimeDateStamp) {
-        Log("[Init] WARNING: PE timestamp differs; verifying ILT signatures before hooking.");
-    }
-    return true;
-}
-
 } // namespace
 
 void InitializeHooks() {
@@ -1413,61 +1380,86 @@ void InitializeHooks() {
     g_lockInit = true;
 
     LoadConfig();
-    g_exeBase = reinterpret_cast<uintptr_t>(GetModuleHandleA(nullptr));
-    Log("=== RE2 zh-CN PoC Hook Init ===");
-
-    if (!VerifyExeVersion()) {
-        Log("[Init] Invalid PE header, aborting hooks.");
+    Log("=== RE2 zh-CN Hook Init ===");
+    EngineImage image;
+    if (!image.Open(reinterpret_cast<Address>(GetModuleHandleW(nullptr)), Log)) {
+        Log("[Init] Unsupported or unreadable x86 PE image, skipping patches.");
         return;
     }
+    // Resolve while all ILT entries still point to their engine functions.
+    const bool glyphsResolved = image.ResolveGlyphs(g_glyphs);
+    const bool paragraphsResolved = glyphsResolved && g_cfg.cjkWordWrap &&
+                                    image.ResolveParagraphs(g_glyphs, g_paragraphs);
+    EngineBranch lower, upper;
+    const bool caseResolved = image.ResolveCaseConversion(lower, upper);
+    const auto dbfTable = image.FindDbfTable();
+    const auto edgePanning = image.FindOptionLabel(false);
+    const auto frameLimit = image.FindOptionLabel(true);
 
-    g_origGetCharInfo  = reinterpret_cast<FnGetCharInfo>(g_exeBase + kRvaOrigGetCharInfo);
-    g_origPutChar      = reinterpret_cast<FnPutChar>(g_exeBase + kRvaOrigPutChar);
-    g_origTextWidth    = reinterpret_cast<FnTextWidth>(g_exeBase + kRvaOrigTextWidth);
-    g_origPut          = reinterpret_cast<FnPut>(g_exeBase + kRvaOrigPut);
-    g_origPutRight     = reinterpret_cast<FnPutRight>(g_exeBase + kRvaOrigPutRight);
-    g_origPutPara      = reinterpret_cast<FnPutParagraph>(g_exeBase + kRvaOrigPutParagraph);
-    g_origPutParaAlign = reinterpret_cast<FnPutParagraphAlign>(g_exeBase + kRvaOrigPutParaAlign);
-    g_texMgrAlloc      = reinterpret_cast<FnTexMgrAlloc>(g_exeBase + kRvaTexMgrAlloc);
-    g_texMgrFree       = reinterpret_cast<FnTexMgrFree>(g_exeBase + kRvaTexMgrFree);
-    g_tex2DCreate      = reinterpret_cast<FnTex2DCreate>(g_exeBase + kRvaTex2DCreate);
-    g_render2DDrawSpr  = reinterpret_cast<FnRender2DDrawSprite>(g_exeBase + kRvaRender2DDrawSpr);
-    g_vpScaleX         = reinterpret_cast<FnVpScale>(g_exeBase + kRvaVpScaleX);
-    g_vpScaleY         = reinterpret_cast<FnVpScale>(g_exeBase + kRvaVpScaleY);
-    g_vpPush           = reinterpret_cast<FnVpPush>(g_exeBase + kRvaVpPush);
-    g_vpPop            = reinterpret_cast<FnVpPop>(g_exeBase + kRvaVpPop);
+    bool glyphsInstalled = false;
+    if (glyphsResolved) {
+        g_origGetCharInfo = reinterpret_cast<FnGetCharInfo>(g_glyphs.getCharInfo.target);
+        g_origPutChar = reinterpret_cast<FnPutChar>(g_glyphs.putChar.target);
+        g_texMgrAlloc = reinterpret_cast<FnTexMgrAlloc>(g_glyphs.textureAlloc);
+        g_texMgrFree = reinterpret_cast<FnTexMgrFree>(g_glyphs.textureFree);
+        g_tex2DCreate = reinterpret_cast<FnTex2DCreate>(g_glyphs.textureCreate);
+        g_render2DDrawSpr = reinterpret_cast<FnRender2DDrawSprite>(g_glyphs.drawSprite);
+        g_vpScaleX = reinterpret_cast<FnVpScale>(g_glyphs.scaleX);
+        g_vpScaleY = reinterpret_cast<FnVpScale>(g_glyphs.scaleY);
+        g_vpPush = reinterpret_cast<FnVpPush>(g_glyphs.pushViewport);
+        g_vpPop = reinterpret_cast<FnVpPop>(g_glyphs.popViewport);
+        CodeEdit edits[] = {
+            Redirect(g_glyphs.getCharInfo, reinterpret_cast<void*>(&Hook_GetCharInfo), "Font2D::get_char_info"),
+            Redirect(g_glyphs.putChar, reinterpret_cast<void*>(&Hook_PutChar), "Font2D::put_char"),
+        };
+        glyphsInstalled = ApplyCodeEdits(edits, std::size(edits));
+    }
+    if (!glyphsInstalled) Log("[Hook] SKIP glyph rendering group");
 
-    PatchIltThunk(kRvaIltGetCharInfo, kRvaOrigGetCharInfo, reinterpret_cast<void*>(&Hook_GetCharInfo), "Font2D::get_char_info");
-    PatchIltThunk(kRvaIltPutChar,     kRvaOrigPutChar,     reinterpret_cast<void*>(&Hook_PutChar),     "Font2D::put_char");
-    PatchIltThunk(kRvaIltToUpperC3,   0x0049EB20,          reinterpret_cast<void*>(&Hook_ToUpperCase3),"CodePageC3::toupper");
-    PatchIltThunk(kRvaIltToLowerC3,   0x0049EB10,          reinterpret_cast<void*>(&Hook_ToLowerCase3),"CodePageC3::tolower");
-
-    if (g_cfg.cjkWordWrap) {
-        PatchIltThunk(kRvaIltTextWidth,    kRvaOrigTextWidth,    reinterpret_cast<void*>(&Hook_TextWidth),         "Font2D::text_width");
-        PatchIltThunk(kRvaIltPutParagraph, kRvaOrigPutParagraph, reinterpret_cast<void*>(&Hook_PutParagraph),      "Font2D::put_paragraph");
-        PatchIltThunk(kRvaIltPutParaAlign, kRvaOrigPutParaAlign, reinterpret_cast<void*>(&Hook_PutParagraphAlign), "Font2D::put_paragraph_align");
-    } else {
-        Log("[Hook] CjkWordWrap=0; using native engine paragraph layout.");
+    if (caseResolved) {
+        CodeEdit edits[] = {
+            Redirect(lower, reinterpret_cast<void*>(&Hook_ToLowerCase3), "CodePageC3::tolower"),
+            Redirect(upper, reinterpret_cast<void*>(&Hook_ToUpperCase3), "CodePageC3::toupper"),
+        };
+        ApplyCodeEdits(edits, std::size(edits));
     }
 
-    // Disable CP850->Windows-1252 byte mangling on STD.SET DBF strings (0x8B7AF0 skips entries == '?')
-    uint8_t* oemHi = reinterpret_cast<uint8_t*>(g_exeBase + kRvaOemToAnsiHiTbl);
-    if (oemHi[0] == 0xC7 && oemHi[1] == 0xFC && oemHi[2] == 0xE9 && oemHi[3] == 0xE2) {
+    if (!g_cfg.cjkWordWrap) {
+        Log("[Hook] CjkWordWrap=0; using native engine paragraph layout.");
+    } else if (glyphsInstalled && paragraphsResolved) {
+        g_origTextWidth = reinterpret_cast<FnTextWidth>(g_paragraphs.textWidth.target);
+        g_origPut = reinterpret_cast<FnPut>(g_paragraphs.put);
+        g_origPutRight = reinterpret_cast<FnPutRight>(g_paragraphs.putRight);
+        g_origPutPara = reinterpret_cast<FnPutParagraph>(g_paragraphs.putParagraph.target);
+        g_origPutParaAlign = reinterpret_cast<FnPutParagraphAlign>(g_paragraphs.putParagraphAlign.target);
+        CodeEdit edits[] = {
+            Redirect(g_paragraphs.textWidth, reinterpret_cast<void*>(&Hook_TextWidth), "Font2D::text_width"),
+            Redirect(g_paragraphs.putParagraph, reinterpret_cast<void*>(&Hook_PutParagraph), "Font2D::put_paragraph"),
+            Redirect(g_paragraphs.putParagraphAlign, reinterpret_cast<void*>(&Hook_PutParagraphAlign),
+                     "Font2D::put_paragraph_align"),
+        };
+        ApplyCodeEdits(edits, std::size(edits));
+    } else {
+        Log("[Hook] SKIP CJK paragraph layout group");
+    }
+
+    // The validated DBF conversion skips entries with the value 0x3F.
+    if (dbfTable) {
+        auto* oemHi = reinterpret_cast<void*>(dbfTable);
         DWORD oldProt = 0;
         if (VirtualProtect(oemHi, 128, PAGE_READWRITE, &oldProt)) {
             std::memset(oemHi, 0x3F, 128);
             DWORD dummy = 0;
             VirtualProtect(oemHi, 128, oldProt, &dummy);
             Log("[Patch] Disabled CP850->Win1252 DBF byte table at 0x%p", oemHi);
+        } else {
+            Log("[Patch] FAIL DBF byte table: VirtualProtect error %lu", GetLastError());
         }
-    } else {
-        Log("[Patch] SKIP CP850->Win1252 table: unexpected signature %02X %02X %02X %02X",
-            oemHi[0], oemHi[1], oemHi[2], oemHi[3]);
     }
 
     // Localize hardcoded option labels (matching help.res OpEdgePn / OpFrmLim)
-    PatchRdataString(kRvaStrEdgePanning, "EDGE PANNING", "\xB1\xDF\xD4\xB5\xB9\xF6\xC6\xC1", "EDGE PANNING");
-    PatchRdataString(kRvaStrFrameLimit,  "Frame Limit",  "\xD6\xA1\xC2\xCA\xC9\xCF\xCF\xDE", "Frame Limit");
+    PatchRdataString(edgePanning, "EDGE PANNING", "\xB1\xDF\xD4\xB5\xB9\xF6\xC6\xC1");
+    PatchRdataString(frameLimit, "Frame Limit", "\xD6\xA1\xC2\xCA\xC9\xCF\xCF\xDE");
 }
 
 void ShutdownHooks() {
@@ -1479,7 +1471,7 @@ void ShutdownHooks() {
         g_lockInit = false;
     }
     if (g_logFile) {
-        Log("=== RE2 zh-CN PoC Hook Shutdown ===");
+        Log("=== RE2 zh-CN Hook Shutdown ===");
         fclose(g_logFile);
         g_logFile = nullptr;
     }
