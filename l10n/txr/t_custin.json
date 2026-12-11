@@ -266,6 +266,41 @@
       "subId": 26,
       "en": "Has Ordered Favorite Food!",
       "zh": "已点最爱菜品！"
+    },
+    {
+      "id": 40,
+      "section": "CUSTIN",
+      "subId": 27,
+      "en": "Already finished meal",
+      "zh": "已用餐完毕"
+    },
+    {
+      "id": 41,
+      "section": "CUSTIN",
+      "subId": 28,
+      "en": "Has already ordered enough food",
+      "zh": "已点够食物"
+    },
+    {
+      "id": 42,
+      "section": "OFFERFD",
+      "subId": 13,
+      "en": "Suggest",
+      "zh": "建议价"
+    },
+    {
+      "id": 43,
+      "section": "OFFERFD",
+      "subId": 14,
+      "en": "Will pay up to",
+      "zh": "最高愿付"
+    },
+    {
+      "id": 44,
+      "section": "OFFERFD",
+      "subId": 15,
+      "en": "Already ordered a similar course",
+      "zh": "已点过同类菜品"
     }
   ]
 }

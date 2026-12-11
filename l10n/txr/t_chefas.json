@@ -84,6 +84,27 @@
       "subId": 12,
       "en": "CHEF & INGREDIENT ASSIGNMENTS",
       "zh": "厨师与食材分配"
+    },
+    {
+      "id": 13,
+      "section": "CHEFASS",
+      "subId": 13,
+      "en": "Dish quality:",
+      "zh": "菜品品质："
+    },
+    {
+      "id": 14,
+      "section": "CHEFASS",
+      "subId": 14,
+      "en": "BEST",
+      "zh": "最佳"
+    },
+    {
+      "id": 15,
+      "section": "CHEFASS",
+      "subId": 15,
+      "en": "(not used)",
+      "zh": "（未使用）"
     }
   ]
 }

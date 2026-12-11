@@ -114,6 +114,20 @@
       "zh": "下一步"
     },
     {
+      "id": 19,
+      "section": "TGAME",
+      "subId": 19,
+      "en": "INGREDIENTS",
+      "zh": "食材"
+    },
+    {
+      "id": 20,
+      "section": "TGAME",
+      "subId": 20,
+      "en": "OPTIONAL INGREDIENTS",
+      "zh": "可选食材"
+    },
+    {
       "id": 21,
       "section": "WINLOSE",
       "subId": 1,

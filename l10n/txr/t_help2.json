@@ -154,6 +154,34 @@
       "subId": 2,
       "en": "Left-click to enable or disable the page turning animation of your food menu. It is currently set to %1j{on|off}.",
       "zh": "单击左键可开启或关闭菜单的翻页动画。当前状态为%1j{开启|关闭}。"
+    },
+    {
+      "id": 23,
+      "section": "OFFERFD",
+      "subId": 6,
+      "en": "The customer has already finished the meal!",
+      "zh": "该顾客已用餐完毕！"
+    },
+    {
+      "id": 24,
+      "section": "OFFERFD",
+      "subId": 7,
+      "en": "The customer has already ordered the favorite food!",
+      "zh": "该顾客已点过最爱菜品！"
+    },
+    {
+      "id": 25,
+      "section": "OFFERFD",
+      "subId": 8,
+      "en": "The customer has already ordered enough food!",
+      "zh": "该顾客已点够食物！"
+    },
+    {
+      "id": 26,
+      "section": "OFFERFD",
+      "subId": 9,
+      "en": "The customer has already ordered a similar course!",
+      "zh": "该顾客已点过同类菜品！"
     }
   ]
 }

@@ -2137,6 +2137,13 @@
       "zh": "地段"
     },
     {
+      "id": 457,
+      "section": "MAINMENU",
+      "subId": 8,
+      "en": "OPTIONS",
+      "zh": "选项"
+    },
+    {
       "id": 458,
       "section": "ENDMONTH",
       "subId": 20,

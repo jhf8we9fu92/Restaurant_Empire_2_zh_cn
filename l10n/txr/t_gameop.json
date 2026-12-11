@@ -637,6 +637,13 @@
       "subId": 84,
       "en": "1280 X 1024",
       "zh": "1280 X 1024"
+    },
+    {
+      "id": 94,
+      "section": "GMOPTIIN",
+      "subId": 85,
+      "en": "UI SCALE",
+      "zh": "界面缩放"
     }
   ]
 }
