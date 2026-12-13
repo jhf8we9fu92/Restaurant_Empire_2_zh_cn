@@ -97,26 +97,21 @@ struct FontInfo {
 };
 static_assert(sizeof(FontInfo) == 0x1A, "FontInfo must be 26 bytes");
 
+// Only the prefix is shared. The raster settings and metrics moved independently.
 struct Font2D {
-    uint8_t  init_flag;       // +0x00
-    char     name[37];        // +0x01
-    void*    texture;         // +0x26
-    char     raster_face[32]; // +0x2A
-    int16_t  raster_size;     // +0x4A
-    int16_t  raster_style;    // +0x4C (bit0=bold, bit1=outline, bit2=shadow)
-    void*    font_raster;     // +0x4E
-    float    failed_scale;    // +0x52
-    uint16_t first_char;      // +0x56
-    uint16_t last_char;       // +0x58
-    int16_t  max_char_width;  // +0x5A
-    int16_t  max_char_height; // +0x5C
-    int16_t  std_font_height; // +0x5E
-    int16_t  font_height;     // +0x60
-    int16_t  space_width;     // +0x62
-    int16_t  inter_char_sp;   // +0x64
-    int16_t  shrink_width;    // +0x66
-    FontInfo* font_info_arr;  // +0x68
-    int16_t  char_count;      // +0x6C
+    uint8_t init_flag;
+    char name[37];
+    void* texture;
+    char firstFaceByte;
+};
+static_assert(offsetof(Font2D, firstFaceByte) == 0x2A);
+
+struct RasterSettings {
+    int16_t size, style;
+};
+
+struct FontMetrics {
+    int16_t max_char_height, std_font_height, font_height, space_width, inter_char_sp;
 };
 #pragma pack(pop)
 
@@ -243,6 +238,19 @@ struct Config {
 
 GlyphAddresses g_glyphs;
 ParagraphAddresses g_paragraphs;
+
+template <class T>
+T ReadFontFields(const Font2D* font, size_t legacyOffset, size_t offset150) {
+    const size_t offset = g_glyphs.layout == FontLayout::V150 ? offset150 : legacyOffset;
+    T fields;
+    std::memcpy(&fields, reinterpret_cast<const uint8_t*>(font) + offset, sizeof(fields));
+    return fields;
+}
+
+FontMetrics Metrics(const Font2D* font) {
+    return ReadFontFields<FontMetrics>(font, 0x5C, 0xE6);
+}
+
 Config    g_cfg;
 FILE*     g_logFile = nullptr;
 CRITICAL_SECTION g_lock;
@@ -319,14 +327,14 @@ void LoadConfig() {
 // Viewport scale, matching the engine's Font2D raster path.
 // ============================================================================
 float GetCurrentViewportScale() {
-    constexpr size_t viewportStride = 0x24; // Verified by the viewport stack signatures.
     int count;
     std::memcpy(&count, reinterpret_cast<const void*>(g_glyphs.viewportCount), sizeof(count));
     const Address vpAddr = count > 0 && count <= 8
-        ? g_glyphs.viewportArray + static_cast<size_t>(count - 1) * viewportStride
+        ? g_glyphs.viewportArray + static_cast<size_t>(count - 1) * g_glyphs.viewportStride
         : g_glyphs.baseViewport;
-    float s = *reinterpret_cast<float*>(vpAddr);
-    if (s <= 0.1f || s > 8.0f) {
+    float s;
+    std::memcpy(&s, reinterpret_cast<const void*>(vpAddr), sizeof(s));
+    if (!(s > 0.1f && s <= 8.0f)) {
         return 1.0f;
     }
     return s;
@@ -363,13 +371,15 @@ FontVisualSpec DeriveFontSpec(Font2D* font) {
         return spec;
     }
 
-    int px = font->raster_size;
+    const auto raster = ReadFontFields<RasterSettings>(font, 0x4A, 0x92);
+    int px = raster.size;
     if (px <= 0) {
         // Non-Verdana bitmap fonts (e.g., font_futura_14_bold, CC_large_font)
-        if (font->font_height > 0) {
-            px = static_cast<int>(std::lround(font->font_height * 0.85f));
-        } else if (font->max_char_height > 0) {
-            px = static_cast<int>(std::lround(font->max_char_height * 0.85f));
+        const auto metrics = Metrics(font);
+        if (metrics.font_height > 0) {
+            px = static_cast<int>(std::lround(metrics.font_height * 0.85f));
+        } else if (metrics.max_char_height > 0) {
+            px = static_cast<int>(std::lround(metrics.max_char_height * 0.85f));
         } else {
             px = 12;
         }
@@ -380,8 +390,9 @@ FontVisualSpec DeriveFontSpec(Font2D* font) {
     spec.logicalPx = px;
 
     int style = 0;
-    if (font->raster_face[0] != '\0') {
-        style = font->raster_style;
+    if (font->firstFaceByte ||
+        (g_glyphs.layout == FontLayout::V150 && ReadFontFields<char>(font, 0x2A, 0x6A))) {
+        style = raster.style & 7;
     } else {
         if (ContainsAsciiICase(font->name, "bold") || ContainsAsciiICase(font->name, "xblk") ||
             ContainsAsciiICase(font->name, "impact") || ContainsAsciiICase(font->name, "large")) {
@@ -786,7 +797,8 @@ private:
         surf->lpVtbl->Release(surf);
 
         // Compute vertical baseline alignment matching Font2D line height
-        int linePhysH = static_cast<int>(std::lround((font && font->font_height > 0 ? font->font_height : spec.logicalPx) * scale));
+        const int lineHeight = font ? Metrics(font).font_height : 0;
+        int linePhysH = static_cast<int>(std::lround((lineHeight > 0 ? lineHeight : spec.logicalPx) * scale));
         int baseTop = (linePhysH - static_cast<int>(tm.tmHeight)) / 2;
         int physOffY = baseTop + (minY - pad) + static_cast<int>(std::lround(g_cfg.yOffsetAdj * scale));
 
@@ -965,8 +977,9 @@ int16_t FASTCALL_CC Hook_TextWidth(
         return g_origTextWidth(self, nullptr, textPtr, maxChars, maxWidth, forceUpper, scaleX);
     }
 
-    const int16_t interSp = EngineRound(static_cast<double>(self->inter_char_sp) * static_cast<double>(scaleX));
-    const int16_t spaceW  = EngineRound(static_cast<double>(self->space_width) * static_cast<double>(scaleX));
+    const auto metrics = Metrics(self);
+    const int16_t interSp = EngineRound(static_cast<double>(metrics.inter_char_sp) * static_cast<double>(scaleX));
+    const int16_t spaceW  = EngineRound(static_cast<double>(metrics.space_width) * static_cast<double>(scaleX));
 
     std::vector<LayoutAtom> atoms;
     std::vector<LayoutLine> lines;
@@ -1015,7 +1028,8 @@ int FASTCALL_CC Hook_PutParagraph(
         return 0;
     }
 
-    const int scaledFontH = EngineRound(static_cast<double>(self->font_height) * static_cast<double>(scaleY));
+    const auto metrics = Metrics(self);
+    const int scaledFontH = EngineRound(static_cast<double>(metrics.font_height) * static_cast<double>(scaleY));
     if (static_cast<int>(y1) + scaledFontH - 1 > static_cast<int>(y2)) {
         return 0;
     }
@@ -1036,9 +1050,9 @@ int FASTCALL_CC Hook_PutParagraph(
     }
 
     const int maxWidth = (x2 < 0) ? 0 : std::max<int>(1, static_cast<int>(x2) - static_cast<int>(x1) + 1);
-    const int16_t interSp = EngineRound(static_cast<double>(self->inter_char_sp) * static_cast<double>(scaleX));
-    const int16_t spaceW  = EngineRound(static_cast<double>(self->space_width) * static_cast<double>(scaleX));
-    const int lineStep    = EngineRound(static_cast<double>(static_cast<int>(self->font_height) + static_cast<int>(lineSpace)) * static_cast<double>(scaleY));
+    const int16_t interSp = EngineRound(static_cast<double>(metrics.inter_char_sp) * static_cast<double>(scaleX));
+    const int16_t spaceW  = EngineRound(static_cast<double>(metrics.space_width) * static_cast<double>(scaleX));
+    const int lineStep    = EngineRound(static_cast<double>(static_cast<int>(metrics.font_height) + static_cast<int>(lineSpace)) * static_cast<double>(scaleY));
     const uint32_t hlColor = *reinterpret_cast<const uint32_t*>(g_paragraphs.highlightColor);
 
     std::vector<LayoutAtom> atoms;
@@ -1163,11 +1177,12 @@ void FASTCALL_CC Hook_PutParagraphAlign(
     }
 
     const int maxWidth    = (x2 >= x1) ? (static_cast<int>(x2) - static_cast<int>(x1) + 1) : 1;
-    const int16_t interSp = EngineRound(static_cast<double>(self->inter_char_sp) * static_cast<double>(scaleX));
-    const int16_t spaceW  = EngineRound(static_cast<double>(self->space_width) * static_cast<double>(scaleX));
-    const int scaledFontH = EngineRound(static_cast<double>(self->font_height) * static_cast<double>(scaleY));
-    const int scaledStdH  = EngineRound(static_cast<double>(self->std_font_height) * static_cast<double>(scaleY));
-    const int lineStep    = EngineRound(static_cast<double>(static_cast<int>(self->font_height) + static_cast<int>(lineSpace)) * static_cast<double>(scaleY));
+    const auto metrics = Metrics(self);
+    const int16_t interSp = EngineRound(static_cast<double>(metrics.inter_char_sp) * static_cast<double>(scaleX));
+    const int16_t spaceW  = EngineRound(static_cast<double>(metrics.space_width) * static_cast<double>(scaleX));
+    const int scaledFontH = EngineRound(static_cast<double>(metrics.font_height) * static_cast<double>(scaleY));
+    const int scaledStdH  = EngineRound(static_cast<double>(metrics.std_font_height) * static_cast<double>(scaleY));
+    const int lineStep    = EngineRound(static_cast<double>(static_cast<int>(metrics.font_height) + static_cast<int>(lineSpace)) * static_cast<double>(scaleY));
 
     std::vector<LayoutAtom> atoms;
     std::vector<LayoutLine> lines;
@@ -1393,8 +1408,7 @@ void InitializeHooks() {
     EngineBranch lower, upper;
     const bool caseResolved = image.ResolveCaseConversion(lower, upper);
     const auto dbfTable = image.FindDbfTable();
-    const auto edgePanning = image.FindOptionLabel(false);
-    const auto frameLimit = image.FindOptionLabel(true);
+    const auto labels = image.ResolveOptionLabels();
 
     bool glyphsInstalled = false;
     if (glyphsResolved) {
@@ -1457,9 +1471,10 @@ void InitializeHooks() {
         }
     }
 
-    // Localize hardcoded option labels (matching help.res OpEdgePn / OpFrmLim)
-    PatchRdataString(edgePanning, "EDGE PANNING", "\xB1\xDF\xD4\xB5\xB9\xF6\xC6\xC1");
-    PatchRdataString(frameLimit, "Frame Limit", "\xD6\xA1\xC2\xCA\xC9\xCF\xCF\xDE");
+    // Localize hardcoded option labels.
+    PatchRdataString(labels.edgePanning, "EDGE PANNING", "\xB1\xDF\xD4\xB5\xB9\xF6\xC6\xC1");
+    PatchRdataString(labels.frameLimit, "Frame Limit", "\xD6\xA1\xC2\xCA\xC9\xCF\xCF\xDE");
+    PatchRdataString(labels.zoomSpeed, "ZOOM SPEED", "\xCB\xF5\xB7\xC5\xCB\xD9\xB6\xC8");
 }
 
 void ShutdownHooks() {

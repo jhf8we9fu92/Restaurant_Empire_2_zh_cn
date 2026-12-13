@@ -5,6 +5,7 @@
 #include <array>
 #include <charconv>
 #include <cstring>
+#include <string>
 
 #include "engine_signatures.h"
 
@@ -88,6 +89,13 @@ constexpr auto putChar =
     "55 8B EC 6A FF 68 ? ? ? ? 64 A1 00 00 00 00 50 83 EC 20 A1 ? ? ? ? 33 C5 50 "
     "8D 45 F4 64 A3 00 00 00 00 89 4D E4 8B 4D E4 E8 ? ? ? ? 85 C0 0F 84 ? ? ? ? "
     "8B 45 E4 8B 48 4E 89 4D E8 8B 55 E8 83 7A 0C 00 74 ? 0F B7 45 08 8B 4D E8 0F B7 51 08";
+constexpr auto getCharInfo150 =
+    "55 8B EC 83 EC 20 56 57 89 4D FC 0F B7 45 08 8B 4D FC 0F B7 91 E0 00 00 00 3B C2 0F 8C ? ? ? ? "
+    "0F B7 45 08 8B 4D FC 0F B7 91 E2 00 00 00 3B C2 0F 8F ? ? ? ? 8B 4D FC E8 ? ? ? ?";
+constexpr auto putChar150 =
+    "55 8B EC 6A FF 68 ? ? ? ? 64 A1 00 00 00 00 50 83 EC 48 A1 ? ? ? ? 33 C5 50 "
+    "8D 45 F4 64 A3 00 00 00 00 89 4D E8 8B 4D E8 E8 ? ? ? ? 85 C0 0F 84 ? ? ? ? "
+    "8B 45 E8 8B 88 96 00 00 00 89 4D E4 8B 55 E4 83 7A 0C 00 74 ? 0F B7 45 08 8B 4D E4 0F B7 51 08";
 constexpr auto paragraphAlign =
     "55 8B EC 81 EC 78 02 00 00 A1 ? ? ? ? 33 C5 89 45 FC 56 57 "
     "89 8D F4 FD FF FF 8D 85 FC FD FF FF 50 8D 8D C4 FD FF FF E8 ? ? ? ?";
@@ -184,14 +192,14 @@ Address EngineImage::Find(Range range, std::string_view signature, const char* n
         const auto* candidate = anchor - pattern.anchor;
         if (pattern.Matches(candidate)) {
             if (match) {
-                if (log_) log_("[AOB] SKIP %s: multiple matches", name);
+                if (log_ && name) log_("[AOB] SKIP %s: multiple matches", name);
                 return 0;
             }
             match = reinterpret_cast<Address>(candidate);
         }
         search = reinterpret_cast<Address>(anchor) + 1;
     }
-    if (!match && log_) log_("[AOB] SKIP %s: no match", name);
+    if (!match && log_ && name) log_("[AOB] SKIP %s: no match", name);
     return match;
 }
 
@@ -241,9 +249,23 @@ Address EngineImage::ReadDataAddress(Address operand, size_t size) const {
 }
 
 bool EngineImage::ResolveGlyphs(GlyphAddresses& out) const {
-    out.getCharInfo = FindThunk(FindCode(getCharInfo, "get_char_info"), "get_char_info");
-    out.putChar = FindThunk(FindCode(putChar, "put_char"), "put_char");
-    if (!out.getCharInfo.site || !out.putChar.site) return false;
+    // Select the layout once. Never combine a font from one ABI with another viewport.
+    const auto legacy = FindCode(getCharInfo, nullptr);
+    const auto modern = FindCode(getCharInfo150, nullptr);
+    if (!Check((legacy != 0) != (modern != 0), "get_char_info layout")) return false;
+    GlyphAddresses candidate{};
+    candidate.layout = modern ? FontLayout::V150 : FontLayout::Legacy;
+    if (log_) log_("[AOB] Font2D layout: %s", modern ? "1.50" : "legacy");
+    candidate.getCharInfo = FindThunk(modern ? modern : legacy, "get_char_info");
+    candidate.putChar = FindThunk(FindCode(modern ? putChar150 : putChar, "put_char"), "put_char");
+    if (!candidate.getCharInfo.site || !candidate.putChar.site) return false;
+    if (!(modern ? ResolveViewport150(candidate) : ResolveLegacyViewport(candidate))) return false;
+    if (!ResolveTextures(candidate)) return false;
+    out = candidate;
+    return true;
+}
+
+bool EngineImage::ResolveLegacyViewport(GlyphAddresses& out) const {
     const auto function = out.putChar.target;
     const auto x = FindInFunction(function,
         "0F BF 4D 0C 51 B9 ? ? ? ? E8 ? ? ? ? 0F BF D0 89 55 E0 0F BF 45 0C", "glyph scale X");
@@ -298,18 +320,103 @@ bool EngineImage::ResolveGlyphs(GlyphAddresses& out) const {
     out.baseViewport = out.viewport + 0x09;
     out.viewportArray = out.viewport + 0x51;
     out.viewportCount = out.viewport + 0x171;
+    out.viewportStride = 0x24;
+    return true;
+}
 
+bool EngineImage::ResolveViewport150(GlyphAddresses& out) const {
+    const auto lookup = out.getCharInfo.target;
+    const auto function = out.putChar.target;
+    // Both entry points consult the same raster setup. Verify the fallback array,
+    // packed font metrics and argument sizes before exposing them to the hooks.
+    const auto raster = FollowCall(lookup + 58);
+    if (!Check(raster && raster == FollowCall(function + 43), "Font2D raster setup") ||
+        !FindInFunction(lookup,
+            "0F B7 45 08 8B 4D FC 0F B7 91 E0 00 00 00 2B C2 6B C0 1A 8B 4D FC 03 81 F2 00 00 00 "
+            "89 45 E4 8B 55 E4 0F BF 42 0A 85 C0 7E ? 8B 45 E4 EB ? 33 C0 5F 5E 8B E5 5D C2 04 00",
+            "Font2D glyph table") ||
+        !FindInFunction(function, "8B 4D F4 64 89 0D 00 00 00 00 59 8B E5 5D C2 2C 00", "put_char return") ||
+        !FindCode("8B 45 FC 66 8B 4D 10 66 89 88 92 00 00 00 8B 55 FC 66 8B 45 14 66 89 82 94 00 00 00",
+                  "Font2D raster size and style") ||
+        !FindCode("66 8B 91 E6 00 00 00 66 89 90 EA 00 00 00 8B 45 D8 0F B7 88 E0 00 00 00 "
+                  "BA 31 00 00 00 2B D1 6B C2 1A 8B 4D D8 8B 91 F2 00 00 00 8B 4D D8 66 8B 54 02 0A "
+                  "66 89 91 EC 00 00 00 8B 45 D8 66 8B 4D 24 66 89 88 EE 00 00 00", "Font2D metrics")) return false;
+
+    const auto x = FindInFunction(function,
+        "0F BF 4D 0C 51 B9 ? ? ? ? E8 ? ? ? ? 0F BF D0 8B 45 EC 0F BF 48 08 03 D1 89 55 C4",
+        "glyph scale X");
+    const auto push = FindInFunction(function,
+        "68 ? ? ? ? B9 ? ? ? ? E8 ? ? ? ? 88 45 F3 C7 45 FC 00 00 00 00 51", "raw viewport push");
+    const auto draw = FindInFunction(function,
+        "0F B7 55 C8 52 0F B7 45 C4 50 B9 ? ? ? ? E8 ? ? ? ? C7 45 FC 01 00 00 00 "
+        "0F BE 4D F3 85 C9 74 ? B9 ? ? ? ? E8 ? ? ? ? C7 45 FC FF FF FF FF", "glyph sprite draw and pop");
+    if (!x || !push || !draw) return false;
+
+    constexpr size_t stackSize = 0x19E + sizeof(int);
+    out.viewportStride = 0x28;
+    out.viewport = ReadDataAddress(x + 6, stackSize);
+    out.baseViewport = out.viewport + 0x0E;
+    out.rawViewport = ReadDataAddress(push + 1, out.viewportStride);
+    out.viewportArray = out.viewport + 0x5E;
+    out.viewportCount = out.viewport + 0x19E;
+    out.render2d = ReadDataAddress(draw + 11, 1);
+    out.scaleX = FollowCall(x + 10);
+    out.pushViewport = FollowCall(push + 10);
+    out.drawSprite = FollowCall(draw + 15);
+    out.popViewport = FollowCall(draw + 40);
+    if (!Check(out.viewport && out.render2d && out.drawSprite && out.pushViewport && out.popViewport &&
+               out.rawViewport == out.viewport + 0x36 &&
+               out.viewport == ReadDataAddress(push + 6, stackSize) &&
+               out.viewport == ReadDataAddress(draw + 36, stackSize) && out.scaleX,
+               "glyph viewport and renderer")) return false;
+
+    // put_char now computes Y inline. Identify the two scale helpers by their
+    // shared stack access and distinct origin loads, then cross-check the X call.
+    const std::string scale =
+        "55 8B EC 83 EC 18 89 4D FC 8B 45 FC 83 B8 9E 01 00 00 00 7E ? 8B 4D FC "
+        "8B 91 9E 01 00 00 83 EA 01 6B C2 28 8B 4D FC 8D 54 01 5E 89 55 F8 EB ? "
+        "8B 45 FC 83 C0 0E 89 45 F8 8B 4D F8 89 4D F0 8B 55 F0 89 55 F4 F3 0F 2A 45 08 "
+        "8B 45 F4 F3 0F 59 00 8B 4D F4 F3 0F 58 41";
+    out.scaleY = FindCode(scale + " 08", "viewport Y layout");
+    if (!Check(FindThunk(out.scaleY, "scale Y").site && out.scaleX != out.scaleY &&
+               FindInFunction(out.scaleX, scale + " 04", "viewport X layout") == out.scaleX,
+               "viewport scale helpers")) return false;
+    const auto pushLayout = FindInFunction(out.pushViewport,
+        "55 8B EC 51 56 57 89 4D FC 8B 45 FC 83 B8 9E 01 00 00 08 7C ? 33 C0 EB ? "
+        "8B 4D FC 6B 91 9E 01 00 00 28 8B 45 FC 8D 7C 10 5E B9 0A 00 00 00 8B 75 08 F3 A5",
+        "viewport push layout");
+    const auto popLayout = FindInFunction(out.popViewport,
+        "55 8B EC 51 89 4D FC 8B 45 FC 83 B8 9E 01 00 00 00 7E ? 8B 4D FC "
+        "8B 91 9E 01 00 00 83 EA 01 8B 45 FC 89 90 9E 01 00 00 8B E5 5D C3", "viewport pop layout");
+    const auto renderer = FindInFunction(out.drawSprite,
+        "55 8B EC 81 EC D8 01 00 00 A1 ? ? ? ? 33 C5 89 45 FC 89 8D D8 FE FF FF 83 7D 1C 00 "
+        "74 ? 8B 4D 1C E8 ? ? ? ? 85 C0 75 ? 33 C0 E9 ? ? ? ?", "Render2D sprite entry");
+    const auto stack = FindInFunction(out.drawSprite,
+        "83 3D ? ? ? ? 00 7E ? B8 ? ? ? ? 8B 88 9E 01 00 00 83 E9 01 6B D1 28 81 C2 ? ? ? ? "
+        "89 95 E4 FE FF FF EB ? C7 85 E4 FE FF FF ? ? ? ?", "Render2D viewport");
+    return Check(pushLayout == out.pushViewport && popLayout == out.popViewport && renderer == out.drawSprite &&
+                 stack && ReadDataAddress(stack + 2, 4) == out.viewportCount &&
+                 ReadDataAddress(stack + 10, stackSize) == out.viewport &&
+                 ReadDataAddress(stack + 28, out.viewportStride) == out.viewportArray &&
+                 ReadDataAddress(stack + 46, out.viewportStride) == out.baseViewport, "viewport stack ABI");
+}
+
+bool EngineImage::ResolveTextures(GlyphAddresses& out) const {
     // Native FontRaster allocates, creates and frees the same texture type used by the patch.
-    const auto texture = FindCode(
+    const bool modern = out.layout == FontLayout::V150;
+    const auto texture = FindCode(modern ?
+        "B9 ? ? ? ? E8 ? ? ? ? 8B 8D 48 FF FF FF 89 01 6A 01 6A 0B 6A 01 8B 95 3C FF FF FF 52 "
+        "8B 85 4C FF FF FF 50 8B 8D 48 FF FF FF 8B 09 E8 ? ? ? ? 85 C0 75 ? 8B 95 48 FF FF FF "
+        "8B 02 50 B9 ? ? ? ? E8 ? ? ? ? 8B 8D 48 FF FF FF C7 01 00 00 00 00" :
         "B9 ? ? ? ? E8 ? ? ? ? 8B 4D 8C 89 01 6A 01 6A 0B 6A 01 8B 55 84 52 8B 45 94 50 "
         "8B 4D 8C 8B 09 E8 ? ? ? ? 85 C0 75 ? 8B 55 8C 8B 02 50 B9 ? ? ? ? E8 ? ? ? ? "
         "8B 4D 8C C7 01 00 00 00 00", "FontRaster texture creation");
     if (!texture) return false;
     out.textureManager = ReadDataAddress(texture + 1, 1);
     out.textureAlloc = FollowCall(texture + 5);
-    out.textureCreate = FollowCall(texture + 34);
-    out.textureFree = FollowCall(texture + 54);
-    if (!Check(out.textureManager && out.textureManager == ReadDataAddress(texture + 50, 1) &&
+    out.textureCreate = FollowCall(texture + (modern ? 46 : 34));
+    out.textureFree = FollowCall(texture + (modern ? 69 : 54));
+    if (!Check(out.textureManager && out.textureManager == ReadDataAddress(texture + (modern ? 65 : 50), 1) &&
                out.textureAlloc && out.textureFree && out.textureAlloc != out.textureFree &&
                out.textureCreate, "FontRaster texture manager calls")) return false;
     const auto alloc = FindInFunction(out.textureAlloc,
@@ -349,14 +456,19 @@ bool EngineImage::ResolveCaseConversion(EngineBranch& lower, EngineBranch& upper
 }
 
 bool EngineImage::ResolveParagraphs(const GlyphAddresses& glyphs, ParagraphAddresses& out) const {
+    const bool modern = glyphs.layout == FontLayout::V150;
     out.textWidth = FindThunk(FindCode(
         "55 8B EC 83 EC 2C 56 89 4D F4 C7 45 FC 00 00 00 00 C7 45 EC 00 00 00 00 "
         "C7 45 F8 00 00 00 00", "text_width"), "text_width");
-    out.putParagraph = FindThunk(FindCode(
+    out.putParagraph = FindThunk(FindCode(modern ?
+        "55 8B EC 83 EC 58 56 89 4D D4 8B 45 D4 0F BE 08 85 C9 74 ? 0F BF 75 0C 8B 55 D4 "
+        "0F BF 82 EA 00 00 00 F3 0F 2A C0 F3 0F 59 45 3C" :
         "55 8B EC 83 EC 58 56 89 4D D4 8B 45 D4 0F BE 08 85 C9 74 ? 0F BF 75 0C 8B 55 D4 "
         "0F BF 42 60 F3 0F 2A C0 F3 0F 59 45 3C", "put_paragraph"), "put_paragraph");
     out.putParagraphAlign = FindThunk(FindCode(paragraphAlign, "put_paragraph_align"), "put_paragraph_align");
     if (!out.textWidth.site || !out.putParagraph.site || !out.putParagraphAlign.site) return false;
+    if (modern && !FindInFunction(out.putParagraphAlign.target,
+        "8B 85 F4 FD FF FF 0F BF 88 E8 00 00 00 F3 0F 2A C1 F3 0F 59 45 38", "standard font height")) return false;
 
     out.put = FindCode(
         "55 8B EC 83 EC 68 56 89 4D C8 8B 45 C8 0F BE 08 85 C9 75 ? 66 8B 45 08 E9 ? ? ? ? "
@@ -381,7 +493,8 @@ bool EngineImage::ResolveParagraphs(const GlyphAddresses& glyphs, ParagraphAddre
     const auto highlight = FindInFunction(paragraph,
         "83 7D CC 5F 75 ? 8A 55 FF 80 C2 01 88 55 FF A1 ? ? ? ? 89 45 1C E9 ? ? ? ?",
         "paragraph highlight");
-    const auto nextText = FindInFunction(paragraph,
+    const auto nextText = FindInFunction(paragraph, modern ?
+        "8B 45 B8 A3 ? ? ? ? 8B 4D D4 0F BF 91 EA 00 00 00 0F BF 45 20 03 D0 F3 0F 2A C2 F3 0F 59 45 3C" :
         "8B 45 B8 A3 ? ? ? ? 8B 4D D4 0F BF 51 60 0F BF 45 20 03 D0 F3 0F 2A C2 F3 0F 59 45 3C",
         "paragraph next text");
     const auto nextLine = FindInFunction(paragraph,
@@ -431,15 +544,48 @@ Address EngineImage::FindDbfTable() const {
     return table + 128;
 }
 
-Address EngineImage::FindOptionLabel(bool frameLimit) const {
+Address EngineImage::FindOptionLabel(bool frameLimit, Address& draw) const {
+    draw = 0;
     const char* name = frameLimit ? "Frame Limit" : "EDGE PANNING";
     const auto label = frameLimit
         ? Find(constants_, "46 72 61 6D 65 20 4C 69 6D 69 74 00", name)
         : Find(constants_, "45 44 47 45 20 50 41 4E 4E 49 4E 47 00", name);
+    if (!label) return 0;
     const auto use = frameLimit
-        ? FindCode("51 68 ? ? ? ? 8B 55 F8 81 C2 6D 01 00 00 52 8B 45 F4", "Frame Limit label caller")
-        : FindCode("8B 45 AC 50 68 ? ? ? ? 8B 4D F4 81 C1 91 00 00 00 51", "Edge Panning label caller");
-    return Check(label && use && Read<Address>(use + (frameLimit ? 2 : 5)) == label, name) ? label : 0;
+        ? FindCode("51 68 ? ? ? ? 8B 55 F8 81 C2 6D 01 00 00 52 8B 45 F4", nullptr)
+        : FindCode("8B 45 AC 50 68 ? ? ? ? 8B 4D F4 81 C1 91 00 00 00 51", nullptr);
+    if (use) return Check(Read<Address>(use + (frameLimit ? 2 : 5)) == label, name) ? label : 0;
+    // 1.50 pushes each label before calculating its scaled height.
+    const auto scaled = frameLimit
+        ? FindCode("52 68 ? ? ? ? 8B 45 A0 0F BF 48 0E 8B 55 A0 0F BF 42 0A 8D 4C 08 01 "
+                   "F3 0F 2A C1 F3 0F 59 05 ? ? ? ? 51 F3 0F 11 04 24 8B 55 F8 81 C2 6D 01 00 00 "
+                   "52 8B 45 F4 83 C0 22 50 8B 4D F0 51 E8 ? ? ? ?", "Frame Limit label caller")
+        : FindCode("51 68 ? ? ? ? 8B 55 C0 0F BF 42 0E 8B 4D C0 0F BF 51 0A 8D 44 02 01 "
+                   "F3 0F 2A C0 F3 0F 59 05 ? ? ? ? 51 F3 0F 11 04 24 8B 4D E4 81 C1 91 00 00 00 "
+                   "51 8B 55 E0 83 C2 22 52 8B 45 D0 50 E8 ? ? ? ?", "Edge Panning label caller");
+    if (!scaled || !Check(Read<Address>(scaled + 2) == label, name)) return 0;
+    draw = FollowCall(scaled + 63);
+    return Check(draw != 0, name) ? label : 0;
+}
+
+OptionLabels EngineImage::ResolveOptionLabels() const {
+    OptionLabels labels;
+    Address edgeDraw{}, frameDraw{};
+    labels.edgePanning = FindOptionLabel(false, edgeDraw);
+    labels.frameLimit = FindOptionLabel(true, frameDraw);
+    // The scaled options panel adds a third hardcoded label in 1.50.
+    if (!edgeDraw && !frameDraw) return labels;
+    if (edgeDraw && frameDraw && !Check(edgeDraw == frameDraw, "option label renderer")) return {};
+    const auto zoom = Find(constants_, "5A 4F 4F 4D 20 53 50 45 45 44 00", "ZOOM SPEED");
+    const auto use = FindCode(
+        "8B 85 7C FF FF FF 50 68 ? ? ? ? B9 39 00 00 00 D1 E1 8B 55 D8 03 4A 15 51 "
+        "E8 ? ? ? ? D9 1C 24 8B 45 E4 05 FA 00 00 00 50 8B 4D E0 83 C1 22 51 8B 55 D0 52 "
+        "E8 ? ? ? ? 83 C4 18", "Zoom Speed label caller");
+    if (Check(zoom && use && Read<Address>(use + 8) == zoom &&
+              FollowCall(use + 54) == (edgeDraw ? edgeDraw : frameDraw), "ZOOM SPEED")) {
+        labels.zoomSpeed = zoom;
+    }
+    return labels;
 }
 
 } // namespace re2zh
